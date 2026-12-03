@@ -26,7 +26,13 @@
   },
   "data_source": "arlis.am",
   "fetched_at": "2026-12-03T14:35:01Z",
-  "articles": 220
+  "articles": 220,
+  "organ": "Հանրաքվե",
+  "last_change": {
+   "date": "2020-06-22",
+   "changing_act": "22.06.2020,",
+   "changing_act_id": 143713
+  }
  },
  {
   "arlis_id": 108722,
@@ -52,7 +58,9 @@
   "edition_valid": null,
   "data_source": "opendata.am arlis-db dump (2023-04-14)",
   "fetched_at": "2023-04-14T09:49:11Z",
-  "articles": 220
+  "articles": 220,
+  "organ": "Референдум",
+  "last_change": null
  },
  {
   "arlis_id": 108723,
@@ -78,7 +86,9 @@
   "edition_valid": null,
   "data_source": "opendata.am arlis-db dump (2023-04-14)",
   "fetched_at": "2023-04-14T09:49:11Z",
-  "articles": 220
+  "articles": 220,
+  "organ": "Referendum",
+  "last_change": null
  },
  {
   "arlis_id": 233594,
@@ -107,7 +117,13 @@
   },
   "data_source": "arlis.am",
   "fetched_at": "2026-12-03T14:29:47Z",
-  "articles": 1387
+  "articles": 1387,
+  "organ": "ՀՀ Ազգային ժողով",
+  "last_change": {
+   "date": "2026-11-12",
+   "changing_act": "12.11.2026, ՀՕ-468-Ն",
+   "changing_act_id": 233588
+  }
  },
  {
   "arlis_id": 173488,
@@ -132,7 +148,9 @@
   "edition_valid": null,
   "data_source": "opendata.am arlis-db dump (2023-04-14)",
   "fetched_at": "2023-04-14T09:49:11Z",
-  "articles": 1377
+  "articles": 1377,
+  "organ": "Национальное Собрание РА",
+  "last_change": null
  },
  {
   "arlis_id": 145778,
@@ -157,7 +175,9 @@
   "edition_valid": null,
   "data_source": "opendata.am arlis-db dump (2023-04-14)",
   "fetched_at": "2023-04-14T09:49:11Z",
-  "articles": 0
+  "articles": 0,
+  "organ": "Republic of Armenia",
+  "last_change": null
  },
  {
   "arlis_id": 230005,
@@ -185,7 +205,13 @@
   },
   "data_source": "arlis.am",
   "fetched_at": "2026-12-03T14:35:04Z",
-  "articles": 494
+  "articles": 494,
+  "organ": "ՀՀ Ազգային ժողով",
+  "last_change": {
+   "date": "2026-07-03",
+   "changing_act": "03.07.2026, ՀՕ-379-Ն",
+   "changing_act_id": 228499
+  }
  },
  {
   "arlis_id": 138090,
@@ -210,7 +236,9 @@
   "edition_valid": null,
   "data_source": "opendata.am arlis-db dump (2023-04-14)",
   "fetched_at": "2023-04-14T09:49:11Z",
-  "articles": 443
+  "articles": 443,
+  "organ": "Национальное Собрание РА",
+  "last_change": null
  },
  {
   "arlis_id": 227661,
@@ -239,7 +267,13 @@
   },
   "data_source": "arlis.am",
   "fetched_at": "2026-12-03T14:35:05Z",
-  "articles": 288
+  "articles": 288,
+  "organ": "ՀՀ Ազգային ժողով",
+  "last_change": {
+   "date": "2026-07-03",
+   "changing_act": "03.07.2026, ՀՕ-370-Ն",
+   "changing_act_id": 228513
+  }
  },
  {
   "arlis_id": 173461,
@@ -264,7 +298,9 @@
   "edition_valid": null,
   "data_source": "opendata.am arlis-db dump (2023-04-14)",
   "fetched_at": "2023-04-14T09:49:11Z",
-  "articles": 275
+  "articles": 275,
+  "organ": "Национальное Собрание РА",
+  "last_change": null
  },
  {
   "arlis_id": 145760,
@@ -289,7 +325,9 @@
   "edition_valid": null,
   "data_source": "opendata.am arlis-db dump (2023-04-14)",
   "fetched_at": "2023-04-14T09:49:11Z",
-  "articles": 0
+  "articles": 0,
+  "organ": "Republic of Armenia",
+  "last_change": null
  },
  {
   "arlis_id": 230455,
@@ -318,7 +356,13 @@
   },
   "data_source": "arlis.am",
   "fetched_at": "2026-12-03T14:35:10Z",
-  "articles": 473
+  "articles": 473,
+  "organ": "ՀՀ Ազգային ժողով",
+  "last_change": {
+   "date": "2026-08-27",
+   "changing_act": "27.08.2026, ՀՕ-440-Ն",
+   "changing_act_id": 230386
+  }
  },
  {
   "arlis_id": 173427,
@@ -343,7 +387,9 @@
   "edition_valid": null,
   "data_source": "opendata.am arlis-db dump (2023-04-14)",
   "fetched_at": "2023-04-14T09:49:11Z",
-  "articles": 457
+  "articles": 457,
+  "organ": "Национальное Собрание РА",
+  "last_change": null
  },
  {
   "arlis_id": 145780,
@@ -368,7 +414,9 @@
   "edition_valid": null,
   "data_source": "opendata.am arlis-db dump (2023-04-14)",
   "fetched_at": "2023-04-14T09:49:11Z",
-  "articles": 0
+  "articles": 0,
+  "organ": "Republic of Armenia",
+  "last_change": null
  },
  {
   "arlis_id": 232729,
@@ -394,7 +442,13 @@
   },
   "data_source": "arlis.am",
   "fetched_at": "2026-12-03T14:35:11Z",
-  "articles": 560
+  "articles": 560,
+  "organ": "ՀՀ Ազգային ժողով",
+  "last_change": {
+   "date": "2026-07-03",
+   "changing_act": "03.07.2026, ՀՕ-408-Ն",
+   "changing_act_id": 228636
+  }
  },
  {
   "arlis_id": 232980,
@@ -420,7 +474,13 @@
   },
   "data_source": "arlis.am",
   "fetched_at": "2026-12-03T14:35:12Z",
-  "articles": 500
+  "articles": 500,
+  "organ": "ՀՀ Ազգային ժողով",
+  "last_change": {
+   "date": "2026-08-27",
+   "changing_act": "27.08.2026, ՀՕ-447-Ն",
+   "changing_act_id": 230390
+  }
  },
  {
   "arlis_id": 229991,
@@ -448,7 +508,13 @@
   },
   "data_source": "arlis.am",
   "fetched_at": "2026-12-03T14:35:14Z",
-  "articles": 300
+  "articles": 300,
+  "organ": "ՀՀ Ազգային ժողով",
+  "last_change": {
+   "date": "2026-07-03",
+   "changing_act": "03.07.2026, ՀՕ-398-Ն",
+   "changing_act_id": 228628
+  }
  },
  {
   "arlis_id": 138091,
@@ -473,7 +539,9 @@
   "edition_valid": null,
   "data_source": "opendata.am arlis-db dump (2023-04-14)",
   "fetched_at": "2023-04-14T09:49:11Z",
-  "articles": 241
+  "articles": 241,
+  "organ": "Национальное Собрание РА",
+  "last_change": null
  },
  {
   "arlis_id": 232726,
@@ -501,7 +569,13 @@
   },
   "data_source": "arlis.am",
   "fetched_at": "2026-12-03T14:35:15Z",
-  "articles": 819
+  "articles": 819,
+  "organ": "Գերագույն խորհուրդ",
+  "last_change": {
+   "date": "2026-08-27",
+   "changing_act": "27.08.2026, ՀՕ-420-Ն",
+   "changing_act_id": 230392
+  }
  },
  {
   "arlis_id": 174379,
@@ -526,7 +600,9 @@
   "edition_valid": null,
   "data_source": "opendata.am arlis-db dump (2023-04-14)",
   "fetched_at": "2023-04-14T09:49:11Z",
-  "articles": 723
+  "articles": 723,
+  "organ": "Национальное Собрание РА",
+  "last_change": null
  },
  {
   "arlis_id": 230461,
@@ -552,7 +628,13 @@
   },
   "data_source": "arlis.am",
   "fetched_at": "2026-12-03T14:35:17Z",
-  "articles": 162
+  "articles": 162,
+  "organ": "ՀՀ Ազգային ժողով",
+  "last_change": {
+   "date": "2026-08-27",
+   "changing_act": "27.08.2026, ՀՕ-451-Ն",
+   "changing_act_id": 230402
+  }
  },
  {
   "arlis_id": 232728,
@@ -580,7 +662,13 @@
   },
   "data_source": "arlis.am",
   "fetched_at": "2026-12-03T14:35:17Z",
-  "articles": 122
+  "articles": 122,
+  "organ": "ՀՀ Ազգային ժողով",
+  "last_change": {
+   "date": "2026-07-03",
+   "changing_act": "03.07.2026, ՀՕ-390-Ն",
+   "changing_act_id": 228647
+  }
  },
  {
   "arlis_id": 173465,
@@ -605,7 +693,9 @@
   "edition_valid": null,
   "data_source": "opendata.am arlis-db dump (2023-04-14)",
   "fetched_at": "2023-04-14T09:49:11Z",
-  "articles": 122
+  "articles": 122,
+  "organ": "Национальное Собрание РА",
+  "last_change": null
  },
  {
   "arlis_id": 234253,
@@ -631,7 +721,13 @@
   },
   "data_source": "arlis.am",
   "fetched_at": "2026-12-03T14:35:19Z",
-  "articles": 144
+  "articles": 144,
+  "organ": "ՀՀ Ազգային ժողով",
+  "last_change": {
+   "date": "2026-11-18",
+   "changing_act": "18.11.2026, ՀՕ-481-Ն",
+   "changing_act_id": 234197
+  }
  },
  {
   "arlis_id": 187800,
@@ -659,7 +755,13 @@
   },
   "data_source": "arlis.am",
   "fetched_at": "2026-12-03T14:35:19Z",
-  "articles": 63
+  "articles": 63,
+  "organ": "ՀՀ Ազգային ժողով",
+  "last_change": {
+   "date": "2023-11-22",
+   "changing_act": "22.11.2023, ՀՕ-365-Ն",
+   "changing_act_id": 186712
+  }
  },
  {
   "arlis_id": 82144,
@@ -684,7 +786,9 @@
   "edition_valid": null,
   "data_source": "opendata.am arlis-db dump (2023-04-14)",
   "fetched_at": "2023-04-14T09:49:11Z",
-  "articles": 62
+  "articles": 62,
+  "organ": "Национальное Собрание РА",
+  "last_change": null
  },
  {
   "arlis_id": 230174,
@@ -710,7 +814,13 @@
   },
   "data_source": "arlis.am",
   "fetched_at": "2026-12-03T14:35:21Z",
-  "articles": 101
+  "articles": 101,
+  "organ": "ՀՀ Ազգային ժողով",
+  "last_change": {
+   "date": "2026-07-03",
+   "changing_act": "03.07.2026, ՀՕ-317-Ն",
+   "changing_act_id": 228210
+  }
  },
  {
   "arlis_id": 227243,
@@ -738,7 +848,13 @@
   },
   "data_source": "arlis.am",
   "fetched_at": "2026-12-03T14:35:22Z",
-  "articles": 177
+  "articles": 177,
+  "organ": "ՀՀ Ազգային ժողով",
+  "last_change": {
+   "date": "2026-06-18",
+   "changing_act": "18.06.2026, ՀՕ-245-Ն",
+   "changing_act_id": 227020
+  }
  },
  {
   "arlis_id": 130486,
@@ -763,7 +879,9 @@
   "edition_valid": null,
   "data_source": "opendata.am arlis-db dump (2023-04-14)",
   "fetched_at": "2023-04-14T09:49:11Z",
-  "articles": 166
+  "articles": 166,
+  "organ": "Национальное Собрание РА",
+  "last_change": null
  },
  {
   "arlis_id": 230464,
@@ -792,7 +910,13 @@
   },
   "data_source": "arlis.am",
   "fetched_at": "2026-12-03T14:35:25Z",
-  "articles": 159
+  "articles": 159,
+  "organ": "ՀՀ Ազգային ժողով",
+  "last_change": {
+   "date": "2026-08-27",
+   "changing_act": "27.08.2026, ՀՕ-453-Ն",
+   "changing_act_id": 230414
+  }
  },
  {
   "arlis_id": 108731,
@@ -817,7 +941,9 @@
   "edition_valid": null,
   "data_source": "opendata.am arlis-db dump (2023-04-14)",
   "fetched_at": "2023-04-14T09:49:11Z",
-  "articles": 145
+  "articles": 145,
+  "organ": "Национальное Собрание РА",
+  "last_change": null
  },
  {
   "arlis_id": 145779,
@@ -842,7 +968,9 @@
   "edition_valid": null,
   "data_source": "opendata.am arlis-db dump (2023-04-14)",
   "fetched_at": "2023-04-14T09:49:11Z",
-  "articles": 0
+  "articles": 0,
+  "organ": "Republic of Armenia",
+  "last_change": null
  },
  {
   "arlis_id": 232943,
@@ -868,7 +996,13 @@
   },
   "data_source": "arlis.am",
   "fetched_at": "2026-12-03T14:35:25Z",
-  "articles": 174
+  "articles": 174,
+  "organ": "ՀՀ Ազգային ժողով",
+  "last_change": {
+   "date": "2026-08-27",
+   "changing_act": "27.08.2026, ՀՕ-449-Ն",
+   "changing_act_id": 230399
+  }
  },
  {
   "arlis_id": 224415,
@@ -896,7 +1030,13 @@
   },
   "data_source": "arlis.am",
   "fetched_at": "2026-12-03T14:35:26Z",
-  "articles": 90
+  "articles": 90,
+  "organ": "ՀՀ Ազգային ժողով",
+  "last_change": {
+   "date": "2026-04-16",
+   "changing_act": "16.04.2026, ՀՕ-139-Ն",
+   "changing_act_id": 224387
+  }
  },
  {
   "arlis_id": 126176,
@@ -921,7 +1061,9 @@
   "edition_valid": null,
   "data_source": "opendata.am arlis-db dump (2023-04-14)",
   "fetched_at": "2023-04-14T09:49:11Z",
-  "articles": 88
+  "articles": 88,
+  "organ": "Национальное Собрание РА",
+  "last_change": null
  },
  {
   "arlis_id": 228444,
@@ -949,7 +1091,13 @@
   },
   "data_source": "arlis.am",
   "fetched_at": "2026-12-03T14:35:27Z",
-  "articles": 177
+  "articles": 177,
+  "organ": "ՀՀ Ազգային ժողով",
+  "last_change": {
+   "date": "2026-07-03",
+   "changing_act": "03.07.2026, ՀՕ-283-Ն",
+   "changing_act_id": 227627
+  }
  },
  {
   "arlis_id": 116904,
@@ -974,7 +1122,9 @@
   "edition_valid": null,
   "data_source": "opendata.am arlis-db dump (2023-04-14)",
   "fetched_at": "2023-04-14T09:49:11Z",
-  "articles": 167
+  "articles": 167,
+  "organ": "Национальное Собрание РА",
+  "last_change": null
  },
  {
   "arlis_id": 216711,
@@ -1002,7 +1152,13 @@
   },
   "data_source": "arlis.am",
   "fetched_at": "2026-12-03T14:35:28Z",
-  "articles": 44
+  "articles": 44,
+  "organ": "ՀՀ Ազգային ժողով",
+  "last_change": {
+   "date": "2025-10-22",
+   "changing_act": "22.10.2025, ՀՕ-359-Ն",
+   "changing_act_id": 216700
+  }
  },
  {
   "arlis_id": 114852,
@@ -1027,7 +1183,9 @@
   "edition_valid": null,
   "data_source": "opendata.am arlis-db dump (2023-04-14)",
   "fetched_at": "2023-04-14T09:49:11Z",
-  "articles": 42
+  "articles": 42,
+  "organ": "Национальное Собрание РА",
+  "last_change": null
  },
  {
   "arlis_id": 229829,
@@ -1055,7 +1213,13 @@
   },
   "data_source": "arlis.am",
   "fetched_at": "2026-12-03T14:35:29Z",
-  "articles": 38
+  "articles": 38,
+  "organ": "ՀՀ Ազգային ժողով",
+  "last_change": {
+   "date": "2026-07-03",
+   "changing_act": "03.07.2026, ՀՕ-362-Ն",
+   "changing_act_id": 228502
+  }
  },
  {
   "arlis_id": 132055,
@@ -1080,7 +1244,9 @@
   "edition_valid": null,
   "data_source": "opendata.am arlis-db dump (2023-04-14)",
   "fetched_at": "2023-04-14T09:49:11Z",
-  "articles": 38
+  "articles": 38,
+  "organ": "Национальное Собрание РА",
+  "last_change": null
  },
  {
   "arlis_id": 218697,
@@ -1108,7 +1274,13 @@
   },
   "data_source": "arlis.am",
   "fetched_at": "2026-12-03T14:35:30Z",
-  "articles": 48
+  "articles": 48,
+  "organ": "ՀՀ Ազգային ժողով",
+  "last_change": {
+   "date": "2025-12-04",
+   "changing_act": "04.12.2025, ՀՕ-451-Ն",
+   "changing_act_id": 218674
+  }
  },
  {
   "arlis_id": 129477,
@@ -1133,7 +1305,9 @@
   "edition_valid": null,
   "data_source": "opendata.am arlis-db dump (2023-04-14)",
   "fetched_at": "2023-04-14T09:49:11Z",
-  "articles": 46
+  "articles": 46,
+  "organ": "Национальное Собрание РА",
+  "last_change": null
  },
  {
   "arlis_id": 230026,
@@ -1159,7 +1333,13 @@
   },
   "data_source": "arlis.am",
   "fetched_at": "2026-12-03T14:35:31Z",
-  "articles": 114
+  "articles": 114,
+  "organ": "ՀՀ Ազգային ժողով",
+  "last_change": {
+   "date": "2026-07-03",
+   "changing_act": "03.07.2026, ՀՕ-402-Ն",
+   "changing_act_id": 228642
+  }
  },
  {
   "arlis_id": 231075,
@@ -1185,7 +1365,13 @@
   },
   "data_source": "arlis.am",
   "fetched_at": "2026-12-03T14:35:32Z",
-  "articles": 20
+  "articles": 20,
+  "organ": "ՀՀ Ազգային ժողով",
+  "last_change": {
+   "date": "2026-11-18",
+   "changing_act": "18.11.2026, ՀՕ-476-Ն",
+   "changing_act_id": 234194
+  }
  },
  {
   "arlis_id": 230454,
@@ -1211,7 +1397,13 @@
   },
   "data_source": "arlis.am",
   "fetched_at": "2026-12-03T14:35:33Z",
-  "articles": 66
+  "articles": 66,
+  "organ": "ՀՀ Ազգային ժողով",
+  "last_change": {
+   "date": "2026-08-27",
+   "changing_act": "27.08.2026, ՀՕ-439-Ն",
+   "changing_act_id": 230391
+  }
  },
  {
   "arlis_id": 229147,
@@ -1237,7 +1429,13 @@
   },
   "data_source": "arlis.am",
   "fetched_at": "2026-12-03T14:35:34Z",
-  "articles": 50
+  "articles": 50,
+  "organ": "ՀՀ Ազգային ժողով",
+  "last_change": {
+   "date": "2026-07-03",
+   "changing_act": "03.07.2026, ՀՕ-324-Ն",
+   "changing_act_id": 228211
+  }
  },
  {
   "arlis_id": 231070,
@@ -1263,7 +1461,13 @@
   },
   "data_source": "arlis.am",
   "fetched_at": "2026-12-03T14:35:36Z",
-  "articles": 105
+  "articles": 105,
+  "organ": "ՀՀ Ազգային ժողով",
+  "last_change": {
+   "date": "2026-09-15",
+   "changing_act": "15.09.2026, ՀՕ-455-Ն",
+   "changing_act_id": 231066
+  }
  },
  {
   "arlis_id": 223075,
@@ -1289,7 +1493,13 @@
   },
   "data_source": "arlis.am",
   "fetched_at": "2026-12-03T14:35:36Z",
-  "articles": 84
+  "articles": 84,
+  "organ": "ՀՀ Ազգային ժողով",
+  "last_change": {
+   "date": "2026-03-04",
+   "changing_act": "04.03.2026, ՀՕ-66-Ն",
+   "changing_act_id": 223048
+  }
  },
  {
   "arlis_id": 230016,
@@ -1315,7 +1525,13 @@
   },
   "data_source": "arlis.am",
   "fetched_at": "2026-12-03T14:35:37Z",
-  "articles": 52
+  "articles": 52,
+  "organ": "ՀՀ Ազգային ժողով",
+  "last_change": {
+   "date": "2026-07-03",
+   "changing_act": "03.07.2026, ՀՕ-411-Ն",
+   "changing_act_id": 228631
+  }
  },
  {
   "arlis_id": 228532,
@@ -1341,7 +1557,13 @@
   },
   "data_source": "arlis.am",
   "fetched_at": "2026-12-03T14:35:38Z",
-  "articles": 54
+  "articles": 54,
+  "organ": "ՀՀ Ազգային ժողով",
+  "last_change": {
+   "date": "2026-07-03",
+   "changing_act": "03.07.2026, ՀՕ-347-Ն",
+   "changing_act_id": 228518
+  }
  },
  {
   "arlis_id": 218433,
@@ -1367,7 +1589,13 @@
   },
   "data_source": "arlis.am",
   "fetched_at": "2026-12-03T14:35:39Z",
-  "articles": 34
+  "articles": 34,
+  "organ": "ՀՀ Ազգային ժողով",
+  "last_change": {
+   "date": "2025-01-22",
+   "changing_act": "22.01.2025, ՀՕ-4-Ն",
+   "changing_act_id": 203067
+  }
  },
  {
   "arlis_id": 232965,
@@ -1396,7 +1624,13 @@
   },
   "data_source": "arlis.am",
   "fetched_at": "2026-12-03T14:35:41Z",
-  "articles": 49
+  "articles": 49,
+  "organ": "ՀՀ Ազգային ժողով",
+  "last_change": {
+   "date": "2026-08-27",
+   "changing_act": "27.08.2026, ՀՕ-428-Ն",
+   "changing_act_id": 230406
+  }
  },
  {
   "arlis_id": 173412,
@@ -1421,7 +1655,9 @@
   "edition_valid": null,
   "data_source": "opendata.am arlis-db dump (2023-04-14)",
   "fetched_at": "2023-04-14T09:49:11Z",
-  "articles": 49
+  "articles": 49,
+  "organ": "Национальное Собрание РА",
+  "last_change": null
  },
  {
   "arlis_id": 117032,
@@ -1446,7 +1682,9 @@
   "edition_valid": null,
   "data_source": "opendata.am arlis-db dump (2023-04-14)",
   "fetched_at": "2023-04-14T09:49:11Z",
-  "articles": 0
+  "articles": 0,
+  "organ": "National Assembly",
+  "last_change": null
  },
  {
   "arlis_id": 225571,
@@ -1474,7 +1712,13 @@
   },
   "data_source": "arlis.am",
   "fetched_at": "2026-12-03T14:35:42Z",
-  "articles": 75
+  "articles": 75,
+  "organ": "ՀՀ Ազգային ժողով",
+  "last_change": {
+   "date": "2026-05-11",
+   "changing_act": "11.05.2026, ՀՕ-201-Ն",
+   "changing_act_id": 225565
+  }
  },
  {
   "arlis_id": 138076,
@@ -1499,7 +1743,9 @@
   "edition_valid": null,
   "data_source": "opendata.am arlis-db dump (2023-04-14)",
   "fetched_at": "2023-04-14T09:49:11Z",
-  "articles": 74
+  "articles": 74,
+  "organ": "Национальное Собрание РА",
+  "last_change": null
  },
  {
   "arlis_id": 230443,
@@ -1527,7 +1773,13 @@
   },
   "data_source": "arlis.am",
   "fetched_at": "2026-12-03T14:35:42Z",
-  "articles": 15
+  "articles": 15,
+  "organ": "ՀՀ Ազգային ժողով",
+  "last_change": {
+   "date": "2026-08-27",
+   "changing_act": "27.08.2026, ՀՕ-432-Ն",
+   "changing_act_id": 230416
+  }
  },
  {
   "arlis_id": 173408,
@@ -1552,7 +1804,9 @@
   "edition_valid": null,
   "data_source": "opendata.am arlis-db dump (2023-04-14)",
   "fetched_at": "2023-04-14T09:49:11Z",
-  "articles": 15
+  "articles": 15,
+  "organ": "Национальное Собрание РА",
+  "last_change": null
  },
  {
   "arlis_id": 234129,
@@ -1580,7 +1834,13 @@
   },
   "data_source": "arlis.am",
   "fetched_at": "2026-12-03T14:35:44Z",
-  "articles": 51
+  "articles": 51,
+  "organ": "ՀՀ Ազգային ժողով",
+  "last_change": {
+   "date": "2026-07-03",
+   "changing_act": "03.07.2026, ՀՕ-352-Ն",
+   "changing_act_id": 228529
+  }
  },
  {
   "arlis_id": 173470,
@@ -1605,7 +1865,9 @@
   "edition_valid": null,
   "data_source": "opendata.am arlis-db dump (2023-04-14)",
   "fetched_at": "2023-04-14T09:49:11Z",
-  "articles": 51
+  "articles": 51,
+  "organ": "Национальное Собрание РА",
+  "last_change": null
  },
  {
   "arlis_id": 234134,
@@ -1633,7 +1895,13 @@
   },
   "data_source": "arlis.am",
   "fetched_at": "2026-12-03T14:35:45Z",
-  "articles": 77
+  "articles": 77,
+  "organ": "ՀՀ Ազգային ժողով",
+  "last_change": {
+   "date": "2026-08-27",
+   "changing_act": "27.08.2026, ՀՕ-443-Ն",
+   "changing_act_id": 230378
+  }
  },
  {
   "arlis_id": 173467,
@@ -1658,7 +1926,9 @@
   "edition_valid": null,
   "data_source": "opendata.am arlis-db dump (2023-04-14)",
   "fetched_at": "2023-04-14T09:49:11Z",
-  "articles": 68
+  "articles": 68,
+  "organ": "Национальное Собрание РА",
+  "last_change": null
  },
  {
   "arlis_id": 209967,
@@ -1684,7 +1954,13 @@
   },
   "data_source": "arlis.am",
   "fetched_at": "2026-12-03T14:35:46Z",
-  "articles": 81
+  "articles": 81,
+  "organ": "ՀՀ Ազգային ժողով",
+  "last_change": {
+   "date": "2025-07-03",
+   "changing_act": "03.07.2025, ՀՕ-266-Ն",
+   "changing_act_id": 209956
+  }
  },
  {
   "arlis_id": 218715,
@@ -1710,7 +1986,13 @@
   },
   "data_source": "arlis.am",
   "fetched_at": "2026-12-03T14:35:47Z",
-  "articles": 114
+  "articles": 114,
+  "organ": "ՀՀ Ազգային ժողով",
+  "last_change": {
+   "date": "2024-04-11",
+   "changing_act": "11.04.2024, ՀՕ-186-Ն",
+   "changing_act_id": 192536
+  }
  },
  {
   "arlis_id": 227340,
@@ -1736,7 +2018,13 @@
   },
   "data_source": "arlis.am",
   "fetched_at": "2026-12-03T14:42:02Z",
-  "articles": 125
+  "articles": 125,
+  "organ": "ՀՀ Ազգային ժողով",
+  "last_change": {
+   "date": "2026-06-18",
+   "changing_act": "18.06.2026, ՀՕ-259-Ն",
+   "changing_act_id": 227330
+  }
  },
  {
   "arlis_id": 218666,
@@ -1762,7 +2050,13 @@
   },
   "data_source": "arlis.am",
   "fetched_at": "2026-12-03T14:35:49Z",
-  "articles": 41
+  "articles": 41,
+  "organ": "ՀՀ Ազգային ժողով",
+  "last_change": {
+   "date": "2025-12-17",
+   "changing_act": "17.12.2025, ՀՕ-479-Ն",
+   "changing_act_id": 218646
+  }
  },
  {
   "arlis_id": 178466,
@@ -1790,7 +2084,13 @@
   },
   "data_source": "arlis.am",
   "fetched_at": "2026-12-03T14:35:50Z",
-  "articles": 53
+  "articles": 53,
+  "organ": "ՀՀ Ազգային ժողով",
+  "last_change": {
+   "date": "2023-05-03",
+   "changing_act": "03.05.2023, ՀՕ-158-Ն",
+   "changing_act_id": 178450
+  }
  },
  {
   "arlis_id": 98922,
@@ -1815,7 +2115,9 @@
   "edition_valid": null,
   "data_source": "opendata.am arlis-db dump (2023-04-14)",
   "fetched_at": "2023-04-14T09:49:11Z",
-  "articles": 37
+  "articles": 37,
+  "organ": "Национальное Собрание РА",
+  "last_change": null
  },
  {
   "arlis_id": 233595,
@@ -1843,7 +2145,13 @@
   },
   "data_source": "arlis.am",
   "fetched_at": "2026-12-03T14:35:51Z",
-  "articles": 110
+  "articles": 110,
+  "organ": "ՀՀ Ազգային ժողով",
+  "last_change": {
+   "date": "2026-11-12",
+   "changing_act": "12.11.2026, ՀՕ-467-Ն",
+   "changing_act_id": 233584
+  }
  },
  {
   "arlis_id": 173466,
@@ -1868,7 +2176,9 @@
   "edition_valid": null,
   "data_source": "opendata.am arlis-db dump (2023-04-14)",
   "fetched_at": "2023-04-14T09:49:11Z",
-  "articles": 107
+  "articles": 107,
+  "organ": "Национальное Собрание РА",
+  "last_change": null
  },
  {
   "arlis_id": 218832,
@@ -1896,7 +2206,13 @@
   },
   "data_source": "arlis.am",
   "fetched_at": "2026-12-03T14:35:52Z",
-  "articles": 62
+  "articles": 62,
+  "organ": "ՀՀ Ազգային ժողով",
+  "last_change": {
+   "date": "2026-07-03",
+   "changing_act": "03.07.2026, ՀՕ-373-Ն",
+   "changing_act_id": 228506
+  }
  },
  {
   "arlis_id": 173456,
@@ -1921,7 +2237,9 @@
   "edition_valid": null,
   "data_source": "opendata.am arlis-db dump (2023-04-14)",
   "fetched_at": "2023-04-14T09:49:11Z",
-  "articles": 61
+  "articles": 61,
+  "organ": "Национальное Собрание РА",
+  "last_change": null
  },
  {
   "arlis_id": 218933,
@@ -1950,7 +2268,13 @@
   },
   "data_source": "arlis.am",
   "fetched_at": "2026-12-03T14:35:53Z",
-  "articles": 88
+  "articles": 88,
+  "organ": "ՀՀ Ազգային ժողով",
+  "last_change": {
+   "date": "2025-12-04",
+   "changing_act": "04.12.2025, ՀՕ-422-Ն",
+   "changing_act_id": 218551
+  }
  },
  {
   "arlis_id": 229630,
@@ -1979,7 +2303,9 @@
   },
   "data_source": "arlis.am",
   "fetched_at": "2026-12-03T14:35:54Z",
-  "articles": 88
+  "articles": 88,
+  "organ": null,
+  "last_change": null
  },
  {
   "arlis_id": 229625,
@@ -2005,7 +2331,9 @@
   },
   "data_source": "arlis.am",
   "fetched_at": "2026-12-03T14:35:55Z",
-  "articles": 88
+  "articles": 88,
+  "organ": null,
+  "last_change": null
  },
  {
   "arlis_id": 183139,
@@ -2031,7 +2359,13 @@
   },
   "data_source": "arlis.am",
   "fetched_at": "2026-12-03T14:35:56Z",
-  "articles": 33
+  "articles": 33,
+  "organ": "ՀՀ Ազգային ժողով",
+  "last_change": {
+   "date": "2023-06-14",
+   "changing_act": "14.06.2023, ՀՕ-208-Ն",
+   "changing_act_id": 180282
+  }
  },
  {
   "arlis_id": 218999,
@@ -2060,7 +2394,13 @@
   },
   "data_source": "arlis.am",
   "fetched_at": "2026-12-03T14:35:57Z",
-  "articles": 47
+  "articles": 47,
+  "organ": "ՀՀ Ազգային ժողով",
+  "last_change": {
+   "date": "2026-07-03",
+   "changing_act": "03.07.2026, ՀՕ-374-Ն",
+   "changing_act_id": 228504
+  }
  },
  {
   "arlis_id": 229559,
@@ -2089,7 +2429,9 @@
   },
   "data_source": "arlis.am",
   "fetched_at": "2026-12-03T14:35:58Z",
-  "articles": 47
+  "articles": 47,
+  "organ": null,
+  "last_change": null
  },
  {
   "arlis_id": 229613,
@@ -2115,7 +2457,9 @@
   },
   "data_source": "arlis.am",
   "fetched_at": "2026-12-03T14:35:59Z",
-  "articles": 47
+  "articles": 47,
+  "organ": null,
+  "last_change": null
  },
  {
   "arlis_id": 233591,
@@ -2144,7 +2488,13 @@
   },
   "data_source": "arlis.am",
   "fetched_at": "2026-12-03T14:36:01Z",
-  "articles": 142
+  "articles": 142,
+  "organ": "ՀՀ Ազգային ժողով",
+  "last_change": {
+   "date": "2026-11-12",
+   "changing_act": "12.11.2026, ՀՕ-472-Ն",
+   "changing_act_id": 233586
+  }
  },
  {
   "arlis_id": 173450,
@@ -2169,7 +2519,9 @@
   "edition_valid": null,
   "data_source": "opendata.am arlis-db dump (2023-04-14)",
   "fetched_at": "2023-04-14T09:49:11Z",
-  "articles": 134
+  "articles": 134,
+  "organ": "Национальное Собрание РА",
+  "last_change": null
  },
  {
   "arlis_id": 117015,
@@ -2194,7 +2546,9 @@
   "edition_valid": null,
   "data_source": "opendata.am arlis-db dump (2023-04-14)",
   "fetched_at": "2023-04-14T09:49:11Z",
-  "articles": 0
+  "articles": 0,
+  "organ": "National Assembly",
+  "last_change": null
  },
  {
   "arlis_id": 208618,
@@ -2220,7 +2574,13 @@
   },
   "data_source": "arlis.am",
   "fetched_at": "2026-12-03T14:36:01Z",
-  "articles": 30
+  "articles": 30,
+  "organ": "ՀՀ Ազգային ժողով",
+  "last_change": {
+   "date": "2026-07-03",
+   "changing_act": "03.07.2026, ՀՕ-384-Ն",
+   "changing_act_id": 228519
+  }
  },
  {
   "arlis_id": 164910,
@@ -2246,7 +2606,13 @@
   },
   "data_source": "arlis.am",
   "fetched_at": "2026-12-03T14:36:02Z",
-  "articles": 31
+  "articles": 31,
+  "organ": "ՀՀ Ազգային ժողով",
+  "last_change": {
+   "date": "2022-06-09",
+   "changing_act": "09.06.2022, ՀՕ-158-Ն",
+   "changing_act_id": 164835
+  }
  },
  {
   "arlis_id": 224817,
@@ -2274,7 +2640,13 @@
   },
   "data_source": "arlis.am",
   "fetched_at": "2026-12-03T14:36:03Z",
-  "articles": 110
+  "articles": 110,
+  "organ": "ՀՀ Ազգային ժողով",
+  "last_change": {
+   "date": "2026-07-03",
+   "changing_act": "03.07.2026, ՀՕ-366-Ն",
+   "changing_act_id": 228505
+  }
  },
  {
   "arlis_id": 231571,
@@ -2302,7 +2674,9 @@
   },
   "data_source": "arlis.am",
   "fetched_at": "2026-12-03T14:36:04Z",
-  "articles": 109
+  "articles": 109,
+  "organ": null,
+  "last_change": null
  },
  {
   "arlis_id": 209997,
@@ -2330,7 +2704,13 @@
   },
   "data_source": "arlis.am",
   "fetched_at": "2026-12-03T14:36:05Z",
-  "articles": 31
+  "articles": 31,
+  "organ": "ՀՀ Ազգային ժողով",
+  "last_change": {
+   "date": "2026-07-03",
+   "changing_act": "03.07.2026, ՀՕ-367-Ն",
+   "changing_act_id": 228507
+  }
  },
  {
   "arlis_id": 231614,
@@ -2358,7 +2738,9 @@
   },
   "data_source": "arlis.am",
   "fetched_at": "2026-12-03T14:36:06Z",
-  "articles": 31
+  "articles": 31,
+  "organ": null,
+  "last_change": null
  },
  {
   "arlis_id": 224805,
@@ -2387,7 +2769,13 @@
   },
   "data_source": "arlis.am",
   "fetched_at": "2026-12-03T14:36:08Z",
-  "articles": 226
+  "articles": 226,
+  "organ": "ՀՀ Ազգային ժողով",
+  "last_change": {
+   "date": "2026-04-16",
+   "changing_act": "16.04.2026, ՀՕ-157-Ն",
+   "changing_act_id": 224790
+  }
  },
  {
   "arlis_id": 234273,
@@ -2415,7 +2803,9 @@
   },
   "data_source": "arlis.am",
   "fetched_at": "2026-12-03T14:36:08Z",
-  "articles": 226
+  "articles": 226,
+  "organ": null,
+  "last_change": null
  },
  {
   "arlis_id": 173477,
@@ -2440,7 +2830,9 @@
   "edition_valid": null,
   "data_source": "opendata.am arlis-db dump (2023-04-14)",
   "fetched_at": "2023-04-14T09:49:11Z",
-  "articles": 225
+  "articles": 225,
+  "organ": "Национальное Собрание РА",
+  "last_change": null
  },
  {
   "arlis_id": 224838,
@@ -2469,7 +2861,13 @@
   },
   "data_source": "arlis.am",
   "fetched_at": "2026-12-03T14:36:09Z",
-  "articles": 164
+  "articles": 164,
+  "organ": "ՀՀ Ազգային ժողով",
+  "last_change": {
+   "date": "2026-07-03",
+   "changing_act": "03.07.2026, ՀՕ-376-Ն",
+   "changing_act_id": 228496
+  }
  },
  {
   "arlis_id": 231592,
@@ -2497,7 +2895,9 @@
   },
   "data_source": "arlis.am",
   "fetched_at": "2026-12-03T14:36:10Z",
-  "articles": 164
+  "articles": 164,
+  "organ": null,
+  "last_change": null
  },
  {
   "arlis_id": 81010,
@@ -2522,7 +2922,9 @@
   "edition_valid": null,
   "data_source": "opendata.am arlis-db dump (2023-04-14)",
   "fetched_at": "2023-04-14T09:49:11Z",
-  "articles": 160
+  "articles": 160,
+  "organ": "Национальное Собрание РА",
+  "last_change": null
  },
  {
   "arlis_id": 209982,
@@ -2551,7 +2953,13 @@
   },
   "data_source": "arlis.am",
   "fetched_at": "2026-12-03T14:36:11Z",
-  "articles": 13
+  "articles": 13,
+  "organ": "ՀՀ Ազգային ժողով",
+  "last_change": {
+   "date": "2025-07-03",
+   "changing_act": "03.07.2025, ՀՕ-270-Ն",
+   "changing_act_id": 209961
+  }
  },
  {
   "arlis_id": 224973,
@@ -2580,7 +2988,9 @@
   },
   "data_source": "arlis.am",
   "fetched_at": "2026-12-03T14:36:12Z",
-  "articles": 13
+  "articles": 13,
+  "organ": null,
+  "last_change": null
  },
  {
   "arlis_id": 224969,
@@ -2606,7 +3016,9 @@
   },
   "data_source": "arlis.am",
   "fetched_at": "2026-12-03T14:36:13Z",
-  "articles": 13
+  "articles": 13,
+  "organ": null,
+  "last_change": null
  },
  {
   "arlis_id": 210014,
@@ -2634,7 +3046,13 @@
   },
   "data_source": "arlis.am",
   "fetched_at": "2026-12-03T14:36:14Z",
-  "articles": 33
+  "articles": 33,
+  "organ": "ՀՀ Ազգային ժողով",
+  "last_change": {
+   "date": "2025-11-13",
+   "changing_act": "13.11.2025, ՀՕ-389-Ն",
+   "changing_act_id": 217639
+  }
  },
  {
   "arlis_id": 234261,
@@ -2662,7 +3080,9 @@
   },
   "data_source": "arlis.am",
   "fetched_at": "2026-12-03T14:36:15Z",
-  "articles": 33
+  "articles": 33,
+  "organ": null,
+  "last_change": null
  },
  {
   "arlis_id": 233596,
@@ -2690,7 +3110,13 @@
   },
   "data_source": "arlis.am",
   "fetched_at": "2026-12-03T14:36:16Z",
-  "articles": 62
+  "articles": 62,
+  "organ": "ՀՀ Ազգային ժողով",
+  "last_change": {
+   "date": "2026-11-12",
+   "changing_act": "12.11.2026, ՀՕ-469-Ն",
+   "changing_act_id": 233589
+  }
  },
  {
   "arlis_id": 173392,
@@ -2715,7 +3141,9 @@
   "edition_valid": null,
   "data_source": "opendata.am arlis-db dump (2023-04-14)",
   "fetched_at": "2023-04-14T09:49:11Z",
-  "articles": 58
+  "articles": 58,
+  "organ": "Национальное Собрание РА",
+  "last_change": null
  },
  {
   "arlis_id": 233598,
@@ -2743,7 +3171,13 @@
   },
   "data_source": "arlis.am",
   "fetched_at": "2026-12-03T14:36:17Z",
-  "articles": 110
+  "articles": 110,
+  "organ": "ՀՀ Ազգային ժողով",
+  "last_change": {
+   "date": "2026-11-12",
+   "changing_act": "12.11.2026, ՀՕ-470-Ն",
+   "changing_act_id": 233593
+  }
  },
  {
   "arlis_id": 173462,
@@ -2768,7 +3202,9 @@
   "edition_valid": null,
   "data_source": "opendata.am arlis-db dump (2023-04-14)",
   "fetched_at": "2023-04-14T09:49:11Z",
-  "articles": 103
+  "articles": 103,
+  "organ": "Национальное Собрание РА",
+  "last_change": null
  },
  {
   "arlis_id": 226867,
@@ -2794,7 +3230,13 @@
   },
   "data_source": "arlis.am",
   "fetched_at": "2026-12-03T14:36:18Z",
-  "articles": 71
+  "articles": 71,
+  "organ": "ՀՀ Ազգային ժողով",
+  "last_change": {
+   "date": "2026-04-16",
+   "changing_act": "16.04.2026, ՀՕ-178-Ն",
+   "changing_act_id": 224775
+  }
  },
  {
   "arlis_id": 230006,
@@ -2820,7 +3262,13 @@
   },
   "data_source": "arlis.am",
   "fetched_at": "2026-12-03T14:36:19Z",
-  "articles": 49
+  "articles": 49,
+  "organ": "ՀՀ Ազգային ժողով",
+  "last_change": {
+   "date": "2026-07-03",
+   "changing_act": "03.07.2026, ՀՕ-396-Ն",
+   "changing_act_id": 228626
+  }
  },
  {
   "arlis_id": 230017,
@@ -2846,7 +3294,13 @@
   },
   "data_source": "arlis.am",
   "fetched_at": "2026-12-03T14:36:20Z",
-  "articles": 31
+  "articles": 31,
+  "organ": "ՀՀ Ազգային ժողով",
+  "last_change": {
+   "date": "2026-07-03",
+   "changing_act": "03.07.2026, ՀՕ-350-Ն",
+   "changing_act_id": 228523
+  }
  },
  {
   "arlis_id": 227658,
@@ -2872,7 +3326,13 @@
   },
   "data_source": "arlis.am",
   "fetched_at": "2026-12-03T14:36:22Z",
-  "articles": 348
+  "articles": 348,
+  "organ": "ՀՀ Ազգային ժողով",
+  "last_change": {
+   "date": "2026-06-17",
+   "changing_act": "17.06.2026, ՀՕ-282-Ն",
+   "changing_act_id": 227636
+  }
  },
  {
   "arlis_id": 232731,
@@ -2898,7 +3358,13 @@
   },
   "data_source": "arlis.am",
   "fetched_at": "2026-12-03T14:36:23Z",
-  "articles": 71
+  "articles": 71,
+  "organ": "ՀՀ Ազգային ժողով",
+  "last_change": {
+   "date": "2026-07-03",
+   "changing_act": "03.07.2026, ՀՕ-322-Ն",
+   "changing_act_id": 228219
+  }
  },
  {
   "arlis_id": 232023,
@@ -2926,7 +3392,13 @@
   },
   "data_source": "arlis.am",
   "fetched_at": "2026-12-03T14:36:24Z",
-  "articles": 53
+  "articles": 53,
+  "organ": "ՀՀ Ազգային ժողով",
+  "last_change": {
+   "date": "2026-07-03",
+   "changing_act": "03.07.2026, ՀՕ-320-Ն",
+   "changing_act_id": 228206
+  }
  },
  {
   "arlis_id": 173476,
@@ -2951,7 +3423,9 @@
   "edition_valid": null,
   "data_source": "opendata.am arlis-db dump (2023-04-14)",
   "fetched_at": "2023-04-14T09:49:11Z",
-  "articles": 40
+  "articles": 40,
+  "organ": "Национальное Собрание РА",
+  "last_change": null
  },
  {
   "arlis_id": 223635,
@@ -2977,7 +3451,13 @@
   },
   "data_source": "arlis.am",
   "fetched_at": "2026-12-03T14:36:25Z",
-  "articles": 39
+  "articles": 39,
+  "organ": "ՀՀ Ազգային ժողով",
+  "last_change": {
+   "date": "2026-03-26",
+   "changing_act": "26.03.2026, ՀՕ-98-Ն",
+   "changing_act_id": 223631
+  }
  },
  {
   "arlis_id": 172160,
@@ -3005,7 +3485,13 @@
   },
   "data_source": "arlis.am",
   "fetched_at": "2026-12-03T14:36:26Z",
-  "articles": 7
+  "articles": 7,
+  "organ": "ՀՀ Ազգային ժողով",
+  "last_change": {
+   "date": "2022-12-07",
+   "changing_act": "07.12.2022, ՀՕ-501-Ն",
+   "changing_act_id": 172110
+  }
  },
  {
   "arlis_id": 191632,
@@ -3031,7 +3517,9 @@
   },
   "data_source": "arlis.am",
   "fetched_at": "2026-12-03T14:36:27Z",
-  "articles": 7
+  "articles": 7,
+  "organ": null,
+  "last_change": null
  },
  {
   "arlis_id": 224823,
@@ -3059,7 +3547,13 @@
   },
   "data_source": "arlis.am",
   "fetched_at": "2026-12-03T14:36:29Z",
-  "articles": 81
+  "articles": 81,
+  "organ": "ՀՀ Ազգային ժողով",
+  "last_change": {
+   "date": "2026-04-16",
+   "changing_act": "16.04.2026, ՀՕ-177-Ն",
+   "changing_act_id": 224788
+  }
  },
  {
   "arlis_id": 173468,
@@ -3084,7 +3578,9 @@
   "edition_valid": null,
   "data_source": "opendata.am arlis-db dump (2023-04-14)",
   "fetched_at": "2023-04-14T09:49:11Z",
-  "articles": 81
+  "articles": 81,
+  "organ": "Национальное Собрание РА",
+  "last_change": null
  },
  {
   "arlis_id": 230043,
@@ -3113,7 +3609,13 @@
   },
   "data_source": "arlis.am",
   "fetched_at": "2026-12-03T14:36:29Z",
-  "articles": 58
+  "articles": 58,
+  "organ": "ՀՀ Ազգային ժողով",
+  "last_change": {
+   "date": "2026-03-04",
+   "changing_act": "04.03.2026, ՀՕ-88-Ն",
+   "changing_act_id": 223248
+  }
  },
  {
   "arlis_id": 234275,
@@ -3141,7 +3643,9 @@
   },
   "data_source": "arlis.am",
   "fetched_at": "2026-12-03T14:36:30Z",
-  "articles": 58
+  "articles": 58,
+  "organ": null,
+  "last_change": null
  },
  {
   "arlis_id": 82092,
@@ -3166,7 +3670,9 @@
   "edition_valid": null,
   "data_source": "opendata.am arlis-db dump (2023-04-14)",
   "fetched_at": "2023-04-14T09:49:11Z",
-  "articles": 57
+  "articles": 57,
+  "organ": "Национальное Собрание РА",
+  "last_change": null
  },
  {
   "arlis_id": 199715,
@@ -3192,7 +3698,13 @@
   },
   "data_source": "arlis.am",
   "fetched_at": "2026-12-03T14:36:31Z",
-  "articles": 27
+  "articles": 27,
+  "organ": "ՀՀ Ազգային ժողով",
+  "last_change": {
+   "date": "2024-10-24",
+   "changing_act": "24.10.2024, ՀՕ-417-Ն",
+   "changing_act_id": 199691
+  }
  },
  {
   "arlis_id": 216720,
@@ -3218,7 +3730,9 @@
   },
   "data_source": "arlis.am",
   "fetched_at": "2026-12-03T14:42:02Z",
-  "articles": 31
+  "articles": 31,
+  "organ": "ՀՀ Ազգային ժողով",
+  "last_change": null
  },
  {
   "arlis_id": 225396,
@@ -3244,7 +3758,13 @@
   },
   "data_source": "arlis.am",
   "fetched_at": "2026-12-03T14:36:34Z",
-  "articles": 63
+  "articles": 63,
+  "organ": "ՀՀ Ազգային ժողով",
+  "last_change": {
+   "date": "2026-05-06",
+   "changing_act": "06.05.2026, ՀՕ-199-Ն",
+   "changing_act_id": 225381
+  }
  },
  {
   "arlis_id": 227817,
@@ -3273,7 +3793,13 @@
   },
   "data_source": "arlis.am",
   "fetched_at": "2026-12-03T14:36:34Z",
-  "articles": 58
+  "articles": 58,
+  "organ": "ՀՀ Ազգային ժողով",
+  "last_change": {
+   "date": "2026-06-18",
+   "changing_act": "18.06.2026, ՀՕ-289-Ն",
+   "changing_act_id": 227812
+  }
  },
  {
   "arlis_id": 62203,
@@ -3299,7 +3825,9 @@
   "edition_valid": null,
   "data_source": "opendata.am arlis-db dump (2023-04-14)",
   "fetched_at": "2023-04-14T09:49:11Z",
-  "articles": 54
+  "articles": 54,
+  "organ": "Национальное Собрание РА",
+  "last_change": null
  },
  {
   "arlis_id": 117050,
@@ -3325,7 +3853,9 @@
   "edition_valid": null,
   "data_source": "opendata.am arlis-db dump (2023-04-14)",
   "fetched_at": "2023-04-14T09:49:11Z",
-  "articles": 0
+  "articles": 0,
+  "organ": "National Assembly",
+  "last_change": null
  },
  {
   "arlis_id": 229131,
@@ -3354,7 +3884,13 @@
   },
   "data_source": "arlis.am",
   "fetched_at": "2026-12-03T14:36:35Z",
-  "articles": 29
+  "articles": 29,
+  "organ": "ՀՀ Ազգային ժողով",
+  "last_change": {
+   "date": "2026-05-07",
+   "changing_act": "07.05.2026, ՀՕ-191-Ն",
+   "changing_act_id": 225016
+  }
  },
  {
   "arlis_id": 114851,
@@ -3380,7 +3916,9 @@
   "edition_valid": null,
   "data_source": "opendata.am arlis-db dump (2023-04-14)",
   "fetched_at": "2023-04-14T09:49:11Z",
-  "articles": 29
+  "articles": 29,
+  "organ": "Национальное Собрание РА",
+  "last_change": null
  },
  {
   "arlis_id": 117034,
@@ -3406,7 +3944,9 @@
   "edition_valid": null,
   "data_source": "opendata.am arlis-db dump (2023-04-14)",
   "fetched_at": "2023-04-14T09:49:11Z",
-  "articles": 0
+  "articles": 0,
+  "organ": "National Assembly",
+  "last_change": null
  },
  {
   "arlis_id": 218688,
@@ -3432,7 +3972,13 @@
   },
   "data_source": "arlis.am",
   "fetched_at": "2026-12-03T14:36:36Z",
-  "articles": 15
+  "articles": 15,
+  "organ": "ՀՀ Ազգային ժողով",
+  "last_change": {
+   "date": "2025-12-04",
+   "changing_act": "04.12.2025, ՀՕ-445-Ն",
+   "changing_act_id": 218675
+  }
  },
  {
   "arlis_id": 230437,
@@ -3458,7 +4004,13 @@
   },
   "data_source": "arlis.am",
   "fetched_at": "2026-12-03T14:36:37Z",
-  "articles": 14
+  "articles": 14,
+  "organ": "ՀՀ Ազգային ժողով",
+  "last_change": {
+   "date": "2026-08-27",
+   "changing_act": "27.08.2026, ՀՕ-452-Ն",
+   "changing_act_id": 230410
+  }
  },
  {
   "arlis_id": 218694,
@@ -3484,7 +4036,13 @@
   },
   "data_source": "arlis.am",
   "fetched_at": "2026-12-03T14:36:38Z",
-  "articles": 20
+  "articles": 20,
+  "organ": "ՀՀ Ազգային ժողով",
+  "last_change": {
+   "date": "2025-12-04",
+   "changing_act": "04.12.2025, ՀՕ-449-Ն",
+   "changing_act_id": 218685
+  }
  },
  {
   "arlis_id": 209934,
@@ -3510,7 +4068,13 @@
   },
   "data_source": "arlis.am",
   "fetched_at": "2026-12-03T14:36:39Z",
-  "articles": 70
+  "articles": 70,
+  "organ": "ՀՀ Ազգային ժողով",
+  "last_change": {
+   "date": "2025-07-03",
+   "changing_act": "03.07.2025, ՀՕ-216-Ն",
+   "changing_act_id": 209479
+  }
  },
  {
   "arlis_id": 86179,
@@ -3538,7 +4102,13 @@
   },
   "data_source": "arlis.am",
   "fetched_at": "2026-12-03T14:36:40Z",
-  "articles": 74
+  "articles": 74,
+  "organ": "ՀՀ Ազգային ժողով",
+  "last_change": {
+   "date": "2013-09-30",
+   "changing_act": "30.09.2013, ՀՕ-106-Ն",
+   "changing_act_id": 86160
+  }
  },
  {
   "arlis_id": 173423,
@@ -3564,7 +4134,9 @@
   },
   "data_source": "arlis.am",
   "fetched_at": "2026-12-03T14:36:41Z",
-  "articles": 74
+  "articles": 74,
+  "organ": null,
+  "last_change": null
  },
  {
   "arlis_id": 218572,
@@ -3593,7 +4165,13 @@
   },
   "data_source": "arlis.am",
   "fetched_at": "2026-12-03T14:36:42Z",
-  "articles": 68
+  "articles": 68,
+  "organ": "ՀՀ Ազգային ժողով",
+  "last_change": {
+   "date": "2025-12-04",
+   "changing_act": "04.12.2025, ՀՕ-427-Ն",
+   "changing_act_id": 218538
+  }
  },
  {
   "arlis_id": 229561,
@@ -3622,7 +4200,9 @@
   },
   "data_source": "arlis.am",
   "fetched_at": "2026-12-03T14:36:43Z",
-  "articles": 68
+  "articles": 68,
+  "organ": null,
+  "last_change": null
  },
  {
   "arlis_id": 229605,
@@ -3648,6 +4228,8 @@
   },
   "data_source": "arlis.am",
   "fetched_at": "2026-12-03T14:36:44Z",
-  "articles": 68
+  "articles": 68,
+  "organ": null,
+  "last_change": null
  }
 ]

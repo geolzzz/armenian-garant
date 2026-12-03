@@ -2,7 +2,7 @@ import "server-only";
 
 import { cacheLife } from "next/cache";
 import { fileSource } from "./file-source";
-import type { ActListFilters, DataSource } from "./types";
+import type { ActListFilters, DataSource, Lang } from "./types";
 
 // The only place that picks the implementation. Step 13 replaces fileSource
 // with a database-backed DataSource; components keep importing from here.
@@ -14,6 +14,12 @@ export async function getActList(filters?: ActListFilters) {
   "use cache";
   cacheLife("hours");
   return source.getActList(filters);
+}
+
+export async function getActFacets(lang?: Lang) {
+  "use cache";
+  cacheLife("hours");
+  return source.getActFacets(lang);
 }
 
 export async function getAct(arlisId: number) {

@@ -1,27 +1,132 @@
 @import "tailwindcss";
 
+/* Dark mode follows data-theme on <html>, set before paint by ThemeScript. */
+@custom-variant dark (&:where([data-theme="dark"], [data-theme="dark"] *));
+
+/*
+ * Design tokens. Palette: deep "ink" teal for structure, apricot as the accent,
+ * warm paper background for long reading. All text pairs meet WCAG AA.
+ */
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --bg: #f8f6f1;
+  --surface: #ffffff;
+  --surface-2: #f1eee6;
+  --border: #e2ddd1;
+  --border-strong: #c9c2b2;
+  --fg: #1c2326;
+  --muted: #5b6468;
+  --primary: #0e4a4f;
+  --primary-hover: #0a3a3e;
+  --primary-fg: #ffffff;
+  --primary-soft: #e3efee;
+  --accent: #b5541b;
+  --accent-soft: #fbeadd;
+  --ok: #1d6b3a;
+  --ok-soft: #e2f2e6;
+  --warn: #8a5a00;
+  --warn-soft: #fbf0d4;
+  --danger: #a3262c;
+  --danger-soft: #fae3e2;
+  --info: #2c4f8a;
+  --info-soft: #e4ebf7;
+  --focus: #d4741f;
+  --shadow: 0 1px 2px rgb(28 35 38 / 0.06), 0 4px 16px rgb(28 35 38 / 0.05);
+  color-scheme: light;
+}
+
+[data-theme="dark"] {
+  --bg: #111618;
+  --surface: #181f22;
+  --surface-2: #1f282b;
+  --border: #2c373b;
+  --border-strong: #3d4a4f;
+  --fg: #e6e9e7;
+  --muted: #9aa5a8;
+  --primary: #5fc0b8;
+  --primary-hover: #7fd0c9;
+  --primary-fg: #08201f;
+  --primary-soft: #16312f;
+  --accent: #f0a066;
+  --accent-soft: #3a2616;
+  --ok: #74cf93;
+  --ok-soft: #173022;
+  --warn: #e8c068;
+  --warn-soft: #33290f;
+  --danger: #f08a8a;
+  --danger-soft: #3a1b1c;
+  --info: #93b4ee;
+  --info-soft: #1b2740;
+  --focus: #f0a066;
+  --shadow: 0 1px 2px rgb(0 0 0 / 0.3), 0 4px 16px rgb(0 0 0 / 0.25);
+  color-scheme: dark;
 }
 
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
+  --color-bg: var(--bg);
+  --color-surface: var(--surface);
+  --color-surface-2: var(--surface-2);
+  --color-border: var(--border);
+  --color-border-strong: var(--border-strong);
+  --color-fg: var(--fg);
+  --color-muted: var(--muted);
+  --color-primary: var(--primary);
+  --color-primary-hover: var(--primary-hover);
+  --color-primary-fg: var(--primary-fg);
+  --color-primary-soft: var(--primary-soft);
+  --color-accent: var(--accent);
+  --color-accent-soft: var(--accent-soft);
+  --color-ok: var(--ok);
+  --color-ok-soft: var(--ok-soft);
+  --color-warn: var(--warn);
+  --color-warn-soft: var(--warn-soft);
+  --color-danger: var(--danger);
+  --color-danger-soft: var(--danger-soft);
+  --color-info: var(--info);
+  --color-info-soft: var(--info-soft);
+  --color-focus: var(--focus);
+  --shadow-card: var(--shadow);
+  /* Armenian glyphs come from the Armenian families, Latin and Cyrillic from Noto Sans/Serif. */
   --font-sans:
-    system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans",
-    "Noto Sans Armenian", Arial, sans-serif;
+    var(--font-sans-hy), var(--font-sans-base), system-ui, "Segoe UI", Arial,
+    sans-serif;
+  --font-serif:
+    var(--font-serif-hy), var(--font-serif-base), Georgia, "Times New Roman",
+    serif;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
-}
-
-body {
-  background: var(--background);
-  color: var(--foreground);
+html {
+  background: var(--bg);
+  color: var(--fg);
   font-family: var(--font-sans);
+  -webkit-text-size-adjust: 100%;
+  scroll-padding-top: 5rem;
+}
+
+:focus-visible {
+  outline: 2px solid var(--focus);
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+
+::selection {
+  background: var(--accent-soft);
+}
+
+/* Long legal text: comfortable measure and leading. */
+.prose-law {
+  font-family: var(--font-serif);
+  font-size: 1.0625rem;
+  line-height: 1.7;
+  hyphens: auto;
+  overflow-wrap: anywhere;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
 }

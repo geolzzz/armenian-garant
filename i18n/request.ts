@@ -11,6 +11,8 @@ export default getRequestConfig(async () => {
 
   return {
     locale,
+    // Act dates are calendar dates; format them without shifting.
+    timeZone: "UTC",
     messages: (await import(`../messages/${locale}.json`)).default,
   };
 });

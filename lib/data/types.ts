@@ -118,21 +118,46 @@ export type ActSummary = Pick<
   | "edition_valid"
   | "data_source"
   | "fetched_at"
-> & { translation_outdated: boolean; articles: number };
+> & {
+  translation_outdated: boolean;
+  articles: number;
+  /** Body that adopted the act, as written in the source (organs.enacted_by). */
+  organ?: string | null;
+  /** Newest amendment listed for the act. */
+  last_change?: { date: string; changing_act: string | null; changing_act_id: number | null } | null;
+};
+
+/** A list row: the Armenian act plus titles of its translations in the working set. */
+export type ActListItem = ActSummary & { titles: Partial<Record<Lang, string>> };
+
+export type ActSort = "adopted_desc" | "adopted_asc" | "changed_desc" | "title";
 
 export interface ActListFilters {
   lang?: Lang;
   type?: ActType;
   status?: ActStatus;
-  /** Case-insensitive substring of title or number. */
+  organ?: string;
+  /** Adoption year range, inclusive. */
+  yearFrom?: number;
+  yearTo?: number;
+  /** Case-insensitive substring of title or number (any language of the act). */
   query?: string;
+  sort?: ActSort;
   offset?: number;
   limit?: number;
 }
 
 export interface ActListResult {
   total: number;
-  items: ActSummary[];
+  items: ActListItem[];
+}
+
+/** Values present in the working set, for filter controls. */
+export interface ActFacets {
+  types: string[];
+  statuses: string[];
+  organs: string[];
+  years: { min: number; max: number } | null;
 }
 
 /** A norm address split into parts: `{arlis_id}:art{N}:p{N}:pt{N}`. */
@@ -182,6 +207,7 @@ export interface FaqEntry {
  */
 export interface DataSource {
   getActList(filters?: ActListFilters): Promise<ActListResult>;
+  getActFacets(lang?: Lang): Promise<ActFacets>;
   getAct(arlisId: number): Promise<Act | null>;
   getArticle(address: string): Promise<ArticleResult | null>;
   getEditions(arlisId: number): Promise<Edition[]>;

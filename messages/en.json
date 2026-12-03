@@ -1,40 +1,192 @@
 {
   "Site": {
     "name": "RA Legal System",
-    "description": "Legislation database of the Republic of Armenia"
+    "description": "Legislation database of the Republic of Armenia",
+    "tagline": "Laws, editions, translations",
+    "sourceNote": "Texts from arlis.am (the official RA legal information system). This is a prototype, not an official publication."
   },
   "Nav": {
     "home": "Home",
     "acts": "Legal acts",
     "search": "Search",
     "ask": "AI lawyer",
-    "faq": "FAQ"
+    "faq": "Editorial answers",
+    "menu": "Menu",
+    "closeMenu": "Close menu",
+    "skipToContent": "Skip to content",
+    "main": "Main navigation"
   },
   "LocaleSwitcher": {
     "label": "Language"
   },
-  "Stub": {
-    "inProgress": "This section is under development."
+  "Theme": {
+    "toggle": "Switch theme",
+    "light": "Light theme",
+    "dark": "Dark theme"
+  },
+  "Common": {
+    "loading": "Loading…",
+    "all": "All",
+    "reset": "Reset",
+    "retry": "Retry",
+    "articles": "{count, plural, one {# article} other {# articles}}",
+    "inDevelopment": "In development",
+    "notFoundTitle": "Page not found",
+    "notFoundLead": "The link may be wrong or the page has moved.",
+    "toHome": "Go home"
+  },
+  "SearchBox": {
+    "label": "Search legislation",
+    "placeholder": "A question in plain words or act details",
+    "placeholderShort": "Search…",
+    "submit": "Search",
+    "hotkey": "Press “/” to jump to search"
   },
   "Home": {
     "title": "RA Legal System",
-    "actsLoaded": "Acts loaded: {count}"
+    "lead": "Armenian legislation in force, with amendment history and exact references to norms.",
+    "examples": "Try:",
+    "example1": "Civil Code",
+    "example2": "ՀՕ-124-Ն",
+    "example3": "termination of employment contract",
+    "codesTitle": "Codes",
+    "codesAll": "All acts",
+    "recentTitle": "Recent changes in legislation",
+    "recentAll": "All changes",
+    "editionFrom": "Edition from {date}",
+    "faqTitle": "Editorial answers",
+    "faqLead": "Answers to common questions, with references to norms and a review status.",
+    "faqEmpty": "The first answers are being prepared.",
+    "faqGo": "Open section",
+    "askTitle": "Ask the AI lawyer",
+    "askLead": "Answers only from norms in our database, with verified references.",
+    "stats": "{acts} acts · {translations} translations · data as of {date}"
   },
   "Acts": {
     "title": "Legal acts",
-    "empty": "No acts have been loaded yet."
+    "lead": "The prototype's working set: the main codes and laws.",
+    "empty": "No acts have been loaded yet.",
+    "noMatch": "No acts match the filters.",
+    "filters": "Filters",
+    "query": "Title or number",
+    "type": "Type",
+    "status": "Status",
+    "organ": "Adopted by",
+    "yearFrom": "Adopted from",
+    "yearTo": "to",
+    "sort": "Sort",
+    "sortChanged": "Recently changed",
+    "sortAdoptedDesc": "Newest first",
+    "sortAdoptedAsc": "Oldest first",
+    "sortTitle": "Alphabetical",
+    "found": "Found: {count}",
+    "end": "End of list",
+    "loadError": "Could not load.",
+    "adopted": "Adopted {date}"
+  },
+  "ActType": {
+    "constitution": "Constitution",
+    "constitutional_law": "Constitutional law",
+    "code": "Code",
+    "law": "Law",
+    "decision": "Decision",
+    "order": "Order",
+    "joint_order": "Joint order",
+    "decree": "Decree",
+    "instruction": "Instruction",
+    "agreement": "Agreement",
+    "convention": "Convention",
+    "treaty": "Treaty",
+    "other": "Other"
+  },
+  "ActStatus": {
+    "active": "In force",
+    "lost_force": "No longer in force",
+    "not_yet_in_force": "Not yet in force",
+    "suspended": "Suspended",
+    "partially_active": "Partially in force"
+  },
+  "Organ": {
+    "ՀՀ Ազգային ժողով": "National Assembly of RA",
+    "Հանրաքվե": "Referendum",
+    "Գերագույն խորհուրդ": "Supreme Council",
+    "ՀՀ կառավարություն": "Government of RA",
+    "ՀՀ Նախագահ": "President of RA"
+  },
+  "Lang": {
+    "hy": "Armenian",
+    "ru": "Russian",
+    "en": "English"
+  },
+  "Translation": {
+    "official": "Official translation",
+    "unofficial": "Unofficial translation",
+    "unknown": "Translation status not stated",
+    "outdated": "Translation of an earlier edition",
+    "original": "Original"
+  },
+  "Review": {
+    "label": "Review status",
+    "draft": "Draft",
+    "ai_checked": "References checked",
+    "lawyer_approved": "Approved by a lawyer"
   },
   "Act": {
     "title": "Act {id}",
-    "notLoaded": "This act has not been loaded yet."
+    "notLoaded": "This act has not been loaded yet.",
+    "adopted": "Adopted",
+    "signed": "Signed",
+    "inForce": "In force since",
+    "lostForce": "Lost force",
+    "edition": "Edition",
+    "editionFrom": "from {from}",
+    "editionRange": "{from} – {to}",
+    "lastChange": "Last amendment",
+    "publication": "Publication",
+    "contents": "Contents",
+    "languages": "Languages",
+    "source": "Source",
+    "openSource": "Open on arlis.am",
+    "fetched": "Fetched {date}",
+    "preamble": "Preamble",
+    "annexes": "Annexes",
+    "repealed": "Repealed",
+    "noText": "The source has no text.",
+    "article": "Article {number}",
+    "toTop": "Back to top"
   },
   "Search": {
-    "title": "Search"
+    "title": "Search",
+    "lead": "Search by act title and number. Full-text search in norms is coming soon.",
+    "results": "{count} results for “{q}”",
+    "noResults": "Nothing found. Try other words or the act number.",
+    "prompt": "Enter a query above.",
+    "tabAll": "All",
+    "tabActs": "Acts",
+    "tabNorms": "Norms",
+    "tabPractice": "Court practice",
+    "tabFaq": "Answers"
   },
   "Ask": {
-    "title": "AI lawyer"
+    "title": "AI lawyer",
+    "lead": "Ask a question about Armenian law. The answer cites only norms from our database.",
+    "placeholder": "E.g. how can an employee terminate an employment contract?",
+    "send": "Send",
+    "examplesTitle": "Example questions",
+    "example1": "What is the general limitation period?",
+    "example2": "What must an employment contract contain?",
+    "example3": "When must a VAT payer file a return?",
+    "disclaimer": "Answers are for reference and do not replace legal advice. Every reference is checked against the text in force.",
+    "unavailable": "The AI lawyer is not connected yet."
   },
   "Faq": {
-    "title": "FAQ"
+    "title": "Editorial answers",
+    "lead": "Answers to common questions with references to norms. Each answer has a review status.",
+    "empty": "No answers have been published yet.",
+    "legendTitle": "What the statuses mean",
+    "legendDraft": "Editorial material, not yet reviewed.",
+    "legendAi": "All references and quotes were checked automatically against the text in force.",
+    "legendLawyer": "A lawyer reviewed and approved the answer.",
+    "editorial": "Editorial material"
   }
 }

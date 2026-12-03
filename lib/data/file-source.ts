@@ -5,8 +5,11 @@ import path from "node:path";
 import { addressWithin, formatAddress, parseAddress } from "./address";
 import type {
   Act,
+  ActFacets,
   ActListFilters,
+  ActListItem,
   ActListResult,
+  Lang,
   ActSummary,
   ArticleResult,
   DataSource,
@@ -64,8 +67,47 @@ function toSummary(act: Act): ActSummary {
     fetched_at: act.fetched_at,
     translation_outdated: act.translation_outdated ?? false,
     articles: countArticles(act.structure),
+    organ: act.organs?.enacted_by ?? null,
+    last_change: lastChange(act),
   };
 }
+
+function lastChange(act: Act): ActSummary["last_change"] {
+  let newest: Act["editions"][number] | undefined;
+  for (const e of act.editions) if (e.date && (!newest || e.date > newest.date!)) newest = e;
+  return newest
+    ? { date: newest.date!, changing_act: newest.changing_act, changing_act_id: newest.changing_act_id }
+    : null;
+}
+
+const year = (a: ActSummary) => {
+  const d = a.dates.adopted ?? a.dates.signed ?? a.dates.in_force;
+  return d ? Number(d.slice(0, 4)) : null;
+};
+
+/** Rows of one language, each with the titles of its translations attached. */
+async function listRows(lang: Lang): Promise<ActListItem[]> {
+  const all = (await readJson<ActSummary[]>("index.json")) ?? [];
+  const titles = new Map<number, Partial<Record<Lang, string>>>();
+  for (const a of all) {
+    const t = titles.get(a.original_id) ?? {};
+    t[a.lang] ??= a.title;
+    titles.set(a.original_id, t);
+  }
+  return all
+    .filter((a) => a.lang === lang)
+    .map((a) => ({ ...a, titles: { ...titles.get(a.original_id), [a.lang]: a.title } }));
+}
+
+const SORTERS: Record<NonNullable<ActListFilters["sort"]>, (a: ActListItem, b: ActListItem) => number> = {
+  adopted_desc: (a, b) => (b.dates.adopted ?? "").localeCompare(a.dates.adopted ?? ""),
+  adopted_asc: (a, b) => (a.dates.adopted ?? "9").localeCompare(b.dates.adopted ?? "9"),
+  changed_desc: (a, b) =>
+    (b.edition_valid?.from ?? b.last_change?.date ?? "").localeCompare(
+      a.edition_valid?.from ?? a.last_change?.date ?? "",
+    ),
+  title: (a, b) => a.title.localeCompare(b.title, a.lang),
+};
 
 /**
  * Reads the prototype working set from public/data:
@@ -76,18 +118,38 @@ function toSummary(act: Act): ActSummary {
  */
 export const fileSource: DataSource = {
   async getActList(filters: ActListFilters = {}): Promise<ActListResult> {
-    const all = (await readJson<ActSummary[]>("index.json")) ?? [];
+    const rows = await listRows(filters.lang ?? "hy");
     const q = filters.query?.trim().toLowerCase();
-    const matched = all.filter(
-      (a) =>
-        (!filters.lang || a.lang === filters.lang) &&
+    const matched = rows.filter((a) => {
+      const y = year(a);
+      return (
         (!filters.type || a.type === filters.type) &&
         (!filters.status || a.status === filters.status) &&
-        (!q || a.title.toLowerCase().includes(q) || a.number.toLowerCase().includes(q)),
-    );
+        (!filters.organ || a.organ === filters.organ) &&
+        (!filters.yearFrom || (y !== null && y >= filters.yearFrom)) &&
+        (!filters.yearTo || (y !== null && y <= filters.yearTo)) &&
+        (!q ||
+          a.number.toLowerCase().includes(q) ||
+          Object.values(a.titles).some((t) => t?.toLowerCase().includes(q)))
+      );
+    });
+    matched.sort(SORTERS[filters.sort ?? "changed_desc"]);
     const offset = filters.offset ?? 0;
     const limit = filters.limit ?? 50;
     return { total: matched.length, items: matched.slice(offset, offset + limit) };
+  },
+
+  async getActFacets(lang: Lang = "hy"): Promise<ActFacets> {
+    const rows = await listRows(lang);
+    const uniq = (xs: (string | null | undefined)[]) =>
+      [...new Set(xs.filter((x): x is string => !!x))].sort();
+    const years = rows.map(year).filter((y): y is number => y !== null);
+    return {
+      types: uniq(rows.map((r) => r.type)),
+      statuses: uniq(rows.map((r) => r.status)),
+      organs: uniq(rows.map((r) => r.organ)),
+      years: years.length ? { min: Math.min(...years), max: Math.max(...years) } : null,
+    };
   },
 
   async getAct(arlisId: number): Promise<Act | null> {

@@ -52,7 +52,18 @@ def summary(act: dict) -> dict:
         "data_source": act.get("data_source"),
         "fetched_at": act.get("fetched_at"),
         "articles": sum(1 for _ in iter_articles(act.get("structure", []))),
+        "organ": (act.get("organs") or {}).get("enacted_by"),
+        "last_change": last_change(act),
     }
+
+
+def last_change(act: dict) -> dict | None:
+    """Newest amendment listed for the act, for "recent changes" lists."""
+    eds = [e for e in act.get("editions") or [] if e.get("date")]
+    if not eds:
+        return None
+    e = max(eds, key=lambda e: e["date"])
+    return {"date": e["date"], "changing_act": e.get("changing_act"), "changing_act_id": e.get("changing_act_id")}
 
 
 def main() -> int:
