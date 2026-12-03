@@ -5,15 +5,23 @@ export type Lang = "hy" | "ru" | "en";
 export type ActType = string; // "code", "law", "decision", ... (fixed in step 01)
 export type ActStatus = string; // "active", "lost_force", ...
 
+export interface Subpoint {
+  number: string; // "ա", "բ", ...
+  text: string;
+}
+
 export interface Point {
   number: string;
   text: string;
+  subpoints?: Subpoint[];
 }
 
 export interface Part {
   number: string;
   text: string;
   points?: Point[];
+  /** false when the source has no number (an article of one paragraph); number is then "1". */
+  numbered?: boolean;
 }
 
 export interface StructureNode {
@@ -22,17 +30,26 @@ export interface StructureNode {
   title: string;
   children?: StructureNode[];
   parts?: Part[];
+  /** Amendment notes such as "(4-րդ հոդվածը փոփ. 16.12.16 ՀՕ-10-Ն)". */
+  notes?: string[];
+  /** Text between a section/chapter heading and its first article. */
+  intro?: string[];
+  status?: "repealed";
 }
 
 export interface Edition {
-  date: string;
-  changing_act_id: number;
+  date: string | null;
+  changing_act_id: number | null;
+  changing_act: string | null;
+  consolidated_id: number | null;
   consolidated_available: boolean;
+  current?: boolean;
 }
 
 export interface ActRelations {
   amended_by: number[];
   amends: number[];
+  related: number[];
   precedents: number[];
   clarifications: number[];
   unconstitutional: number[];
@@ -43,29 +60,65 @@ export interface Act {
   lang: Lang;
   original_id: number;
   translations: Partial<Record<Lang, number | null>>;
-  translation_official: boolean;
+  /** null = not known from the source. */
+  translation_official: boolean | null;
+  /** Set on a translation made for an older Armenian edition than the current one. */
+  translation_outdated?: boolean;
+  translation_of?: number;
   number: string;
   type: ActType;
+  type_raw?: string | null;
   title: string;
   status: ActStatus;
+  status_raw?: string | null;
   dates: {
     adopted: string | null;
     signed: string | null;
+    ratified?: string | null;
     in_force: string | null;
     lost_force: string | null;
   };
+  /** Period this consolidated edition is valid for (arlis.am only); to = null means "until now". */
+  edition_valid?: { from: string | null; to: string | null };
+  /** "original" act text or "consolidated" edition with amendments incorporated. */
+  doc_kind: "original" | "consolidated";
+  official_publication: boolean;
+  /** The original act all editions belong to. */
+  base_id: number | null;
+  organs?: Record<string, string | null>;
+  publication?: string | null;
+  special_note?: string | null;
   source_url: string;
+  pdf_url?: string | null;
+  files?: { url: string; title: string | null }[];
+  data_source: string;
   fetched_at: string;
+  preamble: string[];
   structure: StructureNode[];
+  /** Body of an act without articles (most government decisions). */
+  parts: Part[];
+  annexes: { title: string; text: string }[];
   editions: Edition[];
   relations: ActRelations;
 }
 
-/** Lightweight entry of public/data/acts/index.json. */
+/** Entry of public/data/index.json. */
 export type ActSummary = Pick<
   Act,
-  "arlis_id" | "lang" | "number" | "type" | "title" | "status" | "dates"
->;
+  | "arlis_id"
+  | "lang"
+  | "number"
+  | "type"
+  | "title"
+  | "status"
+  | "dates"
+  | "base_id"
+  | "original_id"
+  | "translations"
+  | "edition_valid"
+  | "data_source"
+  | "fetched_at"
+> & { translation_outdated: boolean; articles: number };
 
 export interface ActListFilters {
   lang?: Lang;

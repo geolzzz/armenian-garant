@@ -35,37 +35,57 @@ glossary/            юридический глоссарий hy-ru-en
 
 ## Формат данных акта (`data/processed/acts/{arlis_id}.json`)
 
+Один файл на один документ ARLIS. В ARLIS каждая сводная редакция («Ինկորպորացիա») — отдельный документ со своим id, привязанный к исходному акту (`base_id`). Например, у Гражданского кодекса исходный акт 29, а текущая редакция (на 03.12.2026) — 233594; id 110888 — редакция, действовавшая 04.02.2017–11.03.2017. Переводы тоже отдельные документы (`translations`, `original_id`).
+
 ```json
 {
-  "arlis_id": 110888,
+  "arlis_id": 233594,
   "lang": "hy",
-  "original_id": 110888,
-  "translations": { "en": 145778, "ru": null },
-  "translation_official": true,
+  "original_id": 233594,
+  "translations": { "ru": 173488 },
+  "translation_official": null,
+  "translation_outdated": false,
   "number": "ՀՕ-239",
   "type": "code",
-  "title": "…",
+  "title": "ՀՀ ՔԱՂԱՔԱՑԻԱԿԱՆ ՕՐԵՆՍԳԻՐՔ",
   "status": "active",
-  "dates": { "adopted": "1998-05-05", "signed": "1998-07-28", "in_force": "1999-01-01", "lost_force": null },
-  "source_url": "https://www.arlis.am/hy/acts/110888",
-  "fetched_at": "2026-12-03T12:00:00Z",
+  "dates": { "adopted": "1998-05-05", "signed": "1998-07-28", "ratified": null, "in_force": "1999-01-01", "lost_force": null },
+  "edition_valid": { "from": "2026-11-14", "to": null },
+  "doc_kind": "consolidated",
+  "official_publication": true,
+  "base_id": 29,
+  "source_url": "https://www.arlis.am/hy/acts/233594",
+  "data_source": "arlis.am",
+  "fetched_at": "2026-12-03T14:30:00Z",
+  "preamble": ["…"],
   "structure": [
     {
       "kind": "section|chapter|article",
       "number": "1",
       "title": "…",
       "children": [],
+      "intro": [],
+      "notes": ["(4-րդ հոդվածը փոփ. 16.12.16 ՀՕ-10-Ն)"],
+      "status": "repealed",
       "parts": [
-        { "number": "1", "text": "…", "points": [ { "number": "1", "text": "…" } ] }
+        { "number": "1", "text": "…", "numbered": false,
+          "points": [ { "number": "1", "text": "…", "subpoints": [ { "number": "ա", "text": "…" } ] } ] }
       ]
     }
   ],
+  "parts": [],
+  "annexes": [ { "title": "Հավելված 1", "text": "…" } ],
   "editions": [
-    { "date": "2024-01-01", "changing_act_id": 0, "consolidated_available": true }
+    { "date": "2026-11-12", "changing_act_id": 233590, "changing_act": "12.11.2026, ՀՕ-468-Ն", "consolidated_id": 233594, "consolidated_available": true }
   ],
-  "relations": { "amended_by": [], "amends": [], "precedents": [], "clarifications": [], "unconstitutional": [] }
+  "relations": { "amended_by": [], "amends": [], "related": [], "precedents": [], "clarifications": [], "unconstitutional": [] }
 }
 ```
+
+- `parts` на верхнем уровне — тело актов без статей (большинство постановлений правительства).
+- `numbered: false` — абзац без номера в источнике (статья из одного абзаца); номер части тогда `"1"`.
+- `translation_official: null` — официальность перевода по источнику неизвестна.
+- `data_source`: `arlis.am` (свежая загрузка) или выгрузка opendata.am от 2023-04-14.
 
 Адрес нормы везде один и тот же: `{arlis_id}:art{N}:p{N}:pt{N}` (статья, часть, пункт). Например `110888:art15:p2:pt3`. Этот адрес используют поиск, ИИ, практика, ответы редакции и ссылки в интерфейсе.
 

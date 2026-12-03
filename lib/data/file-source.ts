@@ -39,21 +39,44 @@ function findArticle(nodes: StructureNode[], number: string): StructureNode | un
   return undefined;
 }
 
+function countArticles(nodes: StructureNode[]): number {
+  return nodes.reduce(
+    (n, node) => n + (node.kind === "article" ? 1 : 0) + countArticles(node.children ?? []),
+    0,
+  );
+}
+
 function toSummary(act: Act): ActSummary {
-  const { arlis_id, lang, number, type, title, status, dates } = act;
-  return { arlis_id, lang, number, type, title, status, dates };
+  const { arlis_id, lang, number, type, title, status, dates, base_id, original_id } = act;
+  return {
+    arlis_id,
+    lang,
+    number,
+    type,
+    title,
+    status,
+    dates,
+    base_id,
+    original_id,
+    translations: act.translations,
+    edition_valid: act.edition_valid,
+    data_source: act.data_source,
+    fetched_at: act.fetched_at,
+    translation_outdated: act.translation_outdated ?? false,
+    articles: countArticles(act.structure),
+  };
 }
 
 /**
  * Reads the prototype working set from public/data:
- *   acts/index.json          ActSummary[]
+ *   index.json               ActSummary[]
  *   acts/{arlis_id}.json     Act
  *   practice/{arlis_id}.json PracticeItem[]
  *   faq/{id}.json            FaqEntry
  */
 export const fileSource: DataSource = {
   async getActList(filters: ActListFilters = {}): Promise<ActListResult> {
-    const all = (await readJson<ActSummary[]>("acts", "index.json")) ?? [];
+    const all = (await readJson<ActSummary[]>("index.json")) ?? [];
     const q = filters.query?.trim().toLowerCase();
     const matched = all.filter(
       (a) =>

@@ -1,0 +1,3653 @@
+[
+ {
+  "arlis_id": 143723,
+  "lang": "hy",
+  "number": "",
+  "type": "constitution",
+  "title": "ՀՀ ՍԱՀՄԱՆԱԴՐՈՒԹՅՈՒՆ",
+  "status": "active",
+  "dates": {
+   "adopted": "2015-12-06",
+   "signed": null,
+   "ratified": null,
+   "in_force": "2015-12-22",
+   "lost_force": null
+  },
+  "base_id": 102510,
+  "original_id": 143723,
+  "translations": {
+   "ru": 108722,
+   "en": 108723
+  },
+  "translation_outdated": false,
+  "edition_valid": {
+   "from": "2020-06-26",
+   "to": null
+  },
+  "data_source": "arlis.am",
+  "fetched_at": "2026-12-03T14:35:01Z",
+  "articles": 220
+ },
+ {
+  "arlis_id": 108722,
+  "lang": "ru",
+  "number": "",
+  "type": "constitution",
+  "title": "ИЗМЕНЕНИЯ В КОНСТИТУЦИИ РЕСПУБЛИКИ АРМЕНИЯ",
+  "status": "active",
+  "dates": {
+   "adopted": "2015-12-06",
+   "signed": null,
+   "ratified": null,
+   "in_force": "2015-12-22",
+   "lost_force": null
+  },
+  "base_id": 102510,
+  "original_id": 143723,
+  "translations": {
+   "hy": 102510,
+   "en": 108723
+  },
+  "translation_outdated": true,
+  "edition_valid": null,
+  "data_source": "opendata.am arlis-db dump (2023-04-14)",
+  "fetched_at": "2023-04-14T09:49:11Z",
+  "articles": 220
+ },
+ {
+  "arlis_id": 108723,
+  "lang": "en",
+  "number": "",
+  "type": "constitution",
+  "title": "AMENDMENTS TO THE CONSTITUTION OF THE REPUBLIC OF ARMENIA",
+  "status": "active",
+  "dates": {
+   "adopted": "2015-12-06",
+   "signed": null,
+   "ratified": null,
+   "in_force": "2015-12-22",
+   "lost_force": null
+  },
+  "base_id": 102510,
+  "original_id": 143723,
+  "translations": {
+   "hy": 102510,
+   "ru": 108722
+  },
+  "translation_outdated": true,
+  "edition_valid": null,
+  "data_source": "opendata.am arlis-db dump (2023-04-14)",
+  "fetched_at": "2023-04-14T09:49:11Z",
+  "articles": 220
+ },
+ {
+  "arlis_id": 233594,
+  "lang": "hy",
+  "number": "ՀՕ-239",
+  "type": "code",
+  "title": "ՀՀ ՔԱՂԱՔԱՑԻԱԿԱՆ ՕՐԵՆՍԳԻՐՔ",
+  "status": "active",
+  "dates": {
+   "adopted": "1998-05-05",
+   "signed": "1998-07-28",
+   "ratified": null,
+   "in_force": "1999-01-01",
+   "lost_force": null
+  },
+  "base_id": 29,
+  "original_id": 233594,
+  "translations": {
+   "ru": 173488,
+   "en": 145778
+  },
+  "translation_outdated": false,
+  "edition_valid": {
+   "from": "2026-11-14",
+   "to": null
+  },
+  "data_source": "arlis.am",
+  "fetched_at": "2026-12-03T14:29:47Z",
+  "articles": 1387
+ },
+ {
+  "arlis_id": 173488,
+  "lang": "ru",
+  "number": "НО-239",
+  "type": "code",
+  "title": "ГРАЖДАНСКИЙ КОДЕКС РА",
+  "status": "active",
+  "dates": {
+   "adopted": "1998-05-05",
+   "signed": "1998-07-28",
+   "ratified": null,
+   "in_force": "1999-01-01",
+   "lost_force": null
+  },
+  "base_id": 29,
+  "original_id": 233594,
+  "translations": {
+   "hy": 165004
+  },
+  "translation_outdated": true,
+  "edition_valid": null,
+  "data_source": "opendata.am arlis-db dump (2023-04-14)",
+  "fetched_at": "2023-04-14T09:49:11Z",
+  "articles": 1377
+ },
+ {
+  "arlis_id": 145778,
+  "lang": "en",
+  "number": "HO-239",
+  "type": "code",
+  "title": "CIVIL CODE OF THE REPUBLIC OF ARMENIA",
+  "status": "active",
+  "dates": {
+   "adopted": "1998-05-05",
+   "signed": "1998-07-28",
+   "ratified": null,
+   "in_force": "1999-01-01",
+   "lost_force": null
+  },
+  "base_id": 29,
+  "original_id": 233594,
+  "translations": {
+   "hy": 110888
+  },
+  "translation_outdated": true,
+  "edition_valid": null,
+  "data_source": "opendata.am arlis-db dump (2023-04-14)",
+  "fetched_at": "2023-04-14T09:49:11Z",
+  "articles": 0
+ },
+ {
+  "arlis_id": 230005,
+  "lang": "hy",
+  "number": "ՀՕ-110-Ն",
+  "type": "code",
+  "title": "ՀՀ ՔԱՂԱՔԱՑԻԱԿԱՆ ԴԱՏԱՎԱՐՈՒԹՅԱՆ ՕՐԵՆՍԳԻՐՔ",
+  "status": "active",
+  "dates": {
+   "adopted": "2018-02-09",
+   "signed": "2018-02-27",
+   "ratified": null,
+   "in_force": "2018-04-09",
+   "lost_force": null
+  },
+  "base_id": 120057,
+  "original_id": 230005,
+  "translations": {
+   "ru": 138090
+  },
+  "translation_outdated": false,
+  "edition_valid": {
+   "from": "2026-08-30",
+   "to": null
+  },
+  "data_source": "arlis.am",
+  "fetched_at": "2026-12-03T14:35:04Z",
+  "articles": 494
+ },
+ {
+  "arlis_id": 138090,
+  "lang": "ru",
+  "number": "HO-110-N",
+  "type": "code",
+  "title": "ЗАКОН РА ГРАЖДАНСКИЙ ПРОЦЕССУАЛЬНЫЙ КОДЕКС",
+  "status": "active",
+  "dates": {
+   "adopted": "2018-02-09",
+   "signed": "2018-02-27",
+   "ratified": null,
+   "in_force": "2018-04-09",
+   "lost_force": null
+  },
+  "base_id": 120057,
+  "original_id": 230005,
+  "translations": {
+   "hy": 137920
+  },
+  "translation_outdated": true,
+  "edition_valid": null,
+  "data_source": "opendata.am arlis-db dump (2023-04-14)",
+  "fetched_at": "2023-04-14T09:49:11Z",
+  "articles": 443
+ },
+ {
+  "arlis_id": 227661,
+  "lang": "hy",
+  "number": "ՀՕ-124-Ն",
+  "type": "code",
+  "title": "ՀՀ ԱՇԽԱՏԱՆՔԱՅԻՆ ՕՐԵՆՍԳԻՐՔ",
+  "status": "active",
+  "dates": {
+   "adopted": "2004-11-09",
+   "signed": "2004-12-14",
+   "ratified": null,
+   "in_force": "2005-06-21",
+   "lost_force": null
+  },
+  "base_id": 51,
+  "original_id": 227661,
+  "translations": {
+   "ru": 173461,
+   "en": 145760
+  },
+  "translation_outdated": false,
+  "edition_valid": {
+   "from": "2026-07-10",
+   "to": null
+  },
+  "data_source": "arlis.am",
+  "fetched_at": "2026-12-03T14:35:05Z",
+  "articles": 288
+ },
+ {
+  "arlis_id": 173461,
+  "lang": "ru",
+  "number": "HO-124-N",
+  "type": "code",
+  "title": "ТРУДОВОЙ КОДЕКС РА",
+  "status": "active",
+  "dates": {
+   "adopted": "2004-11-09",
+   "signed": "2004-12-14",
+   "ratified": null,
+   "in_force": "2005-06-21",
+   "lost_force": null
+  },
+  "base_id": 51,
+  "original_id": 227661,
+  "translations": {
+   "hy": 166596
+  },
+  "translation_outdated": true,
+  "edition_valid": null,
+  "data_source": "opendata.am arlis-db dump (2023-04-14)",
+  "fetched_at": "2023-04-14T09:49:11Z",
+  "articles": 275
+ },
+ {
+  "arlis_id": 145760,
+  "lang": "en",
+  "number": "HO-124-N",
+  "type": "code",
+  "title": "LABOUR CODE OF THE REPUBLIC OF ARMENIA",
+  "status": "active",
+  "dates": {
+   "adopted": "2004-11-09",
+   "signed": "2004-11-14",
+   "ratified": null,
+   "in_force": "2005-06-21",
+   "lost_force": null
+  },
+  "base_id": 51,
+  "original_id": 227661,
+  "translations": {
+   "hy": 89360
+  },
+  "translation_outdated": true,
+  "edition_valid": null,
+  "data_source": "opendata.am arlis-db dump (2023-04-14)",
+  "fetched_at": "2023-04-14T09:49:11Z",
+  "articles": 0
+ },
+ {
+  "arlis_id": 230455,
+  "lang": "hy",
+  "number": "ՀՕ-165-Ն",
+  "type": "code",
+  "title": "ՀՀ ՀԱՐԿԱՅԻՆ ՕՐԵՆՍԳԻՐՔ",
+  "status": "active",
+  "dates": {
+   "adopted": "2016-10-04",
+   "signed": "2016-11-01",
+   "ratified": null,
+   "in_force": "2018-01-01",
+   "lost_force": null
+  },
+  "base_id": 109017,
+  "original_id": 230455,
+  "translations": {
+   "ru": 173427,
+   "en": 145780
+  },
+  "translation_outdated": false,
+  "edition_valid": {
+   "from": "2026-09-01",
+   "to": null
+  },
+  "data_source": "arlis.am",
+  "fetched_at": "2026-12-03T14:35:10Z",
+  "articles": 473
+ },
+ {
+  "arlis_id": 173427,
+  "lang": "ru",
+  "number": "НО-165-N",
+  "type": "law",
+  "title": "ЗАКОН РА НАЛОГОВЫЙ КОДЕКС",
+  "status": "active",
+  "dates": {
+   "adopted": "2016-10-04",
+   "signed": "2016-11-01",
+   "ratified": null,
+   "in_force": "2018-01-01",
+   "lost_force": null
+  },
+  "base_id": 109017,
+  "original_id": 230455,
+  "translations": {
+   "hy": 169395
+  },
+  "translation_outdated": true,
+  "edition_valid": null,
+  "data_source": "opendata.am arlis-db dump (2023-04-14)",
+  "fetched_at": "2023-04-14T09:49:11Z",
+  "articles": 457
+ },
+ {
+  "arlis_id": 145780,
+  "lang": "en",
+  "number": "HO-165-N",
+  "type": "code",
+  "title": "TAX CODE OF THE REPUBLIC OF ARMENIA",
+  "status": "active",
+  "dates": {
+   "adopted": "2016-10-04",
+   "signed": "2016-11-01",
+   "ratified": null,
+   "in_force": "2018-01-01",
+   "lost_force": null
+  },
+  "base_id": 109017,
+  "original_id": 230455,
+  "translations": {
+   "hy": 123521
+  },
+  "translation_outdated": true,
+  "edition_valid": null,
+  "data_source": "opendata.am arlis-db dump (2023-04-14)",
+  "fetched_at": "2023-04-14T09:49:11Z",
+  "articles": 0
+ },
+ {
+  "arlis_id": 232729,
+  "lang": "hy",
+  "number": "ՀՕ-199-Ն",
+  "type": "code",
+  "title": "ՀՀ ՔՐԵԱԿԱՆ ՕՐԵՆՍԳԻՐՔ",
+  "status": "active",
+  "dates": {
+   "adopted": "2021-05-05",
+   "signed": "2021-05-27",
+   "ratified": null,
+   "in_force": "2022-07-01",
+   "lost_force": null
+  },
+  "base_id": 153080,
+  "original_id": 232729,
+  "translations": {},
+  "translation_outdated": false,
+  "edition_valid": {
+   "from": "2026-11-01",
+   "to": null
+  },
+  "data_source": "arlis.am",
+  "fetched_at": "2026-12-03T14:35:11Z",
+  "articles": 560
+ },
+ {
+  "arlis_id": 232980,
+  "lang": "hy",
+  "number": "ՀՕ-306-Ն",
+  "type": "code",
+  "title": "ՀՀ ՔՐԵԱԿԱՆ ԴԱՏԱՎԱՐՈՒԹՅԱՆ ՕՐԵՆՍԳԻՐՔ",
+  "status": "active",
+  "dates": {
+   "adopted": "2021-06-30",
+   "signed": "2021-07-27",
+   "ratified": null,
+   "in_force": "2022-07-01",
+   "lost_force": null
+  },
+  "base_id": 154763,
+  "original_id": 232980,
+  "translations": {},
+  "translation_outdated": false,
+  "edition_valid": {
+   "from": "2026-10-30",
+   "to": null
+  },
+  "data_source": "arlis.am",
+  "fetched_at": "2026-12-03T14:35:12Z",
+  "articles": 500
+ },
+ {
+  "arlis_id": 229991,
+  "lang": "hy",
+  "number": "ՀՕ-139-Ն",
+  "type": "code",
+  "title": "ՀՀ ՎԱՐՉԱԿԱՆ ԴԱՏԱՎԱՐՈՒԹՅԱՆ ՕՐԵՆՍԳԻՐՔ",
+  "status": "active",
+  "dates": {
+   "adopted": "2013-12-05",
+   "signed": "2013-12-28",
+   "ratified": null,
+   "in_force": "2014-01-07",
+   "lost_force": null
+  },
+  "base_id": 87705,
+  "original_id": 229991,
+  "translations": {
+   "ru": 138091
+  },
+  "translation_outdated": false,
+  "edition_valid": {
+   "from": "2026-08-30",
+   "to": null
+  },
+  "data_source": "arlis.am",
+  "fetched_at": "2026-12-03T14:35:14Z",
+  "articles": 300
+ },
+ {
+  "arlis_id": 138091,
+  "lang": "ru",
+  "number": "HO-139-N",
+  "type": "code",
+  "title": "ЗАКОН РА АДМИНИСТРАТИВНО-ПРОЦЕССУАЛЬНЫЙ КОДЕКС РА",
+  "status": "active",
+  "dates": {
+   "adopted": "2013-12-05",
+   "signed": "2013-12-28",
+   "ratified": null,
+   "in_force": "2014-01-07",
+   "lost_force": null
+  },
+  "base_id": 87705,
+  "original_id": 229991,
+  "translations": {
+   "hy": 137942
+  },
+  "translation_outdated": true,
+  "edition_valid": null,
+  "data_source": "opendata.am arlis-db dump (2023-04-14)",
+  "fetched_at": "2023-04-14T09:49:11Z",
+  "articles": 241
+ },
+ {
+  "arlis_id": 232726,
+  "lang": "hy",
+  "number": "",
+  "type": "code",
+  "title": "ՎԱՐՉԱԿԱՆ ԻՐԱՎԱԽԱԽՏՈՒՄՆԵՐԻ ՎԵՐԱԲԵՐՅԱԼ ՀՀ ՕՐԵՆՍԳԻՐՔ",
+  "status": "active",
+  "dates": {
+   "adopted": "1985-12-06",
+   "signed": "1985-12-06",
+   "ratified": null,
+   "in_force": "1986-06-01",
+   "lost_force": null
+  },
+  "base_id": 20,
+  "original_id": 232726,
+  "translations": {
+   "ru": 174379
+  },
+  "translation_outdated": false,
+  "edition_valid": {
+   "from": "2026-11-01",
+   "to": null
+  },
+  "data_source": "arlis.am",
+  "fetched_at": "2026-12-03T14:35:15Z",
+  "articles": 819
+ },
+ {
+  "arlis_id": 174379,
+  "lang": "ru",
+  "number": "",
+  "type": "code",
+  "title": "КОДЕКС РА ОБ АДМИНИСТРАТИВНЫХ ПРАВОНАРУШЕНИЯХ",
+  "status": "active",
+  "dates": {
+   "adopted": "1985-12-06",
+   "signed": "1985-12-06",
+   "ratified": null,
+   "in_force": "1986-06-01",
+   "lost_force": null
+  },
+  "base_id": 20,
+  "original_id": 232726,
+  "translations": {
+   "hy": 166926
+  },
+  "translation_outdated": true,
+  "edition_valid": null,
+  "data_source": "opendata.am arlis-db dump (2023-04-14)",
+  "fetched_at": "2023-04-14T09:49:11Z",
+  "articles": 723
+ },
+ {
+  "arlis_id": 230461,
+  "lang": "hy",
+  "number": "ՀՕ-123-Ն",
+  "type": "code",
+  "title": "ՀՀ ԸՆՏԱՆԵԿԱՆ ՕՐԵՆՍԳԻՐՔ",
+  "status": "active",
+  "dates": {
+   "adopted": "2004-11-09",
+   "signed": "2004-12-08",
+   "ratified": null,
+   "in_force": "2005-04-19",
+   "lost_force": null
+  },
+  "base_id": 49,
+  "original_id": 230461,
+  "translations": {},
+  "translation_outdated": false,
+  "edition_valid": {
+   "from": "2026-09-01",
+   "to": null
+  },
+  "data_source": "arlis.am",
+  "fetched_at": "2026-12-03T14:35:17Z",
+  "articles": 162
+ },
+ {
+  "arlis_id": 232728,
+  "lang": "hy",
+  "number": "ՀՕ-185",
+  "type": "code",
+  "title": "ՀՀ ՀՈՂԱՅԻՆ ՕՐԵՆՍԳԻՐՔ",
+  "status": "active",
+  "dates": {
+   "adopted": "2001-05-02",
+   "signed": "2001-06-04",
+   "ratified": null,
+   "in_force": "2001-06-15",
+   "lost_force": null
+  },
+  "base_id": 39,
+  "original_id": 232728,
+  "translations": {
+   "ru": 173465
+  },
+  "translation_outdated": false,
+  "edition_valid": {
+   "from": "2026-11-01",
+   "to": null
+  },
+  "data_source": "arlis.am",
+  "fetched_at": "2026-12-03T14:35:17Z",
+  "articles": 122
+ },
+ {
+  "arlis_id": 173465,
+  "lang": "ru",
+  "number": "HO-185",
+  "type": "code",
+  "title": "ЗЕМЕЛЬНЫЙ КОДЕКС РА",
+  "status": "active",
+  "dates": {
+   "adopted": "2001-05-02",
+   "signed": "2001-06-04",
+   "ratified": null,
+   "in_force": "2001-06-15",
+   "lost_force": null
+  },
+  "base_id": 39,
+  "original_id": 232728,
+  "translations": {
+   "hy": 165156
+  },
+  "translation_outdated": true,
+  "edition_valid": null,
+  "data_source": "opendata.am arlis-db dump (2023-04-14)",
+  "fetched_at": "2023-04-14T09:49:11Z",
+  "articles": 122
+ },
+ {
+  "arlis_id": 234253,
+  "lang": "hy",
+  "number": "ՀՕ-373-Ն",
+  "type": "code",
+  "title": "ՀՀ ՋՐԱՅԻՆ ՕՐԵՆՍԳԻՐՔ",
+  "status": "active",
+  "dates": {
+   "adopted": "2002-06-04",
+   "signed": "2002-07-01",
+   "ratified": null,
+   "in_force": "2002-10-10",
+   "lost_force": null
+  },
+  "base_id": 41,
+  "original_id": 234253,
+  "translations": {},
+  "translation_outdated": false,
+  "edition_valid": {
+   "from": "2026-12-10",
+   "to": null
+  },
+  "data_source": "arlis.am",
+  "fetched_at": "2026-12-03T14:35:19Z",
+  "articles": 144
+ },
+ {
+  "arlis_id": 187800,
+  "lang": "hy",
+  "number": "ՀՕ-211-Ն",
+  "type": "code",
+  "title": "ՀՀ ԱՆՏԱՌԱՅԻՆ ՕՐԵՆՍԳԻՐՔ",
+  "status": "active",
+  "dates": {
+   "adopted": "2005-10-24",
+   "signed": "2005-11-26",
+   "ratified": null,
+   "in_force": "2005-12-17",
+   "lost_force": null
+  },
+  "base_id": 21354,
+  "original_id": 187800,
+  "translations": {
+   "ru": 82144
+  },
+  "translation_outdated": false,
+  "edition_valid": {
+   "from": "2024-01-01",
+   "to": null
+  },
+  "data_source": "arlis.am",
+  "fetched_at": "2026-12-03T14:35:19Z",
+  "articles": 63
+ },
+ {
+  "arlis_id": 82144,
+  "lang": "ru",
+  "number": "ЗР-211-Н",
+  "type": "code",
+  "title": "ЛЕСНОЙ КОДЕКС РА",
+  "status": "active",
+  "dates": {
+   "adopted": "2005-10-24",
+   "signed": "2005-11-26",
+   "ratified": null,
+   "in_force": "2005-12-17",
+   "lost_force": null
+  },
+  "base_id": 21354,
+  "original_id": 187800,
+  "translations": {
+   "hy": 21354
+  },
+  "translation_outdated": true,
+  "edition_valid": null,
+  "data_source": "opendata.am arlis-db dump (2023-04-14)",
+  "fetched_at": "2023-04-14T09:49:11Z",
+  "articles": 62
+ },
+ {
+  "arlis_id": 230174,
+  "lang": "hy",
+  "number": "ՀՕ-280-Ն",
+  "type": "code",
+  "title": "ՀՀ ԸՆԴԵՐՔԻ ՄԱՍԻՆ ՕՐԵՆՍԳԻՐՔ",
+  "status": "active",
+  "dates": {
+   "adopted": "2011-11-28",
+   "signed": "2011-12-17",
+   "ratified": null,
+   "in_force": "2012-01-01",
+   "lost_force": null
+  },
+  "base_id": 72865,
+  "original_id": 230174,
+  "translations": {},
+  "translation_outdated": false,
+  "edition_valid": {
+   "from": "2026-09-01",
+   "to": null
+  },
+  "data_source": "arlis.am",
+  "fetched_at": "2026-12-03T14:35:21Z",
+  "articles": 101
+ },
+ {
+  "arlis_id": 227243,
+  "lang": "hy",
+  "number": "ՀՕ-95-Ն",
+  "type": "code",
+  "title": "ՀՀ ԴԱՏԱԿԱՆ ՕՐԵՆՍԳԻՐՔ ՀՀ ՍԱՀՄԱՆԱԴՐԱԿԱՆ ՕՐԵՆՔԸ",
+  "status": "active",
+  "dates": {
+   "adopted": "2018-02-07",
+   "signed": "2018-02-10",
+   "ratified": null,
+   "in_force": "2018-04-09",
+   "lost_force": null
+  },
+  "base_id": 119531,
+  "original_id": 227243,
+  "translations": {
+   "ru": 130486
+  },
+  "translation_outdated": false,
+  "edition_valid": {
+   "from": "2026-07-06",
+   "to": null
+  },
+  "data_source": "arlis.am",
+  "fetched_at": "2026-12-03T14:35:22Z",
+  "articles": 177
+ },
+ {
+  "arlis_id": 130486,
+  "lang": "ru",
+  "number": "HO-95-Н",
+  "type": "law",
+  "title": "СУДЕБНЫЙ КОДЕКС РА КОНСТИТУЦИОННЫЙ ЗАКОН",
+  "status": "active",
+  "dates": {
+   "adopted": "2018-02-07",
+   "signed": "2018-02-10",
+   "ratified": null,
+   "in_force": "2018-04-09",
+   "lost_force": null
+  },
+  "base_id": 119531,
+  "original_id": 227243,
+  "translations": {
+   "hy": 119531
+  },
+  "translation_outdated": true,
+  "edition_valid": null,
+  "data_source": "opendata.am arlis-db dump (2023-04-14)",
+  "fetched_at": "2023-04-14T09:49:11Z",
+  "articles": 166
+ },
+ {
+  "arlis_id": 230464,
+  "lang": "hy",
+  "number": "ՀՕ-54-Ն",
+  "type": "code",
+  "title": "ՀՀ ԸՆՏՐԱԿԱՆ ՕՐԵՆՍԳԻՐՔ ՀՀ ՍԱՀՄԱՆԱԴՐԱԿԱՆ ՕՐԵՆՔԸ",
+  "status": "active",
+  "dates": {
+   "adopted": "2016-05-25",
+   "signed": "2016-05-28",
+   "ratified": null,
+   "in_force": "2016-06-01",
+   "lost_force": null
+  },
+  "base_id": 105967,
+  "original_id": 230464,
+  "translations": {
+   "ru": 108731,
+   "en": 145779
+  },
+  "translation_outdated": false,
+  "edition_valid": {
+   "from": "2026-09-01",
+   "to": null
+  },
+  "data_source": "arlis.am",
+  "fetched_at": "2026-12-03T14:35:25Z",
+  "articles": 159
+ },
+ {
+  "arlis_id": 108731,
+  "lang": "ru",
+  "number": "ЗР-54-Н",
+  "type": "code",
+  "title": "ИЗБИРАТЕЛЬНЫЙ КОДЕКС РА",
+  "status": "active",
+  "dates": {
+   "adopted": "2016-05-25",
+   "signed": "2016-05-28",
+   "ratified": null,
+   "in_force": "2016-06-01",
+   "lost_force": null
+  },
+  "base_id": 105967,
+  "original_id": 230464,
+  "translations": {
+   "hy": 105967
+  },
+  "translation_outdated": true,
+  "edition_valid": null,
+  "data_source": "opendata.am arlis-db dump (2023-04-14)",
+  "fetched_at": "2023-04-14T09:49:11Z",
+  "articles": 145
+ },
+ {
+  "arlis_id": 145779,
+  "lang": "en",
+  "number": "HO-54-N",
+  "type": "code",
+  "title": "ELECTORAL CODE OF THE REPUBLIC OF ARMENIA",
+  "status": "active",
+  "dates": {
+   "adopted": "2016-05-25",
+   "signed": "2016-05-28",
+   "ratified": null,
+   "in_force": "2016-06-01",
+   "lost_force": null
+  },
+  "base_id": 105967,
+  "original_id": 230464,
+  "translations": {
+   "hy": 122467
+  },
+  "translation_outdated": true,
+  "edition_valid": null,
+  "data_source": "opendata.am arlis-db dump (2023-04-14)",
+  "fetched_at": "2023-04-14T09:49:11Z",
+  "articles": 0
+ },
+ {
+  "arlis_id": 232943,
+  "lang": "hy",
+  "number": "ՀՕ-246-Ն",
+  "type": "code",
+  "title": "ՀՀ ՔՐԵԱԿԱՏԱՐՈՂԱԿԱՆ ՕՐԵՆՍԳԻՐՔ",
+  "status": "active",
+  "dates": {
+   "adopted": "2022-06-15",
+   "signed": "2022-06-28",
+   "ratified": null,
+   "in_force": "2022-07-01",
+   "lost_force": null
+  },
+  "base_id": 164938,
+  "original_id": 232943,
+  "translations": {},
+  "translation_outdated": false,
+  "edition_valid": {
+   "from": "2026-10-30",
+   "to": null
+  },
+  "data_source": "arlis.am",
+  "fetched_at": "2026-12-03T14:35:25Z",
+  "articles": 174
+ },
+ {
+  "arlis_id": 224415,
+  "lang": "hy",
+  "number": "ՀՕ-42-Ն",
+  "type": "law",
+  "title": "ՀՀ ՍԱՀՄԱՆԱԴՐԱԿԱՆ ՕՐԵՆՔԸ ՍԱՀՄԱՆԱԴՐԱԿԱՆ ԴԱՏԱՐԱՆԻ ՄԱՍԻՆ",
+  "status": "active",
+  "dates": {
+   "adopted": "2018-01-17",
+   "signed": "2018-01-27",
+   "ratified": null,
+   "in_force": "2018-04-09",
+   "lost_force": null
+  },
+  "base_id": 119246,
+  "original_id": 224415,
+  "translations": {
+   "ru": 126176
+  },
+  "translation_outdated": false,
+  "edition_valid": {
+   "from": "2026-05-01",
+   "to": null
+  },
+  "data_source": "arlis.am",
+  "fetched_at": "2026-12-03T14:35:26Z",
+  "articles": 90
+ },
+ {
+  "arlis_id": 126176,
+  "lang": "ru",
+  "number": "ЗР-42-Н",
+  "type": "law",
+  "title": "ЗАКОН РА О КОНСТИТУЦИОННОМ СУДЕ",
+  "status": "active",
+  "dates": {
+   "adopted": "2018-01-17",
+   "signed": "2018-01-27",
+   "ratified": null,
+   "in_force": "2018-04-09",
+   "lost_force": null
+  },
+  "base_id": 119246,
+  "original_id": 224415,
+  "translations": {
+   "hy": 119246
+  },
+  "translation_outdated": true,
+  "edition_valid": null,
+  "data_source": "opendata.am arlis-db dump (2023-04-14)",
+  "fetched_at": "2023-04-14T09:49:11Z",
+  "articles": 88
+ },
+ {
+  "arlis_id": 228444,
+  "lang": "hy",
+  "number": "ՀՕ-9-Ն",
+  "type": "law",
+  "title": "ԱԶԳԱՅԻՆ ԺՈՂՈՎԻ ԿԱՆՈՆԱԿԱՐԳ ՍԱՀՄԱՆԱԴՐԱԿԱՆ ՕՐԵՆՔԸ",
+  "status": "active",
+  "dates": {
+   "adopted": "2016-12-16",
+   "signed": "2017-01-14",
+   "ratified": null,
+   "in_force": "2017-05-18",
+   "lost_force": null
+  },
+  "base_id": 110824,
+  "original_id": 228444,
+  "translations": {
+   "ru": 116904
+  },
+  "translation_outdated": false,
+  "edition_valid": {
+   "from": "2026-08-02",
+   "to": null
+  },
+  "data_source": "arlis.am",
+  "fetched_at": "2026-12-03T14:35:27Z",
+  "articles": 177
+ },
+ {
+  "arlis_id": 116904,
+  "lang": "ru",
+  "number": "ЗР-9-Н",
+  "type": "law",
+  "title": "ЗАКОН РА РЕГЛАМЕНТ НАЦИОНАЛЬНОГО СОБРАНИЯ",
+  "status": "active",
+  "dates": {
+   "adopted": "2016-12-16",
+   "signed": "2017-01-14",
+   "ratified": null,
+   "in_force": "2017-05-18",
+   "lost_force": null
+  },
+  "base_id": 110824,
+  "original_id": 228444,
+  "translations": {
+   "hy": 110824
+  },
+  "translation_outdated": true,
+  "edition_valid": null,
+  "data_source": "opendata.am arlis-db dump (2023-04-14)",
+  "fetched_at": "2023-04-14T09:49:11Z",
+  "articles": 167
+ },
+ {
+  "arlis_id": 216711,
+  "lang": "hy",
+  "number": "ՀՕ-1-Ն",
+  "type": "law",
+  "title": "ՄԱՐԴՈՒ ԻՐԱՎՈՒՆՔՆԵՐԻ ՊԱՇՏՊԱՆԻ ՄԱՍԻՆ ՍԱՀՄԱՆԱԴՐԱԿԱՆ ՕՐԵՆՔԸ",
+  "status": "active",
+  "dates": {
+   "adopted": "2016-12-16",
+   "signed": "2017-01-14",
+   "ratified": null,
+   "in_force": "2017-02-04",
+   "lost_force": null
+  },
+  "base_id": 96299,
+  "original_id": 216711,
+  "translations": {
+   "ru": 114852
+  },
+  "translation_outdated": false,
+  "edition_valid": {
+   "from": "2025-11-20",
+   "to": null
+  },
+  "data_source": "arlis.am",
+  "fetched_at": "2026-12-03T14:35:28Z",
+  "articles": 44
+ },
+ {
+  "arlis_id": 114852,
+  "lang": "ru",
+  "number": "ЗР-1-Н",
+  "type": "law",
+  "title": "ЗАКОН РА О ЗАЩИТНИКЕ ПРАВ ЧЕЛОВЕКА",
+  "status": "active",
+  "dates": {
+   "adopted": "2016-12-16",
+   "signed": "2017-01-14",
+   "ratified": null,
+   "in_force": "2017-02-04",
+   "lost_force": null
+  },
+  "base_id": 96299,
+  "original_id": 216711,
+  "translations": {
+   "hy": 96299
+  },
+  "translation_outdated": true,
+  "edition_valid": null,
+  "data_source": "opendata.am arlis-db dump (2023-04-14)",
+  "fetched_at": "2023-04-14T09:49:11Z",
+  "articles": 42
+ },
+ {
+  "arlis_id": 229829,
+  "lang": "hy",
+  "number": "ՀՕ-155-Ն",
+  "type": "law",
+  "title": "ՀՀ ՍԱՀՄԱՆԱԴՐԱԿԱՆ ՕՐԵՆՔԸ ՀԱՆՐԱՔՎԵԻ ՄԱՍԻՆ",
+  "status": "active",
+  "dates": {
+   "adopted": "2018-03-23",
+   "signed": "2018-03-28",
+   "ratified": null,
+   "in_force": "2018-04-09",
+   "lost_force": null
+  },
+  "base_id": 120709,
+  "original_id": 229829,
+  "translations": {
+   "ru": 132055
+  },
+  "translation_outdated": false,
+  "edition_valid": {
+   "from": "2026-08-25",
+   "to": null
+  },
+  "data_source": "arlis.am",
+  "fetched_at": "2026-12-03T14:35:29Z",
+  "articles": 38
+ },
+ {
+  "arlis_id": 132055,
+  "lang": "ru",
+  "number": "HO-155-N",
+  "type": "law",
+  "title": "КОНСТИТУЦИОННЫЙ ЗАКОН РА О РЕФЕРЕНДУМЕ",
+  "status": "active",
+  "dates": {
+   "adopted": "2018-03-23",
+   "signed": "2018-03-28",
+   "ratified": null,
+   "in_force": "2018-04-09",
+   "lost_force": null
+  },
+  "base_id": 120709,
+  "original_id": 229829,
+  "translations": {
+   "hy": 120709
+  },
+  "translation_outdated": true,
+  "edition_valid": null,
+  "data_source": "opendata.am arlis-db dump (2023-04-14)",
+  "fetched_at": "2023-04-14T09:49:11Z",
+  "articles": 38
+ },
+ {
+  "arlis_id": 218697,
+  "lang": "hy",
+  "number": "ՀՕ-180-Ն",
+  "type": "law",
+  "title": "ՀՀ ՕՐԵՆՔԸ ՆՈՐՄԱՏԻՎ ԻՐԱՎԱԿԱՆ ԱԿՏԵՐԻ ՄԱՍԻՆ",
+  "status": "active",
+  "dates": {
+   "adopted": "2018-03-21",
+   "signed": "2018-03-28",
+   "ratified": null,
+   "in_force": "2018-04-07",
+   "lost_force": null
+  },
+  "base_id": 120733,
+  "original_id": 218697,
+  "translations": {
+   "ru": 129477
+  },
+  "translation_outdated": false,
+  "edition_valid": {
+   "from": "2025-12-26",
+   "to": null
+  },
+  "data_source": "arlis.am",
+  "fetched_at": "2026-12-03T14:35:30Z",
+  "articles": 48
+ },
+ {
+  "arlis_id": 129477,
+  "lang": "ru",
+  "number": "НО-180-N",
+  "type": "law",
+  "title": "ЗАКОН РА О НОРМАТИВНО-ПРАВОВЫХ АКТАХ",
+  "status": "active",
+  "dates": {
+   "adopted": "2018-03-21",
+   "signed": "2018-03-28",
+   "ratified": null,
+   "in_force": "2018-04-07",
+   "lost_force": null
+  },
+  "base_id": 120733,
+  "original_id": 218697,
+  "translations": {
+   "hy": 123348
+  },
+  "translation_outdated": true,
+  "edition_valid": null,
+  "data_source": "opendata.am arlis-db dump (2023-04-14)",
+  "fetched_at": "2023-04-14T09:49:11Z",
+  "articles": 46
+ },
+ {
+  "arlis_id": 230026,
+  "lang": "hy",
+  "number": "ՀՕ-41-Ն",
+  "type": "law",
+  "title": "ՀՀ ՕՐԵՆՔԸ ՎԱՐՉԱՐԱՐՈՒԹՅԱՆ ՀԻՄՈՒՆՔՆԵՐԻ ԵՎ ՎԱՐՉԱԿԱՆ ՎԱՐՈՒՅԹԻ ՄԱՍԻՆ",
+  "status": "active",
+  "dates": {
+   "adopted": "2004-02-18",
+   "signed": "2004-03-16",
+   "ratified": null,
+   "in_force": "2004-12-31",
+   "lost_force": null
+  },
+  "base_id": 1549,
+  "original_id": 230026,
+  "translations": {},
+  "translation_outdated": false,
+  "edition_valid": {
+   "from": "2026-08-30",
+   "to": null
+  },
+  "data_source": "arlis.am",
+  "fetched_at": "2026-12-03T14:35:31Z",
+  "articles": 114
+ },
+ {
+  "arlis_id": 231075,
+  "lang": "hy",
+  "number": "ՀՕ-253-Ն",
+  "type": "law",
+  "title": "ՀՀ ՕՐԵՆՔԸ ԿԱՌԱՎԱՐՈՒԹՅԱՆ ԿԱՌՈՒՑՎԱԾՔԻ ԵՎ ԳՈՐԾՈՒՆԵՈՒԹՅԱՆ ՄԱՍԻՆ",
+  "status": "active",
+  "dates": {
+   "adopted": "2018-03-23",
+   "signed": "2018-03-30",
+   "ratified": null,
+   "in_force": "2018-04-09",
+   "lost_force": null
+  },
+  "base_id": 120915,
+  "original_id": 231075,
+  "translations": {},
+  "translation_outdated": false,
+  "edition_valid": {
+   "from": "2026-09-19",
+   "to": null
+  },
+  "data_source": "arlis.am",
+  "fetched_at": "2026-12-03T14:35:32Z",
+  "articles": 20
+ },
+ {
+  "arlis_id": 230454,
+  "lang": "hy",
+  "number": "ՀՕ-206-Ն",
+  "type": "law",
+  "title": "ՀՀ ՕՐԵՆՔԸ ՀԱՆՐԱՅԻՆ ԾԱՌԱՅՈՒԹՅԱՆ ՄԱՍԻՆ",
+  "status": "active",
+  "dates": {
+   "adopted": "2018-03-23",
+   "signed": "2018-03-29",
+   "ratified": null,
+   "in_force": "2018-04-09",
+   "lost_force": null
+  },
+  "base_id": 120832,
+  "original_id": 230454,
+  "translations": {},
+  "translation_outdated": false,
+  "edition_valid": {
+   "from": "2026-09-01",
+   "to": null
+  },
+  "data_source": "arlis.am",
+  "fetched_at": "2026-12-03T14:35:33Z",
+  "articles": 66
+ },
+ {
+  "arlis_id": 229147,
+  "lang": "hy",
+  "number": "ՀՕ-205-Ն",
+  "type": "law",
+  "title": "ՀՀ ՕՐԵՆՔԸ ՔԱՂԱՔԱՑԻԱԿԱՆ ԾԱՌԱՅՈՒԹՅԱՆ ՄԱՍԻՆ",
+  "status": "active",
+  "dates": {
+   "adopted": "2018-03-23",
+   "signed": "2018-03-29",
+   "ratified": null,
+   "in_force": "2018-07-01",
+   "lost_force": null
+  },
+  "base_id": 120807,
+  "original_id": 229147,
+  "translations": {},
+  "translation_outdated": false,
+  "edition_valid": {
+   "from": "2026-08-15",
+   "to": null
+  },
+  "data_source": "arlis.am",
+  "fetched_at": "2026-12-03T14:35:34Z",
+  "articles": 50
+ },
+ {
+  "arlis_id": 231070,
+  "lang": "hy",
+  "number": "ՀՕ-337",
+  "type": "law",
+  "title": "ՀՀ ՕՐԵՆՔԸ ՏԵՂԱԿԱՆ ԻՆՔՆԱԿԱՌԱՎԱՐՄԱՆ ՄԱՍԻՆ",
+  "status": "active",
+  "dates": {
+   "adopted": "2002-05-07",
+   "signed": "2002-06-05",
+   "ratified": null,
+   "in_force": "2002-06-21",
+   "lost_force": null
+  },
+  "base_id": 1109,
+  "original_id": 231070,
+  "translations": {},
+  "translation_outdated": false,
+  "edition_valid": {
+   "from": "2026-09-19",
+   "to": null
+  },
+  "data_source": "arlis.am",
+  "fetched_at": "2026-12-03T14:35:36Z",
+  "articles": 105
+ },
+ {
+  "arlis_id": 223075,
+  "lang": "hy",
+  "number": "ՀՕ-198-Ն",
+  "type": "law",
+  "title": "ՀՀ ՕՐԵՆՔԸ ԴԱՏԱԽԱԶՈՒԹՅԱՆ ՄԱՍԻՆ",
+  "status": "active",
+  "dates": {
+   "adopted": "2017-11-17",
+   "signed": "2017-12-01",
+   "ratified": null,
+   "in_force": "2018-04-09",
+   "lost_force": null
+  },
+  "base_id": 117713,
+  "original_id": 223075,
+  "translations": {},
+  "translation_outdated": false,
+  "edition_valid": {
+   "from": "2026-04-06",
+   "to": null
+  },
+  "data_source": "arlis.am",
+  "fetched_at": "2026-12-03T14:35:36Z",
+  "articles": 84
+ },
+ {
+  "arlis_id": 230016,
+  "lang": "hy",
+  "number": "ՀՕ-177",
+  "type": "law",
+  "title": "ՀՀ ՕՐԵՆՔԸ ՈՍՏԻԿԱՆՈՒԹՅԱՆ ՄԱՍԻՆ",
+  "status": "active",
+  "dates": {
+   "adopted": "2001-04-16",
+   "signed": "2001-05-16",
+   "ratified": null,
+   "in_force": "2001-06-10",
+   "lost_force": null
+  },
+  "base_id": 874,
+  "original_id": 230016,
+  "translations": {},
+  "translation_outdated": false,
+  "edition_valid": {
+   "from": "2026-08-30",
+   "to": null
+  },
+  "data_source": "arlis.am",
+  "fetched_at": "2026-12-03T14:35:37Z",
+  "articles": 52
+ },
+ {
+  "arlis_id": 228532,
+  "lang": "hy",
+  "number": "ՀՕ-96-Ն",
+  "type": "law",
+  "title": "ՀՀ ՕՐԵՆՔԸ ԿՈՌՈՒՊՑԻԱՅԻ ԿԱՆԽԱՐԳԵԼՄԱՆ ՀԱՆՁՆԱԺՈՂՈՎԻ ՄԱՍԻՆ",
+  "status": "active",
+  "dates": {
+   "adopted": "2017-06-09",
+   "signed": "2017-06-28",
+   "ratified": null,
+   "in_force": "2019-11-20",
+   "lost_force": null
+  },
+  "base_id": 114355,
+  "original_id": 228532,
+  "translations": {},
+  "translation_outdated": false,
+  "edition_valid": {
+   "from": "2026-08-03",
+   "to": null
+  },
+  "data_source": "arlis.am",
+  "fetched_at": "2026-12-03T14:35:38Z",
+  "articles": 54
+ },
+ {
+  "arlis_id": 218433,
+  "lang": "hy",
+  "number": "ՀՕ-16",
+  "type": "law",
+  "title": "ՀՀ ՕՐԵՆՔԸ ՀՀ ՔԱՂԱՔԱՑԻՈՒԹՅԱՆ ՄԱՍԻՆ",
+  "status": "active",
+  "dates": {
+   "adopted": "1995-11-06",
+   "signed": "1995-11-16",
+   "ratified": null,
+   "in_force": "1995-11-28",
+   "lost_force": null
+  },
+  "base_id": 238,
+  "original_id": 218433,
+  "translations": {},
+  "translation_outdated": false,
+  "edition_valid": {
+   "from": "2026-01-01",
+   "to": null
+  },
+  "data_source": "arlis.am",
+  "fetched_at": "2026-12-03T14:35:39Z",
+  "articles": 34
+ },
+ {
+  "arlis_id": 232965,
+  "lang": "hy",
+  "number": "ՀՕ-47-Ն",
+  "type": "law",
+  "title": "ՀՀ ՕՐԵՆՔԸ ՕՏԱՐԵՐԿՐԱՑԻՆԵՐԻ ՄԱՍԻՆ",
+  "status": "active",
+  "dates": {
+   "adopted": "2006-12-25",
+   "signed": "2007-01-16",
+   "ratified": null,
+   "in_force": "2007-02-03",
+   "lost_force": null
+  },
+  "base_id": 30348,
+  "original_id": 232965,
+  "translations": {
+   "ru": 173412,
+   "en": 117032
+  },
+  "translation_outdated": false,
+  "edition_valid": {
+   "from": "2026-11-01",
+   "to": null
+  },
+  "data_source": "arlis.am",
+  "fetched_at": "2026-12-03T14:35:41Z",
+  "articles": 49
+ },
+ {
+  "arlis_id": 173412,
+  "lang": "ru",
+  "number": "HO-47-N",
+  "type": "law",
+  "title": "ЗАКОН РА ОБ ИНОСТРАНЦАХ",
+  "status": "active",
+  "dates": {
+   "adopted": "2006-12-25",
+   "signed": "2007-01-16",
+   "ratified": null,
+   "in_force": "2007-02-03",
+   "lost_force": null
+  },
+  "base_id": 30348,
+  "original_id": 232965,
+  "translations": {
+   "hy": 166247
+  },
+  "translation_outdated": true,
+  "edition_valid": null,
+  "data_source": "opendata.am arlis-db dump (2023-04-14)",
+  "fetched_at": "2023-04-14T09:49:11Z",
+  "articles": 49
+ },
+ {
+  "arlis_id": 117032,
+  "lang": "en",
+  "number": "HO-47-N",
+  "type": "law",
+  "title": "LAW OF THE REPUBLIC OF ARMENIA ON FOREIGNERS",
+  "status": "active",
+  "dates": {
+   "adopted": "2006-12-25",
+   "signed": "2007-01-16",
+   "ratified": null,
+   "in_force": "2007-02-03",
+   "lost_force": null
+  },
+  "base_id": 30348,
+  "original_id": 232965,
+  "translations": {
+   "hy": 30348
+  },
+  "translation_outdated": true,
+  "edition_valid": null,
+  "data_source": "opendata.am arlis-db dump (2023-04-14)",
+  "fetched_at": "2023-04-14T09:49:11Z",
+  "articles": 0
+ },
+ {
+  "arlis_id": 225571,
+  "lang": "hy",
+  "number": "ՀՕ-195-Ն",
+  "type": "law",
+  "title": "ՀՀ ՕՐԵՆՔԸ ԶԻՆՎՈՐԱԿԱՆ ԾԱՌԱՅՈՒԹՅԱՆ ԵՎ ԶԻՆԾԱՌԱՅՈՂԻ ԿԱՐԳԱՎԻՃԱԿԻ ՄԱՍԻՆ",
+  "status": "active",
+  "dates": {
+   "adopted": "2017-11-15",
+   "signed": "2017-11-29",
+   "ratified": null,
+   "in_force": "2017-12-16",
+   "lost_force": null
+  },
+  "base_id": 117633,
+  "original_id": 225571,
+  "translations": {
+   "ru": 138076
+  },
+  "translation_outdated": false,
+  "edition_valid": {
+   "from": "2026-06-04",
+   "to": null
+  },
+  "data_source": "arlis.am",
+  "fetched_at": "2026-12-03T14:35:42Z",
+  "articles": 75
+ },
+ {
+  "arlis_id": 138076,
+  "lang": "ru",
+  "number": "HO-195-N",
+  "type": "law",
+  "title": "ЗАКОН РА О ВОЕННОЙ СЛУЖБЕ И СТАТУСЕ ВОЕННОСЛУЖАЩЕГО",
+  "status": "active",
+  "dates": {
+   "adopted": "2017-11-15",
+   "signed": "2017-11-29",
+   "ratified": null,
+   "in_force": "2017-12-16",
+   "lost_force": null
+  },
+  "base_id": 117633,
+  "original_id": 225571,
+  "translations": {
+   "hy": 137917
+  },
+  "translation_outdated": true,
+  "edition_valid": null,
+  "data_source": "opendata.am arlis-db dump (2023-04-14)",
+  "fetched_at": "2023-04-14T09:49:11Z",
+  "articles": 74
+ },
+ {
+  "arlis_id": 230443,
+  "lang": "hy",
+  "number": "ՀՕ-60",
+  "type": "law",
+  "title": "ՀՀ ՕՐԵՆՔԸ ՀՀ-ՈՒՄ ՍՏՈՒԳՈՒՄՆԵՐԻ ԿԱԶՄԱԿԵՐՊՄԱՆ ԵՎ ԱՆՑԿԱՑՄԱՆ ՄԱՍԻՆ",
+  "status": "active",
+  "dates": {
+   "adopted": "2000-05-17",
+   "signed": "2000-06-12",
+   "ratified": null,
+   "in_force": "2000-07-01",
+   "lost_force": null
+  },
+  "base_id": 725,
+  "original_id": 230443,
+  "translations": {
+   "ru": 173408
+  },
+  "translation_outdated": false,
+  "edition_valid": {
+   "from": "2026-09-01",
+   "to": null
+  },
+  "data_source": "arlis.am",
+  "fetched_at": "2026-12-03T14:35:42Z",
+  "articles": 15
+ },
+ {
+  "arlis_id": 173408,
+  "lang": "ru",
+  "number": "HO-60",
+  "type": "law",
+  "title": "ЗАКОН РА ОБ ОРГАНИЗАЦИИ И ПРОВЕДЕНИИ ПРОВЕРОК В ОРГАНИЗАЦИЯХ, ДЕЙСТВУЮЩИХ НА ТЕРРИТОРИИ РА",
+  "status": "active",
+  "dates": {
+   "adopted": "2000-05-17",
+   "signed": "2000-06-12",
+   "ratified": null,
+   "in_force": "2000-07-01",
+   "lost_force": null
+  },
+  "base_id": 725,
+  "original_id": 230443,
+  "translations": {
+   "hy": 164935
+  },
+  "translation_outdated": true,
+  "edition_valid": null,
+  "data_source": "opendata.am arlis-db dump (2023-04-14)",
+  "fetched_at": "2023-04-14T09:49:11Z",
+  "articles": 15
+ },
+ {
+  "arlis_id": 234129,
+  "lang": "hy",
+  "number": "ՀՕ-193",
+  "type": "law",
+  "title": "ՀՀ ՕՐԵՆՔԸ ԼԻՑԵՆԶԱՎՈՐՄԱՆ ՄԱՍԻՆ",
+  "status": "active",
+  "dates": {
+   "adopted": "2001-05-30",
+   "signed": "2001-06-27",
+   "ratified": null,
+   "in_force": "2001-08-08",
+   "lost_force": null
+  },
+  "base_id": 22555,
+  "original_id": 234129,
+  "translations": {
+   "ru": 173470
+  },
+  "translation_outdated": false,
+  "edition_valid": {
+   "from": "2026-12-04",
+   "to": null
+  },
+  "data_source": "arlis.am",
+  "fetched_at": "2026-12-03T14:35:44Z",
+  "articles": 51
+ },
+ {
+  "arlis_id": 173470,
+  "lang": "ru",
+  "number": "НО-193",
+  "type": "law",
+  "title": "ЗАКОН РА О ЛИЦЕНЗИРОВАНИИ",
+  "status": "active",
+  "dates": {
+   "adopted": "2001-05-30",
+   "signed": "2001-06-27",
+   "ratified": null,
+   "in_force": "2001-08-08",
+   "lost_force": null
+  },
+  "base_id": 22555,
+  "original_id": 234129,
+  "translations": {
+   "hy": 172917
+  },
+  "translation_outdated": true,
+  "edition_valid": null,
+  "data_source": "opendata.am arlis-db dump (2023-04-14)",
+  "fetched_at": "2023-04-14T09:49:11Z",
+  "articles": 51
+ },
+ {
+  "arlis_id": 234134,
+  "lang": "hy",
+  "number": "ՀՕ-186",
+  "type": "law",
+  "title": "ՀՀ ՕՐԵՆՔԸ ՊԵՏԱԿԱՆ ՏՈՒՐՔԻ ՄԱՍԻՆ",
+  "status": "active",
+  "dates": {
+   "adopted": "1997-12-27",
+   "signed": "1998-01-10",
+   "ratified": null,
+   "in_force": "1998-01-11",
+   "lost_force": null
+  },
+  "base_id": 487,
+  "original_id": 234134,
+  "translations": {
+   "ru": 173467
+  },
+  "translation_outdated": false,
+  "edition_valid": {
+   "from": "2026-12-04",
+   "to": null
+  },
+  "data_source": "arlis.am",
+  "fetched_at": "2026-12-03T14:35:45Z",
+  "articles": 77
+ },
+ {
+  "arlis_id": 173467,
+  "lang": "ru",
+  "number": "HO-186",
+  "type": "law",
+  "title": "ЗАКОН РА О ГОСУДАРСТВЕННОЙ ПОШЛИНЕ",
+  "status": "active",
+  "dates": {
+   "adopted": "1997-12-27",
+   "signed": "1998-01-10",
+   "ratified": null,
+   "in_force": "1998-01-11",
+   "lost_force": null
+  },
+  "base_id": 487,
+  "original_id": 234134,
+  "translations": {
+   "hy": 172323
+  },
+  "translation_outdated": true,
+  "edition_valid": null,
+  "data_source": "opendata.am arlis-db dump (2023-04-14)",
+  "fetched_at": "2023-04-14T09:49:11Z",
+  "articles": 68
+ },
+ {
+  "arlis_id": 209967,
+  "lang": "hy",
+  "number": "ՀՕ-29-Ն",
+  "type": "law",
+  "title": "ՀՀ ՕՐԵՆՔԸ ՓԱՍՏԱԲԱՆՈՒԹՅԱՆ ՄԱՍԻՆ",
+  "status": "active",
+  "dates": {
+   "adopted": "2004-12-14",
+   "signed": "2005-01-13",
+   "ratified": null,
+   "in_force": "2005-01-22",
+   "lost_force": null
+  },
+  "base_id": 1527,
+  "original_id": 209967,
+  "translations": {},
+  "translation_outdated": false,
+  "edition_valid": {
+   "from": "2025-08-08",
+   "to": null
+  },
+  "data_source": "arlis.am",
+  "fetched_at": "2026-12-03T14:35:46Z",
+  "articles": 81
+ },
+ {
+  "arlis_id": 218715,
+  "lang": "hy",
+  "number": "ՀՕ-274",
+  "type": "law",
+  "title": "ՀՀ ՕՐԵՆՔԸ ՆՈՏԱՐԻԱՏԻ ՄԱՍԻՆ",
+  "status": "active",
+  "dates": {
+   "adopted": "2001-12-04",
+   "signed": "2001-12-27",
+   "ratified": null,
+   "in_force": "2002-03-01",
+   "lost_force": null
+  },
+  "base_id": 1023,
+  "original_id": 218715,
+  "translations": {},
+  "translation_outdated": false,
+  "edition_valid": {
+   "from": "2026-01-01",
+   "to": null
+  },
+  "data_source": "arlis.am",
+  "fetched_at": "2026-12-03T14:35:47Z",
+  "articles": 114
+ },
+ {
+  "arlis_id": 227340,
+  "lang": "hy",
+  "number": "ՀՕ-179-Ն",
+  "type": "law",
+  "title": "ՀՀ ՕՐԵՆՔԸ ԿԱՏԱՐՈՂԱԿԱՆ ՎԱՐՈՒՅԹԻ ՄԱՍԻՆ",
+  "status": "active",
+  "dates": {
+   "adopted": "2024-04-11",
+   "signed": "2024-05-03",
+   "ratified": null,
+   "in_force": "2026-01-01",
+   "lost_force": null
+  },
+  "base_id": 192589,
+  "original_id": 227340,
+  "translations": {},
+  "translation_outdated": false,
+  "edition_valid": {
+   "from": "2026-07-12",
+   "to": null
+  },
+  "data_source": "arlis.am",
+  "fetched_at": "2026-12-03T14:42:02Z",
+  "articles": 125
+ },
+ {
+  "arlis_id": 218666,
+  "lang": "hy",
+  "number": "ՀՕ-351-Ն",
+  "type": "law",
+  "title": "ՀՀ ՕՐԵՆՔԸ ՀԱՇՏԱՐԱՐՈՒԹՅԱՆ ՄԱՍԻՆ",
+  "status": "active",
+  "dates": {
+   "adopted": "2018-06-13",
+   "signed": "2018-06-28",
+   "ratified": null,
+   "in_force": "2018-07-05",
+   "lost_force": null
+  },
+  "base_id": 123437,
+  "original_id": 218666,
+  "translations": {},
+  "translation_outdated": false,
+  "edition_valid": {
+   "from": "2025-12-25",
+   "to": null
+  },
+  "data_source": "arlis.am",
+  "fetched_at": "2026-12-03T14:35:49Z",
+  "articles": 41
+ },
+ {
+  "arlis_id": 178466,
+  "lang": "hy",
+  "number": "ՀՕ-55-Ն",
+  "type": "law",
+  "title": "ՀՀ ՕՐԵՆՔԸ ԱՌԵՎՏՐԱՅԻՆ ԱՐԲԻՏՐԱԺԻ ՄԱՍԻՆ",
+  "status": "active",
+  "dates": {
+   "adopted": "2006-12-25",
+   "signed": "2007-01-22",
+   "ratified": null,
+   "in_force": "2007-02-10",
+   "lost_force": null
+  },
+  "base_id": 30646,
+  "original_id": 178466,
+  "translations": {
+   "ru": 98922
+  },
+  "translation_outdated": false,
+  "edition_valid": {
+   "from": "2023-06-09",
+   "to": null
+  },
+  "data_source": "arlis.am",
+  "fetched_at": "2026-12-03T14:35:50Z",
+  "articles": 53
+ },
+ {
+  "arlis_id": 98922,
+  "lang": "ru",
+  "number": "ЗР-55-Н",
+  "type": "law",
+  "title": "ЗАКОН РА О КОММЕРЧЕСКОМ АРБИТРАЖЕ",
+  "status": "active",
+  "dates": {
+   "adopted": "2006-12-25",
+   "signed": "2007-01-22",
+   "ratified": null,
+   "in_force": "2007-02-10",
+   "lost_force": null
+  },
+  "base_id": 30646,
+  "original_id": 178466,
+  "translations": {
+   "hy": 30646
+  },
+  "translation_outdated": true,
+  "edition_valid": null,
+  "data_source": "opendata.am arlis-db dump (2023-04-14)",
+  "fetched_at": "2023-04-14T09:49:11Z",
+  "articles": 37
+ },
+ {
+  "arlis_id": 233595,
+  "lang": "hy",
+  "number": "ՀՕ-232",
+  "type": "law",
+  "title": "ՀՀ ՕՐԵՆՔԸ ԲԱԺՆԵՏԻՐԱԿԱՆ ԸՆԿԵՐՈՒԹՅՈՒՆՆԵՐԻ ՄԱՍԻՆ",
+  "status": "active",
+  "dates": {
+   "adopted": "2001-09-25",
+   "signed": "2001-10-27",
+   "ratified": null,
+   "in_force": "2001-12-06",
+   "lost_force": null
+  },
+  "base_id": 961,
+  "original_id": 233595,
+  "translations": {
+   "ru": 173466
+  },
+  "translation_outdated": false,
+  "edition_valid": {
+   "from": "2026-11-14",
+   "to": null
+  },
+  "data_source": "arlis.am",
+  "fetched_at": "2026-12-03T14:35:51Z",
+  "articles": 110
+ },
+ {
+  "arlis_id": 173466,
+  "lang": "ru",
+  "number": "HO-232",
+  "type": "law",
+  "title": "ЗАКОН РА ОБ АКЦИОНЕРНЫХ ОБЩЕСТВАХ",
+  "status": "active",
+  "dates": {
+   "adopted": "2001-09-25",
+   "signed": "2001-10-27",
+   "ratified": null,
+   "in_force": "2001-12-06",
+   "lost_force": null
+  },
+  "base_id": 961,
+  "original_id": 233595,
+  "translations": {
+   "hy": 159049
+  },
+  "translation_outdated": true,
+  "edition_valid": null,
+  "data_source": "opendata.am arlis-db dump (2023-04-14)",
+  "fetched_at": "2023-04-14T09:49:11Z",
+  "articles": 107
+ },
+ {
+  "arlis_id": 218832,
+  "lang": "hy",
+  "number": "ՀՕ-252",
+  "type": "law",
+  "title": "ՀՀ ՕՐԵՆՔԸ ՍԱՀՄԱՆԱՓԱԿ ՊԱՏԱՍԽԱՆԱՏՎՈՒԹՅԱՄԲ ԸՆԿԵՐՈՒԹՅՈՒՆՆԵՐԻ ՄԱՍԻՆ",
+  "status": "active",
+  "dates": {
+   "adopted": "2001-10-24",
+   "signed": "2001-11-21",
+   "ratified": null,
+   "in_force": "2001-12-07",
+   "lost_force": null
+  },
+  "base_id": 991,
+  "original_id": 218832,
+  "translations": {
+   "ru": 173456
+  },
+  "translation_outdated": false,
+  "edition_valid": {
+   "from": "2026-01-01",
+   "to": null
+  },
+  "data_source": "arlis.am",
+  "fetched_at": "2026-12-03T14:35:52Z",
+  "articles": 62
+ },
+ {
+  "arlis_id": 173456,
+  "lang": "ru",
+  "number": "HO-252",
+  "type": "law",
+  "title": "ЗАКОН РА ОБ ОБЩЕСТВАХ С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ",
+  "status": "active",
+  "dates": {
+   "adopted": "2001-10-24",
+   "signed": "2001-11-21",
+   "ratified": null,
+   "in_force": "2001-12-07",
+   "lost_force": null
+  },
+  "base_id": 991,
+  "original_id": 218832,
+  "translations": {
+   "hy": 150059
+  },
+  "translation_outdated": true,
+  "edition_valid": null,
+  "data_source": "opendata.am arlis-db dump (2023-04-14)",
+  "fetched_at": "2023-04-14T09:49:11Z",
+  "articles": 61
+ },
+ {
+  "arlis_id": 218933,
+  "lang": "hy",
+  "number": "ՀՕ-169",
+  "type": "law",
+  "title": "ՀՀ ՕՐԵՆՔԸ ԻՐԱՎԱԲԱՆԱԿԱՆ ԱՆՁԱՆՑ ՊԵՏԱԿԱՆ ԳՐԱՆՑՄԱՆ, ԻՐԱՎԱԲԱՆԱԿԱՆ ԱՆՁԱՆՑ ԱՌԱՆՁՆԱՑՎԱԾ ՍՏՈՐԱԲԱԺԱՆՈՒՄՆԵՐԻ, ՀԻՄՆԱՐԿՆԵՐԻ ԵՎ ԱՆՀԱՏ ՁԵՌՆԱՐԿԱՏԵՐԵՐԻ ՊԵՏԱԿԱՆ ՀԱՇՎԱՌՄԱՆ ՄԱՍԻՆ",
+  "status": "active",
+  "dates": {
+   "adopted": "2001-04-03",
+   "signed": "2001-04-26",
+   "ratified": null,
+   "in_force": "2001-08-18",
+   "lost_force": null
+  },
+  "base_id": 863,
+  "original_id": 218933,
+  "translations": {
+   "en": 229630,
+   "ru": 229625
+  },
+  "translation_outdated": false,
+  "edition_valid": {
+   "from": "2026-01-01",
+   "to": null
+  },
+  "data_source": "arlis.am",
+  "fetched_at": "2026-12-03T14:35:53Z",
+  "articles": 88
+ },
+ {
+  "arlis_id": 229630,
+  "lang": "en",
+  "number": "HO-169",
+  "type": "law",
+  "title": "LAW OF THE REPUBLIC OF ARMENIA ON STATE REGISTRATION OF LEGAL PERSONS, STATE RECORD-REGISTRATION OF SEPARATE SUBDIVISIONS, INSTITUTIONS OF LEGAL PERSONS AND INDIVIDUAL ENTREPRENEURS",
+  "status": "active",
+  "dates": {
+   "adopted": null,
+   "signed": "2001-04-26",
+   "ratified": null,
+   "in_force": "2001-08-18",
+   "lost_force": null
+  },
+  "base_id": 863,
+  "original_id": 218933,
+  "translations": {
+   "hy": 218933,
+   "ru": 229625
+  },
+  "translation_outdated": false,
+  "edition_valid": {
+   "from": "2001-08-18",
+   "to": null
+  },
+  "data_source": "arlis.am",
+  "fetched_at": "2026-12-03T14:35:54Z",
+  "articles": 88
+ },
+ {
+  "arlis_id": 229625,
+  "lang": "ru",
+  "number": "HO-169",
+  "type": "law",
+  "title": "ЗАКОН РА О ГОСУДАРСТВЕННОЙ РЕГИСТРАЦИИ ЮРИДИЧЕСКИХ ЛИЦ, ГОСУДАРСТВЕННОМ УЧЕТЕ ОБОСОБЛЕННЫХ ПОДРАЗДЕЛЕНИЙ, УЧРЕЖДЕНИЙ ЮРИДИЧЕСКИХ ЛИЦ И ИНДИВИДУАЛЬНЫХ ПРЕДПРИНИМАТЕЛЕЙ",
+  "status": "active",
+  "dates": {
+   "adopted": "2001-04-03",
+   "signed": "2001-04-26",
+   "ratified": null,
+   "in_force": "2001-08-18",
+   "lost_force": null
+  },
+  "base_id": 863,
+  "original_id": 218933,
+  "translations": {},
+  "translation_outdated": false,
+  "edition_valid": {
+   "from": "2001-08-18",
+   "to": null
+  },
+  "data_source": "arlis.am",
+  "fetched_at": "2026-12-03T14:35:55Z",
+  "articles": 88
+ },
+ {
+  "arlis_id": 183139,
+  "lang": "hy",
+  "number": "ՀՕ-22-Ն",
+  "type": "law",
+  "title": "ՀՀ ՕՐԵՆՔԸ ՀԱՍԱՐԱԿԱԿԱՆ ԿԱԶՄԱԿԵՐՊՈՒԹՅՈՒՆՆԵՐԻ ՄԱՍԻՆ",
+  "status": "active",
+  "dates": {
+   "adopted": "2016-12-16",
+   "signed": "2017-01-16",
+   "ratified": null,
+   "in_force": "2017-02-04",
+   "lost_force": null
+  },
+  "base_id": 110802,
+  "original_id": 183139,
+  "translations": {},
+  "translation_outdated": false,
+  "edition_valid": {
+   "from": "2023-10-13",
+   "to": null
+  },
+  "data_source": "arlis.am",
+  "fetched_at": "2026-12-03T14:35:56Z",
+  "articles": 33
+ },
+ {
+  "arlis_id": 218999,
+  "lang": "hy",
+  "number": "ՀՕ-516-Ն",
+  "type": "law",
+  "title": "ՀՀ ՕՐԵՆՔԸ ՀԻՄՆԱԴՐԱՄՆԵՐԻ ՄԱՍԻՆ",
+  "status": "active",
+  "dates": {
+   "adopted": "2002-12-26",
+   "signed": "2003-01-31",
+   "ratified": null,
+   "in_force": "2003-02-22",
+   "lost_force": null
+  },
+  "base_id": 1340,
+  "original_id": 218999,
+  "translations": {
+   "en": 229559,
+   "ru": 229613
+  },
+  "translation_outdated": false,
+  "edition_valid": {
+   "from": "2026-01-08",
+   "to": null
+  },
+  "data_source": "arlis.am",
+  "fetched_at": "2026-12-03T14:35:57Z",
+  "articles": 47
+ },
+ {
+  "arlis_id": 229559,
+  "lang": "en",
+  "number": "HO-516-N",
+  "type": "law",
+  "title": "LAW OF THE REPUBLIC OF ARMENIA ON FOUNDATIONS",
+  "status": "active",
+  "dates": {
+   "adopted": null,
+   "signed": "2003-01-31",
+   "ratified": null,
+   "in_force": "2003-02-22",
+   "lost_force": null
+  },
+  "base_id": 1340,
+  "original_id": 218999,
+  "translations": {
+   "hy": 218999,
+   "ru": 229613
+  },
+  "translation_outdated": false,
+  "edition_valid": {
+   "from": "2003-02-22",
+   "to": null
+  },
+  "data_source": "arlis.am",
+  "fetched_at": "2026-12-03T14:35:58Z",
+  "articles": 47
+ },
+ {
+  "arlis_id": 229613,
+  "lang": "ru",
+  "number": "HO-516-N",
+  "type": "law",
+  "title": "ЗАКОН РА О ФОНДАХ",
+  "status": "active",
+  "dates": {
+   "adopted": "2002-12-26",
+   "signed": "2003-01-31",
+   "ratified": null,
+   "in_force": "2003-02-22",
+   "lost_force": null
+  },
+  "base_id": 1340,
+  "original_id": 218999,
+  "translations": {},
+  "translation_outdated": false,
+  "edition_valid": {
+   "from": "2003-02-22",
+   "to": null
+  },
+  "data_source": "arlis.am",
+  "fetched_at": "2026-12-03T14:35:59Z",
+  "articles": 47
+ },
+ {
+  "arlis_id": 233591,
+  "lang": "hy",
+  "number": "ՀՕ-51-Ն",
+  "type": "law",
+  "title": "ՀՀ ՕՐԵՆՔԸ ՍՆԱՆԿՈՒԹՅԱՆ ՄԱՍԻՆ",
+  "status": "active",
+  "dates": {
+   "adopted": "2006-12-25",
+   "signed": "2007-01-22",
+   "ratified": null,
+   "in_force": "2007-02-10",
+   "lost_force": null
+  },
+  "base_id": 30576,
+  "original_id": 233591,
+  "translations": {
+   "ru": 173450,
+   "en": 117015
+  },
+  "translation_outdated": false,
+  "edition_valid": {
+   "from": "2026-11-14",
+   "to": null
+  },
+  "data_source": "arlis.am",
+  "fetched_at": "2026-12-03T14:36:01Z",
+  "articles": 142
+ },
+ {
+  "arlis_id": 173450,
+  "lang": "ru",
+  "number": "HO-51-N",
+  "type": "law",
+  "title": "ЗАКОН РА О БАНКРОТСТВЕ",
+  "status": "active",
+  "dates": {
+   "adopted": "2006-12-25",
+   "signed": "2007-01-22",
+   "ratified": null,
+   "in_force": "2007-02-10",
+   "lost_force": null
+  },
+  "base_id": 30576,
+  "original_id": 233591,
+  "translations": {
+   "hy": 164929
+  },
+  "translation_outdated": true,
+  "edition_valid": null,
+  "data_source": "opendata.am arlis-db dump (2023-04-14)",
+  "fetched_at": "2023-04-14T09:49:11Z",
+  "articles": 134
+ },
+ {
+  "arlis_id": 117015,
+  "lang": "en",
+  "number": "HO-51-N",
+  "type": "law",
+  "title": "LAW OF THE REPUBLIC OF ARMENIA ON BANCKRUPTCY",
+  "status": "active",
+  "dates": {
+   "adopted": "2006-12-25",
+   "signed": "2007-01-22",
+   "ratified": null,
+   "in_force": "2007-02-10",
+   "lost_force": null
+  },
+  "base_id": 30576,
+  "original_id": 233591,
+  "translations": {
+   "hy": 30576
+  },
+  "translation_outdated": true,
+  "edition_valid": null,
+  "data_source": "opendata.am arlis-db dump (2023-04-14)",
+  "fetched_at": "2023-04-14T09:49:11Z",
+  "articles": 0
+ },
+ {
+  "arlis_id": 208618,
+  "lang": "hy",
+  "number": "ՀՕ-282-Ն",
+  "type": "law",
+  "title": "ՀՀ ՕՐԵՆՔԸ ՀԱՇՎԱՊԱՀԱԿԱՆ ՀԱՇՎԱՌՄԱՆ ՄԱՍԻՆ",
+  "status": "active",
+  "dates": {
+   "adopted": "2019-12-04",
+   "signed": "2019-12-20",
+   "ratified": null,
+   "in_force": "2020-01-01",
+   "lost_force": null
+  },
+  "base_id": 137754,
+  "original_id": 208618,
+  "translations": {},
+  "translation_outdated": false,
+  "edition_valid": {
+   "from": "2025-07-04",
+   "to": null
+  },
+  "data_source": "arlis.am",
+  "fetched_at": "2026-12-03T14:36:01Z",
+  "articles": 30
+ },
+ {
+  "arlis_id": 164910,
+  "lang": "hy",
+  "number": "ՀՕ-283-Ն",
+  "type": "law",
+  "title": "ՀՀ ՕՐԵՆՔԸ ԱՈՒԴԻՏՈՐԱԿԱՆ ԳՈՐԾՈՒՆԵՈՒԹՅԱՆ ՄԱՍԻՆ",
+  "status": "active",
+  "dates": {
+   "adopted": "2019-12-04",
+   "signed": "2019-12-20",
+   "ratified": null,
+   "in_force": "2020-01-01",
+   "lost_force": null
+  },
+  "base_id": 137752,
+  "original_id": 164910,
+  "translations": {},
+  "translation_outdated": false,
+  "edition_valid": {
+   "from": "2022-07-01",
+   "to": null
+  },
+  "data_source": "arlis.am",
+  "fetched_at": "2026-12-03T14:36:02Z",
+  "articles": 31
+ },
+ {
+  "arlis_id": 224817,
+  "lang": "hy",
+  "number": "ՀՕ-68",
+  "type": "law",
+  "title": "ՀՀ ՕՐԵՆՔԸ ԲԱՆԿԵՐԻ ԵՎ ԲԱՆԿԱՅԻՆ ԳՈՐԾՈՒՆԵՈՒԹՅԱՆ ՄԱՍԻՆ",
+  "status": "active",
+  "dates": {
+   "adopted": "1996-06-30",
+   "signed": "1996-06-30",
+   "ratified": null,
+   "in_force": "1996-08-29",
+   "lost_force": null
+  },
+  "base_id": 309,
+  "original_id": 224817,
+  "translations": {
+   "en": 231571
+  },
+  "translation_outdated": false,
+  "edition_valid": {
+   "from": "2026-05-18",
+   "to": null
+  },
+  "data_source": "arlis.am",
+  "fetched_at": "2026-12-03T14:36:03Z",
+  "articles": 110
+ },
+ {
+  "arlis_id": 231571,
+  "lang": "en",
+  "number": "HO-68",
+  "type": "law",
+  "title": "LAW OF THE REPUBLIC OF ARMENIA ON BANKS AND BANKING",
+  "status": "active",
+  "dates": {
+   "adopted": null,
+   "signed": "1996-06-30",
+   "ratified": null,
+   "in_force": "1996-08-29",
+   "lost_force": null
+  },
+  "base_id": 309,
+  "original_id": 224817,
+  "translations": {
+   "hy": 224817
+  },
+  "translation_outdated": false,
+  "edition_valid": {
+   "from": "1996-08-29",
+   "to": null
+  },
+  "data_source": "arlis.am",
+  "fetched_at": "2026-12-03T14:36:04Z",
+  "articles": 109
+ },
+ {
+  "arlis_id": 209997,
+  "lang": "hy",
+  "number": "ՀՕ-359-Ն",
+  "type": "law",
+  "title": "ՀՀ ՕՐԵՆՔԸ ՎԱՐԿԱՅԻՆ ԿԱԶՄԱԿԵՐՊՈՒԹՅՈՒՆՆԵՐԻ ՄԱՍԻՆ",
+  "status": "active",
+  "dates": {
+   "adopted": "2002-05-29",
+   "signed": "2002-06-22",
+   "ratified": null,
+   "in_force": "2002-07-04",
+   "lost_force": null
+  },
+  "base_id": 1151,
+  "original_id": 209997,
+  "translations": {
+   "en": 231614
+  },
+  "translation_outdated": false,
+  "edition_valid": {
+   "from": "2025-08-08",
+   "to": null
+  },
+  "data_source": "arlis.am",
+  "fetched_at": "2026-12-03T14:36:05Z",
+  "articles": 31
+ },
+ {
+  "arlis_id": 231614,
+  "lang": "en",
+  "number": "HO-359-N",
+  "type": "law",
+  "title": "LAW OF THE REPUBLIC OF ARMENIA ON CREDIT ORGANISATIONS",
+  "status": "active",
+  "dates": {
+   "adopted": null,
+   "signed": "2002-06-22",
+   "ratified": null,
+   "in_force": "2002-07-04",
+   "lost_force": null
+  },
+  "base_id": 1151,
+  "original_id": 209997,
+  "translations": {
+   "hy": 209997
+  },
+  "translation_outdated": false,
+  "edition_valid": {
+   "from": "2002-07-04",
+   "to": null
+  },
+  "data_source": "arlis.am",
+  "fetched_at": "2026-12-03T14:36:06Z",
+  "articles": 31
+ },
+ {
+  "arlis_id": 224805,
+  "lang": "hy",
+  "number": "ՀՕ-195-Ն",
+  "type": "law",
+  "title": "ՀՀ ՕՐԵՆՔԸ ԱՐԺԵԹՂԹԵՐԻ ՇՈՒԿԱՅԻ ՄԱՍԻՆ",
+  "status": "active",
+  "dates": {
+   "adopted": "2007-10-11",
+   "signed": "2007-10-20",
+   "ratified": null,
+   "in_force": "2008-02-29",
+   "lost_force": null
+  },
+  "base_id": 39647,
+  "original_id": 224805,
+  "translations": {
+   "en": 234273,
+   "ru": 173477
+  },
+  "translation_outdated": false,
+  "edition_valid": {
+   "from": "2026-05-18",
+   "to": null
+  },
+  "data_source": "arlis.am",
+  "fetched_at": "2026-12-03T14:36:08Z",
+  "articles": 226
+ },
+ {
+  "arlis_id": 234273,
+  "lang": "en",
+  "number": "HO-195-N",
+  "type": "law",
+  "title": "LAW OF THE REPUBLIC OF ARMENIA ON SECURITIES MARKET",
+  "status": "active",
+  "dates": {
+   "adopted": null,
+   "signed": "2007-10-20",
+   "ratified": null,
+   "in_force": "2008-02-29",
+   "lost_force": null
+  },
+  "base_id": 39647,
+  "original_id": 224805,
+  "translations": {
+   "hy": 224805
+  },
+  "translation_outdated": false,
+  "edition_valid": {
+   "from": "2008-02-29",
+   "to": null
+  },
+  "data_source": "arlis.am",
+  "fetched_at": "2026-12-03T14:36:08Z",
+  "articles": 226
+ },
+ {
+  "arlis_id": 173477,
+  "lang": "ru",
+  "number": "HO-195-N",
+  "type": "law",
+  "title": "ЗАКОН РА О РЫНКЕ ЦЕННЫХ БУМАГ",
+  "status": "active",
+  "dates": {
+   "adopted": "2007-10-11",
+   "signed": "2007-10-20",
+   "ratified": null,
+   "in_force": "2008-02-29",
+   "lost_force": null
+  },
+  "base_id": 39647,
+  "original_id": 224805,
+  "translations": {
+   "hy": 165085
+  },
+  "translation_outdated": true,
+  "edition_valid": null,
+  "data_source": "opendata.am arlis-db dump (2023-04-14)",
+  "fetched_at": "2023-04-14T09:49:11Z",
+  "articles": 225
+ },
+ {
+  "arlis_id": 224838,
+  "lang": "hy",
+  "number": "ՀՕ-177-Ն",
+  "type": "law",
+  "title": "ՀՀ ՕՐԵՆՔԸ ԱՊԱՀՈՎԱԳՐՈՒԹՅԱՆ ԵՎ ԱՊԱՀՈՎԱԳՐԱԿԱՆ ԳՈՐԾՈՒՆԵՈՒԹՅԱՆ ՄԱՍԻՆ",
+  "status": "active",
+  "dates": {
+   "adopted": "2007-04-09",
+   "signed": "2007-05-22",
+   "ratified": null,
+   "in_force": "2007-09-30",
+   "lost_force": null
+  },
+  "base_id": 35747,
+  "original_id": 224838,
+  "translations": {
+   "en": 231592,
+   "ru": 81010
+  },
+  "translation_outdated": false,
+  "edition_valid": {
+   "from": "2026-05-18",
+   "to": null
+  },
+  "data_source": "arlis.am",
+  "fetched_at": "2026-12-03T14:36:09Z",
+  "articles": 164
+ },
+ {
+  "arlis_id": 231592,
+  "lang": "en",
+  "number": "HO-177-N",
+  "type": "law",
+  "title": "LAW OF THE REPUBLIC OF ARMENIA ON INSURANCE AND INSURANCE ACTIVITIES",
+  "status": "active",
+  "dates": {
+   "adopted": null,
+   "signed": "2007-05-22",
+   "ratified": null,
+   "in_force": "2007-09-30",
+   "lost_force": null
+  },
+  "base_id": 35747,
+  "original_id": 224838,
+  "translations": {
+   "hy": 224838
+  },
+  "translation_outdated": false,
+  "edition_valid": {
+   "from": "2007-09-30",
+   "to": null
+  },
+  "data_source": "arlis.am",
+  "fetched_at": "2026-12-03T14:36:10Z",
+  "articles": 164
+ },
+ {
+  "arlis_id": 81010,
+  "lang": "ru",
+  "number": "ЗР-177-Н",
+  "type": "law",
+  "title": "ЗАКОН РА О СТРАХОВАНИИ И СТРАХОВОЙ ДЕЯТЕЛЬНОСТИ",
+  "status": "active",
+  "dates": {
+   "adopted": "2007-04-09",
+   "signed": "2007-05-22",
+   "ratified": null,
+   "in_force": "2007-09-30",
+   "lost_force": null
+  },
+  "base_id": 35747,
+  "original_id": 224838,
+  "translations": {
+   "hy": 35747
+  },
+  "translation_outdated": true,
+  "edition_valid": null,
+  "data_source": "opendata.am arlis-db dump (2023-04-14)",
+  "fetched_at": "2023-04-14T09:49:11Z",
+  "articles": 160
+ },
+ {
+  "arlis_id": 209982,
+  "lang": "hy",
+  "number": "ՀՕ-135-Ն",
+  "type": "law",
+  "title": "ՀՀ ՕՐԵՆՔԸ ԱՐԺՈՒԹԱՅԻՆ ԿԱՐԳԱՎՈՐՄԱՆ ԵՎ ԱՐԺՈՒԹԱՅԻՆ ՎԵՐԱՀՍԿՈՂՈՒԹՅԱՆ ՄԱՍԻՆ",
+  "status": "active",
+  "dates": {
+   "adopted": "2004-11-24",
+   "signed": "2004-12-21",
+   "ratified": null,
+   "in_force": "2005-06-28",
+   "lost_force": null
+  },
+  "base_id": 1696,
+  "original_id": 209982,
+  "translations": {
+   "en": 224973,
+   "ru": 224969
+  },
+  "translation_outdated": false,
+  "edition_valid": {
+   "from": "2025-08-08",
+   "to": null
+  },
+  "data_source": "arlis.am",
+  "fetched_at": "2026-12-03T14:36:11Z",
+  "articles": 13
+ },
+ {
+  "arlis_id": 224973,
+  "lang": "en",
+  "number": "HO-135-N",
+  "type": "law",
+  "title": "LAW OF THE REPUBLIC OF ARMENIA ON CURRENCY REGULATION AND CURRENCY CONTROL",
+  "status": "active",
+  "dates": {
+   "adopted": null,
+   "signed": "2004-12-21",
+   "ratified": null,
+   "in_force": "2005-06-28",
+   "lost_force": null
+  },
+  "base_id": 1696,
+  "original_id": 209982,
+  "translations": {
+   "hy": 209982,
+   "ru": 224969
+  },
+  "translation_outdated": false,
+  "edition_valid": {
+   "from": "2005-06-28",
+   "to": null
+  },
+  "data_source": "arlis.am",
+  "fetched_at": "2026-12-03T14:36:12Z",
+  "articles": 13
+ },
+ {
+  "arlis_id": 224969,
+  "lang": "ru",
+  "number": "HO-135-N",
+  "type": "law",
+  "title": "ЗАКОН РА О ВАЛЮТНОМ РЕГУЛИРОВАНИИ И ВАЛЮТНОМ КОНТРОЛЕ",
+  "status": "active",
+  "dates": {
+   "adopted": "2004-11-24",
+   "signed": "2004-12-21",
+   "ratified": null,
+   "in_force": "2005-06-28",
+   "lost_force": null
+  },
+  "base_id": 1696,
+  "original_id": 209982,
+  "translations": {},
+  "translation_outdated": false,
+  "edition_valid": {
+   "from": "2005-06-28",
+   "to": null
+  },
+  "data_source": "arlis.am",
+  "fetched_at": "2026-12-03T14:36:13Z",
+  "articles": 13
+ },
+ {
+  "arlis_id": 210014,
+  "lang": "hy",
+  "number": "ՀՕ-80-Ն",
+  "type": "law",
+  "title": "ՀՀ ՕՐԵՆՔԸ ՓՈՂԵՐԻ ԼՎԱՑՄԱՆ ԵՎ ԱՀԱԲԵԿՉՈՒԹՅԱՆ ՖԻՆԱՆՍԱՎՈՐՄԱՆ ԴԵՄ ՊԱՅՔԱՐԻ ՄԱՍԻՆ",
+  "status": "active",
+  "dates": {
+   "adopted": "2008-05-26",
+   "signed": "2008-06-21",
+   "ratified": null,
+   "in_force": "2008-09-30",
+   "lost_force": null
+  },
+  "base_id": 44673,
+  "original_id": 210014,
+  "translations": {
+   "en": 234261
+  },
+  "translation_outdated": false,
+  "edition_valid": {
+   "from": "2025-08-08",
+   "to": null
+  },
+  "data_source": "arlis.am",
+  "fetched_at": "2026-12-03T14:36:14Z",
+  "articles": 33
+ },
+ {
+  "arlis_id": 234261,
+  "lang": "en",
+  "number": "HO-80-N",
+  "type": "law",
+  "title": "LAW OF THE REPUBLIC OF ARMENIA ON COMBATING MONEY LAUNDERING AND TERRORISM FINANCING",
+  "status": "active",
+  "dates": {
+   "adopted": null,
+   "signed": "2008-06-21",
+   "ratified": null,
+   "in_force": "2008-09-30",
+   "lost_force": null
+  },
+  "base_id": 44673,
+  "original_id": 210014,
+  "translations": {
+   "hy": 210014
+  },
+  "translation_outdated": false,
+  "edition_valid": {
+   "from": "2008-09-30",
+   "to": null
+  },
+  "data_source": "arlis.am",
+  "fetched_at": "2026-12-03T14:36:15Z",
+  "articles": 33
+ },
+ {
+  "arlis_id": 233596,
+  "lang": "hy",
+  "number": "ՀՕ-21-Ն",
+  "type": "law",
+  "title": "ՀՀ ՕՐԵՆՔԸ ԳՆՈՒՄՆԵՐԻ ՄԱՍԻՆ",
+  "status": "active",
+  "dates": {
+   "adopted": "2016-12-16",
+   "signed": "2017-01-14",
+   "ratified": null,
+   "in_force": "2017-04-25",
+   "lost_force": null
+  },
+  "base_id": 110820,
+  "original_id": 233596,
+  "translations": {
+   "ru": 173392
+  },
+  "translation_outdated": false,
+  "edition_valid": {
+   "from": "2026-11-14",
+   "to": null
+  },
+  "data_source": "arlis.am",
+  "fetched_at": "2026-12-03T14:36:16Z",
+  "articles": 62
+ },
+ {
+  "arlis_id": 173392,
+  "lang": "ru",
+  "number": "HO-21-N",
+  "type": "law",
+  "title": "ЗАКОН РА О ЗАКУПКАХ",
+  "status": "active",
+  "dates": {
+   "adopted": "2016-12-16",
+   "signed": "2017-01-14",
+   "ratified": null,
+   "in_force": "2017-04-25",
+   "lost_force": null
+  },
+  "base_id": 110820,
+  "original_id": 233596,
+  "translations": {
+   "hy": 165080
+  },
+  "translation_outdated": true,
+  "edition_valid": null,
+  "data_source": "opendata.am arlis-db dump (2023-04-14)",
+  "fetched_at": "2023-04-14T09:49:11Z",
+  "articles": 58
+ },
+ {
+  "arlis_id": 233598,
+  "lang": "hy",
+  "number": "ՀՕ-112",
+  "type": "law",
+  "title": "ՀՀ ՕՐԵՆՔԸ ՏՆՏԵՍԱԿԱՆ ՄՐՑԱԿՑՈՒԹՅԱՆ ԵՎ ՍՊԱՌՈՂՆԵՐԻ ՇԱՀԵՐԻ ՊԱՇՏՊԱՆՈՒԹՅԱՆ ՄԱՍԻՆ",
+  "status": "active",
+  "dates": {
+   "adopted": "2000-11-06",
+   "signed": "2000-12-05",
+   "ratified": null,
+   "in_force": "2000-12-15",
+   "lost_force": null
+  },
+  "base_id": 796,
+  "original_id": 233598,
+  "translations": {
+   "ru": 173462
+  },
+  "translation_outdated": false,
+  "edition_valid": {
+   "from": "2026-11-14",
+   "to": null
+  },
+  "data_source": "arlis.am",
+  "fetched_at": "2026-12-03T14:36:17Z",
+  "articles": 110
+ },
+ {
+  "arlis_id": 173462,
+  "lang": "ru",
+  "number": "HO-112",
+  "type": "law",
+  "title": "ЗАКОН РА О ЗАЩИТЕ ЭКОНОМИЧЕСКОЙ КОНКУРЕНЦИИ",
+  "status": "active",
+  "dates": {
+   "adopted": "2000-11-06",
+   "signed": "2000-12-05",
+   "ratified": null,
+   "in_force": "2000-12-15",
+   "lost_force": null
+  },
+  "base_id": 796,
+  "original_id": 233598,
+  "translations": {
+   "hy": 166229
+  },
+  "translation_outdated": true,
+  "edition_valid": null,
+  "data_source": "opendata.am arlis-db dump (2023-04-14)",
+  "fetched_at": "2023-04-14T09:49:11Z",
+  "articles": 103
+ },
+ {
+  "arlis_id": 226867,
+  "lang": "hy",
+  "number": "ՀՕ-197",
+  "type": "law",
+  "title": "ՀՀ ՕՐԵՆՔԸ ՍՊԱՌՈՂՆԵՐԻ ԻՐԱՎՈՒՆՔՆԵՐԻ ՊԱՇՏՊԱՆՈՒԹՅԱՆ ՄԱՍԻՆ",
+  "status": "active",
+  "dates": {
+   "adopted": "2001-06-26",
+   "signed": "2001-07-20",
+   "ratified": null,
+   "in_force": "2002-01-01",
+   "lost_force": null
+  },
+  "base_id": 908,
+  "original_id": 226867,
+  "translations": {},
+  "translation_outdated": false,
+  "edition_valid": {
+   "from": "2026-07-01",
+   "to": null
+  },
+  "data_source": "arlis.am",
+  "fetched_at": "2026-12-03T14:36:18Z",
+  "articles": 71
+ },
+ {
+  "arlis_id": 230006,
+  "lang": "hy",
+  "number": "ՀՕ-134-Ն",
+  "type": "law",
+  "title": "ՀՀ ՕՐԵՆՔԸ ԱՌԵՎՏՐԻ ԵՎ ԾԱՌԱՅՈՒԹՅՈՒՆՆԵՐԻ ՄԱՍԻՆ",
+  "status": "active",
+  "dates": {
+   "adopted": "2004-11-24",
+   "signed": "2004-12-21",
+   "ratified": null,
+   "in_force": "2005-01-01",
+   "lost_force": null
+  },
+  "base_id": 1695,
+  "original_id": 230006,
+  "translations": {},
+  "translation_outdated": false,
+  "edition_valid": {
+   "from": "2026-08-30",
+   "to": null
+  },
+  "data_source": "arlis.am",
+  "fetched_at": "2026-12-03T14:36:19Z",
+  "articles": 49
+ },
+ {
+  "arlis_id": 230017,
+  "lang": "hy",
+  "number": "ՀՕ-55",
+  "type": "law",
+  "title": "ՀՀ ՕՐԵՆՔԸ ԳՈՎԱԶԴԻ ՄԱՍԻՆ",
+  "status": "active",
+  "dates": {
+   "adopted": "1996-04-30",
+   "signed": "1996-05-25",
+   "ratified": null,
+   "in_force": "1996-05-31",
+   "lost_force": null
+  },
+  "base_id": 286,
+  "original_id": 230017,
+  "translations": {},
+  "translation_outdated": false,
+  "edition_valid": {
+   "from": "2026-08-30",
+   "to": null
+  },
+  "data_source": "arlis.am",
+  "fetched_at": "2026-12-03T14:36:20Z",
+  "articles": 31
+ },
+ {
+  "arlis_id": 227658,
+  "lang": "hy",
+  "number": "ՀՕ-353-Ն",
+  "type": "law",
+  "title": "ՀՀ ՕՐԵՆՔԸ ՄԱՔՍԱՅԻՆ ԿԱՐԳԱՎՈՐՄԱՆ ՄԱՍԻՆ",
+  "status": "active",
+  "dates": {
+   "adopted": "2022-09-14",
+   "signed": "2022-10-07",
+   "ratified": null,
+   "in_force": "2022-10-17",
+   "lost_force": null
+  },
+  "base_id": 169292,
+  "original_id": 227658,
+  "translations": {},
+  "translation_outdated": false,
+  "edition_valid": {
+   "from": "2026-07-19",
+   "to": null
+  },
+  "data_source": "arlis.am",
+  "fetched_at": "2026-12-03T14:36:22Z",
+  "articles": 348
+ },
+ {
+  "arlis_id": 232731,
+  "lang": "hy",
+  "number": "ՀՕ-295",
+  "type": "law",
+  "title": "ՀՀ ՕՐԵՆՔԸ ԳՈՒՅՔԻ ՆԿԱՏՄԱՄԲ ԻՐԱՎՈՒՆՔՆԵՐԻ ՊԵՏԱԿԱՆ ԳՐԱՆՑՄԱՆ ՄԱՍԻՆ",
+  "status": "active",
+  "dates": {
+   "adopted": "1999-04-14",
+   "signed": "1999-04-30",
+   "ratified": null,
+   "in_force": "1999-05-06",
+   "lost_force": null
+  },
+  "base_id": 669,
+  "original_id": 232731,
+  "translations": {},
+  "translation_outdated": false,
+  "edition_valid": {
+   "from": "2026-11-01",
+   "to": null
+  },
+  "data_source": "arlis.am",
+  "fetched_at": "2026-12-03T14:36:23Z",
+  "articles": 71
+ },
+ {
+  "arlis_id": 232023,
+  "lang": "hy",
+  "number": "ՀՕ-217",
+  "type": "law",
+  "title": "ՀՀ ՕՐԵՆՔԸ ՔԱՂԱՔԱՇԻՆՈՒԹՅԱՆ ՄԱՍԻՆ",
+  "status": "active",
+  "dates": {
+   "adopted": "1998-05-05",
+   "signed": "1998-05-26",
+   "ratified": null,
+   "in_force": "1998-06-09",
+   "lost_force": null
+  },
+  "base_id": 528,
+  "original_id": 232023,
+  "translations": {
+   "ru": 173476
+  },
+  "translation_outdated": false,
+  "edition_valid": {
+   "from": "2026-10-18",
+   "to": null
+  },
+  "data_source": "arlis.am",
+  "fetched_at": "2026-12-03T14:36:24Z",
+  "articles": 53
+ },
+ {
+  "arlis_id": 173476,
+  "lang": "ru",
+  "number": "HO-217",
+  "type": "law",
+  "title": "ЗАКОН РА О ГРАДОСТРОИТЕЛЬСТВЕ",
+  "status": "active",
+  "dates": {
+   "adopted": "1998-05-05",
+   "signed": "1998-05-26",
+   "ratified": null,
+   "in_force": "1998-06-09",
+   "lost_force": null
+  },
+  "base_id": 528,
+  "original_id": 232023,
+  "translations": {
+   "hy": 166133
+  },
+  "translation_outdated": true,
+  "edition_valid": null,
+  "data_source": "opendata.am arlis-db dump (2023-04-14)",
+  "fetched_at": "2023-04-14T09:49:11Z",
+  "articles": 40
+ },
+ {
+  "arlis_id": 223635,
+  "lang": "hy",
+  "number": "ՀՕ-334",
+  "type": "law",
+  "title": "ՀՀ ՕՐԵՆՔԸ ԲԱԶՄԱԲՆԱԿԱՐԱՆ ՇԵՆՔԻ ԿԱՌԱՎԱՐՄԱՆ ՄԱՍԻՆ",
+  "status": "active",
+  "dates": {
+   "adopted": "2002-05-07",
+   "signed": "2002-06-04",
+   "ratified": null,
+   "in_force": "2002-06-20",
+   "lost_force": null
+  },
+  "base_id": 1105,
+  "original_id": 223635,
+  "translations": {},
+  "translation_outdated": false,
+  "edition_valid": {
+   "from": "2026-04-08",
+   "to": null
+  },
+  "data_source": "arlis.am",
+  "fetched_at": "2026-12-03T14:36:25Z",
+  "articles": 39
+ },
+ {
+  "arlis_id": 172160,
+  "lang": "hy",
+  "number": "ՀՕ-66-Ն",
+  "type": "law",
+  "title": "ՀՀ ՕՐԵՆՔԸ ՆՎԱԶԱԳՈՒՅՆ ԱՄՍԱԿԱՆ ԱՇԽԱՏԱՎԱՐՁԻ ՄԱՍԻՆ",
+  "status": "active",
+  "dates": {
+   "adopted": "2003-12-17",
+   "signed": "2003-12-29",
+   "ratified": null,
+   "in_force": "2004-01-01",
+   "lost_force": null
+  },
+  "base_id": 1457,
+  "original_id": 172160,
+  "translations": {
+   "ru": 191632
+  },
+  "translation_outdated": false,
+  "edition_valid": {
+   "from": "2022-12-23",
+   "to": null
+  },
+  "data_source": "arlis.am",
+  "fetched_at": "2026-12-03T14:36:26Z",
+  "articles": 7
+ },
+ {
+  "arlis_id": 191632,
+  "lang": "ru",
+  "number": "HO-66-N",
+  "type": "law",
+  "title": "ЗАКОН РА О МИНИМАЛЬНОЙ МЕСЯЧНОЙ ЗАРАБОТНОЙ ПЛАТЕ",
+  "status": "active",
+  "dates": {
+   "adopted": "2003-12-17",
+   "signed": "2003-12-29",
+   "ratified": null,
+   "in_force": "2004-01-01",
+   "lost_force": null
+  },
+  "base_id": 1457,
+  "original_id": 172160,
+  "translations": {},
+  "translation_outdated": false,
+  "edition_valid": {
+   "from": "2004-01-01",
+   "to": null
+  },
+  "data_source": "arlis.am",
+  "fetched_at": "2026-12-03T14:36:27Z",
+  "articles": 7
+ },
+ {
+  "arlis_id": 224823,
+  "lang": "hy",
+  "number": "ՀՕ-244-Ն",
+  "type": "law",
+  "title": "ՀՀ ՕՐԵՆՔԸ ԿՈՒՏԱԿԱՅԻՆ ԿԵՆՍԱԹՈՇԱԿՆԵՐԻ ՄԱՍԻՆ",
+  "status": "active",
+  "dates": {
+   "adopted": "2010-12-22",
+   "signed": "2010-12-30",
+   "ratified": null,
+   "in_force": "2011-01-09",
+   "lost_force": null
+  },
+  "base_id": 64546,
+  "original_id": 224823,
+  "translations": {
+   "ru": 173468
+  },
+  "translation_outdated": false,
+  "edition_valid": {
+   "from": "2026-05-18",
+   "to": null
+  },
+  "data_source": "arlis.am",
+  "fetched_at": "2026-12-03T14:36:29Z",
+  "articles": 81
+ },
+ {
+  "arlis_id": 173468,
+  "lang": "ru",
+  "number": "HO-244-N",
+  "type": "law",
+  "title": "ЗАКОН РА О НАКОПИТЕЛЬНЫХ ПЕНСИЯХ",
+  "status": "active",
+  "dates": {
+   "adopted": "2010-12-22",
+   "signed": "2010-12-30",
+   "ratified": null,
+   "in_force": "2011-01-09",
+   "lost_force": null
+  },
+  "base_id": 64546,
+  "original_id": 224823,
+  "translations": {
+   "hy": 164973
+  },
+  "translation_outdated": true,
+  "edition_valid": null,
+  "data_source": "opendata.am arlis-db dump (2023-04-14)",
+  "fetched_at": "2023-04-14T09:49:11Z",
+  "articles": 81
+ },
+ {
+  "arlis_id": 230043,
+  "lang": "hy",
+  "number": "ՀՕ-243-Ն",
+  "type": "law",
+  "title": "ՀՀ ՕՐԵՆՔԸ ՊԵՏԱԿԱՆ ԿԵՆՍԱԹՈՇԱԿՆԵՐԻ ՄԱՍԻՆ",
+  "status": "active",
+  "dates": {
+   "adopted": "2010-12-22",
+   "signed": "2010-12-30",
+   "ratified": null,
+   "in_force": "2011-01-01",
+   "lost_force": null
+  },
+  "base_id": 64540,
+  "original_id": 230043,
+  "translations": {
+   "en": 234275,
+   "ru": 82092
+  },
+  "translation_outdated": false,
+  "edition_valid": {
+   "from": "2026-09-01",
+   "to": null
+  },
+  "data_source": "arlis.am",
+  "fetched_at": "2026-12-03T14:36:29Z",
+  "articles": 58
+ },
+ {
+  "arlis_id": 234275,
+  "lang": "en",
+  "number": "HO-243-N",
+  "type": "law",
+  "title": "LAW OF THE REPUBLIC OF ARMENIA ON STATE PENSIONS",
+  "status": "active",
+  "dates": {
+   "adopted": null,
+   "signed": "2010-12-30",
+   "ratified": null,
+   "in_force": "2011-01-01",
+   "lost_force": null
+  },
+  "base_id": 64540,
+  "original_id": 230043,
+  "translations": {
+   "hy": 230043
+  },
+  "translation_outdated": false,
+  "edition_valid": {
+   "from": "2011-01-01",
+   "to": null
+  },
+  "data_source": "arlis.am",
+  "fetched_at": "2026-12-03T14:36:30Z",
+  "articles": 58
+ },
+ {
+  "arlis_id": 82092,
+  "lang": "ru",
+  "number": "ЗР-243-Н HO-243-N",
+  "type": "law",
+  "title": "ЗАКОН РА О ГОСУДАРСТВЕННЫХ ПЕНСИЯХ",
+  "status": "active",
+  "dates": {
+   "adopted": "2010-12-22",
+   "signed": "2010-12-30",
+   "ratified": null,
+   "in_force": "2011-01-01",
+   "lost_force": null
+  },
+  "base_id": 64540,
+  "original_id": 230043,
+  "translations": {
+   "hy": 64540
+  },
+  "translation_outdated": true,
+  "edition_valid": null,
+  "data_source": "opendata.am arlis-db dump (2023-04-14)",
+  "fetched_at": "2023-04-14T09:49:11Z",
+  "articles": 57
+ },
+ {
+  "arlis_id": 199715,
+  "lang": "hy",
+  "number": "ՀՕ-152-Ն",
+  "type": "law",
+  "title": "ՀՀ ՕՐԵՆՔԸ ԶԲԱՂՎԱԾՈՒԹՅԱՆ ՄԱՍԻՆ",
+  "status": "active",
+  "dates": {
+   "adopted": "2013-12-11",
+   "signed": "2013-12-28",
+   "ratified": null,
+   "in_force": "2014-01-01",
+   "lost_force": null
+  },
+  "base_id": 87734,
+  "original_id": 199715,
+  "translations": {},
+  "translation_outdated": false,
+  "edition_valid": {
+   "from": "2024-11-14",
+   "to": null
+  },
+  "data_source": "arlis.am",
+  "fetched_at": "2026-12-03T14:36:31Z",
+  "articles": 27
+ },
+ {
+  "arlis_id": 216720,
+  "lang": "hy",
+  "number": "ՀՕ-364-Ն",
+  "type": "law",
+  "title": "ՀՀ ՕՐԵՆՔԸ ԵՐԵԽԱՅԻ ԻՐԱՎՈՒՆՔՆԵՐԻ ԵՎ ԵՐԵԽԱՅԻ ՊԱՇՏՊԱՆՈՒԹՅԱՆ ՀԱՄԱԿԱՐԳԻ ՄԱՍԻՆ",
+  "status": "active",
+  "dates": {
+   "adopted": "2025-10-22",
+   "signed": "2025-11-18",
+   "ratified": null,
+   "in_force": "2025-11-29",
+   "lost_force": null
+  },
+  "base_id": 216720,
+  "original_id": 216720,
+  "translations": {},
+  "translation_outdated": false,
+  "edition_valid": {
+   "from": "2025-11-29",
+   "to": null
+  },
+  "data_source": "arlis.am",
+  "fetched_at": "2026-12-03T14:42:02Z",
+  "articles": 31
+ },
+ {
+  "arlis_id": 225396,
+  "lang": "hy",
+  "number": "ՀՕ-42",
+  "type": "law",
+  "title": "ՀՀ ՕՐԵՆՔԸ ԲՆԱԿՉՈՒԹՅԱՆ ԲԺՇԿԱԿԱՆ ՕԳՆՈՒԹՅԱՆ ԵՎ ՍՊԱՍԱՐԿՄԱՆ ՄԱՍԻՆ",
+  "status": "active",
+  "dates": {
+   "adopted": "1996-03-04",
+   "signed": "1996-04-04",
+   "ratified": null,
+   "in_force": "1996-05-16",
+   "lost_force": null
+  },
+  "base_id": 265,
+  "original_id": 225396,
+  "translations": {},
+  "translation_outdated": false,
+  "edition_valid": {
+   "from": "2026-05-31",
+   "to": null
+  },
+  "data_source": "arlis.am",
+  "fetched_at": "2026-12-03T14:36:34Z",
+  "articles": 63
+ },
+ {
+  "arlis_id": 227817,
+  "lang": "hy",
+  "number": "ՀՕ-297",
+  "type": "law",
+  "title": "ՀՀ ՕՐԵՆՔԸ ԿՐԹՈՒԹՅԱՆ ՄԱՍԻՆ",
+  "status": "active",
+  "dates": {
+   "adopted": "1999-04-14",
+   "signed": "1999-05-08",
+   "ratified": null,
+   "in_force": "1999-05-14",
+   "lost_force": null
+  },
+  "base_id": 22493,
+  "original_id": 227817,
+  "translations": {
+   "ru": 62203,
+   "en": 117050
+  },
+  "translation_outdated": false,
+  "edition_valid": {
+   "from": "2026-07-11",
+   "to": null
+  },
+  "data_source": "arlis.am",
+  "fetched_at": "2026-12-03T14:36:34Z",
+  "articles": 58
+ },
+ {
+  "arlis_id": 62203,
+  "lang": "ru",
+  "number": "ЗР-297",
+  "type": "law",
+  "title": "ЗАКОН РА ОБ ОБРАЗОВАНИИ",
+  "status": "active",
+  "dates": {
+   "adopted": "1999-04-14",
+   "signed": "1999-05-08",
+   "ratified": null,
+   "in_force": "1999-05-14",
+   "lost_force": null
+  },
+  "base_id": 22493,
+  "original_id": 227817,
+  "translations": {
+   "hy": 22493,
+   "en": 117050
+  },
+  "translation_outdated": true,
+  "edition_valid": null,
+  "data_source": "opendata.am arlis-db dump (2023-04-14)",
+  "fetched_at": "2023-04-14T09:49:11Z",
+  "articles": 54
+ },
+ {
+  "arlis_id": 117050,
+  "lang": "en",
+  "number": "HO-297",
+  "type": "law",
+  "title": "LAW OF THE REPUBLIC OF ARMENIA ON EDUCATION",
+  "status": "active",
+  "dates": {
+   "adopted": "1999-04-14",
+   "signed": "1999-05-08",
+   "ratified": null,
+   "in_force": "1999-05-14",
+   "lost_force": null
+  },
+  "base_id": 22493,
+  "original_id": 227817,
+  "translations": {
+   "hy": 22493,
+   "ru": 62203
+  },
+  "translation_outdated": true,
+  "edition_valid": null,
+  "data_source": "opendata.am arlis-db dump (2023-04-14)",
+  "fetched_at": "2023-04-14T09:49:11Z",
+  "articles": 0
+ },
+ {
+  "arlis_id": 229131,
+  "lang": "hy",
+  "number": "ՀՕ-49-Ն",
+  "type": "law",
+  "title": "ՀՀ ՕՐԵՆՔԸ ԱՆՁՆԱԿԱՆ ՏՎՅԱԼՆԵՐԻ ՊԱՇՏՊԱՆՈՒԹՅԱՆ ՄԱՍԻՆ",
+  "status": "active",
+  "dates": {
+   "adopted": "2015-05-18",
+   "signed": "2015-06-13",
+   "ratified": null,
+   "in_force": "2015-07-01",
+   "lost_force": null
+  },
+  "base_id": 98338,
+  "original_id": 229131,
+  "translations": {
+   "ru": 114851,
+   "en": 117034
+  },
+  "translation_outdated": false,
+  "edition_valid": {
+   "from": "2026-08-15",
+   "to": null
+  },
+  "data_source": "arlis.am",
+  "fetched_at": "2026-12-03T14:36:35Z",
+  "articles": 29
+ },
+ {
+  "arlis_id": 114851,
+  "lang": "ru",
+  "number": "ЗР-49-Н",
+  "type": "law",
+  "title": "ЗАКОН РА О ЗАЩИТЕ ЛИЧНЫХ ДАННЫХ",
+  "status": "active",
+  "dates": {
+   "adopted": "2015-05-18",
+   "signed": "2015-06-13",
+   "ratified": null,
+   "in_force": "2015-07-01",
+   "lost_force": null
+  },
+  "base_id": 98338,
+  "original_id": 229131,
+  "translations": {
+   "hy": 98338,
+   "en": 117034
+  },
+  "translation_outdated": true,
+  "edition_valid": null,
+  "data_source": "opendata.am arlis-db dump (2023-04-14)",
+  "fetched_at": "2023-04-14T09:49:11Z",
+  "articles": 29
+ },
+ {
+  "arlis_id": 117034,
+  "lang": "en",
+  "number": "HO-49-N",
+  "type": "law",
+  "title": "LAW OF THE REPUBLIC OF ARMENIA ON PROTECTION OF PERSONAL DATA",
+  "status": "active",
+  "dates": {
+   "adopted": "2015-05-18",
+   "signed": "2015-06-13",
+   "ratified": null,
+   "in_force": "2015-07-01",
+   "lost_force": null
+  },
+  "base_id": 98338,
+  "original_id": 229131,
+  "translations": {
+   "hy": 98338,
+   "ru": 114851
+  },
+  "translation_outdated": true,
+  "edition_valid": null,
+  "data_source": "opendata.am arlis-db dump (2023-04-14)",
+  "fetched_at": "2023-04-14T09:49:11Z",
+  "articles": 0
+ },
+ {
+  "arlis_id": 218688,
+  "lang": "hy",
+  "number": "ՀՕ-11-Ն",
+  "type": "law",
+  "title": "ՀՀ ՕՐԵՆՔԸ ՏԵՂԵԿԱՏՎՈՒԹՅԱՆ ԱԶԱՏՈՒԹՅԱՆ ՄԱՍԻՆ",
+  "status": "active",
+  "dates": {
+   "adopted": "2003-09-23",
+   "signed": "2003-10-22",
+   "ratified": null,
+   "in_force": "2003-11-15",
+   "lost_force": null
+  },
+  "base_id": 1372,
+  "original_id": 218688,
+  "translations": {},
+  "translation_outdated": false,
+  "edition_valid": {
+   "from": "2026-01-04",
+   "to": null
+  },
+  "data_source": "arlis.am",
+  "fetched_at": "2026-12-03T14:36:36Z",
+  "articles": 15
+ },
+ {
+  "arlis_id": 230437,
+  "lang": "hy",
+  "number": "ՀՕ-14-Ն",
+  "type": "law",
+  "title": "ՀՀ ՕՐԵՆՔԸ ԶԱՆԳՎԱԾԱՅԻՆ ԼՐԱՏՎՈՒԹՅԱՆ ՄԱՍԻՆ",
+  "status": "active",
+  "dates": {
+   "adopted": "2003-12-13",
+   "signed": "2004-01-14",
+   "ratified": null,
+   "in_force": "2004-02-08",
+   "lost_force": null
+  },
+  "base_id": 1379,
+  "original_id": 230437,
+  "translations": {},
+  "translation_outdated": false,
+  "edition_valid": {
+   "from": "2026-09-01",
+   "to": null
+  },
+  "data_source": "arlis.am",
+  "fetched_at": "2026-12-03T14:36:37Z",
+  "articles": 14
+ },
+ {
+  "arlis_id": 218694,
+  "lang": "hy",
+  "number": "ՀՕ-40-Ն",
+  "type": "law",
+  "title": "ՀՀ ՕՐԵՆՔԸ ԷԼԵԿՏՐՈՆԱՅԻՆ ՓԱՍՏԱԹՂԹԻ ԵՎ ԷԼԵԿՏՐՈՆԱՅԻՆ ԹՎԱՅԻՆ ՍՏՈՐԱԳՐՈՒԹՅԱՆ ՄԱՍԻՆ",
+  "status": "active",
+  "dates": {
+   "adopted": "2004-12-14",
+   "signed": "2005-01-15",
+   "ratified": null,
+   "in_force": "2005-01-27",
+   "lost_force": null
+  },
+  "base_id": 1547,
+  "original_id": 218694,
+  "translations": {},
+  "translation_outdated": false,
+  "edition_valid": {
+   "from": "2026-01-04",
+   "to": null
+  },
+  "data_source": "arlis.am",
+  "fetched_at": "2026-12-03T14:36:38Z",
+  "articles": 20
+ },
+ {
+  "arlis_id": 209934,
+  "lang": "hy",
+  "number": "ՀՕ-176-Ն",
+  "type": "law",
+  "title": "ՀՀ ՕՐԵՆՔԸ ԷԼԵԿՏՐՈՆԱՅԻՆ ՀԱՂՈՐԴԱԿՑՈՒԹՅԱՆ ՄԱՍԻՆ",
+  "status": "active",
+  "dates": {
+   "adopted": "2005-07-08",
+   "signed": "2005-08-13",
+   "ratified": null,
+   "in_force": "2005-09-03",
+   "lost_force": null
+  },
+  "base_id": 1869,
+  "original_id": 209934,
+  "translations": {},
+  "translation_outdated": false,
+  "edition_valid": {
+   "from": "2025-08-01",
+   "to": null
+  },
+  "data_source": "arlis.am",
+  "fetched_at": "2026-12-03T14:36:39Z",
+  "articles": 70
+ },
+ {
+  "arlis_id": 86179,
+  "lang": "hy",
+  "number": "ՀՕ-142-Ն",
+  "type": "law",
+  "title": "ՀՀ ՕՐԵՆՔԸ ՀԵՂԻՆԱԿԱՅԻՆ ԻՐԱՎՈՒՆՔԻ ԵՎ ՀԱՐԱԿԻՑ ԻՐԱՎՈՒՆՔՆԵՐԻ ՄԱՍԻՆ",
+  "status": "active",
+  "dates": {
+   "adopted": "2006-06-15",
+   "signed": "2006-07-04",
+   "ratified": null,
+   "in_force": "2006-07-22",
+   "lost_force": null
+  },
+  "base_id": 25161,
+  "original_id": 86179,
+  "translations": {
+   "ru": 173423
+  },
+  "translation_outdated": false,
+  "edition_valid": {
+   "from": "2013-11-09",
+   "to": null
+  },
+  "data_source": "arlis.am",
+  "fetched_at": "2026-12-03T14:36:40Z",
+  "articles": 74
+ },
+ {
+  "arlis_id": 173423,
+  "lang": "ru",
+  "number": "HO-142-N",
+  "type": "law",
+  "title": "ЗАКОН РА ОБ АВТОРСКОМ ПРАВЕ И СМЕЖНЫХ ПРАВАХ",
+  "status": "active",
+  "dates": {
+   "adopted": "2006-06-15",
+   "signed": "2006-07-04",
+   "ratified": null,
+   "in_force": "2006-07-22",
+   "lost_force": null
+  },
+  "base_id": 25161,
+  "original_id": 86179,
+  "translations": {},
+  "translation_outdated": false,
+  "edition_valid": {
+   "from": "2006-07-22",
+   "to": null
+  },
+  "data_source": "arlis.am",
+  "fetched_at": "2026-12-03T14:36:41Z",
+  "articles": 74
+ },
+ {
+  "arlis_id": 218572,
+  "lang": "hy",
+  "number": "ՀՕ-59-Ն",
+  "type": "law",
+  "title": "ՀՀ ՕՐԵՆՔԸ ԱՊՐԱՆՔԱՅԻՆ ՆՇԱՆՆԵՐԻ ՄԱՍԻՆ",
+  "status": "active",
+  "dates": {
+   "adopted": "2010-04-29",
+   "signed": "2010-05-22",
+   "ratified": null,
+   "in_force": "2010-07-01",
+   "lost_force": null
+  },
+  "base_id": 58408,
+  "original_id": 218572,
+  "translations": {
+   "en": 229561,
+   "ru": 229605
+  },
+  "translation_outdated": false,
+  "edition_valid": {
+   "from": "2026-01-01",
+   "to": null
+  },
+  "data_source": "arlis.am",
+  "fetched_at": "2026-12-03T14:36:42Z",
+  "articles": 68
+ },
+ {
+  "arlis_id": 229561,
+  "lang": "en",
+  "number": "HO-59-N",
+  "type": "law",
+  "title": "LAW OF THE REPUBLIC OF ARMENIA ON TRADEMARKS",
+  "status": "active",
+  "dates": {
+   "adopted": null,
+   "signed": "2010-05-22",
+   "ratified": null,
+   "in_force": "2010-07-01",
+   "lost_force": null
+  },
+  "base_id": 58408,
+  "original_id": 218572,
+  "translations": {
+   "hy": 218572,
+   "ru": 229605
+  },
+  "translation_outdated": false,
+  "edition_valid": {
+   "from": "2010-07-01",
+   "to": null
+  },
+  "data_source": "arlis.am",
+  "fetched_at": "2026-12-03T14:36:43Z",
+  "articles": 68
+ },
+ {
+  "arlis_id": 229605,
+  "lang": "ru",
+  "number": "НО-59-N",
+  "type": "law",
+  "title": "ЗАКОН РА О ТОВАРНЫХ ЗНАКАХ",
+  "status": "active",
+  "dates": {
+   "adopted": "2010-04-29",
+   "signed": "2010-05-22",
+   "ratified": null,
+   "in_force": "2010-07-01",
+   "lost_force": null
+  },
+  "base_id": 58408,
+  "original_id": 218572,
+  "translations": {},
+  "translation_outdated": false,
+  "edition_valid": {
+   "from": "2010-07-01",
+   "to": null
+  },
+  "data_source": "arlis.am",
+  "fetched_at": "2026-12-03T14:36:44Z",
+  "articles": 68
+ }
+]
