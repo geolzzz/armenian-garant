@@ -338,11 +338,14 @@ export default function AskChat({
   examples = [],
   actId,
   compact,
+  seed,
 }: {
   examples?: string[];
   /** Limit the answer to this act's articles. */
   actId?: number;
   compact?: boolean;
+  /** A question about one norm, put in the box (not sent): "Ask AI about this fragment". */
+  seed?: { question: string; focus: string; key: number };
 }) {
   const t = useTranslations("Ask");
   const locale = useLocale();
@@ -352,6 +355,7 @@ export default function AskChat({
   const ctrl = useRef<AbortController | null>(null);
   const input = useRef<HTMLTextAreaElement>(null);
   const submitRef = useRef<((question: string) => Promise<void>) | null>(null);
+  const [focus, setFocus] = useState<string | undefined>(undefined);
   const busy = !!run && !run.answer && !run.error;
 
   // History lives in localStorage, which the server cannot read: load it after mounting.
@@ -377,6 +381,20 @@ export default function AskChat({
     submitRef.current = submit;
   });
 
+  useEffect(() => {
+    if (!seed) return;
+    const id = requestAnimationFrame(() => {
+      setQ(seed.question);
+      setFocus(seed.focus);
+      input.current?.focus();
+      input.current?.setSelectionRange(
+        seed.question.length,
+        seed.question.length,
+      );
+    });
+    return () => cancelAnimationFrame(id);
+  }, [seed]);
+
   async function submit(question: string) {
     const text = question.trim();
     if (text.length < 3 || busy) return;
@@ -395,7 +413,7 @@ export default function AskChat({
       const res = await fetch("/api/ask", {
         method: "POST",
         headers: { "content-type": "application/json" },
-        body: JSON.stringify({ question: text, locale, actId }),
+        body: JSON.stringify({ question: text, locale, actId, focus }),
         signal: c.signal,
       });
       const ndjson = res.headers.get("content-type")?.includes("ndjson");

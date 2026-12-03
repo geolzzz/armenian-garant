@@ -250,4 +250,19 @@ export interface DataSource {
   getAiTranslation(originalId: number, lang: Lang): Promise<Act | null>;
   /** Languages that have an AI translation, by Armenian act id. */
   getAiTranslationIndex(): Promise<Record<number, Lang[]>>;
+  /** Short AI annotation of an Armenian act (public/data/briefs), null if there is none. */
+  getActBrief(originalId: number): Promise<ActBrief | null>;
+}
+
+/** "Briefly" tab: an editorial AI annotation of an act (scripts/brief_acts.py). */
+export interface ActBrief {
+  act_id: number;
+  model: string;
+  generated_at: string;
+  /** fetched_at of the act text the brief was written from. */
+  source_fetched_at: string;
+  /** auto_verified: every article it names exists in the act; needs_fix otherwise. */
+  status: "auto_verified" | "needs_fix";
+  summary: Record<Lang, string>;
+  key_articles: { article: string; why: Record<Lang, string> }[];
 }

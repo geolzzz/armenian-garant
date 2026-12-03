@@ -232,3 +232,57 @@ details[open] > summary .toc-caret {
     padding: 0 !important;
   }
 }
+
+/* Status plaques under article titles (lib/act-html.ts): a ruled note in the margin colour. */
+.plaque[data-plaque="info"] {
+  border-color: var(--info);
+  background: var(--info-soft);
+}
+.plaque[data-plaque="warn"] {
+  border-color: var(--warn);
+  background: var(--warn-soft);
+}
+.plaque[data-plaque="danger"] {
+  border-color: var(--danger);
+  background: var(--danger-soft);
+}
+
+/* "My marks" (components/act/MyMarks.tsx). */
+::highlight(mark-yellow) {
+  background-color: #ffe06699;
+  color: inherit;
+}
+::highlight(mark-green) {
+  background-color: #9be3b099;
+  color: inherit;
+}
+::highlight(mark-blue) {
+  background-color: #a9c8ff99;
+  color: inherit;
+}
+::highlight(mark-pink) {
+  background-color: #ffb3cd99;
+  color: inherit;
+}
+::highlight(mark-orange) {
+  background-color: #ffc48a99;
+  color: inherit;
+}
+::highlight(mark-violet) {
+  background-color: #d3b8ff99;
+  color: inherit;
+}
+
+/* Reader's font size for legal text (ActActions; set before paint by ThemeScript). */
+.prose-law {
+  font-size: calc(1.0625rem * var(--law-scale, 1));
+}
+html[data-law-scale="1"] {
+  --law-scale: 0.92;
+}
+html[data-law-scale="3"] {
+  --law-scale: 1.12;
+}
+html[data-law-scale="4"] {
+  --law-scale: 1.25;
+}

@@ -5,6 +5,8 @@ import { useEffect, useRef, useState } from "react";
 import type { Lang } from "@/lib/data/types";
 import { cn } from "../ui/cn";
 import { CloseIcon } from "../ui/icons";
+import { ACT_MARK, SWATCH } from "../act/MyMarks";
+import { MARK_COLORS } from "../act/marks";
 import { defaultTarget, streamTranslate, textLang } from "./stream";
 
 const MIN = 2;
@@ -12,7 +14,12 @@ const MAX = 3000;
 const LANGS: Lang[] = ["hy", "ru", "en"];
 
 /** Text selected on the page (outside form fields and this popup), with its position. */
-function currentSelection(): { text: string; x: number; y: number } | null {
+function currentSelection(): {
+  text: string;
+  x: number;
+  y: number;
+  inAct: boolean;
+} | null {
   const sel = window.getSelection();
   if (!sel || sel.isCollapsed || !sel.rangeCount) return null;
   const text = sel.toString().trim();
@@ -29,6 +36,8 @@ function currentSelection(): { text: string; x: number; y: number } | null {
   if (!rect.width && !rect.height) return null;
   return {
     text,
+    // Text of a document can also be marked (components/act/MyMarks.tsx).
+    inAct: !!el?.closest("#act-text"),
     x: Math.min(
       Math.max(rect.left + rect.width / 2, 60),
       window.innerWidth - 60,
@@ -44,10 +53,10 @@ function currentSelection(): { text: string; x: number; y: number } | null {
 export default function SelectionTranslate() {
   const t = useTranslations("Translate");
   const tl = useTranslations("Lang");
+  const tc = useTranslations("Act");
   const locale = useLocale() as Lang;
-  const [sel, setSel] = useState<{ text: string; x: number; y: number } | null>(
-    null,
-  );
+  const [sel, setSel] = useState<ReturnType<typeof currentSelection>>(null);
+  const [palette, setPalette] = useState(false);
   const [open, setOpen] = useState<{ text: string; to: Lang } | null>(null);
   const [out, setOut] = useState("");
   const [state, setState] = useState<"idle" | "busy" | "done" | "error">(
@@ -62,7 +71,10 @@ export default function SelectionTranslate() {
     let timer = 0;
     const update = () => {
       window.clearTimeout(timer);
-      timer = window.setTimeout(() => setSel(currentSelection()), 200);
+      timer = window.setTimeout(() => {
+        setSel(currentSelection());
+        setPalette(false);
+      }, 200);
     };
     const hide = () => setSel(null);
     document.addEventListener("selectionchange", update);
@@ -128,18 +140,57 @@ export default function SelectionTranslate() {
   return (
     <div data-selection-translate>
       {sel && !open && (
-        <button
-          type="button"
-          // Keep the selection: a mousedown on the button would otherwise clear it first.
+        <div
+          // Keep the selection: a mousedown on the bar would otherwise clear it first.
           onMouseDown={(e) => e.preventDefault()}
-          onClick={() =>
-            run(sel.text, defaultTarget(textLang(sel.text), locale))
-          }
           style={{ left: sel.x, top: sel.y }}
-          className="bg-fg text-bg fixed z-40 -translate-x-1/2 rounded-[4px] px-3 py-1.5 font-sans text-sm font-semibold shadow-md print:hidden"
+          className="bg-fg text-bg fixed z-40 flex -translate-x-1/2 items-center gap-0.5 rounded-[4px] p-0.5 font-sans text-sm font-semibold shadow-md print:hidden"
         >
-          {t("selectionButton")}
-        </button>
+          <button
+            type="button"
+            onClick={() =>
+              run(sel.text, defaultTarget(textLang(sel.text), locale))
+            }
+            className="rounded-[3px] px-2.5 py-1 hover:bg-white/15"
+          >
+            {t("selectionButton")}
+          </button>
+          {sel.inAct && !palette && (
+            <button
+              type="button"
+              onClick={() => setPalette(true)}
+              className="rounded-[3px] px-2.5 py-1 hover:bg-white/15"
+            >
+              {t("mark")}
+            </button>
+          )}
+          {sel.inAct && palette && (
+            <div
+              role="group"
+              aria-label={t("mark")}
+              className="flex gap-1 px-1.5"
+            >
+              {MARK_COLORS.map((c) => (
+                <button
+                  key={c}
+                  type="button"
+                  aria-label={t("markAs", { color: tc(`color_${c}`) })}
+                  onClick={() => {
+                    window.dispatchEvent(
+                      new CustomEvent(ACT_MARK, { detail: { color: c } }),
+                    );
+                    setSel(null);
+                    setPalette(false);
+                  }}
+                  className={cn(
+                    "size-5 rounded-full border border-white/40",
+                    SWATCH[c],
+                  )}
+                />
+              ))}
+            </div>
+          )}
+        </div>
       )}
       {open && (
         <div

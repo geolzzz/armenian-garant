@@ -101,9 +101,12 @@ function open(id: string) {
 export default function TocPanel({
   html,
   title,
+  embedded,
 }: {
   html: string;
   title: string;
+  /** Inside the document panel, which has its own toggle on phones. */
+  embedded?: boolean;
 }) {
   const t = useTranslations("Toc");
   const root = useRef<HTMLDivElement>(null);
@@ -240,6 +243,7 @@ export default function TocPanel({
     <nav aria-label={title} className="flex flex-col gap-2">
       <button
         type="button"
+        hidden={embedded}
         aria-expanded={mobileOpen}
         onClick={() => setMobileOpen((o) => !o)}
         className="border-fg flex items-center justify-between border-y-2 py-3 text-left font-semibold lg:hidden"
@@ -255,11 +259,11 @@ export default function TocPanel({
           ▸
         </span>
       </button>
-      <p className="border-fg hidden border-b-2 px-2 pb-2 font-semibold lg:block">
-        {title}
-      </p>
       <div
-        className={cn("flex-col gap-2 lg:flex", mobileOpen ? "flex" : "hidden")}
+        className={cn(
+          "flex-col gap-2 lg:flex",
+          mobileOpen || embedded ? "flex" : "hidden",
+        )}
       >
         <input
           type="search"

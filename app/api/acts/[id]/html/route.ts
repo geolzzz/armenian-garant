@@ -3,7 +3,8 @@ import { routing } from "@/i18n/routing";
 import en from "@/messages/en.json";
 import hy from "@/messages/hy.json";
 import ru from "@/messages/ru.json";
-import { actHtmlChunks } from "@/lib/act-html";
+import { actHtmlChunks, actHtmlLabels } from "@/lib/act-html";
+import { citationCounts } from "@/lib/xref/backlinks";
 import { getAct } from "@/lib/data";
 import { xrefContext } from "@/lib/xref/context";
 
@@ -22,12 +23,16 @@ export async function GET(
   if (!act || !Number.isInteger(chunk) || chunk < 0)
     return new Response("Not found", { status: 404 });
   // next-intl's request config reads root params, which route handlers cannot use yet.
-  const t = { hy, ru, en }[locale].Act;
-  const chunks = actHtmlChunks(act, await xrefContext(act), locale, {
-    repealed: t.repealed,
-    annexes: t.annexes,
-    onArlis: t.onArlis,
-  });
+  const chunks = actHtmlChunks(
+    act,
+    await xrefContext(act),
+    locale,
+    actHtmlLabels({ hy, ru, en }[locale].Act),
+    {
+      citations: await citationCounts(act.arlis_id),
+      today: new Date().toISOString().slice(0, 10),
+    },
+  );
   if (chunk >= chunks.length) return new Response("Not found", { status: 404 });
   return new Response(chunks[chunk], {
     headers: {

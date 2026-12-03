@@ -8,11 +8,54 @@ import "server-only";
 import type { Act, Part, StructureNode } from "./data/types";
 import { nodeId, nodeLabel } from "../components/act/labels";
 import { linkRefs, type XrefContext } from "./xref/resolve";
+import { readNotes, type NoteFacts } from "./act-notes";
 
+/** Interface strings the HTML needs, raw (with {date}, {act}, {n} placeholders). */
 export interface ActHtmlLabels {
   repealed: string;
   annexes: string;
   onArlis: string;
+  plaqueRepealed: string;
+  plaqueWording: string;
+  plaqueAmended: string;
+  plaqueFuture: string;
+  plaqueUntil: string;
+  plaqueUnconstitutional: string;
+  prevEdition: string;
+  hubMentions: string;
+  hubChanges: string;
+}
+
+const LABEL_KEYS: (keyof ActHtmlLabels)[] = [
+  "repealed",
+  "annexes",
+  "onArlis",
+  "plaqueRepealed",
+  "plaqueWording",
+  "plaqueAmended",
+  "plaqueFuture",
+  "plaqueUntil",
+  "plaqueUnconstitutional",
+  "prevEdition",
+  "hubMentions",
+  "hubChanges",
+];
+
+/** Labels from the "Act" messages of a locale (pages and the chunk route share this). */
+export function actHtmlLabels(
+  messages: Record<string, unknown>,
+): ActHtmlLabels {
+  return Object.fromEntries(
+    LABEL_KEYS.map((k) => [k, String(messages[k] ?? k)]),
+  ) as unknown as ActHtmlLabels;
+}
+
+/** What the text shows around articles besides the act itself. */
+export interface ActHtmlExtras {
+  /** Articles citing each article (lib/xref/backlinks.ts). */
+  citations: Map<string, number>;
+  /** ISO date that decides which adopted changes are still ahead. */
+  today: string;
 }
 
 const esc = (s: string) =>
@@ -32,6 +75,90 @@ interface Env {
   xref: XrefContext;
   locale: string;
   labels: ActHtmlLabels;
+  extras: ActHtmlExtras;
+  /** Changing act number -> its ARLIS id and the edition in force before it. */
+  editions: Map<string, { changing: number | null; previous: number | null }>;
+}
+
+const ARLIS = "https://www.arlis.am/hy/acts/";
+
+function fill(label: string, vars: Record<string, string | number>): string {
+  return label.replace(/\{(\w+)\}/g, (_, k) => esc(String(vars[k] ?? "")));
+}
+
+const dmy = (iso: string) => iso.split("-").reverse().join(".");
+
+/** The editions of the act keyed by the number of the act that made each of them. */
+function editionIndex(act: Act): Env["editions"] {
+  const list = [...act.editions]
+    .filter((e) => e.date)
+    .sort((a, b) => a.date!.localeCompare(b.date!));
+  const out: Env["editions"] = new Map();
+  let previous: number | null = null;
+  for (const e of list) {
+    const num = e.changing_act
+      ?.replace(/^[\d.]+,\s*/, "")
+      .replace(/,$/, "")
+      .trim();
+    if (num && !out.has(num))
+      out.set(num, { changing: e.changing_act_id ?? null, previous });
+    if (e.consolidated_id) previous = e.consolidated_id;
+  }
+  return out;
+}
+
+const ext = (href: string, text: string, title: string) =>
+  `<a href="${esc(href)}" target="_blank" rel="noopener noreferrer" title="${esc(title)}" class="${LINK} decoration-dotted">${text}</a>`;
+
+const PLAQUE =
+  "plaque flex flex-wrap items-baseline gap-x-2 gap-y-0.5 border-l-[3px] px-3 py-1.5 font-sans text-[13px] leading-snug";
+
+/** Status plaques under an article title: repealed, new wording, amended, adopted for later, unconstitutional. */
+function plaques(facts: NoteFacts, repealed: boolean, env: Env): string {
+  const L = env.labels;
+  const actLink = (num: string) => {
+    const e = env.editions.get(num);
+    return e?.changing
+      ? ext(`${ARLIS}${e.changing}`, esc(num), L.onArlis)
+      : esc(num);
+  };
+  const prev = (num: string) => {
+    const e = env.editions.get(num);
+    return e?.previous
+      ? ext(`${ARLIS}${e.previous}`, esc(L.prevEdition), L.onArlis)
+      : "";
+  };
+  let h = "";
+  const line = (tone: string, text: string, extra = "") =>
+    `<p data-norm-skip data-plaque="${tone}" class="${PLAQUE}">${text}${extra ? `<span class="text-muted">·</span>${extra}` : ""}</p>`;
+  for (const u of facts.unconstitutional)
+    h += line(
+      "danger",
+      `${fill(L.plaqueUnconstitutional, { date: dmy(u.date) })} ${actLink(u.act)}`,
+    );
+  for (const f of facts.future)
+    h += line(
+      "warn",
+      fill(f.until ? L.plaqueUntil : L.plaqueFuture, { date: dmy(f.date) }) +
+        (f.act ? ` ${actLink(f.act)}` : ""),
+    );
+  const last = facts.changes[facts.changes.length - 1];
+  const gone = facts.changes.filter((c) => c.kind === "repealed").pop();
+  if (repealed && gone)
+    h += line(
+      "danger",
+      `${fill(L.plaqueRepealed, { date: dmy(gone.date) })} ${actLink(gone.act)}`,
+      prev(gone.act),
+    );
+  else if (last && last.kind !== "repealed")
+    h += line(
+      "info",
+      `${fill(last.kind === "wording" ? L.plaqueWording : L.plaqueAmended, {
+        date: dmy(last.date),
+      })} ${actLink(last.act)}`,
+      prev(last.act),
+    );
+  return h ? `<div class="mb-3 flex flex-col gap-1">${h}</div>` : "";
 }
 
 /** Text with references turned into links. */
@@ -86,17 +213,42 @@ function parts(
 
 function article(node: StructureNode, id: string, env: Env): string {
   const repealed = node.status === "repealed";
+  const hy = env.act.lang === "hy";
+  const facts =
+    hy && node.notes?.length ? readNotes(node.notes, env.extras.today) : null;
   let h = `<article id="${id}" data-norm aria-labelledby="${id}-h" class="py-5 [contain-intrinsic-size:auto_320px] [content-visibility:auto] md:grid md:grid-cols-[6.5rem_minmax(0,1fr)] md:gap-x-6 ${repealed ? "text-muted" : ""}">`;
   h += `<a href="#${id}" data-norm-handle data-norm-skip class="text-primary num mb-1 block font-sans text-sm font-semibold hover:underline md:mb-0 md:pt-1 md:text-right">${esc(nodeLabel(node, env.act.lang))}</a>`;
-  h += `<div class="min-w-0"><h4 id="${id}-h" class="mb-3 flex flex-wrap items-baseline gap-x-2 gap-y-1 font-sans text-[17px] leading-snug"><span class="font-semibold">${esc(node.title ?? "")}</span>`;
+  h += `<div class="min-w-0"><h4 id="${id}-h" class="mb-2 flex flex-wrap items-baseline gap-x-2 gap-y-1 font-sans text-[17px] leading-snug"><span class="font-semibold">${esc(node.title ?? "")}</span>`;
   if (repealed)
     h += `<span data-norm-skip class="bg-danger-soft text-danger inline-flex items-center gap-1.5 rounded-[3px] border border-transparent px-1.5 text-xs leading-5 font-medium whitespace-nowrap">${esc(env.labels.repealed)}</span>`;
   h += `</h4>`;
+
+  // One line of counters under the title; items without anything are left out.
+  const cites = env.extras.citations.get(node.number) ?? 0;
+  const changes = facts?.changes.length ?? 0;
+  const hub: string[] = [];
+  const hubBtn = (what: string, text: string, controls?: string) =>
+    `<button type="button" data-hub="${what}" data-article="${esc(node.number)}"${controls ? ` aria-controls="${controls}" aria-expanded="false"` : ""} class="text-primary hover:underline">${text}</button>`;
+  if (cites)
+    hub.push(hubBtn("mentions", fill(env.labels.hubMentions, { n: cites })));
+  if (hy && node.notes?.length)
+    hub.push(
+      hubBtn(
+        "changes",
+        fill(env.labels.hubChanges, { n: changes || node.notes.length }),
+        `${id}-notes`,
+      ),
+    );
+  if (hub.length)
+    h += `<div data-norm-skip class="num mb-3 flex flex-wrap gap-x-4 gap-y-1 font-sans text-[13px]">${hub.join("")}</div>`;
+  if (facts) h += plaques(facts, repealed, env);
+
   for (const x of node.intro ?? [])
     h += `<p class="mb-2 whitespace-pre-line">${linked(x, env, node.number)}</p>`;
   if (node.parts?.length) h += parts(node.parts, id, env, node.number);
   if (node.notes?.length) {
-    h += `<div data-norm-skip class="text-muted mt-3 flex flex-col gap-0.5 font-sans text-xs">`;
+    // The Armenian notes are summed up by the plaques and open from the counter.
+    h += `<div data-norm-skip id="${id}-notes"${hy ? " hidden" : ""} class="text-muted mt-3 flex flex-col gap-0.5 font-sans text-xs">`;
     for (const n of node.notes) h += `<p>${linked(n, env, node.number)}</p>`;
     h += `</div>`;
   }
@@ -175,11 +327,21 @@ export function actHtmlChunks(
   xref: XrefContext,
   locale: string,
   labels: ActHtmlLabels,
+  extras: ActHtmlExtras,
 ): string[] {
-  const key = `${act.arlis_id}:${act.fetched_at}:${locale}`;
+  const key = `${act.arlis_id}:${act.fetched_at}:${locale}:${extras.today}:${extras.citations.size}`;
   const hit = cache.get(key);
   if (hit) return hit;
-  const chunks = cut(allBlocks({ act, xref, locale, labels }));
+  const chunks = cut(
+    allBlocks({
+      act,
+      xref,
+      locale,
+      labels,
+      extras,
+      editions: editionIndex(act),
+    }),
+  );
   cache.set(key, chunks);
   if (cache.size > 40) cache.delete(cache.keys().next().value!);
   return chunks;

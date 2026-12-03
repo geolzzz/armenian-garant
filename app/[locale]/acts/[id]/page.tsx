@@ -2,7 +2,12 @@ import { aiConfigured } from "@/lib/ai/client";
 import type { Metadata } from "next";
 import { getTranslations } from "next-intl/server";
 import { Suspense } from "react";
-import ActHeader from "@/components/act/ActHeader";
+import ActHeader, { type ActTab } from "@/components/act/ActHeader";
+import AboutAct from "@/components/act/AboutAct";
+import ActBriefPanel from "@/components/act/ActBriefPanel";
+import EditionsList from "@/components/act/EditionsList";
+import LeftPanel from "@/components/act/LeftPanel";
+import { MarksPainter } from "@/components/act/MyMarks";
 import ActBody from "@/components/act/ActBody";
 import DocSearch from "@/components/act/DocSearch";
 import NormActions from "@/components/act/NormActions";
@@ -41,8 +46,11 @@ async function versionsOf(
   return out;
 }
 
-async function ActDetails({ params }: { params: Props["params"] }) {
+async function ActDetails({ params, searchParams }: Props) {
   const { id } = await params;
+  const sp = await searchParams;
+  const tab: ActTab =
+    sp.tab === "about" || sp.tab === "brief" ? sp.tab : "document";
   const t = await getTranslations("Act");
   const act = await getAct(Number(id));
   if (!act)
@@ -76,48 +84,68 @@ async function ActDetails({ params }: { params: Props["params"] }) {
 
   return (
     <div className="flex flex-col gap-6">
-      <ActHeader act={act} versions={versions} aiLangs={aiLangs} />
+      <ActHeader act={act} versions={versions} aiLangs={aiLangs} tab={tab} />
       <div
         className={
-          hasToc
+          tab === "document"
             ? "grid grid-cols-1 gap-8 lg:grid-cols-[17rem_minmax(0,1fr)] lg:gap-10 xl:grid-cols-[15rem_minmax(0,1fr)_16rem] xl:gap-x-12"
             : "grid grid-cols-1 gap-8 xl:grid-cols-[minmax(0,1fr)_16rem] xl:gap-x-12"
         }
       >
-        {hasToc && (
+        {tab === "document" && (
           <aside
             data-toc-scroll
             data-print-hide
             className="lg:sticky lg:top-20 lg:max-h-[calc(100dvh-6rem)] lg:overflow-y-auto"
           >
-            <TocPanel html={tocHtml(act)} title={t("contents")} />
+            <LeftPanel
+              actId={act.arlis_id}
+              toc={
+                hasToc ? (
+                  <TocPanel
+                    html={tocHtml(act)}
+                    title={t("contents")}
+                    embedded
+                  />
+                ) : null
+              }
+              editions={<EditionsList act={act} compact />}
+            />
           </aside>
         )}
-        <div className="max-w-[46rem] min-w-0">
-          <Suspense fallback={<div className="h-[74px]" />}>
-            <DocSearch
+        {tab === "about" && (
+          <AboutAct act={act} versions={versions} aiLangs={aiLangs} />
+        )}
+        {tab === "brief" && <ActBriefPanel act={act} hyId={hyId} />}
+        {tab === "document" && (
+          <div className="max-w-[46rem] min-w-0">
+            <Suspense fallback={<div className="h-[74px]" />}>
+              <DocSearch
+                actId={act.arlis_id}
+                lang={act.lang}
+                ai={aiConfigured()}
+              />
+            </Suspense>
+            <ActBody act={act} xref={xref} />
+            <MarksPainter actId={act.arlis_id} />
+            <NormActions
               actId={act.arlis_id}
-              lang={act.lang}
               ai={aiConfigured()}
+              act={{
+                lang: act.lang,
+                title: act.title,
+                number: act.number || null,
+                adopted: act.dates.adopted,
+                base,
+                style: xref.style,
+              }}
             />
-          </Suspense>
-          <ActBody act={act} xref={xref} />
-          <NormActions
-            actId={act.arlis_id}
-            act={{
-              lang: act.lang,
-              title: act.title,
-              number: act.number || null,
-              adopted: act.dates.adopted,
-              base,
-              style: xref.style,
-            }}
-          />
-        </div>
+          </div>
+        )}
         <aside
           data-print-hide
           aria-label={t("relations")}
-          className={`min-w-0 xl:sticky xl:top-20 xl:row-start-1 xl:max-h-[calc(100dvh-6rem)] xl:overflow-y-auto ${hasToc ? "lg:col-start-2 xl:col-start-3" : "xl:col-start-2"}`}
+          className={`min-w-0 xl:sticky xl:top-20 xl:row-start-1 xl:max-h-[calc(100dvh-6rem)] xl:overflow-y-auto ${tab === "document" ? "lg:col-start-2 xl:col-start-3" : "xl:col-start-2"}`}
         >
           <RelationsPanel
             act={{ ...relationsOf, arlis_id: act.arlis_id, lang: act.lang }}
@@ -129,10 +157,10 @@ async function ActDetails({ params }: { params: Props["params"] }) {
   );
 }
 
-export default function ActPage({ params }: Props) {
+export default function ActPage(props: Props) {
   return (
     <Suspense fallback={<ActSkeleton />}>
-      <ActDetails params={params} />
+      <ActDetails {...props} />
     </Suspense>
   );
 }

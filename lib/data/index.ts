@@ -70,6 +70,12 @@ export async function getAiTranslationIndex() {
   return source.getAiTranslationIndex();
 }
 
+export async function getActBrief(originalId: number) {
+  "use cache";
+  cacheLife("hours");
+  return source.getActBrief(originalId);
+}
+
 /**
  * The translation to show next to an Armenian act: the official one from ARLIS when the working
  * set has it, otherwise the AI translation, otherwise null.

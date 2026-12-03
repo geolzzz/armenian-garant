@@ -10,18 +10,8 @@ import ActActions from "./ActActions";
 
 const LANGS: Lang[] = ["hy", "ru", "en"];
 
-/** Document card head: title, then the requisites as a ruled two-column register. */
-export default function ActHeader({
-  act,
-  versions,
-  aiLangs = [],
-}: {
-  act: Act;
-  /** The Armenian act and its translations present in the working set, by language. */
-  versions: Partial<Record<Lang, ActListItem>>;
-  /** Languages with an AI translation (shown where there is no official one). */
-  aiLangs?: Lang[];
-}) {
+/** The requisites of an act as [label, value] rows (the "About" tab). */
+function useRequisites(act: Act): [string, string][] {
   const t = useTranslations();
   const format = useFormatter();
   const d = (iso?: string | null) => formatDate(format, iso);
@@ -33,11 +23,6 @@ export default function ActHeader({
     ? t(`ActType.${act.type}` as never)
     : act.type;
   const organ = act.organs?.enacted_by;
-  const past = [...act.editions]
-    .filter((e) => e.date && e.date !== ev?.from)
-    .sort((a, b) => b.date!.localeCompare(a.date!))
-    .slice(0, 30);
-
   const meta: [string, string][] = [];
   meta.push([
     t("Acts.type"),
@@ -71,9 +56,75 @@ export default function ActHeader({
         .join(", "),
     ]);
   if (act.publication) meta.push([t("Act.publication"), act.publication]);
+  return meta;
+}
+
+/** Requisites as a ruled two-column register, with the source of the text. */
+export function ActRequisites({ act }: { act: Act }) {
+  const t = useTranslations();
+  const format = useFormatter();
+  const meta = useRequisites(act);
+  return (
+    <div className="flex flex-col gap-3">
+      <dl className="border-fg num border-t-2 text-sm">
+        {meta.map(([k, v]) => (
+          <div
+            key={k}
+            className="border-border grid grid-cols-[9rem_minmax(0,1fr)] gap-4 border-b py-2 sm:grid-cols-[12rem_minmax(0,1fr)]"
+          >
+            <dt className="text-muted">{k}</dt>
+            <dd className="font-medium">{v}</dd>
+          </div>
+        ))}
+      </dl>
+      <div className="flex flex-col gap-1 text-sm">
+        <a
+          href={act.source_url}
+          target="_blank"
+          rel="noopener noreferrer"
+          className="text-primary inline-flex items-center gap-1.5 font-medium underline-offset-4 hover:underline"
+        >
+          {t("Act.openSource")} <ExternalIcon className="size-4" />
+        </a>
+        <p className="text-muted text-[13px]">
+          {act.data_source} ·{" "}
+          {t("Act.fetched", {
+            date: formatDate(format, act.fetched_at.slice(0, 10)),
+          })}
+        </p>
+      </div>
+    </div>
+  );
+}
+
+export type ActTab = "document" | "about" | "brief";
+
+/** Document card head: title, the edition in force, actions, languages and the tabs. */
+export default function ActHeader({
+  act,
+  versions,
+  aiLangs = [],
+  tab,
+}: {
+  act: Act;
+  /** The Armenian act and its translations present in the working set, by language. */
+  versions: Partial<Record<Lang, ActListItem>>;
+  /** Languages with an AI translation (shown where there is no official one). */
+  aiLangs?: Lang[];
+  tab: ActTab;
+}) {
+  const t = useTranslations();
+  const format = useFormatter();
+  const d = (iso?: string | null) => formatDate(format, iso);
+  const ev = act.edition_valid;
+  const tabs: [ActTab, string][] = [
+    ["document", t("Act.tabDocument")],
+    ["about", t("Act.tabAbout")],
+    ["brief", t("Act.tabBrief")],
+  ];
 
   return (
-    <header className="flex flex-col gap-5">
+    <header className="flex flex-col gap-4">
       <nav aria-label="breadcrumb" className="text-muted text-sm">
         <Link
           href="/acts"
@@ -103,131 +154,119 @@ export default function ActHeader({
         >
           {act.title}
         </h1>
+        <p className="num text-sm">
+          <span className="font-medium">
+            {ev?.from
+              ? ev.to
+                ? t("Act.editionLineRange", { from: d(ev.from), to: d(ev.to) })
+                : t("Act.editionLine", { from: d(ev.from) })
+              : t("Act.editionLine", { from: d(act.dates.in_force) })}
+          </span>
+          {act.editions.length > 1 && (
+            <>
+              <span className="text-muted mx-2">·</span>
+              <Link
+                href={`/acts/${act.arlis_id}?tab=about#editions`}
+                className="text-primary hover:underline"
+              >
+                {t("Act.editionsAll", { count: act.editions.length })}
+              </Link>
+            </>
+          )}
+        </p>
         <div className="flex flex-wrap items-center gap-2">
-          <ActActions actId={act.arlis_id} />
+          <ActActions
+            actId={act.arlis_id}
+            title={act.title}
+            number={act.number || null}
+            lang={act.lang}
+          />
           <AskPanel actId={act.arlis_id} />
         </div>
-      </div>
-
-      <div className="grid grid-cols-1 gap-6 lg:grid-cols-[minmax(0,1fr)_16rem]">
-        <dl className="border-fg num border-t-2 text-sm">
-          {meta.map(([k, v]) => (
-            <div
-              key={k}
-              className="border-border grid grid-cols-[9rem_minmax(0,1fr)] gap-4 border-b py-2 sm:grid-cols-[12rem_minmax(0,1fr)]"
-            >
-              <dt className="text-muted">{k}</dt>
-              <dd className="font-medium">{v}</dd>
-            </div>
-          ))}
-        </dl>
-        <div className="flex flex-col gap-4">
-          <div className="flex flex-col gap-2">
-            <p className="text-muted text-sm">{t("Act.languages")}</p>
-            <nav
-              aria-label={t("Act.languages")}
-              className="flex flex-wrap gap-1.5 text-sm"
-            >
-              {LANGS.map((l) => {
-                const v = versions[l];
-                const current = l === act.lang;
-                if (!v && aiLangs.includes(l))
-                  return (
-                    <Link
-                      key={l}
-                      href={`/acts/${versions.hy?.arlis_id ?? act.arlis_id}/parallel?to=${l}`}
-                      title={t("Parallel.ai")}
-                      className="border-border-strong hover:border-fg rounded-[3px] border border-dashed px-2.5 py-1 font-medium"
-                    >
-                      {t("Parallel.langAi", { lang: t(`Lang.${l}`) })}
-                    </Link>
-                  );
-                if (!v)
-                  return (
-                    <span
-                      key={l}
-                      aria-disabled
-                      className="text-muted/60 border-border rounded-[3px] border border-dashed px-2.5 py-1"
-                    >
-                      {t(`Lang.${l}`)}
-                    </span>
-                  );
+        <div className="flex flex-wrap items-center gap-x-3 gap-y-2 text-sm">
+          <span className="text-muted">{t("Act.languages")}:</span>
+          <nav
+            aria-label={t("Act.languages")}
+            className="flex flex-wrap gap-1.5"
+          >
+            {LANGS.map((l) => {
+              const v = versions[l];
+              const current = l === act.lang;
+              if (!v && aiLangs.includes(l))
                 return (
                   <Link
                     key={l}
-                    href={`/acts/${v.arlis_id}`}
-                    aria-current={current ? "page" : undefined}
-                    className={cn(
-                      "rounded-[3px] border px-2.5 py-1 font-medium",
-                      current
-                        ? "bg-primary text-primary-fg border-primary"
-                        : "border-border-strong hover:border-fg",
-                    )}
+                    href={`/acts/${versions.hy?.arlis_id ?? act.arlis_id}/parallel?to=${l}`}
+                    title={t("Parallel.ai")}
+                    className="border-border-strong hover:border-fg rounded-[3px] border border-dashed px-2.5 py-1 font-medium"
                   >
-                    {t(`Lang.${l}`)}
+                    {t("Parallel.langAi", { lang: t(`Lang.${l}`) })}
                   </Link>
                 );
-              })}
-            </nav>
-            {(LANGS.some((l) => l !== "hy" && versions[l]) ||
-              aiLangs.length > 0) && (
-              <Link
-                href={`/acts/${versions.hy?.arlis_id ?? act.arlis_id}/parallel${act.lang !== "hy" ? `?to=${act.lang}` : ""}`}
-                className="text-primary text-sm font-medium underline-offset-4 hover:underline"
-              >
-                {t("Parallel.open")}
-              </Link>
-            )}
-          </div>
-          <div className="flex flex-col gap-1.5">
-            <label htmlFor="edition" className="text-muted text-sm">
-              {t("Act.editionOnDate")}
-            </label>
-            {/* Choosing an edition by date arrives with the edition history (step 08). */}
-            <select
-              id="edition"
-              defaultValue="current"
-              aria-describedby="edition-note"
-              className="border-border-strong bg-surface h-9 w-full rounded-[4px] border px-2 text-sm"
+              if (!v)
+                return (
+                  <span
+                    key={l}
+                    aria-disabled
+                    className="text-muted/60 border-border rounded-[3px] border border-dashed px-2.5 py-1"
+                  >
+                    {t(`Lang.${l}`)}
+                  </span>
+                );
+              return (
+                <Link
+                  key={l}
+                  href={`/acts/${v.arlis_id}`}
+                  aria-current={current ? "page" : undefined}
+                  className={cn(
+                    "rounded-[3px] border px-2.5 py-1 font-medium",
+                    current
+                      ? "bg-primary text-primary-fg border-primary"
+                      : "border-border-strong hover:border-fg",
+                  )}
+                >
+                  {t(`Lang.${l}`)}
+                </Link>
+              );
+            })}
+          </nav>
+          {(LANGS.some((l) => l !== "hy" && versions[l]) ||
+            aiLangs.length > 0) && (
+            <Link
+              href={`/acts/${versions.hy?.arlis_id ?? act.arlis_id}/parallel${act.lang !== "hy" ? `?to=${act.lang}` : ""}`}
+              className="text-primary font-medium underline-offset-4 hover:underline"
             >
-              <option value="current">
-                {t("Act.editionCurrent", {
-                  from: d(ev?.from ?? act.dates.in_force),
-                })}
-              </option>
-              {past.length > 0 && (
-                <optgroup label={t("Act.editionPast")}>
-                  {past.map((e, i) => (
-                    <option key={i} disabled>
-                      {d(e.date)}
-                      {e.changing_act
-                        ? ` (${e.changing_act.replace(/^[\d.]+,\s*/, "")})`
-                        : ""}
-                    </option>
-                  ))}
-                </optgroup>
-              )}
-            </select>
-            <p id="edition-note" className="text-muted text-[13px]">
-              {t("Act.editionsLater")}
-            </p>
-          </div>
-          <div className="flex flex-col gap-1 text-sm">
-            <a
-              href={act.source_url}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="text-primary inline-flex items-center gap-1.5 font-medium underline-offset-4 hover:underline"
-            >
-              {t("Act.openSource")} <ExternalIcon className="size-4" />
-            </a>
-            <p className="text-muted text-[13px]">{act.data_source}</p>
-            <p className="text-muted text-[13px]">
-              {t("Act.fetched", { date: d(act.fetched_at.slice(0, 10)) })}
-            </p>
-          </div>
+              {t("Parallel.open")}
+            </Link>
+          )}
         </div>
       </div>
+
+      <nav
+        aria-label={t("Act.tabs")}
+        className="border-fg flex gap-1 overflow-x-auto border-b-2"
+      >
+        {tabs.map(([k, label]) => (
+          <Link
+            key={k}
+            href={
+              k === "document"
+                ? `/acts/${act.arlis_id}`
+                : `/acts/${act.arlis_id}?tab=${k}`
+            }
+            aria-current={tab === k ? "page" : undefined}
+            scroll={false}
+            className={cn(
+              "-mb-[2px] border-b-[3px] px-3 py-2 text-sm whitespace-nowrap",
+              tab === k
+                ? "border-primary font-semibold"
+                : "text-muted hover:text-fg border-transparent",
+            )}
+          >
+            {label}
+          </Link>
+        ))}
+      </nav>
     </header>
   );
 }

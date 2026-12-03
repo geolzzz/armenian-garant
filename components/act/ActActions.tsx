@@ -2,7 +2,10 @@
 
 import { useLocale, useTranslations } from "next-intl";
 import { useState } from "react";
+import { toggleBookmark, useBookmarks } from "@/lib/client/bookmarks";
+import { useStore, writeStore } from "@/lib/client/local-store";
 import { buttonClass } from "../ui/Button";
+import { cn } from "../ui/cn";
 import { CheckIcon, DownloadIcon, LinkIcon, PrintIcon } from "../ui/icons";
 import { ACT_LOADED } from "./ActChunks";
 
@@ -13,11 +16,30 @@ function printWhenLoaded(actId: number) {
   window.addEventListener(ACT_LOADED, () => window.print(), { once: true });
 }
 
-/** Document actions: copy link, print, PDF (through the print dialog), DOCX. */
-export default function ActActions({ actId }: { actId: number }) {
+const SCALES = [1, 2, 3, 4];
+
+function setScale(n: number) {
+  writeStore("lawScale", n);
+  document.documentElement.dataset.lawScale = String(n);
+}
+
+/** Document actions: copy link, print, PDF (through the print dialog), DOCX, bookmark, text size. */
+export default function ActActions({
+  actId,
+  title,
+  number,
+  lang,
+}: {
+  actId: number;
+  title: string;
+  number: string | null;
+  lang: string;
+}) {
   const t = useTranslations("Act");
   const locale = useLocale();
   const [copied, setCopied] = useState(false);
+  const saved = useBookmarks().some((b) => b.id === actId);
+  const scale = useStore<number>("lawScale", 2);
 
   async function copyLink() {
     const url = `${location.origin}${location.pathname}`;
@@ -53,6 +75,52 @@ export default function ActActions({ actId }: { actId: number }) {
         <PrintIcon className="size-4" />
         {t("print")}
       </button>
+      <button
+        type="button"
+        aria-pressed={saved}
+        onClick={() => toggleBookmark({ id: actId, title, number, lang })}
+        className={cn(btn, saved && "border-primary text-primary")}
+      >
+        <svg
+          viewBox="0 0 24 24"
+          aria-hidden
+          className="size-4"
+          fill={saved ? "currentColor" : "none"}
+          stroke="currentColor"
+          strokeWidth="1.8"
+        >
+          <path d="M6 4h12v16l-6-4-6 4V4Z" />
+        </svg>
+        {saved ? t("bookmarked") : t("bookmark")}
+      </button>
+      <div
+        role="group"
+        aria-label={t("textSize")}
+        className="border-border-strong flex overflow-hidden rounded-[4px] border"
+      >
+        <button
+          type="button"
+          onClick={() => setScale(Math.max(SCALES[0], scale - 1))}
+          disabled={scale <= SCALES[0]}
+          aria-label={t("textSmaller")}
+          title={t("textSmaller")}
+          className="hover:bg-surface-2 px-2.5 py-1 text-sm disabled:opacity-40"
+        >
+          A−
+        </button>
+        <button
+          type="button"
+          onClick={() =>
+            setScale(Math.min(SCALES[SCALES.length - 1], scale + 1))
+          }
+          disabled={scale >= SCALES[SCALES.length - 1]}
+          aria-label={t("textLarger")}
+          title={t("textLarger")}
+          className="border-border-strong hover:bg-surface-2 border-l px-2.5 py-1 text-base disabled:opacity-40"
+        >
+          A+
+        </button>
+      </div>
       <span className="text-muted ml-1 text-sm">{t("download")}:</span>
       <button
         type="button"

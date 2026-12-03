@@ -4,10 +4,40 @@ import { useLocale, useTranslations } from "next-intl";
 import { useCallback, useEffect, useRef, useState } from "react";
 import { createPortal } from "react-dom";
 import { citation, normFromAnchor, type CiteAct } from "@/lib/cite";
-import { BacklinkIcon, CheckIcon, LinkIcon, QuoteIcon } from "../ui/icons";
+import { ASK_FRAGMENT, type AskFragmentDetail } from "../ask/AskPanel";
+import { cn } from "../ui/cn";
+import {
+  BacklinkIcon,
+  ChatIcon,
+  CheckIcon,
+  LinkIcon,
+  QuoteIcon,
+} from "../ui/icons";
 import { ACT_MENTIONS } from "./MentionsPanel";
 
 type Copied = "link" | "quote" | null;
+
+/** Links inside a norm (other norms and acts it refers to), without its own number. */
+function linksOf(
+  el: HTMLElement,
+): { href: string; text: string; external: boolean }[] {
+  const seen = new Set<string>();
+  const out: { href: string; text: string; external: boolean }[] = [];
+  for (const a of el.querySelectorAll<HTMLAnchorElement>("a[href]")) {
+    if (a.closest("[data-norm-skip]")) continue;
+    // Points of a part are norms of their own; their links belong to them.
+    if (a.closest("[data-norm]") !== el) continue;
+    const href = a.getAttribute("href")!;
+    if (seen.has(href)) continue;
+    seen.add(href);
+    out.push({
+      href,
+      text: (a.textContent ?? "").trim(),
+      external: a.target === "_blank",
+    });
+  }
+  return out;
+}
 
 /** Text of a norm without its number label and controls, whitespace collapsed. */
 function quoteOf(el: HTMLElement): string {
@@ -33,31 +63,47 @@ async function copy(text: string) {
 }
 
 /**
- * One toolbar for all norms of the page (a Civil Code has thousands): it follows the norm under
- * the pointer, the norm that has focus, or the one tapped on a phone, and copies a link to it or
- * its text with the act's requisites.
+ * One menu for all norms of the page (a Civil Code has thousands): a small button follows the
+ * norm under the pointer, the norm that has focus, or the one tapped on a phone, and opens the
+ * norm's menu: where it is cited, what it refers to, ask the AI about it, copy a link or a quote.
  */
 export default function NormActions({
   act,
   actId,
+  ai,
 }: {
   act: CiteAct;
   actId: number;
+  /** Show "Ask AI about this fragment" (a model is configured). */
+  ai?: boolean;
 }) {
   const t = useTranslations("Act");
   const locale = useLocale();
   const [target, setTarget] = useState<HTMLElement | null>(null);
   const [pos, setPos] = useState<{ top: number; left: number } | null>(null);
   const [copied, setCopied] = useState<Copied>(null);
-  const bar = useRef<HTMLDivElement>(null);
+  const [open, setOpen] = useState(false);
+  const [showLinks, setShowLinks] = useState(false);
+  const handle = useRef<HTMLButtonElement>(null);
+  const menu = useRef<HTMLDivElement>(null);
+  const openRef = useRef(false);
 
   const place = useCallback((el: HTMLElement) => {
+    // While the menu is open it stays with its norm.
+    if (openRef.current) return;
     const r = el.getBoundingClientRect();
     const root = document.getElementById("act-text")?.getBoundingClientRect();
     const right = root ? root.right : r.right;
     setTarget(el);
     setPos({ top: r.top + window.scrollY, left: right + window.scrollX });
     setCopied(null);
+  }, []);
+
+  const close = useCallback((refocus = true) => {
+    openRef.current = false;
+    setOpen(false);
+    setShowLinks(false);
+    if (refocus) handle.current?.focus();
   }, []);
 
   useEffect(() => {
@@ -74,13 +120,31 @@ export default function NormActions({
       const el = normOf(e);
       if (el) place(el);
     };
-    // Touch: a tap on a norm's number shows the toolbar there.
     const onClick = (e: MouseEvent) => {
-      const handle = (e.target as HTMLElement).closest("[data-norm-handle]");
-      const el = normOf(e);
-      if (handle && el && matchMedia("(hover: none)").matches) {
+      const el = e.target as HTMLElement;
+      // Counters under article titles (lib/act-html.ts).
+      const hub = el.closest<HTMLButtonElement>("[data-hub]");
+      if (hub) {
+        if (hub.dataset.hub === "mentions")
+          window.dispatchEvent(
+            new CustomEvent(ACT_MENTIONS, {
+              detail: { article: hub.dataset.article },
+            }),
+          );
+        const box = hub.getAttribute("aria-controls");
+        const panel = box && document.getElementById(box);
+        if (panel) {
+          panel.hidden = !panel.hidden;
+          hub.setAttribute("aria-expanded", String(!panel.hidden));
+        }
+        return;
+      }
+      // Touch: a tap on a norm's number shows the menu button there.
+      const h = el.closest("[data-norm-handle]");
+      const norm = normOf(e);
+      if (h && norm && matchMedia("(hover: none)").matches) {
         e.preventDefault();
-        place(el);
+        place(norm);
       }
     };
     root.addEventListener("pointerover", onOver);
@@ -93,6 +157,39 @@ export default function NormActions({
     };
   }, [place]);
 
+  // Outside click and Escape close the menu; arrows move between its items.
+  useEffect(() => {
+    if (!open) return;
+    const items = () => [
+      ...(menu.current?.querySelectorAll<HTMLElement>(
+        "[role=menuitem]:not([aria-disabled=true])",
+      ) ?? []),
+    ];
+    items()[0]?.focus();
+    const onDown = (e: PointerEvent) => {
+      if (
+        !menu.current?.contains(e.target as Node) &&
+        e.target !== handle.current
+      )
+        close(false);
+    };
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key === "Escape") return close();
+      if (e.key !== "ArrowDown" && e.key !== "ArrowUp") return;
+      e.preventDefault();
+      const list = items();
+      const i = list.indexOf(document.activeElement as HTMLElement);
+      const next = e.key === "ArrowDown" ? i + 1 : i - 1;
+      list[(next + list.length) % list.length]?.focus();
+    };
+    document.addEventListener("pointerdown", onDown);
+    document.addEventListener("keydown", onKey);
+    return () => {
+      document.removeEventListener("pointerdown", onDown);
+      document.removeEventListener("keydown", onKey);
+    };
+  }, [open, close]);
+
   const anchor = target?.id ?? "";
   const norm = normFromAnchor(anchor);
 
@@ -103,73 +200,160 @@ export default function NormActions({
   async function copyQuote() {
     if (!target || !norm) return;
     const ref = citation(norm, act);
-    const open = act.lang === "en" ? "“" : "«";
-    const close = act.lang === "en" ? "”" : "»";
-    await copy(`${open}${quoteOf(target)}${close} (${ref})`);
+    const o = act.lang === "en" ? "“" : "«";
+    const c = act.lang === "en" ? "”" : "»";
+    await copy(`${o}${quoteOf(target)}${c} (${ref})`);
     setCopied("quote");
+  }
+  function askAi() {
+    if (!norm?.article) return;
+    const detail: AskFragmentDetail = {
+      question: t("fragmentQuestion", { ref: citation(norm, act) }),
+      focus: `${actId}:art${norm.article}`,
+    };
+    close(false);
+    window.dispatchEvent(new CustomEvent(ASK_FRAGMENT, { detail }));
   }
 
   if (!pos || !norm) return null;
-  const btn =
-    "inline-flex size-8 items-center justify-center rounded-[3px] text-muted hover:bg-surface-2 hover:text-fg focus-visible:text-fg";
+  const links = open && target ? linksOf(target) : [];
+  const item =
+    "flex w-full items-center gap-2.5 rounded-[3px] px-2.5 py-1.5 text-left text-sm hover:bg-surface-2 focus-visible:bg-surface-2 aria-disabled:text-muted aria-disabled:hover:bg-transparent";
   // Portalled to <body> so that page coordinates position it.
   return createPortal(
     <div
-      ref={bar}
-      role="toolbar"
-      aria-label={t("normActions")}
-      className="bg-surface border-border absolute z-10 hidden flex-col gap-0.5 rounded-[4px] border p-0.5 md:flex [@media(hover:none)]:flex"
+      className="absolute z-20 hidden font-sans md:block [@media(hover:none)]:block"
       style={{
         top: pos.top,
         left: `min(${pos.left + 8}px, calc(100vw - 3rem))`,
       }}
     >
       <button
+        ref={handle}
         type="button"
-        onClick={copyLink}
-        className={btn}
-        title={t("copyLink")}
-        aria-label={t("copyLink")}
-      >
-        {copied === "link" ? (
-          <CheckIcon className="size-4 text-[var(--ok)]" />
-        ) : (
-          <LinkIcon className="size-4" />
+        aria-haspopup="menu"
+        aria-expanded={open}
+        aria-label={t("normActions")}
+        title={t("normActions")}
+        onClick={() => {
+          if (open) return close();
+          openRef.current = true;
+          setOpen(true);
+        }}
+        className={cn(
+          "bg-surface border-border text-muted hover:text-fg inline-flex size-8 items-center justify-center rounded-[4px] border",
+          open && "border-fg text-fg",
         )}
-      </button>
-      <button
-        type="button"
-        onClick={copyQuote}
-        className={btn}
-        title={t("copyQuote")}
-        aria-label={t("copyQuote")}
       >
-        {copied === "quote" ? (
-          <CheckIcon className="size-4 text-[var(--ok)]" />
-        ) : (
-          <QuoteIcon className="size-4" />
-        )}
-      </button>
-      {norm.article && (
-        <button
-          type="button"
-          onClick={() =>
-            window.dispatchEvent(
-              new CustomEvent(ACT_MENTIONS, {
-                detail: { article: norm.article },
-              }),
-            )
-          }
-          className={btn}
-          title={t("showMentions")}
-          aria-label={t("showMentions")}
+        <svg
+          viewBox="0 0 24 24"
+          aria-hidden
+          className="size-4"
+          fill="currentColor"
         >
-          <BacklinkIcon className="size-4" />
-        </button>
+          <circle cx="12" cy="5" r="1.8" />
+          <circle cx="12" cy="12" r="1.8" />
+          <circle cx="12" cy="19" r="1.8" />
+        </svg>
+      </button>
+      {open && (
+        <div
+          ref={menu}
+          role="menu"
+          aria-label={t("normActions")}
+          className="bg-surface border-fg absolute top-9 right-0 w-72 rounded-[4px] border p-1 shadow-lg"
+        >
+          {norm.article && (
+            <button
+              type="button"
+              role="menuitem"
+              className={item}
+              onClick={() => {
+                close(false);
+                window.dispatchEvent(
+                  new CustomEvent(ACT_MENTIONS, {
+                    detail: { article: norm.article },
+                  }),
+                );
+              }}
+            >
+              <BacklinkIcon className="size-4 shrink-0" />
+              {t("menuMentions")}
+            </button>
+          )}
+          <button
+            type="button"
+            role="menuitem"
+            aria-disabled={links.length === 0}
+            aria-expanded={links.length ? showLinks : undefined}
+            className={item}
+            onClick={() => links.length && setShowLinks((v) => !v)}
+          >
+            <LinkIcon className="size-4 shrink-0" />
+            <span className="flex-1">{t("menuLinksFrom")}</span>
+            <span className="num text-muted text-xs">{links.length}</span>
+          </button>
+          {showLinks && (
+            <ul className="border-border mx-2 mb-1 max-h-56 overflow-y-auto border-l pl-2">
+              {links.map((l) => (
+                <li key={l.href}>
+                  <a
+                    role="menuitem"
+                    href={l.href}
+                    target={l.external ? "_blank" : undefined}
+                    rel={l.external ? "noopener noreferrer" : undefined}
+                    onClick={() => close(false)}
+                    className="text-primary block rounded-[3px] px-2 py-1 text-[13px] hover:underline"
+                  >
+                    {l.text}
+                  </a>
+                </li>
+              ))}
+            </ul>
+          )}
+          {ai && norm.article && (
+            <button
+              type="button"
+              role="menuitem"
+              className={item}
+              onClick={askAi}
+            >
+              <ChatIcon className="size-4 shrink-0" />
+              {t("menuAskAi")}
+            </button>
+          )}
+          <div className="border-border my-1 border-t" />
+          <button
+            type="button"
+            role="menuitem"
+            className={item}
+            onClick={copyLink}
+          >
+            {copied === "link" ? (
+              <CheckIcon className="size-4 shrink-0 text-[var(--ok)]" />
+            ) : (
+              <LinkIcon className="size-4 shrink-0" />
+            )}
+            {copied === "link" ? t("copied") : t("copyLink")}
+          </button>
+          <button
+            type="button"
+            role="menuitem"
+            className={item}
+            onClick={copyQuote}
+          >
+            {copied === "quote" ? (
+              <CheckIcon className="size-4 shrink-0 text-[var(--ok)]" />
+            ) : (
+              <QuoteIcon className="size-4 shrink-0" />
+            )}
+            {copied === "quote" ? t("copied") : t("copyQuote")}
+          </button>
+          <span aria-live="polite" className="sr-only">
+            {copied ? t("copied") : ""}
+          </span>
+        </div>
       )}
-      <span aria-live="polite" className="sr-only">
-        {copied ? t("copied") : ""}
-      </span>
     </div>,
     document.body,
   );

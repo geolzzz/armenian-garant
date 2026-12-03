@@ -38,7 +38,13 @@ export function loadAct(id: number): Promise<Act | null> {
 export async function retrieve(
   queries: string[],
   question: string,
-  opts: { lang: Lang; limit: number; today: string; scope?: number[] },
+  opts: {
+    lang: Lang;
+    limit: number;
+    today: string;
+    scope?: number[];
+    focus?: string;
+  },
 ): Promise<Source[]> {
   const engine = await getSearchEngine();
   const score = new Map<string, number>();
@@ -71,6 +77,11 @@ export async function retrieve(
       (a) => (a.base_id ?? a.arlis_id) === cit.codeBase,
     );
     if (hy) add(hy.arlis_id, `art-${cit.article}`, 0, 10);
+  }
+
+  if (opts.focus) {
+    const [id, art] = opts.focus.split(":art");
+    add(Number(id), `art-${art}`, 0, 20);
   }
 
   const ranked = [...score.entries()].sort((a, b) => b[1] - a[1]);

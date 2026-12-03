@@ -19,7 +19,12 @@ const fail = (
 /** The AI lawyer: answers as a stream of JSON lines (status, drafts, the checked answer). */
 export async function POST(request: NextRequest) {
   if (!aiConfigured()) return fail("not_configured", 503);
-  let body: { question?: unknown; locale?: unknown; actId?: unknown };
+  let body: {
+    question?: unknown;
+    locale?: unknown;
+    actId?: unknown;
+    focus?: unknown;
+  };
   try {
     body = await request.json();
   } catch {
@@ -46,6 +51,12 @@ export async function POST(request: NextRequest) {
     ];
   }
 
+  // "Ask AI about this fragment": the article the question is about goes first in the sources.
+  const focus =
+    typeof body.focus === "string" && /^\d+:art[\d.]+$/.test(body.focus)
+      ? body.focus
+      : undefined;
+
   const encoder = new TextEncoder();
   const signal = request.signal;
   const stream = new ReadableStream<Uint8Array>({
@@ -58,6 +69,7 @@ export async function POST(request: NextRequest) {
           lang: queryLang(question),
           locale,
           scope,
+          focus,
           signal,
         }))
           send(e);

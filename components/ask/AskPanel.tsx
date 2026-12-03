@@ -6,10 +6,30 @@ import { buttonClass } from "../ui/Button";
 import { ChatIcon, CloseIcon } from "../ui/icons";
 import AskChat from "./AskChat";
 
+/** Fired on window by a norm's menu: open the panel with a question about that norm. */
+export const ASK_FRAGMENT = "ask:fragment";
+export interface AskFragmentDetail {
+  question: string;
+  focus: string;
+}
+
 /** "Ask AI" in a document card: a side panel with the AI lawyer limited to this act. */
 export default function AskPanel({ actId }: { actId: number }) {
   const t = useTranslations("Ask");
   const [open, setOpen] = useState(false);
+  const [seed, setSeed] = useState<
+    (AskFragmentDetail & { key: number }) | undefined
+  >(undefined);
+
+  useEffect(() => {
+    const onAsk = (e: Event) => {
+      const d = (e as CustomEvent<AskFragmentDetail>).detail;
+      setSeed({ ...d, key: Date.now() });
+      setOpen(true);
+    };
+    window.addEventListener(ASK_FRAGMENT, onAsk);
+    return () => window.removeEventListener(ASK_FRAGMENT, onAsk);
+  }, []);
 
   useEffect(() => {
     if (!open) return;
@@ -59,7 +79,7 @@ export default function AskPanel({ actId }: { actId: number }) {
               </button>
             </div>
             <div className="flex-1 overflow-y-auto px-4 py-4">
-              <AskChat actId={actId} compact />
+              <AskChat actId={actId} compact seed={seed} />
             </div>
           </div>
         </div>

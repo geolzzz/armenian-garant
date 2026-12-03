@@ -167,3 +167,34 @@ export async function mentionsOf(
   inOtherActs.sort((a, z) => a.title.localeCompare(z.title) || byArticle(a, z));
   return { inThisAct, inOtherActs };
 }
+
+const countCache = new Map<number, Map<string, number>>();
+
+/**
+ * How many articles cite each article of an act (citing documents counted once, whatever their
+ * language; an article does not count references to itself). For the counters under titles.
+ */
+export async function citationCounts(
+  actId: number,
+): Promise<Map<string, number>> {
+  const idx = await getBacklinks();
+  const base = idx.baseOf.get(actId);
+  if (base === undefined) return new Map();
+  const hit = countCache.get(base);
+  if (hit) return hit;
+  const out = new Map<string, number>();
+  const prefix = `${base}:`;
+  for (const [key, list] of idx.byArticle) {
+    if (!key.startsWith(prefix)) continue;
+    const article = key.slice(prefix.length);
+    const citing = new Set<string>();
+    for (const m of list) {
+      const b = idx.baseOf.get(m.actId);
+      if (b === base && m.article === article) continue;
+      citing.add(`${b}:${m.article ?? m.actId}`);
+    }
+    if (citing.size) out.set(article, citing.size);
+  }
+  countCache.set(base, out);
+  return out;
+}

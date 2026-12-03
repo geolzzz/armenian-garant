@@ -1,6 +1,8 @@
 // The act's text: the first chunk comes with the page, the rest is fetched by ActChunks.
-import { getLocale, getTranslations } from "next-intl/server";
-import { actHtmlChunks } from "@/lib/act-html";
+import { connection } from "next/server";
+import { getLocale, getMessages, getTranslations } from "next-intl/server";
+import { actHtmlChunks, actHtmlLabels } from "@/lib/act-html";
+import { citationCounts } from "@/lib/xref/backlinks";
 import type { Act } from "@/lib/data/types";
 import type { XrefContext } from "@/lib/xref/resolve";
 import ActChunks from "./ActChunks";
@@ -15,11 +17,18 @@ export default async function ActBody({
 }) {
   const t = await getTranslations("Act");
   const locale = await getLocale();
-  const chunks = actHtmlChunks(act, xref, locale, {
-    repealed: t("repealed"),
-    annexes: t("annexes"),
-    onArlis: t("onArlis"),
-  });
+  await connection(); // "today" below decides which adopted changes are still ahead
+  const messages = await getMessages();
+  const chunks = actHtmlChunks(
+    act,
+    xref,
+    locale,
+    actHtmlLabels(messages.Act as Record<string, unknown>),
+    {
+      citations: await citationCounts(act.arlis_id),
+      today: new Date().toISOString().slice(0, 10),
+    },
+  );
   const empty =
     act.structure.length === 0 &&
     act.parts.length === 0 &&

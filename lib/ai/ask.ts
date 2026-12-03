@@ -34,6 +34,8 @@ export interface AskOptions {
   locale: string;
   /** Limit retrieval to these acts (the "Ask AI" panel of a document card). */
   scope?: number[];
+  /** Address of the article the question is about (233594:art15), put first. */
+  focus?: string;
   signal?: AbortSignal;
 }
 
@@ -154,6 +156,7 @@ export async function* ask(o: AskOptions): AsyncGenerator<AskEvent> {
       limit: round === 1 ? FIRST_ROUND : SECOND_ROUND,
       today,
       scope: o.scope,
+      focus: o.focus,
     });
     yield { t: "status", step: "answer", n: sources.length };
     if (!sources.length) break;
