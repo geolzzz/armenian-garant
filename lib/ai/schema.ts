@@ -117,3 +117,29 @@ export type AskEvent =
         | "failed"
         | "refused";
     };
+
+/** Search by meaning inside one document: the articles that answer, each with a reason. */
+export const DocPickSchema = z.object({
+  matches: z
+    .array(
+      z.object({
+        article: z
+          .string()
+          .describe("Article number exactly as in the list, e.g. 332 or 13.1"),
+        reason: z
+          .string()
+          .describe(
+            "Why this article fits, one short line in the language of the question",
+          ),
+      }),
+    )
+    .describe("Up to 5 articles, the best first; empty if none fits"),
+});
+export type DocPick = z.infer<typeof DocPickSchema>;
+
+export interface DocMatch {
+  article: string;
+  anchor: string;
+  title: string;
+  reason: string;
+}

@@ -13,14 +13,13 @@ import { readyTargets, type Target } from "./client";
 import { errorSummary, isAbort, isRateLimited, llm } from "./llm";
 import { normText } from "./norms";
 import { partialString } from "./partial-json";
-import { ASK_SYSTEM, REWRITE_SYSTEM } from "./prompts/ask";
+import { ASK_SYSTEM } from "./prompts/ask";
+import { rewriteQuestion } from "./rewrite";
 import {
   AnswerSchema,
-  RewriteSchema,
   type AskAnswer,
   type AskEvent,
   type ModelAnswer,
-  type Rewrite,
   type VerifiedCitation,
 } from "./schema";
 import {
@@ -40,32 +39,6 @@ export interface AskOptions {
 
 const FIRST_ROUND = 30;
 const SECOND_ROUND = 40;
-
-/** The first model in the chain that rewrites the question; null if none can. */
-async function rewrite(
-  targets: Target[],
-  question: string,
-  signal?: AbortSignal,
-): Promise<Rewrite | null> {
-  for (const t of targets) {
-    try {
-      const res = await llm(t).json({
-        system: REWRITE_SYSTEM,
-        user: question,
-        schema: RewriteSchema,
-        effort: "low",
-        maxTokens: 4000,
-        signal,
-      });
-      if (res) return res;
-    } catch (err) {
-      if (isAbort(err, signal)) throw err;
-      console.error(`[ask] ${t.label}: rewrite failed:`, errorSummary(err));
-    }
-  }
-  // Without the rewrite the question's own words still go to the index.
-  return null;
-}
 
 /** Streams the answer; yields drafts, returns the parsed answer (null when it cannot be read). */
 async function* answer(
@@ -157,7 +130,7 @@ export async function* ask(o: AskOptions): AsyncGenerator<AskEvent> {
   const targets = readyTargets();
 
   yield { t: "status", step: "rewrite" };
-  const rw = await rewrite(targets, o.question, o.signal);
+  const rw = await rewriteQuestion(o.question, o.signal, targets);
   let queries = [
     ...(rw?.hy ?? []),
     ...(rw?.other ?? []),

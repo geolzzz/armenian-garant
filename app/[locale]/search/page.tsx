@@ -6,11 +6,13 @@ import ActRow from "@/components/ActRow";
 import EmptyState from "@/components/EmptyState";
 import SearchBox from "@/components/SearchBox";
 import AdvancedSearch from "@/components/search/AdvancedSearch";
+import AiSearch from "@/components/search/AiSearch";
 import Highlighted from "@/components/search/Highlighted";
 import Skeleton from "@/components/ui/Skeleton";
 import { SearchIcon } from "@/components/ui/icons";
 import { ARTICLE } from "@/components/act/labels";
 import { Link } from "@/i18n/navigation";
+import { aiConfigured } from "@/lib/ai/client";
 import { getActFacets } from "@/lib/data";
 import type { ActListItem, ActSummary, Lang } from "@/lib/data/types";
 import { getSearchEngine, type SearchParams } from "@/lib/search";
@@ -21,6 +23,19 @@ type Props = PageProps<"/[locale]/search">;
 export async function generateMetadata(): Promise<Metadata> {
   const t = await getTranslations("Search");
   return { title: t("title") };
+}
+
+/**
+ * A query that reads like a question in plain words (not a reference, not a quoted phrase, at
+ * least three words or a question mark): the AI rewrite is worth a model call.
+ */
+function looksLikeQuestion(q: string): boolean {
+  if (/["«»“”]/.test(q)) return false;
+  const words = q
+    .trim()
+    .split(/\s+/)
+    .filter((w) => /\p{L}{2,}/u.test(w));
+  return words.length >= 3 || (q.trim().endsWith("?") && words.length >= 2);
 }
 
 /** Link to a norm that opens the act with the same words highlighted. */
@@ -219,6 +234,13 @@ async function Results({
               )}
             </section>
           )}
+
+          {!interp &&
+            !params.actId &&
+            aiConfigured() &&
+            looksLikeQuestion(params.q) && (
+              <AiSearch key={params.q} q={params.q} />
+            )}
 
           {res.acts.length > 0 && (
             <section aria-labelledby="acts-h">

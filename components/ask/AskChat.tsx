@@ -351,16 +351,31 @@ export default function AskChat({
   const [history, setHistory] = useState<AskAnswer[]>([]);
   const ctrl = useRef<AbortController | null>(null);
   const input = useRef<HTMLTextAreaElement>(null);
+  const submitRef = useRef<((question: string) => Promise<void>) | null>(null);
   const busy = !!run && !run.answer && !run.error;
 
   // History lives in localStorage, which the server cannot read: load it after mounting.
+  // A question passed in the address (/ask?q=…, from the search page) is asked at once.
   useEffect(() => {
-    const id = requestAnimationFrame(() => setHistory(readHistory()));
+    const id = requestAnimationFrame(() => {
+      setHistory(readHistory());
+      const passed = actId
+        ? null
+        : new URLSearchParams(window.location.search).get("q");
+      if (passed && passed.trim().length >= 3) {
+        setQ(passed);
+        void submitRef.current?.(passed);
+      }
+    });
     return () => {
       cancelAnimationFrame(id);
       ctrl.current?.abort();
     };
-  }, []);
+  }, [actId]);
+
+  useEffect(() => {
+    submitRef.current = submit;
+  });
 
   async function submit(question: string) {
     const text = question.trim();

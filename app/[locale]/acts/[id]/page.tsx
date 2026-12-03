@@ -1,3 +1,4 @@
+import { aiConfigured } from "@/lib/ai/client";
 import type { Metadata } from "next";
 import { getTranslations } from "next-intl/server";
 import { Suspense } from "react";
@@ -92,7 +93,11 @@ async function ActDetails({ params }: { params: Props["params"] }) {
         )}
         <div className="max-w-[46rem] min-w-0">
           <Suspense fallback={<div className="h-[74px]" />}>
-            <DocSearch actId={act.arlis_id} lang={act.lang} />
+            <DocSearch
+              actId={act.arlis_id}
+              lang={act.lang}
+              ai={aiConfigured()}
+            />
           </Suspense>
           <ActBody act={act} xref={xref} />
           <NormActions

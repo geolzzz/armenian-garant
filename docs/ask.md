@@ -35,6 +35,15 @@ Claude API (нативный структурный вывод) и любой Op
 модель, которая справилась. Расширенный повторный поиск — одна попытка, первой моделью, давшей
 читаемый ответ. В ответе сохраняется, какая модель его написала (`answer.model`).
 
+Проверенная настройка (NVIDIA): GLM-5.3-flash с `reasoning_effort: low` (с `medium` на 30 статьях
+он рассуждает 1,5 мин и не успевает ответить), за ним Nemotron Ultra:
+
+```bash
+AI_MODELS='[{"endpoint":"nvidia","model":"z-ai/glm-5.3-flash","extra":{"reasoning_effort":"low"}},{"endpoint":"nvidia","model":"nvidia/nemotron-3-ultra-550b-a55b"}]'
+```
+
+Короткая форма:
+
 ```bash
 NVIDIA_API_KEY=…   GEMINI_API_KEY=…
 AI_MODELS="nvidia:z-ai/glm-5.3-flash, nvidia:nvidia/nemotron-3-ultra-550b-a55b, gemini:gemini-2.5-flash"

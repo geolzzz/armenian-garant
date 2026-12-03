@@ -214,6 +214,13 @@
     "mentionsMore": "and {count} more"
   },
   "Search": {
+    "aiTitle": "AI picks by the meaning of the question",
+    "aiLoading": "AI is translating the question into the language of the law…",
+    "aiQueries": "Searched for:",
+    "aiNote": "The articles were found by searching the words AI suggested. Check the text of the norm.",
+    "aiFailed": "AI picks are unavailable right now; regular results are below.",
+    "aiNothing": "Nothing found for the words AI suggested.",
+    "aiAsk": "Ask the AI lawyer",
     "title": "Search",
     "lead": "Search by reference, by words from the text, or ask in plain words.",
     "results": "{count, plural, one {# match} other {# matches}} in {ms} ms",
@@ -317,6 +324,12 @@
     "editorial": "Editorial material"
   },
   "DocSearch": {
+    "semantic": "Find by meaning (AI)",
+    "semanticLoading": "AI is looking for matching articles…",
+    "semanticNone": "AI found no matching articles in this document.",
+    "semanticFailed": "Search by meaning is unavailable right now.",
+    "semanticNote": "Picked by AI: check the text of the article.",
+    "semanticTitle": "Articles by the meaning of the request",
     "placeholder": "Find in document: a word, a “phrase” or an article number",
     "label": "Search in document",
     "jumpTo": "Go to {target}",

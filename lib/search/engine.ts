@@ -636,6 +636,19 @@ export class SearchEngine {
     });
   }
 
+  /** Like rankArticles, with the display form of each hit (title, snippet, highlighted words). */
+  rankHits(
+    q: string,
+    p: SearchFilters & { prefer?: Lang; limit?: number; mode?: MatchMode } = {},
+  ): Hit[] {
+    const words = q.trim().slice(0, 300);
+    if (!words) return [];
+    const r = this.runText(words, { ...p, q: words, mode: p.mode ?? "any" });
+    return r.results
+      .slice(0, p.limit ?? 20)
+      .map((res) => this.toHit(res, r.wanted));
+  }
+
   /** Autocomplete. `direct` is set when the whole query is a reference: Enter opens it at once. */
   suggest(q: string, locale: Lang): { items: Suggestion[]; direct?: string } {
     const query = q.trim();
