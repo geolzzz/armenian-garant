@@ -11,7 +11,7 @@ export default function MobileMenu({
   links,
   children,
 }: {
-  links: { href: string; label: string }[];
+  links: { href: string; label: string; wide?: boolean }[];
   children?: React.ReactNode;
 }) {
   const t = useTranslations("Nav");

@@ -100,6 +100,19 @@ export interface Act {
   annexes: { title: string; text: string }[];
   editions: Edition[];
   relations: ActRelations;
+  /** Set on an AI translation (scripts/translate_acts.py): never official. */
+  ai_translation?: AiTranslationInfo;
+}
+
+export interface AiTranslationInfo {
+  model: string;
+  translated_at: string;
+  /** fetched_at of the Armenian text that was translated. */
+  source_fetched_at: string | null;
+  glossary_terms: number;
+  units: number;
+  /** Articles (unit keys) that could not be translated and stay in Armenian. */
+  untranslated: string[];
 }
 
 /** Entry of public/data/index.json. */
@@ -233,4 +246,8 @@ export interface DataSource {
   getFaq(id: string): Promise<FaqEntry | null>;
   getRelatedActs(ids: number[]): Promise<Record<number, RelatedAct>>;
   getRefIndex(): Promise<RefIndex>;
+  /** AI translation of an Armenian act (public/data/translations), null if there is none. */
+  getAiTranslation(originalId: number, lang: Lang): Promise<Act | null>;
+  /** Languages that have an AI translation, by Armenian act id. */
+  getAiTranslationIndex(): Promise<Record<number, Lang[]>>;
 }

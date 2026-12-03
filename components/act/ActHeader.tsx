@@ -14,10 +14,13 @@ const LANGS: Lang[] = ["hy", "ru", "en"];
 export default function ActHeader({
   act,
   versions,
+  aiLangs = [],
 }: {
   act: Act;
   /** The Armenian act and its translations present in the working set, by language. */
   versions: Partial<Record<Lang, ActListItem>>;
+  /** Languages with an AI translation (shown where there is no official one). */
+  aiLangs?: Lang[];
 }) {
   const t = useTranslations();
   const format = useFormatter();
@@ -128,6 +131,17 @@ export default function ActHeader({
               {LANGS.map((l) => {
                 const v = versions[l];
                 const current = l === act.lang;
+                if (!v && aiLangs.includes(l))
+                  return (
+                    <Link
+                      key={l}
+                      href={`/acts/${versions.hy?.arlis_id ?? act.arlis_id}/parallel?to=${l}`}
+                      title={t("Parallel.ai")}
+                      className="border-border-strong hover:border-fg rounded-[3px] border border-dashed px-2.5 py-1 font-medium"
+                    >
+                      {t("Parallel.langAi", { lang: t(`Lang.${l}`) })}
+                    </Link>
+                  );
                 if (!v)
                   return (
                     <span
@@ -155,6 +169,15 @@ export default function ActHeader({
                 );
               })}
             </nav>
+            {(LANGS.some((l) => l !== "hy" && versions[l]) ||
+              aiLangs.length > 0) && (
+              <Link
+                href={`/acts/${versions.hy?.arlis_id ?? act.arlis_id}/parallel${act.lang !== "hy" ? `?to=${act.lang}` : ""}`}
+                className="text-primary text-sm font-medium underline-offset-4 hover:underline"
+              >
+                {t("Parallel.open")}
+              </Link>
+            )}
           </div>
           <div className="flex flex-col gap-1.5">
             <label htmlFor="edition" className="text-muted text-sm">

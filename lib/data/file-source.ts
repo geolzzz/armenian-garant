@@ -1,6 +1,6 @@
 import "server-only";
 
-import { readFile } from "node:fs/promises";
+import { readdir, readFile } from "node:fs/promises";
 import path from "node:path";
 import { addressWithin, formatAddress, parseAddress } from "./address";
 import type {
@@ -206,6 +206,26 @@ export const fileSource: DataSource = {
   async getRefIndex(): Promise<RefIndex> {
     const refs = await loadRefs();
     return { numbers: refs.numbers, lawTitles: refs.law_titles };
+  },
+
+  async getAiTranslation(originalId: number, lang: Lang): Promise<Act | null> {
+    if (!Number.isInteger(originalId) || originalId <= 0 || lang === "hy") return null;
+    return readJson<Act>("translations", `${originalId}.${lang}.json`);
+  },
+
+  async getAiTranslationIndex(): Promise<Record<number, Lang[]>> {
+    let names: string[] = [];
+    try {
+      names = await readdir(path.join(DATA_DIR, "translations"));
+    } catch (err) {
+      if ((err as NodeJS.ErrnoException).code !== "ENOENT") throw err;
+    }
+    const out: Record<number, Lang[]> = {};
+    for (const n of names) {
+      const m = n.match(/^(\d+)\.(ru|en)\.json$/);
+      if (m) (out[Number(m[1])] ??= []).push(m[2] as Lang);
+    }
+    return out;
   },
 };
 

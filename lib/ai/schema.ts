@@ -143,3 +143,16 @@ export interface DocMatch {
   title: string;
   reason: string;
 }
+
+/** Translation of a piece of text (selection on the site, a user's own document). */
+export const TranslateSchema = z.object({
+  translation: z.string().describe("The full translation of the text"),
+});
+
+export type TranslateEvent =
+  | { t: "chunk"; i: number; n: number; text: string; checked: boolean }
+  | { t: "done"; from: Lang; to: Lang; terms: number }
+  | {
+      t: "error";
+      code: "not_configured" | "rate_limited" | "bad_request" | "failed";
+    };

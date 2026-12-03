@@ -2,7 +2,7 @@ import "server-only";
 
 import { cacheLife } from "next/cache";
 import { fileSource } from "./file-source";
-import type { ActListFilters, DataSource, Lang } from "./types";
+import type { Act, ActListFilters, DataSource, Lang } from "./types";
 
 // The only place that picks the implementation. Step 13 replaces fileSource
 // with a database-backed DataSource; components keep importing from here.
@@ -56,6 +56,30 @@ export async function getRelatedActs(ids: number[]) {
   "use cache";
   cacheLife("hours");
   return source.getRelatedActs(ids);
+}
+
+export async function getAiTranslation(originalId: number, lang: Lang) {
+  "use cache";
+  cacheLife("hours");
+  return source.getAiTranslation(originalId, lang);
+}
+
+export async function getAiTranslationIndex() {
+  "use cache";
+  cacheLife("hours");
+  return source.getAiTranslationIndex();
+}
+
+/**
+ * The translation to show next to an Armenian act: the official one from ARLIS when the working
+ * set has it, otherwise the AI translation, otherwise null.
+ */
+export async function getTranslationFor(original: Act, lang: Lang) {
+  const officialId = original.translations?.[lang];
+  const official = officialId ? await getAct(officialId) : null;
+  if (official) return { act: official, kind: "official" as const };
+  const ai = await getAiTranslation(original.arlis_id, lang);
+  return ai ? { act: ai, kind: "ai" as const } : null;
 }
 
 /** Large and read once per process by the source itself, so not put through "use cache". */

@@ -11,7 +11,7 @@ import TocPanel from "@/components/act/TocPanel";
 import EmptyState from "@/components/EmptyState";
 import { BookIcon } from "@/components/ui/icons";
 import { tocHtml } from "@/lib/act-html";
-import { getAct, getActList } from "@/lib/data";
+import { getAct, getActList, getAiTranslationIndex } from "@/lib/data";
 import { xrefContext } from "@/lib/xref/context";
 import type { ActListItem, Lang } from "@/lib/data/types";
 import ActSkeleton from "./skeleton";
@@ -55,6 +55,8 @@ async function ActDetails({ params }: { params: Props["params"] }) {
   const versions = await versionsOf(
     act.lang === "hy" ? act.arlis_id : act.original_id,
   );
+  const hyId = act.lang === "hy" ? act.arlis_id : act.original_id;
+  const aiLangs = (await getAiTranslationIndex())[hyId] ?? [];
   const hasToc = act.structure.length > 0;
   const xref = await xrefContext(act);
   // Base act of this document (a translation shares its Armenian original's base).
@@ -74,7 +76,7 @@ async function ActDetails({ params }: { params: Props["params"] }) {
 
   return (
     <div className="flex flex-col gap-6">
-      <ActHeader act={act} versions={versions} />
+      <ActHeader act={act} versions={versions} aiLangs={aiLangs} />
       <div
         className={
           hasToc

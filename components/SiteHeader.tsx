@@ -16,6 +16,7 @@ export default async function SiteHeader() {
     { href: "/search", label: t("Nav.search") },
     { href: "/ask", label: t("Nav.ask") },
     { href: "/faq", label: t("Nav.faq") },
+    { href: "/translate", label: t("Nav.translate"), wide: true },
   ];
 
   return (
