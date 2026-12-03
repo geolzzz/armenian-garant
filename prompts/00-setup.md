@@ -12,7 +12,7 @@
    Сейчас реализация читает JSON из `public/data/`. Сделай её так, чтобы позже её можно было заменить реализацией на базе данных без изменений в компонентах.
 5. Python-окружение для `scripts/`: `requirements.txt` (requests, httpx, beautifulsoup4, lxml, tqdm и что понадобится дальше), общий модуль `scripts/common/http.py` с лимитом 1 запрос/сек на домен, кэшем в `data/raw/`, повторами при ошибках и User-Agent из переменной окружения.
 6. `.env.example` с переменными: `AI_API_KEY`, `AI_MODEL`, `SCRAPER_USER_AGENT`.
-7. Пустые страницы-заглушки: главная, `/acts`, `/acts/[id]`, `/search`, `/ask`, `/faq`.
+7. Пустые страницы-заглушки: главная, `/acts`, `/acts/[id]`, `/search`, `/ask`, `/faq`, `/check`, `/changes`.
 
 ## Готово, когда
 
