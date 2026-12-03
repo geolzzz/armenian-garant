@@ -1,0 +1,1461 @@
+{
+ "generated_from": "public/data: ARLIS originals and official translations (article/chapter titles)",
+ "model": "z-ai/glm-5.3-flash",
+ "count": 80,
+ "disputed": 4,
+ "terms": [
+  {
+   "hy": "անցումային դրույթներ",
+   "ru": "переходные положения",
+   "en": "transitional provisions",
+   "en_source": "official",
+   "variants": {},
+   "seen": 1,
+   "freq": 1345,
+   "disputed": false,
+   "review": [],
+   "sources": [
+    {
+     "act": 218572,
+     "kind": "article",
+     "number": "66"
+    }
+   ]
+  },
+  {
+   "hy": "պետական տուրք",
+   "ru": "государственная пошлина",
+   "en": "state duty",
+   "en_source": "official",
+   "variants": {},
+   "seen": 1,
+   "freq": 965,
+   "disputed": false,
+   "review": [],
+   "sources": [
+    {
+     "act": 218572,
+     "kind": "article",
+     "number": "6"
+    }
+   ]
+  },
+  {
+   "hy": "ապրանքային նշան",
+   "ru": "товарный знак",
+   "en": "trademark",
+   "en_source": "official",
+   "variants": {},
+   "seen": 1,
+   "freq": 708,
+   "disputed": false,
+   "review": [],
+   "sources": [
+    {
+     "act": 218572,
+     "kind": "article",
+     "number": "8"
+    }
+   ]
+  },
+  {
+   "hy": "օրենքի ուժի մեջ մտնել",
+   "ru": "вступление закона в силу",
+   "en": "entry into force of the law",
+   "en_source": "official",
+   "variants": {},
+   "seen": 1,
+   "freq": 393,
+   "disputed": false,
+   "review": [],
+   "sources": [
+    {
+     "act": 218572,
+     "kind": "article",
+     "number": "67"
+    }
+   ]
+  },
+  {
+   "hy": "ընդհանուր դրույթներ",
+   "ru": "общие положения",
+   "en": "general provisions",
+   "en_source": "official",
+   "variants": {},
+   "seen": 1,
+   "freq": 142,
+   "disputed": false,
+   "review": [],
+   "sources": [
+    {
+     "act": 218999,
+     "kind": "chapter",
+     "number": "1"
+    }
+   ]
+  },
+  {
+   "hy": "պետական գրանցամատյան",
+   "ru": "государственный реестр",
+   "en": "state register",
+   "en_source": "official",
+   "variants": {},
+   "seen": 1,
+   "freq": 90,
+   "disputed": false,
+   "review": [],
+   "sources": [
+    {
+     "act": 218572,
+     "kind": "article",
+     "number": "50"
+    }
+   ]
+  },
+  {
+   "hy": "հիմնական հասկացություն",
+   "ru": "основное понятие",
+   "en": "main concept",
+   "en_source": "official",
+   "variants": {},
+   "seen": 1,
+   "freq": 74,
+   "disputed": false,
+   "review": [],
+   "sources": [
+    {
+     "act": 218572,
+     "kind": "article",
+     "number": "2"
+    }
+   ]
+  },
+  {
+   "hy": "ապրանքային նշանի գրանցում",
+   "ru": "регистрация товарного знака",
+   "en": "registration of a trademark",
+   "en_source": "official",
+   "variants": {},
+   "seen": 1,
+   "freq": 64,
+   "disputed": false,
+   "review": [],
+   "sources": [
+    {
+     "act": 218572,
+     "kind": "chapter",
+     "number": "8"
+    }
+   ]
+  },
+  {
+   "hy": "կոլեկտիվ նշան",
+   "ru": "коллективный знак",
+   "en": "collective mark",
+   "en_source": "official",
+   "variants": {},
+   "seen": 1,
+   "freq": 48,
+   "disputed": false,
+   "review": [],
+   "sources": [
+    {
+     "act": 218572,
+     "kind": "chapter",
+     "number": "7"
+    }
+   ]
+  },
+  {
+   "hy": "օրենքի կարգավորման առարկա",
+   "ru": "предмет регулирования закона",
+   "en": "subject matter of the law",
+   "en_source": "official",
+   "variants": {},
+   "seen": 1,
+   "freq": 44,
+   "disputed": false,
+   "review": [],
+   "sources": [
+    {
+     "act": 218999,
+     "kind": "article",
+     "number": "1"
+    }
+   ]
+  },
+  {
+   "hy": "ապրանքային նշանի հայտ",
+   "ru": "заявка на товарный знак",
+   "en": "application for a trademark",
+   "en_source": "official",
+   "variants": {},
+   "seen": 1,
+   "freq": 40,
+   "disputed": false,
+   "review": [],
+   "sources": [
+    {
+     "act": 218572,
+     "kind": "article",
+     "number": "40"
+    }
+   ]
+  },
+  {
+   "hy": "օրենքի նպատակ",
+   "ru": "цель закона",
+   "en": "objectives of the law",
+   "en_source": "official",
+   "variants": {},
+   "seen": 1,
+   "freq": 34,
+   "disputed": false,
+   "review": [],
+   "sources": [
+    {
+     "act": 218572,
+     "kind": "article",
+     "number": "1"
+    }
+   ]
+  },
+  {
+   "hy": "հավաստագրային նշան",
+   "ru": "сертификационный знак",
+   "en": "certification mark",
+   "en_source": "official",
+   "variants": {},
+   "seen": 2,
+   "freq": 30,
+   "disputed": false,
+   "review": [],
+   "sources": [
+    {
+     "act": 218572,
+     "kind": "chapter",
+     "number": "7"
+    },
+    {
+     "act": 218572,
+     "kind": "article",
+     "number": "39"
+    }
+   ]
+  },
+  {
+   "hy": "հիմնական դրույթներ",
+   "ru": "основные положения",
+   "en": "main provisions",
+   "en_source": "official",
+   "variants": {},
+   "seen": 1,
+   "freq": 28,
+   "disputed": false,
+   "review": [],
+   "sources": [
+    {
+     "act": 218572,
+     "kind": "chapter",
+     "number": "1"
+    }
+   ]
+  },
+  {
+   "hy": "լիցենզիայի տրամադրում",
+   "ru": "предоставление лицензии",
+   "en": "issuance of licence",
+   "en_source": "official",
+   "variants": {},
+   "seen": 1,
+   "freq": 23,
+   "disputed": false,
+   "review": [],
+   "sources": [
+    {
+     "act": 218572,
+     "kind": "article",
+     "number": "27"
+    }
+   ]
+  },
+  {
+   "hy": "միջազգային հայտ",
+   "ru": "международная заявка",
+   "en": "international application",
+   "en_source": "official",
+   "variants": {},
+   "seen": 1,
+   "freq": 22,
+   "disputed": false,
+   "review": [],
+   "sources": [
+    {
+     "act": 218572,
+     "kind": "article",
+     "number": "58"
+    }
+   ]
+  },
+  {
+   "hy": "ապրանքային նշանի օգտագործում",
+   "ru": "использование товарного знака",
+   "en": "use of the trademark",
+   "en_source": "official",
+   "variants": {},
+   "seen": 1,
+   "freq": 19,
+   "disputed": false,
+   "review": [],
+   "sources": [
+    {
+     "act": 218572,
+     "kind": "article",
+     "number": "17"
+    }
+   ]
+  },
+  {
+   "hy": "հայտի ներկայացման թվական",
+   "ru": "дата подачи заявки",
+   "en": "date of filing the application",
+   "en_source": "official",
+   "variants": {},
+   "seen": 1,
+   "freq": 18,
+   "disputed": false,
+   "review": [],
+   "sources": [
+    {
+     "act": 218572,
+     "kind": "article",
+     "number": "41"
+    }
+   ]
+  },
+  {
+   "hy": "ապրանքային նշանի գրանցման գործողության ժամկետ",
+   "ru": "срок действия регистрации товарного знака",
+   "en": "validity period of registration of a trademark",
+   "en_source": "official",
+   "variants": {},
+   "seen": 1,
+   "freq": 13,
+   "disputed": false,
+   "review": [],
+   "sources": [
+    {
+     "act": 218572,
+     "kind": "article",
+     "number": "18"
+    }
+   ]
+  },
+  {
+   "hy": "կոլեկտիվ նշանի օգտագործման կանոնակարգ",
+   "ru": "регламент использования коллективного знака",
+   "en": "regulation on the use of a collective mark",
+   "en_source": "official",
+   "variants": {},
+   "seen": 1,
+   "freq": 13,
+   "disputed": false,
+   "review": [],
+   "sources": [
+    {
+     "act": 218572,
+     "kind": "article",
+     "number": "33"
+    }
+   ]
+  },
+  {
+   "hy": "ապրանքային նշանի իրավական պահպանություն",
+   "ru": "правовая охрана товарного знака",
+   "en": "legal protection of a trademark",
+   "en_source": "official",
+   "variants": {},
+   "seen": 1,
+   "freq": 9,
+   "disputed": false,
+   "review": [],
+   "sources": [
+    {
+     "act": 218572,
+     "kind": "article",
+     "number": "7"
+    }
+   ]
+  },
+  {
+   "hy": "իրավունքների վերականգնում",
+   "ru": "восстановление прав",
+   "en": "restoration of rights",
+   "en_source": "official",
+   "variants": {},
+   "seen": 1,
+   "freq": 9,
+   "disputed": false,
+   "review": [],
+   "sources": [
+    {
+     "act": 218572,
+     "kind": "article",
+     "number": "54"
+    }
+   ]
+  },
+  {
+   "hy": "հայտի հրապարակում",
+   "ru": "опубликование заявки",
+   "en": "publication of application",
+   "en_source": "official",
+   "variants": {},
+   "seen": 1,
+   "freq": 9,
+   "disputed": false,
+   "review": [],
+   "sources": [
+    {
+     "act": 218572,
+     "kind": "article",
+     "number": "44"
+    }
+   ]
+  },
+  {
+   "hy": "ապրանքային նշանի նկատմամբ բացառիկ իրավունք",
+   "ru": "исключительное право на товарный знак",
+   "en": "exclusive right to a trademark",
+   "en_source": "official",
+   "variants": {},
+   "seen": 1,
+   "freq": 8,
+   "disputed": false,
+   "review": [],
+   "sources": [
+    {
+     "act": 218572,
+     "kind": "article",
+     "number": "12"
+    }
+   ]
+  },
+  {
+   "hy": "առաջնության իրավունք",
+   "ru": "право приоритета",
+   "en": "right to priority",
+   "en_source": "official",
+   "variants": {},
+   "seen": 1,
+   "freq": 8,
+   "disputed": false,
+   "review": [],
+   "sources": [
+    {
+     "act": 218572,
+     "kind": "article",
+     "number": "42"
+    }
+   ]
+  },
+  {
+   "hy": "հանրահայտ ապրանքային նշան",
+   "ru": "общеизвестный товарный знак",
+   "en": "generally known trademark",
+   "en_source": "official",
+   "variants": {},
+   "seen": 1,
+   "freq": 8,
+   "disputed": false,
+   "review": [],
+   "sources": [
+    {
+     "act": 218572,
+     "kind": "chapter",
+     "number": "6"
+    }
+   ]
+  },
+  {
+   "hy": "ծանուցման ժամկետ",
+   "ru": "срок уведомления",
+   "en": "time limit for notification",
+   "en_source": "official",
+   "variants": {},
+   "seen": 1,
+   "freq": 7,
+   "disputed": false,
+   "review": [],
+   "sources": [
+    {
+     "act": 218572,
+     "kind": "article",
+     "number": "6.1"
+    }
+   ]
+  },
+  {
+   "hy": "ապրանքային նշանը հանրահայտ ճանաչել",
+   "ru": "признание товарного знака общеизвестным",
+   "en": "declaring a trademark as generally known",
+   "en_source": "official",
+   "variants": {},
+   "seen": 1,
+   "freq": 6,
+   "disputed": false,
+   "review": [],
+   "sources": [
+    {
+     "act": 218572,
+     "kind": "article",
+     "number": "31"
+    }
+   ]
+  },
+  {
+   "hy": "կոլեկտիվ նշաններ",
+   "ru": "коллективные знаки",
+   "en": "collective marks",
+   "en_source": "official",
+   "variants": {},
+   "seen": 1,
+   "freq": 6,
+   "disputed": false,
+   "review": [],
+   "sources": [
+    {
+     "act": 218572,
+     "kind": "article",
+     "number": "32"
+    }
+   ]
+  },
+  {
+   "hy": "ապրանքային նշանի գրանցման վկայագիր",
+   "ru": "свидетельство о регистрации товарного знака",
+   "en": "registering certificate of a trademark",
+   "en_source": "official",
+   "variants": {},
+   "seen": 1,
+   "freq": 5,
+   "disputed": false,
+   "review": [],
+   "sources": [
+    {
+     "act": 218572,
+     "kind": "article",
+     "number": "49"
+    }
+   ]
+  },
+  {
+   "hy": "ապրանքային նշանից հրաժարվել",
+   "ru": "отказ от товарного знака",
+   "en": "waiving a trademark",
+   "en_source": "official",
+   "variants": {},
+   "seen": 1,
+   "freq": 5,
+   "disputed": false,
+   "review": [],
+   "sources": [
+    {
+     "act": 218572,
+     "kind": "article",
+     "number": "20"
+    }
+   ]
+  },
+  {
+   "hy": "դիսկլամացիա",
+   "ru": "дискламация",
+   "en": "disclaimer",
+   "en_source": "official",
+   "variants": {},
+   "seen": 1,
+   "freq": 4,
+   "disputed": false,
+   "review": [],
+   "sources": [
+    {
+     "act": 218572,
+     "kind": "article",
+     "number": "11"
+    }
+   ]
+  },
+  {
+   "hy": "կոլեկտիվ նշանի օգտագործման կանոնակարգի փոփոխություն",
+   "ru": "изменение регламента использования коллективного знака",
+   "en": "amendment to the regulation on the use of a collective mark",
+   "en_source": "official",
+   "variants": {},
+   "seen": 1,
+   "freq": 4,
+   "disputed": false,
+   "review": [],
+   "sources": [
+    {
+     "act": 218572,
+     "kind": "article",
+     "number": "35"
+    }
+   ]
+  },
+  {
+   "hy": "ապրանքային նշանը պետական գրանցամատյանից հանել",
+   "ru": "исключение товарного знака из государственного реестра",
+   "en": "removing a trademark from the state register",
+   "en_source": "official",
+   "variants": {},
+   "seen": 1,
+   "freq": 3,
+   "disputed": false,
+   "review": [],
+   "sources": [
+    {
+     "act": 218572,
+     "kind": "article",
+     "number": "53"
+    }
+   ]
+  },
+  {
+   "hy": "հայտի նախնական փորձաքննություն",
+   "ru": "предварительная экспертиза заявки",
+   "en": "preliminary expert examination of the application",
+   "en_source": "official",
+   "variants": {},
+   "seen": 1,
+   "freq": 3,
+   "disputed": false,
+   "review": [],
+   "sources": [
+    {
+     "act": 218572,
+     "kind": "article",
+     "number": "43"
+    }
+   ]
+  },
+  {
+   "hy": "միջազգային գրանցման գործողություն",
+   "ru": "действие международной регистрации",
+   "en": "validity of international registration",
+   "en_source": "official",
+   "variants": {},
+   "seen": 1,
+   "freq": 3,
+   "disputed": false,
+   "review": [],
+   "sources": [
+    {
+     "act": 218572,
+     "kind": "article",
+     "number": "63"
+    }
+   ]
+  },
+  {
+   "hy": "ապրանքային նշանի նկատմամբ իրավունքների դադարում",
+   "ru": "прекращение прав в отношении товарного знака",
+   "en": "termination of rights over a trademark",
+   "en_source": "official",
+   "variants": {},
+   "seen": 1,
+   "freq": 2,
+   "disputed": false,
+   "review": [],
+   "sources": [
+    {
+     "act": 218572,
+     "kind": "chapter",
+     "number": "4"
+    }
+   ]
+  },
+  {
+   "hy": "ապրանքային նշանի նկատմամբ իրավունքների փոխանցում",
+   "ru": "передача прав в отношении товарного знака",
+   "en": "transfer of rights to a trademark",
+   "en_source": "official",
+   "variants": {},
+   "seen": 1,
+   "freq": 2,
+   "disputed": false,
+   "review": [],
+   "sources": [
+    {
+     "act": 218572,
+     "kind": "chapter",
+     "number": "5"
+    }
+   ]
+  },
+  {
+   "hy": "ապրանքային նշանների իրավական պահպանություն",
+   "ru": "правовая охрана товарных знаков",
+   "en": "legal protection of trademarks",
+   "en_source": "official",
+   "variants": {},
+   "seen": 1,
+   "freq": 2,
+   "disputed": false,
+   "review": [],
+   "sources": [
+    {
+     "act": 218572,
+     "kind": "chapter",
+     "number": "2"
+    }
+   ]
+  },
+  {
+   "hy": "ապրանքային նշանների մասին օրենսդրություն",
+   "ru": "законодательство о товарных знаках",
+   "en": "legislation on trademarks",
+   "en_source": "official",
+   "variants": {},
+   "seen": 1,
+   "freq": 2,
+   "disputed": false,
+   "review": [],
+   "sources": [
+    {
+     "act": 218572,
+     "kind": "article",
+     "number": "3"
+    }
+   ]
+  },
+  {
+   "hy": "ապրանքային նշանների միջազգային գրանցում",
+   "ru": "международная регистрация товарных знаков",
+   "en": "international registration of trademarks",
+   "en_source": "official",
+   "variants": {},
+   "seen": 1,
+   "freq": 2,
+   "disputed": false,
+   "review": [],
+   "sources": [
+    {
+     "act": 218572,
+     "kind": "chapter",
+     "number": "10"
+    }
+   ]
+  },
+  {
+   "hy": "բացառիկ իրավունքի սահմանափակում",
+   "ru": "ограничение исключительного права",
+   "en": "restriction on the exclusive right",
+   "en_source": "official",
+   "variants": {},
+   "seen": 1,
+   "freq": 2,
+   "disputed": false,
+   "review": [],
+   "sources": [
+    {
+     "act": 218572,
+     "kind": "article",
+     "number": "13"
+    }
+   ]
+  },
+  {
+   "hy": "իրավունքներից զրկելու հիմքեր",
+   "ru": "основания для лишения прав",
+   "en": "grounds for deprivation of rights",
+   "en_source": "official",
+   "variants": {},
+   "seen": 1,
+   "freq": 2,
+   "disputed": false,
+   "review": [],
+   "sources": [
+    {
+     "act": 218572,
+     "kind": "article",
+     "number": "37"
+    }
+   ]
+  },
+  {
+   "hy": "հայտի ըստ էության փորձաքննություն",
+   "ru": "экспертиза заявки по существу",
+   "en": "expert examination of application as to substance",
+   "en_source": "official",
+   "variants": {},
+   "seen": 1,
+   "freq": 2,
+   "disputed": false,
+   "review": [],
+   "sources": [
+    {
+     "act": 218572,
+     "kind": "article",
+     "number": "45"
+    }
+   ]
+  },
+  {
+   "hy": "հետագա նշումների մասին դիմում",
+   "ru": "заявление о последующих обозначениях",
+   "en": "application on further marks",
+   "en_source": "official",
+   "variants": {},
+   "seen": 1,
+   "freq": 2,
+   "disputed": false,
+   "review": [],
+   "sources": [
+    {
+     "act": 218572,
+     "kind": "article",
+     "number": "61"
+    }
+   ]
+  },
+  {
+   "hy": "հիմնադրամների մասին օրենսդրություն",
+   "ru": "законодательство о фондах",
+   "en": "legislation on foundations",
+   "en_source": "official",
+   "variants": {},
+   "seen": 1,
+   "freq": 2,
+   "disputed": false,
+   "review": [],
+   "sources": [
+    {
+     "act": 218999,
+     "kind": "article",
+     "number": "2"
+    }
+   ]
+  },
+  {
+   "hy": "պետական լիազոր մարմնի գործառույթ",
+   "ru": "функции государственного уполномоченного органа",
+   "en": "functions of the state authorised body",
+   "en_source": "official",
+   "variants": {},
+   "seen": 1,
+   "freq": 2,
+   "disputed": false,
+   "review": [],
+   "sources": [
+    {
+     "act": 218572,
+     "kind": "article",
+     "number": "5"
+    }
+   ]
+  },
+  {
+   "hy": "օտարերկրյա անձանց իրավունքներ",
+   "ru": "права иностранных лиц",
+   "en": "rights of foreign persons",
+   "en_source": "official",
+   "variants": {},
+   "seen": 1,
+   "freq": 2,
+   "disputed": false,
+   "review": [],
+   "sources": [
+    {
+     "act": 218572,
+     "kind": "article",
+     "number": "4"
+    }
+   ]
+  },
+  {
+   "hy": "ապրանքային նշանի ազգային գրանցման փոխարինում միջազգային գրանցումով",
+   "ru": "замена национальной регистрации товарного знака международной регистрацией",
+   "en": "substituting a national registration of a trademark with an international registration",
+   "en_source": "official",
+   "variants": {},
+   "seen": 1,
+   "freq": 1,
+   "disputed": false,
+   "review": [],
+   "sources": [
+    {
+     "act": 218572,
+     "kind": "article",
+     "number": "64"
+    }
+   ]
+  },
+  {
+   "hy": "ապրանքային նշանի գրանցման անվավերության բացարձակ հիմք",
+   "ru": "безусловные основания недействительности регистрации товарного знака",
+   "en": "absolute grounds for invalidity of the registration of a trademark",
+   "en_source": "official",
+   "variants": {},
+   "seen": 1,
+   "freq": 1,
+   "disputed": false,
+   "review": [],
+   "sources": [
+    {
+     "act": 218572,
+     "kind": "article",
+     "number": "22"
+    }
+   ]
+  },
+  {
+   "hy": "ապրանքային նշանի գրանցման անվավերության հարաբերական հիմք",
+   "ru": "относительные основания недействительности регистрации товарного знака",
+   "en": "relative grounds for invalidity of the registration of a trademark",
+   "en_source": "official",
+   "variants": {},
+   "seen": 1,
+   "freq": 1,
+   "disputed": false,
+   "review": [],
+   "sources": [
+    {
+     "act": 218572,
+     "kind": "article",
+     "number": "23"
+    }
+   ]
+  },
+  {
+   "hy": "ապրանքային նշանի գրանցման գործընթաց",
+   "ru": "процесс регистрации товарного знака",
+   "en": "process of registration of a trademark",
+   "en_source": "official",
+   "variants": {},
+   "seen": 1,
+   "freq": 1,
+   "disputed": false,
+   "review": [],
+   "sources": [
+    {
+     "act": 218572,
+     "kind": "chapter",
+     "number": "9"
+    }
+   ]
+  },
+  {
+   "hy": "ապրանքային նշանի գրանցման գործողության ժամկետի երկարաձգում",
+   "ru": "продление срока действия регистрации товарного знака",
+   "en": "extending the validity period of registration of a trademark",
+   "en_source": "official",
+   "variants": {},
+   "seen": 1,
+   "freq": 1,
+   "disputed": false,
+   "review": [],
+   "sources": [
+    {
+     "act": 218572,
+     "kind": "article",
+     "number": "19"
+    }
+   ]
+  },
+  {
+   "hy": "ապրանքային նշանի գրանցման չեղյալ ճանաչում",
+   "ru": "признание регистрации товарного знака аннулированной",
+   "en": "revoking the registration of a trademark",
+   "en_source": "official",
+   "variants": {},
+   "seen": 1,
+   "freq": 1,
+   "disputed": false,
+   "review": [],
+   "sources": [
+    {
+     "act": 218572,
+     "kind": "article",
+     "number": "21"
+    }
+   ]
+  },
+  {
+   "hy": "ապրանքային նշանի գրանցում օտարերկրյա պետություններում",
+   "ru": "регистрация товарного знака в иностранных государствах",
+   "en": "registration of a trademark in foreign states",
+   "en_source": "official",
+   "variants": {},
+   "seen": 1,
+   "freq": 1,
+   "disputed": false,
+   "review": [],
+   "sources": [
+    {
+     "act": 218572,
+     "kind": "article",
+     "number": "56"
+    }
+   ]
+  },
+  {
+   "hy": "ապրանքային նշանի գրանցումը մերժելու բացարձակ հիմք",
+   "ru": "безусловные основания для отказа в регистрации товарного знака",
+   "en": "absolute grounds for rejecting the registration of a trademark",
+   "en_source": "official",
+   "variants": {},
+   "seen": 1,
+   "freq": 1,
+   "disputed": false,
+   "review": [],
+   "sources": [
+    {
+     "act": 218572,
+     "kind": "article",
+     "number": "9"
+    }
+   ]
+  },
+  {
+   "hy": "ապրանքային նշանի գրանցումը մերժելու հարաբերական հիմք",
+   "ru": "относительные основания для отказа в регистрации товарного знака",
+   "en": "relative grounds for rejecting the registration of a trademark",
+   "en_source": "official",
+   "variants": {},
+   "seen": 1,
+   "freq": 1,
+   "disputed": false,
+   "review": [],
+   "sources": [
+    {
+     "act": 218572,
+     "kind": "article",
+     "number": "10"
+    }
+   ]
+  },
+  {
+   "hy": "ապրանքային նշանի գրանցումը չեղյալ ճանաչելու և անվավեր ճանաչելու հետևանքներ",
+   "ru": "последствия признания регистрации товарного знака аннулированной и недействительной",
+   "en": "consequences of revoking the registration of a trademark and declaring it as invalid",
+   "en_source": "official",
+   "variants": {},
+   "seen": 1,
+   "freq": 1,
+   "disputed": false,
+   "review": [],
+   "sources": [
+    {
+     "act": 218572,
+     "kind": "article",
+     "number": "25"
+    }
+   ]
+  },
+  {
+   "hy": "ապրանքային նշանի հիշատակում բառարաններում",
+   "ru": "упоминание товарного знака в словарях",
+   "en": "mentioning the trademark in dictionaries",
+   "en_source": "official",
+   "variants": {},
+   "seen": 1,
+   "freq": 1,
+   "disputed": false,
+   "review": [],
+   "sources": [
+    {
+     "act": 218572,
+     "kind": "article",
+     "number": "15"
+    }
+   ]
+  },
+  {
+   "hy": "ապրանքային նշանի նկատմամբ իրավունքների գրավադրում",
+   "ru": "залог прав в отношении товарного знака",
+   "en": "pledge of rights to a trademark",
+   "en_source": "official",
+   "variants": {},
+   "seen": 1,
+   "freq": 1,
+   "disputed": false,
+   "review": [],
+   "sources": [
+    {
+     "act": 218572,
+     "kind": "article",
+     "number": "28"
+    }
+   ]
+  },
+  {
+   "hy": "ապրանքային նշանի նկատմամբ իրավունքների սպառում",
+   "ru": "исчерпание прав в отношении товарного знака",
+   "en": "exhaustion of rights to the trademark",
+   "en_source": "official",
+   "variants": {},
+   "seen": 1,
+   "freq": 1,
+   "disputed": false,
+   "review": [],
+   "sources": [
+    {
+     "act": 218572,
+     "kind": "article",
+     "number": "14"
+    }
+   ]
+  },
+  {
+   "hy": "ապրանքային նշանի պահպանության ժամկետ",
+   "ru": "срок охраны товарного знака",
+   "en": "time limit for protection of a trademark",
+   "en_source": "official",
+   "variants": {},
+   "seen": 1,
+   "freq": 1,
+   "disputed": false,
+   "review": [],
+   "sources": [
+    {
+     "act": 218572,
+     "kind": "chapter",
+     "number": "3"
+    }
+   ]
+  },
+  {
+   "hy": "գրանցման անվավերության հիմքեր",
+   "ru": "основания недействительности регистрации",
+   "en": "grounds for invalidity of registration",
+   "en_source": "official",
+   "variants": {},
+   "seen": 1,
+   "freq": 1,
+   "disputed": false,
+   "review": [],
+   "sources": [
+    {
+     "act": 218572,
+     "kind": "article",
+     "number": "38"
+    }
+   ]
+  },
+  {
+   "hy": "գրանցումը մերժելու կամ մասնակի գրանցման մասին որոշման բողոքարկում",
+   "ru": "обжалование решения об отказе в регистрации или о частичной регистрации",
+   "en": "appealing a decision on rejecting the registration or on partial registration",
+   "en_source": "official",
+   "variants": {},
+   "seen": 1,
+   "freq": 1,
+   "disputed": false,
+   "review": [],
+   "sources": [
+    {
+     "act": 218572,
+     "kind": "article",
+     "number": "47"
+    }
+   ]
+  },
+  {
+   "hy": "գրանցված կամ հայտարկված ապրանքային նշանի նկատմամբ իրավունքների փոխանցում",
+   "ru": "передача прав в отношении зарегистрированного или заявленного товарного знака",
+   "en": "transfer of rights over a registered or claimed trademark",
+   "en_source": "official",
+   "variants": {},
+   "seen": 1,
+   "freq": 1,
+   "disputed": false,
+   "review": [],
+   "sources": [
+    {
+     "act": 218572,
+     "kind": "article",
+     "number": "26"
+    }
+   ]
+  },
+  {
+   "hy": "դիտողությունների և առարկությունների քննարկում",
+   "ru": "рассмотрение замечаний и возражений",
+   "en": "consideration of remarks and objections",
+   "en_source": "official",
+   "variants": {},
+   "seen": 1,
+   "freq": 1,
+   "disputed": false,
+   "review": [],
+   "sources": [
+    {
+     "act": 218572,
+     "kind": "article",
+     "number": "46"
+    }
+   ]
+  },
+  {
+   "hy": "ժամկետների երկարաձգում և բաց թողնված ժամկետների վերականգնում",
+   "ru": "продление сроков и восстановление пропущенных сроков",
+   "en": "extension of time limits and restoration of missed time limits",
+   "en_source": "official",
+   "variants": {},
+   "seen": 1,
+   "freq": 1,
+   "disputed": false,
+   "review": [],
+   "sources": [
+    {
+     "act": 218572,
+     "kind": "article",
+     "number": "55"
+    }
+   ]
+  },
+  {
+   "hy": "իրավունքների պահպանության համար հայց ներկայացնել",
+   "ru": "подача иска о защите прав",
+   "en": "filing a claim for protection of rights",
+   "en_source": "official",
+   "variants": {},
+   "seen": 1,
+   "freq": 1,
+   "disputed": false,
+   "review": [],
+   "sources": [
+    {
+     "act": 218572,
+     "kind": "article",
+     "number": "36"
+    }
+   ]
+  },
+  {
+   "hy": "կոլեկտիվ նշանի գրանցման մերժում",
+   "ru": "отказ в регистрации коллективного знака",
+   "en": "rejection of registration of a collective mark",
+   "en_source": "official",
+   "variants": {},
+   "seen": 1,
+   "freq": 1,
+   "disputed": false,
+   "review": [],
+   "sources": [
+    {
+     "act": 218572,
+     "kind": "article",
+     "number": "34"
+    }
+   ]
+  },
+  {
+   "hy": "հայտում և պետական գրանցամատյանում փոփոխություններ կատարել",
+   "ru": "внесение изменений в заявку и государственный реестр",
+   "en": "making changes in the application or the state register",
+   "en_source": "official",
+   "variants": {},
+   "seen": 1,
+   "freq": 1,
+   "disputed": false,
+   "review": [],
+   "sources": [
+    {
+     "act": 218572,
+     "kind": "article",
+     "number": "52"
+    }
+   ]
+  },
+  {
+   "hy": "հանրահայտ ապրանքային նշանի իրավական պահպանության ծավալ",
+   "ru": "объем правовой охраны общеизвестного товарного знака",
+   "en": "scope of legal protection of a generally known trademark",
+   "en_source": "official",
+   "variants": {},
+   "seen": 1,
+   "freq": 1,
+   "disputed": false,
+   "review": [],
+   "sources": [
+    {
+     "act": 218572,
+     "kind": "article",
+     "number": "30"
+    }
+   ]
+  },
+  {
+   "hy": "հանրահայտ ապրանքային նշանի իրավական պահպանություն",
+   "ru": "правовая охрана общеизвестного товарного знака",
+   "en": "legal protection of a generally known trademark",
+   "en_source": "official",
+   "variants": {},
+   "seen": 1,
+   "freq": 1,
+   "disputed": false,
+   "review": [],
+   "sources": [
+    {
+     "act": 218572,
+     "kind": "article",
+     "number": "29"
+    }
+   ]
+  },
+  {
+   "hy": "միջազգային գրանցման համար վճարներ",
+   "ru": "выплаты за международную регистрацию",
+   "en": "fees for international registration",
+   "en_source": "official",
+   "variants": {},
+   "seen": 1,
+   "freq": 1,
+   "disputed": false,
+   "review": [],
+   "sources": [
+    {
+     "act": 218572,
+     "kind": "article",
+     "number": "59"
+    }
+   ]
+  },
+  {
+   "hy": "միջազգային գրանցման հետ կապված գործընթաց",
+   "ru": "процесс, связанный с международной регистрацией",
+   "en": "process related to the international registration",
+   "en_source": "official",
+   "variants": {},
+   "seen": 1,
+   "freq": 1,
+   "disputed": false,
+   "review": [],
+   "sources": [
+    {
+     "act": 218572,
+     "kind": "article",
+     "number": "62"
+    }
+   ]
+  },
+  {
+   "hy": "միջազգային գրանցման փոխակերպում ազգային հայտի",
+   "ru": "преобразование международной регистрации в национальную заявку",
+   "en": "transformation of an international registration into a national application",
+   "en_source": "official",
+   "variants": {},
+   "seen": 1,
+   "freq": 1,
+   "disputed": false,
+   "review": [],
+   "sources": [
+    {
+     "act": 218572,
+     "kind": "article",
+     "number": "65"
+    }
+   ]
+  },
+  {
+   "hy": "միջազգային հայտի ստուգման գործընթաց պետական լիազոր մարմնում",
+   "ru": "процесс проверки международной заявки в государственном уполномоченном органе",
+   "en": "process of verification of the international application in the state authorised body",
+   "en_source": "official",
+   "variants": {},
+   "seen": 1,
+   "freq": 1,
+   "disputed": false,
+   "review": [],
+   "sources": [
+    {
+     "act": 218572,
+     "kind": "article",
+     "number": "60"
+    }
+   ]
+  },
+  {
+   "hy": "անցումային դրույթներ և օրենքի ուժի մեջ մտնել",
+   "ru": "переходные положения и вступление закона в силу",
+   "en": "transitional provisions and entry into force of the law",
+   "en_source": "official",
+   "variants": {},
+   "seen": 1,
+   "freq": 0,
+   "disputed": true,
+   "review": [
+    "not_in_source"
+   ],
+   "sources": [
+    {
+     "act": 218572,
+     "kind": "chapter",
+     "number": "11"
+    }
+   ]
+  },
+  {
+   "hy": "ապրանքային նշանի իրավատիրոջ թույլտվություն",
+   "ru": "разрешение правообладателя товарного знака",
+   "en": "authorisation by the rightholder of the trademark",
+   "en_source": "official",
+   "variants": {},
+   "seen": 1,
+   "freq": 0,
+   "disputed": true,
+   "review": [
+    "not_in_source"
+   ],
+   "sources": [
+    {
+     "act": 218572,
+     "kind": "article",
+     "number": "16"
+    }
+   ]
+  },
+  {
+   "hy": "իրավատիրոջ անգործունեության հետևանքով իրավունքների սահմանափակում",
+   "ru": "ограничение прав вследствие бездеятельности правообладателя",
+   "en": "restriction of rights due to the inaction of the rightholder",
+   "en_source": "official",
+   "variants": {},
+   "seen": 1,
+   "freq": 0,
+   "disputed": true,
+   "review": [
+    "not_in_source"
+   ],
+   "sources": [
+    {
+     "act": 218572,
+     "kind": "article",
+     "number": "24"
+    }
+   ]
+  },
+  {
+   "hy": "հայտի կամ գրանցման բաժանում (զատում)",
+   "ru": "разделение (отделение) заявки или регистрации",
+   "en": "division (separation) of an application or registration",
+   "en_source": "official",
+   "variants": {},
+   "seen": 1,
+   "freq": 0,
+   "disputed": true,
+   "review": [
+    "not_in_source"
+   ],
+   "sources": [
+    {
+     "act": 218572,
+     "kind": "article",
+     "number": "51"
+    }
+   ]
+  }
+ ]
+}
