@@ -9,7 +9,8 @@ import type { Act, Lang } from "../data/types";
 import { normAnchor } from "../search/citation";
 import { styleOf } from "../xref/context";
 import { loadAct, retrieve, sourcesForModel, type Source } from "./context";
-import { errorSummary, isAbort, llm } from "./llm";
+import { readyTargets, type Target } from "./client";
+import { errorSummary, isAbort, isRateLimited, llm } from "./llm";
 import { normText } from "./norms";
 import { partialString } from "./partial-json";
 import { ASK_SYSTEM, REWRITE_SYSTEM } from "./prompts/ask";
@@ -40,34 +41,40 @@ export interface AskOptions {
 const FIRST_ROUND = 30;
 const SECOND_ROUND = 40;
 
+/** The first model in the chain that rewrites the question; null if none can. */
 async function rewrite(
+  targets: Target[],
   question: string,
   signal?: AbortSignal,
 ): Promise<Rewrite | null> {
-  try {
-    return await llm().json({
-      system: REWRITE_SYSTEM,
-      user: question,
-      schema: RewriteSchema,
-      effort: "low",
-      maxTokens: 4000,
-      signal,
-    });
-  } catch (err) {
-    if (isAbort(err, signal)) throw err;
-    // Without the rewrite the question's own words still go to the index.
-    console.error("[ask] rewrite failed:", errorSummary(err));
-    return null;
+  for (const t of targets) {
+    try {
+      const res = await llm(t).json({
+        system: REWRITE_SYSTEM,
+        user: question,
+        schema: RewriteSchema,
+        effort: "low",
+        maxTokens: 4000,
+        signal,
+      });
+      if (res) return res;
+    } catch (err) {
+      if (isAbort(err, signal)) throw err;
+      console.error(`[ask] ${t.label}: rewrite failed:`, errorSummary(err));
+    }
   }
+  // Without the rewrite the question's own words still go to the index.
+  return null;
 }
 
 /** Streams the answer; yields drafts, returns the parsed answer (null when it cannot be read). */
 async function* answer(
+  t: Target,
   question: string,
   sources: Source[],
   signal?: AbortSignal,
 ): AsyncGenerator<AskEvent, ModelAnswer | "refused" | null> {
-  const gen = llm().stream({
+  const gen = llm(t).stream({
     system: ASK_SYSTEM,
     user: `${sourcesForModel(sources)}\n\n<question>\n${question}\n</question>`,
     schema: AnswerSchema,
@@ -147,9 +154,10 @@ async function baseDate(): Promise<string> {
 export async function* ask(o: AskOptions): AsyncGenerator<AskEvent> {
   const today = new Date().toISOString().slice(0, 10);
   const id = crypto.randomUUID();
+  const targets = readyTargets();
 
   yield { t: "status", step: "rewrite" };
-  const rw = await rewrite(o.question, o.signal);
+  const rw = await rewrite(targets, o.question, o.signal);
   let queries = [
     ...(rw?.hy ?? []),
     ...(rw?.other ?? []),
@@ -158,7 +166,14 @@ export async function* ask(o: AskOptions): AsyncGenerator<AskEvent> {
   ];
 
   let rejected = 0;
+  let tried = 0;
+  let lastError: unknown = null;
+  let refused = false;
+  // Models that gave a readable answer in round 1; round 2 (wider search) asks the first of them.
+  const readable: Target[] = [];
   for (const round of [1, 2]) {
+    const chain = round === 1 ? targets : readable.slice(0, 1);
+    if (!chain.length) break;
     if (round === 2) yield { t: "status", step: "retry" };
     else yield { t: "status", step: "search" };
     const sources = await retrieve(queries, o.question, {
@@ -170,50 +185,81 @@ export async function* ask(o: AskOptions): AsyncGenerator<AskEvent> {
     yield { t: "status", step: "answer", n: sources.length };
     if (!sources.length) break;
 
-    const gen = answer(o.question, sources, o.signal);
-    let res: IteratorResult<AskEvent, ModelAnswer | "refused" | null>;
-    while (!(res = await gen.next()).done) yield res.value;
-    const model = res.value;
-    if (model === "refused") {
-      yield { t: "error", code: "refused" };
-      return;
+    const moreQueries: string[] = [];
+    for (const target of chain) {
+      if (tried++ && round === 1) yield { t: "status", step: "recheck" };
+      let model: ModelAnswer | "refused" | null;
+      try {
+        const gen = answer(target, o.question, sources, o.signal);
+        let res: IteratorResult<AskEvent, ModelAnswer | "refused" | null>;
+        while (!(res = await gen.next()).done) yield res.value;
+        model = res.value;
+      } catch (err) {
+        if (isAbort(err, o.signal)) throw err;
+        console.error(`[ask] ${target.label}: failed:`, errorSummary(err));
+        lastError = err;
+        continue;
+      }
+      if (model === "refused") {
+        refused = true;
+        continue;
+      }
+      if (!model) continue;
+      if (round === 1) readable.push(target);
+
+      yield { t: "status", step: "verify" };
+      const checked = await verifyCitations(model.citations, loadAct, today);
+      rejected += checked.rejected.length;
+      if (checked.rejected.length)
+        console.warn(
+          `[ask] ${target.label}: rejected citations`,
+          JSON.stringify(
+            checked.rejected.map((r) => ({
+              ...r,
+              quote: model.citations[r.n - 1]?.quote.slice(0, 160),
+            })),
+          ),
+        );
+
+      if (checked.kept.length) {
+        const citations = await Promise.all(
+          checked.kept.map((c, i) => present(c, i + 1, o.lang, o.locale)),
+        );
+        const keptOld = checked.kept.map((c) => c.n);
+        yield {
+          t: "done",
+          answer: {
+            id,
+            question: o.question,
+            lang: o.lang,
+            status: "ok",
+            short: renumberMarkers(model.short, keptOld),
+            explanation: renumberMarkers(model.explanation, keptOld),
+            citations,
+            caveats: model.caveats.map((x) => renumberMarkers(x, keptOld)),
+            missing: model.missing.map((x) => renumberMarkers(x, keptOld)),
+            rejected,
+            asOf: await baseDate(),
+            model: target.label,
+          },
+        };
+        return;
+      }
+      moreQueries.push(...model.more_queries);
     }
-    if (!model) break;
+    // Nothing survived: one more round with the queries the models asked for and a wider net.
+    queries = [...new Set([...moreQueries, ...queries])];
+  }
 
-    yield { t: "status", step: "verify" };
-    const checked = await verifyCitations(model.citations, loadAct, today);
-    rejected += checked.rejected.length;
-    if (checked.rejected.length)
-      console.warn(
-        "[ask] rejected citations",
-        JSON.stringify(checked.rejected),
-      );
-
-    if (checked.kept.length) {
-      const citations = await Promise.all(
-        checked.kept.map((c, i) => present(c, i + 1, o.lang, o.locale)),
-      );
-      const keptOld = checked.kept.map((c) => c.n);
+  // No model could be asked at all: report the failure instead of "not found".
+  if (!readable.length && (lastError || refused)) {
+    if (refused && !lastError) yield { t: "error", code: "refused" };
+    else
       yield {
-        t: "done",
-        answer: {
-          id,
-          question: o.question,
-          lang: o.lang,
-          status: "ok",
-          short: renumberMarkers(model.short, keptOld),
-          explanation: renumberMarkers(model.explanation, keptOld),
-          citations,
-          caveats: model.caveats.map((x) => renumberMarkers(x, keptOld)),
-          missing: model.missing.map((x) => renumberMarkers(x, keptOld)),
-          rejected,
-          asOf: await baseDate(),
-        },
+        t: "error",
+        code: isRateLimited(lastError) ? "rate_limited" : "failed",
       };
-      return;
-    }
-    // Nothing survived: one more round with the queries the model asked for and a wider net.
-    queries = [...model.more_queries, ...queries];
+    return;
   }
 
   const answerNotFound: AskAnswer = {
@@ -228,6 +274,7 @@ export async function* ask(o: AskOptions): AsyncGenerator<AskEvent> {
     missing: [],
     rejected,
     asOf: await baseDate(),
+    model: "",
   };
   yield { t: "done", answer: answerNotFound };
 }

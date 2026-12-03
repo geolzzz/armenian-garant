@@ -96,12 +96,14 @@ export interface AskAnswer {
   rejected: number;
   /** Date of the newest text in the base. */
   asOf: string;
+  /** endpoint:model that wrote the answer (empty when nothing was found). */
+  model: string;
 }
 
 export type AskEvent =
   | {
       t: "status";
-      step: "rewrite" | "search" | "answer" | "verify" | "retry";
+      step: "rewrite" | "search" | "answer" | "verify" | "retry" | "recheck";
       n?: number;
     }
   | { t: "draft"; short: string; explanation: string }

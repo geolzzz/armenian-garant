@@ -6,15 +6,7 @@ import Anthropic from "@anthropic-ai/sdk";
 import { betaZodOutputFormat } from "@anthropic-ai/sdk/helpers/beta/zod";
 import { zodOutputFormat } from "@anthropic-ai/sdk/helpers/zod";
 import type { z } from "zod";
-import {
-  aiApiKey,
-  aiBaseUrl,
-  aiExtraBody,
-  aiModel,
-  aiProvider,
-  anthropicClient,
-  fallbackParams,
-} from "./client";
+import { fallbackParams, type Target } from "./client";
 import {
   jsonInstruction,
   parseModelJson,
@@ -55,11 +47,30 @@ export function isAbort(err: unknown, signal?: AbortSignal): boolean {
 
 // --- Claude API -----------------------------------------------------------------------------
 
-const anthropic: Llm = {
+const g = globalThis as { __anthropic?: Map<string, Anthropic> };
+
+function anthropicClient(t: Target): Anthropic {
+  g.__anthropic ??= new Map();
+  const key = `${t.baseUrl}|${t.apiKey}`;
+  let c = g.__anthropic.get(key);
+  if (!c) {
+    c = new Anthropic({
+      apiKey: t.apiKey,
+      authToken: null,
+      baseURL: t.baseUrl,
+      timeout: 120_000,
+      maxRetries: 2,
+    });
+    g.__anthropic.set(key, c);
+  }
+  return c;
+}
+
+const anthropic = (t: Target): Llm => ({
   async json(r) {
-    const res = await anthropicClient().messages.parse(
+    const res = await anthropicClient(t).messages.parse(
       {
-        model: aiModel(),
+        model: t.model,
         max_tokens: r.maxTokens,
         system: r.system,
         output_config: { effort: r.effort, format: zodOutputFormat(r.schema) },
@@ -71,8 +82,8 @@ const anthropic: Llm = {
   },
 
   async *stream(r) {
-    const model = aiModel();
-    const stream = anthropicClient().beta.messages.stream(
+    const model = t.model;
+    const stream = anthropicClient(t).beta.messages.stream(
       {
         model,
         max_tokens: r.maxTokens,
@@ -106,7 +117,7 @@ const anthropic: Llm = {
       refused: false,
     };
   },
-};
+});
 
 // --- OpenAI-compatible chat completions (NVIDIA NIM, DeepSeek, vLLM, …) ----------------------
 
@@ -136,17 +147,21 @@ class ApiError extends Error {
   }
 }
 
+/** Targets whose server rejected reasoning_effort. */
+const noEffort = new Set<string>();
+
 async function post(
+  t: Target,
   body: Record<string, unknown>,
   signal?: AbortSignal,
 ): Promise<Response> {
   for (let attempt = 0; ; attempt++) {
-    const res = await fetch(`${aiBaseUrl()}/chat/completions`, {
+    const res = await fetch(`${t.baseUrl}/chat/completions`, {
       method: "POST",
       headers: {
         "content-type": "application/json",
         accept: "text/event-stream",
-        authorization: `Bearer ${aiApiKey()}`,
+        authorization: `Bearer ${t.apiKey ?? ""}`,
       },
       body: JSON.stringify(body),
       signal: AbortSignal.any([
@@ -156,13 +171,27 @@ async function post(
     });
     if (res.ok) return res;
     const text = await res.text().catch(() => "");
+    // A server that does not know reasoning_effort: ask again without it, and remember.
+    if (
+      res.status === 400 &&
+      "reasoning_effort" in body &&
+      /reasoning_effort/i.test(text)
+    ) {
+      noEffort.add(t.label);
+      delete body.reasoning_effort;
+      attempt--;
+      continue;
+    }
     const retry = res.status === 429 || res.status >= 500;
     if (!retry || attempt >= RETRIES) throw new ApiError(res.status, text);
     await new Promise((ok) => setTimeout(ok, 1500 * 2 ** attempt));
   }
 }
 
-function requestBody<T>(r: StructuredRequest<T>): Record<string, unknown> {
+function requestBody<T>(
+  t: Target,
+  r: StructuredRequest<T>,
+): Record<string, unknown> {
   const mode = jsonMode();
   const format =
     mode === "json_schema"
@@ -176,7 +205,7 @@ function requestBody<T>(r: StructuredRequest<T>): Record<string, unknown> {
         ? { response_format: { type: "json_object" } }
         : {};
   return {
-    model: aiModel(),
+    model: t.model,
     messages: [
       {
         role: "system",
@@ -186,26 +215,30 @@ function requestBody<T>(r: StructuredRequest<T>): Record<string, unknown> {
     ],
     max_tokens: maxTokens(r.maxTokens),
     temperature: r.effort === "low" ? 0.3 : 0.6,
+    // How long the model may reason: without a limit some models spend the whole budget on it.
+    ...(noEffort.has(t.label) ? {} : { reasoning_effort: r.effort }),
     stream: true,
     ...format,
-    ...aiExtraBody(),
+    ...t.extraBody,
   };
 }
 
 interface ChunkChoice {
-  delta?: { content?: string | null };
+  delta?: { content?: string | null; reasoning_content?: string | null };
   finish_reason?: string | null;
 }
 
 /** Reads the event stream; yields the visible content (reasoning is skipped) as it grows. */
 async function* chat<T>(
+  t: Target,
   r: StructuredRequest<T>,
 ): AsyncGenerator<string, { text: string; finish: string | null }> {
-  const res = await post(requestBody(r), r.signal);
+  const res = await post(t, requestBody(t, r), r.signal);
   if (!res.body) throw new Error("empty response body");
   let buffer = "";
   let text = "";
   let finish: string | null = null;
+  let reasoning = 0;
   const reader = res.body.pipeThrough(new TextDecoderStream()).getReader();
   for (;;) {
     const { done, value: chunk } = await reader.read();
@@ -221,6 +254,7 @@ async function* chat<T>(
         continue;
       }
       if (choice?.finish_reason) finish = choice.finish_reason;
+      reasoning += choice?.delta?.reasoning_content?.length ?? 0;
       const piece = choice?.delta?.content;
       if (piece) {
         text += piece;
@@ -228,34 +262,49 @@ async function* chat<T>(
       }
     }
   }
+  if (finish !== "stop")
+    console.warn(
+      `[ai] ${t.label}: finish=${finish}, reasoning ${reasoning} chars, answer ${text.length} chars`,
+    );
   return { text, finish };
 }
 
-const openaiCompatible: Llm = {
+const openaiCompatible = (t: Target): Llm => ({
   async json(r) {
-    const gen = chat(r);
+    const gen = chat(t, r);
     let res: IteratorResult<string, { text: string; finish: string | null }>;
     while (!(res = await gen.next()).done);
     const parsed = parseModelJson(res.value.text, r.schema);
     if (!parsed)
-      console.error("[ai] output not parsed, finish:", res.value.finish);
+      console.error(
+        `[ai] ${t.label}: output not parsed, finish:`,
+        res.value.finish,
+        JSON.stringify(res.value.text.slice(0, 600)),
+      );
     return parsed;
   },
 
   async *stream(r) {
-    const gen = chat(r);
+    const gen = chat(t, r);
     let res: IteratorResult<string, { text: string; finish: string | null }>;
     while (!(res = await gen.next()).done) yield res.value;
     const { text, finish } = res.value;
     if (finish === "content_filter") return { parsed: null, refused: true };
     const parsed = parseModelJson(text, r.schema);
-    if (!parsed) console.error("[ai] answer not parsed, finish:", finish);
+    if (!parsed)
+      console.error(
+        `[ai] ${t.label}: answer not parsed, finish:`,
+        finish,
+        JSON.stringify(text.slice(0, 600)),
+      );
     return { parsed, refused: false };
   },
-};
+});
 
-export function llm(): Llm {
-  return aiProvider() === "openai-compatible" ? openaiCompatible : anthropic;
+export function llm(t: Target): Llm {
+  return t.provider === "openai-compatible"
+    ? openaiCompatible(t)
+    : anthropic(t);
 }
 
 /** Short description of an error for the log: never the request, which may hold the key. */

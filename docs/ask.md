@@ -23,36 +23,51 @@
 Промпты: `lib/ai/prompts/ask.ts`. Ключ читается только на сервере (`lib/ai/client.ts`,
 `server-only`); в клиентском бандле нет ни ключа, ни SDK.
 
-### Провайдер модели
+### Модели
 
-Два вида API (`lib/ai/llm.ts`, общий интерфейс «структурный ответ» / «потоковый ответ»):
+Два вида API за одним интерфейсом (`lib/ai/llm.ts`: «структурный ответ» и «потоковый ответ»):
+Claude API (нативный структурный вывод) и любой OpenAI-совместимый `/chat/completions`
+(NVIDIA NIM, Gemini, DeepSeek, vLLM). Проверка ссылок одна и та же для любой модели.
 
-| `AI_PROVIDER` | API | Модель по умолчанию | Адрес по умолчанию |
-|---|---|---|---|
-| `anthropic` (по умолчанию) | Claude API, нативный структурный вывод | `claude-opus-5-5` | `https://api.anthropic.com` |
-| `openai-compatible` | любой `/chat/completions`: NVIDIA NIM, DeepSeek, vLLM | `nvidia/nemotron-3.5-super-vl-120b-a12b` | `https://integrate.api.nvidia.com/v1` |
-
-Общие переменные: `AI_API_KEY`, `AI_MODEL`, `AI_BASE_URL`. Для `openai-compatible` ещё:
-
-- `AI_EXTRA_BODY` — JSON-объект, добавляется в каждый запрос. Для Nemotron:
-  `{"chat_template_kwargs":{"enable_thinking":true}}`.
-- `AI_JSON_MODE` — как просить JSON: `prompt` (по умолчанию: JSON Schema в системном промпте),
-  `json_object` или `json_schema` (`response_format`, если сервер его поддерживает).
-- `AI_MAX_TOKENS` (по умолчанию 16384), `AI_TIMEOUT_MS` (по умолчанию 300000).
-
-Рассуждения модели (`reasoning_content`, блоки `<think>`) не показываются и не разбираются. Ответ
-извлекается из текста (первый JSON-объект, в том числе внутри ```json) и проверяется схемой zod;
-пропущенные массивы считаются пустыми. Проверка ссылок одна и та же для любого провайдера.
-Для Claude включён серверный fallback при отказе модели (`fallbacks: "default"`).
-
-Пример для NVIDIA (ключ с build.nvidia.com, хранится только в окружении сервера, не в репозитории):
+**Цепочка моделей** (`AI_MODELS`). Модели пробуются по порядку: если модель упала, её ответ не
+разобрался или ни одна её ссылка не прошла проверку, вопрос получает следующая (в интерфейсе —
+«Ответ не прошёл проверку, спрашиваем другую модель»). Переформулировку вопроса делает первая
+модель, которая справилась. Расширенный повторный поиск — одна попытка, первой моделью, давшей
+читаемый ответ. В ответе сохраняется, какая модель его написала (`answer.model`).
 
 ```bash
-AI_PROVIDER=openai-compatible
-AI_API_KEY=…            # ключ NVIDIA
-AI_MODEL=nvidia/nemotron-3.5-super-vl-120b-a12b
-AI_EXTRA_BODY='{"chat_template_kwargs":{"enable_thinking":true}}'
+NVIDIA_API_KEY=…   GEMINI_API_KEY=…
+AI_MODELS="nvidia:z-ai/glm-5.3-flash, nvidia:nvidia/nemotron-3-ultra-550b-a55b, gemini:gemini-2.5-flash"
 ```
+
+| Endpoint | Адрес | Ключ |
+|---|---|---|
+| `nvidia` | `https://integrate.api.nvidia.com/v1` | `NVIDIA_API_KEY` (build.nvidia.com) |
+| `gemini` | `https://generativelanguage.googleapis.com/v1beta/openai` | `GEMINI_API_KEY` (aistudio.google.com) |
+| `deepseek` | `https://api.deepseek.com` | `DEEPSEEK_API_KEY` |
+| `anthropic` | `https://api.anthropic.com` | `AI_API_KEY` |
+| `default` | `AI_BASE_URL` / `AI_PROVIDER` | `AI_API_KEY` |
+
+Если модели нужны свои поля запроса, `AI_MODELS` задаётся JSON-массивом:
+`[{"endpoint":"nvidia","model":"…","extra":{"chat_template_kwargs":{"enable_thinking":false}}}]`.
+
+**Одна модель** (без `AI_MODELS`): `AI_PROVIDER` (`anthropic` по умолчанию или `openai-compatible`),
+`AI_API_KEY`, `AI_MODEL`, `AI_BASE_URL`, `AI_EXTRA_BODY` (JSON-поля для каждого запроса).
+
+Для OpenAI-совместимых API: схема ответа передаётся в системном промпте (`AI_JSON_MODE=prompt`,
+либо `json_object` / `json_schema` через `response_format`); `reasoning_effort` берётся из шага
+(`low` — переформулировка, `medium` — ответ), иначе модели с рассуждением тратят на него весь лимит;
+сервер, не знающий этот параметр, получает запрос повторно без него. Рассуждения
+(`reasoning_content`, `<think>`) не показываются. Ответ извлекается из текста (первый JSON-объект,
+в том числе внутри ```json) и проверяется схемой zod; пропущенные массивы считаются пустыми.
+`AI_MAX_TOKENS` (по умолчанию 16384), `AI_TIMEOUT_MS` (по умолчанию 300000).
+Для Claude включён серверный fallback при отказе модели (`fallbacks: "default"`).
+
+Сравнение моделей NVIDIA на армянском (дословное копирование статьи ТК и запросы для поиска,
+03.12.2026): точно копируют `z-ai/glm-5.3-flash` и `nvidia/nemotron-3-ultra-550b-a55b`;
+`nvidia/nemotron-3.5-super-vl-120b-a12b` вставляет в армянские слова латиницу и деванагари и
+зацикливается на переформулировке; `minimaxai/minimax-m3.1-flash` медленный (130 с) и ошибся в сроке;
+`moonshotai/kimi-k3.1-pro` вернул пустой ответ, `mistralai/mistral-large-4-1t-a52b` не ответил за 3 мин.
 
 Ограничение: 20 вопросов за 10 минут с одного адреса (`ASK_PER_10MIN`, `0` — без ограничения).
 Отзывы «полезно / неточно» пишутся в `data/feedback/YYYY-MM.jsonl` (не коммитится), история

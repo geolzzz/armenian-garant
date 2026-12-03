@@ -270,6 +270,7 @@
     "stepAnswer": "Reading {n} articles and writing the answer",
     "stepVerify": "Checking quotes against the text of the law",
     "stepRetry": "No fitting norms found, searching wider",
+    "stepRecheck": "The answer failed the check, asking another model",
     "checking": "Draft: references not checked yet",
     "norms": "Norms",
     "open": "Open",

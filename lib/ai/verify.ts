@@ -9,16 +9,24 @@ import { parseAddress } from "../data/address";
 import type { Act } from "../data/types";
 import { inForce, normText } from "./norms";
 
-/** Comparison form: NFC, one spelling of և, one kind of quote, dash and space. */
+/** Comparison form: NFC, one spelling of և and of each punctuation mark, one kind of space. */
 export function normalizeForQuote(s: string): string {
-  return s
-    .normalize("NFC")
-    .replace(/և/g, "եւ")
-    .replace(/[«»“”„"‘’'`]/g, '"')
-    .replace(/[‐‑‒–—―]/g, "-")
-    .replace(/[  -​ ]/g, " ")
-    .replace(/\s+/g, " ")
-    .trim();
+  return (
+    s
+      .normalize("NFC")
+      .replace(/և/g, "եւ")
+      // Armenian punctuation is typed both ways in the sources: full stop ։ or :, comma ՝ or `.
+      .replace(/։/g, ":")
+      .replace(/[՝´]/g, "`")
+      .replace(/․/g, ".")
+      // Emphasis, exclamation and question marks sit inside the word; a copy often drops them.
+      .replace(/[՛՜՞]/g, "")
+      .replace(/[«»“”„‚"‘’'՚]/g, '"')
+      .replace(/[‐‑‒–—―֊]/g, "-")
+      .replace(/[  -​ ]/g, " ")
+      .replace(/\s+/g, " ")
+      .trim()
+  );
 }
 
 /** Shortest quote (and fragment of a cut quote) that counts as a citation, in characters. */

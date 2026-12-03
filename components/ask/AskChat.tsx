@@ -48,6 +48,7 @@ const STEP_KEY = {
   answer: "stepAnswer",
   verify: "stepVerify",
   retry: "stepRetry",
+  recheck: "stepRecheck",
 } as const;
 
 const ERROR_KEY = {
@@ -405,7 +406,9 @@ export default function AskChat({
             patch({
               step: e.step,
               n: e.n,
-              ...(e.step === "retry" ? { draft: null } : {}),
+              ...(e.step === "retry" || e.step === "recheck"
+                ? { draft: null }
+                : {}),
             });
           else if (e.t === "draft")
             patch({ draft: { short: e.short, explanation: e.explanation } });

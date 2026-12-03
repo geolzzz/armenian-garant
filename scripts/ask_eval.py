@@ -79,8 +79,10 @@ def norm_text(address: str) -> str | None:
 
 def normalize(s: str) -> str:
     s = unicodedata.normalize("NFC", s).replace("և", "եւ")
-    s = re.sub(r"[«»“”„\"‘’'`]", '"', s)
-    s = re.sub(r"[‐‑‒–—―]", "-", s)
+    s = s.replace("։", ":").replace("՝", "`").replace("´", "`").replace("․", ".")
+    s = re.sub(r"[՛՜՞]", "", s)
+    s = re.sub(r"[«»“”„‚\"‘’'՚]", '"', s)
+    s = re.sub(r"[‐‑‒–—―֊]", "-", s)
     s = re.sub(r"[  -​ ]", " ", s)
     return re.sub(r"\s+", " ", s).strip()
 
@@ -146,8 +148,9 @@ def main() -> int:
             **x, "status": status, "cites": [c["address"] for c in cites], "bad": len(bad),
             "rejected": done["answer"]["rejected"] if done else 0, "hit": hit, "took": took,
             "short": done["answer"]["short"] if done else "",
+            "model": (done["answer"].get("model") or "") if done else "",
         })
-        print(f'{x["id"]:6} {status:9} hit={hit!s:5} cites={len(cites)} bad={len(bad)} {took:.0f}s', file=sys.stderr)
+        print(f'{x["id"]:6} {status:9} hit={hit!s:5} cites={len(cites)} bad={len(bad)} {took:.0f}s {rows[-1]["model"]}', file=sys.stderr)
 
     hits = sum(r["hit"] for r in rows)
     bad = sum(r["bad"] for r in rows)
@@ -161,13 +164,13 @@ def main() -> int:
         "(проверка этого скрипта, независимая от проверки сервера). «Норма найдена» — среди ссылок есть "
         "одна из ожидаемых статей.",
         "",
-        "| № | Кодекс | Язык | Вопрос | Ожидается | Ссылки в ответе | Убрано проверкой | Норма найдена | Время, с |",
-        "|---|---|---|---|---|---|---|---|---|",
+        "| № | Кодекс | Язык | Вопрос | Ожидается | Ссылки в ответе | Убрано проверкой | Норма найдена | Модель | Время, с |",
+        "|---|---|---|---|---|---|---|---|---|---|",
     ]
     for r in rows:
         lines.append(
             f'| {r["id"]} | {r["code"]} | {r["lang"]} | {r["q"]} | {", ".join(e.split(":")[1] for e in r["expect"])} '
-            f'| {", ".join(r["cites"]) or r["status"]} | {r.get("rejected", 0)} | {"да" if r["hit"] else "нет"} | {r["took"]:.0f} |'
+            f'| {", ".join(r["cites"]) or r["status"]} | {r.get("rejected", 0)} | {"да" if r["hit"] else "нет"} | {r.get("model") or "—"} | {r["took"]:.0f} |'
         )
     REPORT.write_text("\n".join(lines) + "\n", "utf-8")
     print(f"hits {hits}/{len(rows)}, unverified shown {bad}; report: {REPORT}", file=sys.stderr)
