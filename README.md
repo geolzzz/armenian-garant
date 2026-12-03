@@ -5,11 +5,22 @@
 
 ## Запуск
 
+Нужны Node.js 20.9+ (лучше 22 LTS) и Git.
+
 ```bash
-cp .env.example .env.local   # заполнить AI_API_KEY, AI_MODEL, SCRAPER_USER_AGENT
 npm install
 npm run dev                  # http://localhost:3000 (hy / ru / en)
 ```
+
+Сайт работает и без ключа ИИ: поиск, карточки, переводы из базы. ИИ-юрист, ИИ-поиск и перевод
+включаются, если в `.env.local` указан ключ (вписывайте его в файл сами, не в чат):
+
+```bash
+NVIDIA_API_KEY=ваш_ключ
+AI_MODELS='[{"endpoint":"nvidia","model":"z-ai/glm-5.3-flash","extra":{"reasoning_effort":"low"}},{"endpoint":"nvidia","model":"nvidia/nemotron-3-ultra-550b-a55b"}]'
+```
+
+Остальные переменные — в `.env.example`, подробности — `docs/ask.md`.
 
 Проверки: `npm run lint`, `npm run typecheck`, `npm run format:check`, `npm run build`.
 
