@@ -2,6 +2,34 @@
 import type { Lang, StructureNode } from "@/lib/data/types";
 import { cn } from "../ui/cn";
 import { nodeId, nodeLabel } from "./labels";
+import type { TocItem } from "./TocFilter";
+
+/** Flat list of the structure for the TOC filter, each item with its enclosing chapter. */
+export function flattenToc(structure: StructureNode[], lang: Lang): TocItem[] {
+  const out: TocItem[] = [];
+  const walk = (nodes: StructureNode[], path: string, context?: string) =>
+    nodes.forEach((n, i) => {
+      const p = `${path}.${i}`.replace(/^\./, "");
+      const label = nodeLabel(n, lang);
+      out.push({
+        id: nodeId(n, p),
+        kind: n.kind as TocItem["kind"],
+        number: n.number,
+        label,
+        title: n.title ?? "",
+        context,
+        repealed: n.status === "repealed",
+      });
+      if (n.children?.length)
+        walk(
+          n.children,
+          p,
+          n.kind === "article" ? context : `${label}. ${n.title ?? ""}`.trim(),
+        );
+    });
+  walk(structure, "");
+  return out;
+}
 
 function Items({
   nodes,

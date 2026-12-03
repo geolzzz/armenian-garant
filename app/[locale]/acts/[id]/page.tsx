@@ -3,7 +3,9 @@ import { getTranslations } from "next-intl/server";
 import { Suspense } from "react";
 import ActHeader from "@/components/act/ActHeader";
 import ActText from "@/components/act/ActText";
-import ActToc from "@/components/act/ActToc";
+import ActToc, { flattenToc } from "@/components/act/ActToc";
+import DocSearch from "@/components/act/DocSearch";
+import TocFilter from "@/components/act/TocFilter";
 import EmptyState from "@/components/EmptyState";
 import { BookIcon } from "@/components/ui/icons";
 import { getAct, getActList } from "@/lib/data";
@@ -50,6 +52,7 @@ async function ActDetails({ params }: { params: Props["params"] }) {
     act.lang === "hy" ? act.arlis_id : act.original_id,
   );
   const hasToc = act.structure.length > 0;
+  const tocItems = hasToc ? flattenToc(act.structure, act.lang) : [];
 
   return (
     <div className="flex flex-col gap-6">
@@ -69,18 +72,25 @@ async function ActDetails({ params }: { params: Props["params"] }) {
                 {t("contents")}
               </summary>
               <div className="max-h-[60vh] overflow-y-auto px-2 pb-3">
-                <ActToc structure={act.structure} lang={act.lang} />
+                <TocFilter items={tocItems}>
+                  <ActToc structure={act.structure} lang={act.lang} />
+                </TocFilter>
               </div>
             </details>
             <div className="hidden lg:block">
               <p className="border-fg mb-2 border-b-2 px-2 pb-2 font-semibold">
                 {t("contents")}
               </p>
-              <ActToc structure={act.structure} lang={act.lang} />
+              <TocFilter items={tocItems}>
+                <ActToc structure={act.structure} lang={act.lang} />
+              </TocFilter>
             </div>
           </aside>
         )}
         <div className="max-w-[52rem] min-w-0">
+          <Suspense fallback={<div className="h-[74px]" />}>
+            <DocSearch actId={act.arlis_id} lang={act.lang} />
+          </Suspense>
           <ActText act={act} />
         </div>
       </div>

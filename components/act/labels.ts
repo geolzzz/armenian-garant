@@ -1,7 +1,7 @@
 import type { Lang, StructureNode } from "@/lib/data/types";
 
 // Structure labels follow the document's language, not the interface language.
-const ARTICLE: Record<Lang, string> = {
+export const ARTICLE: Record<Lang, string> = {
   hy: "Հոդված",
   ru: "Статья",
   en: "Article",

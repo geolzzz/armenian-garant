@@ -54,3 +54,9 @@ export async function getFaq(id: string) {
 
 export { formatAddress, parseAddress } from "./address";
 export type * from "./types";
+
+/**
+ * Uncached access for server-side batch work (building the search index). UI code uses the
+ * cached functions above.
+ */
+export const dataSource: DataSource = source;

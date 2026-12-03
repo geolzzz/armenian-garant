@@ -1,15 +1,20 @@
 import type { Metadata } from "next";
-import { getTranslations } from "next-intl/server";
+import { getLocale, getTranslations } from "next-intl/server";
 import { Suspense } from "react";
 import ActListSkeleton from "@/components/ActListSkeleton";
 import ActRow from "@/components/ActRow";
 import EmptyState from "@/components/EmptyState";
 import SearchBox from "@/components/SearchBox";
-import Badge from "@/components/ui/Badge";
+import AdvancedSearch from "@/components/search/AdvancedSearch";
+import Highlighted from "@/components/search/Highlighted";
 import Skeleton from "@/components/ui/Skeleton";
-import { cn } from "@/components/ui/cn";
 import { SearchIcon } from "@/components/ui/icons";
-import { getActList } from "@/lib/data";
+import { ARTICLE } from "@/components/act/labels";
+import { Link } from "@/i18n/navigation";
+import { getActFacets } from "@/lib/data";
+import type { ActListItem, ActSummary, Lang } from "@/lib/data/types";
+import { getSearchEngine, type SearchParams } from "@/lib/search";
+import { queryStringOf, searchParamsFrom } from "@/lib/search/params";
 
 type Props = PageProps<"/[locale]/search">;
 
@@ -18,80 +23,319 @@ export async function generateMetadata(): Promise<Metadata> {
   return { title: t("title") };
 }
 
-// Frame for step 04: for now the query matches act titles and numbers; full-text search
-// over norms, practice and answers fills the other tabs later.
+/** Link to a norm that opens the act with the same words highlighted. */
+function normHref(actId: number, anchor: string, q: string) {
+  return `/acts/${actId}?find=${encodeURIComponent(q)}#${anchor}`;
+}
+
 async function Results({
   searchParams,
 }: {
   searchParams: Props["searchParams"];
 }) {
-  const t = await getTranslations("Search");
-  const tc = await getTranslations("Common");
-  const raw = (await searchParams).q;
-  const q = (Array.isArray(raw) ? raw[0] : raw)?.trim().slice(0, 200) ?? "";
-  const result = q
-    ? await getActList({ query: q, limit: 50, sort: "title" })
-    : null;
+  const t = await getTranslations();
+  const locale = (await getLocale()) as Lang;
+  const params = searchParamsFrom(await searchParams);
+  const [engine, facets] = await Promise.all([
+    getSearchEngine(),
+    getActFacets(),
+  ]);
+  const res = params.q ? engine.search(params) : null;
+  const titles = (a: ActSummary) => engine.titlesOf(a);
+  const titleIn = (a: ActSummary) => titles(a)[locale] ?? a.title;
+  const asRow = (a: ActSummary): ActListItem => ({ ...a, titles: titles(a) });
 
-  const tabs = [
-    { key: "tabAll", count: result?.total, active: true },
-    { key: "tabActs", count: result?.total },
-    { key: "tabNorms" },
-    { key: "tabPractice" },
-    { key: "tabFaq" },
-  ] as const;
+  // Active filters as removable chips: each chip links to the same search without it.
+  const label = (ns: string, key: string) =>
+    t.has(`${ns}.${key}` as never) ? t(`${ns}.${key}` as never) : key;
+  const chips: { name: string; without: Partial<SearchParams> }[] = [];
+  if (params.type)
+    chips.push({
+      name: `${t("Acts.type")}: ${label("ActType", params.type)}`,
+      without: { type: undefined },
+    });
+  if (params.status)
+    chips.push({
+      name: `${t("Acts.status")}: ${label("ActStatus", params.status)}`,
+      without: { status: undefined },
+    });
+  if (params.organ)
+    chips.push({
+      name: `${t("Acts.organ")}: ${label("Organ", params.organ)}`,
+      without: { organ: undefined },
+    });
+  if (params.yearFrom || params.yearTo)
+    chips.push({
+      name: `${params.yearFrom ?? "…"}–${params.yearTo ?? "…"}`,
+      without: { yearFrom: undefined, yearTo: undefined },
+    });
+  if (params.lang)
+    chips.push({
+      name: `${t("Search.docLang")}: ${t(`Lang.${params.lang}`)}`,
+      without: { lang: undefined },
+    });
+  if (params.mode && params.mode !== "auto")
+    chips.push({
+      name: t(
+        `Search.mode${params.mode[0].toUpperCase()}${params.mode.slice(1)}` as never,
+      ),
+      without: { mode: undefined },
+    });
+  if (params.scope === "titles")
+    chips.push({
+      name: t("Search.whereTitles"),
+      without: { scope: undefined },
+    });
+  const scopedAct = params.actId
+    ? res?.groups.find((g) => g.act.arlis_id === params.actId)?.act
+    : undefined;
+  if (params.actId)
+    chips.push({
+      name: t("Search.searchInAct", {
+        act: scopedAct ? titleIn(scopedAct) : String(params.actId),
+      }),
+      without: { actId: undefined },
+    });
+  const advancedOpen = chips.length > 0;
+
+  const interp = res?.interpretation;
 
   return (
-    <div className="flex flex-col gap-6">
-      <SearchBox key={q} size="lg" defaultValue={q} autoFocus={!q} />
-      <div
-        role="tablist"
-        aria-label={t("title")}
-        className="border-border -mx-4 flex gap-1 overflow-x-auto border-b px-4"
-      >
-        {tabs.map((tab) => {
-          const disabled = !("count" in tab);
-          return (
-            <button
-              key={tab.key}
-              role="tab"
-              type="button"
-              aria-selected={"active" in tab}
-              disabled={disabled}
-              title={disabled ? tc("inDevelopment") : undefined}
-              className={cn(
-                "-mb-px flex shrink-0 items-center gap-2 border-b-2 px-3 py-2.5 text-sm whitespace-nowrap",
-                "active" in tab
-                  ? "border-primary text-primary font-semibold"
-                  : "text-muted border-transparent",
-                disabled && "opacity-50",
-              )}
-            >
-              {t(tab.key)}
-              {"count" in tab && tab.count !== undefined && (
-                <Badge>{tab.count}</Badge>
-              )}
-            </button>
-          );
-        })}
-      </div>
-      {!result ? (
-        <EmptyState icon={<SearchIcon />} title={t("prompt")}>
-          {t("lead")}
-        </EmptyState>
-      ) : result.total === 0 ? (
-        <EmptyState icon={<SearchIcon />} title={t("noResults")} />
-      ) : (
-        <section aria-live="polite" className="flex flex-col gap-3">
-          <p className="text-muted text-sm">
-            {t("results", { q, count: result.total })}
-          </p>
-          <ul className="flex flex-col gap-3">
-            {result.items.map((a) => (
-              <ActRow key={a.arlis_id} act={a} />
-            ))}
+    <div className="flex flex-col gap-5">
+      <SearchBox
+        key={params.q}
+        size="lg"
+        defaultValue={params.q}
+        autoFocus={!params.q}
+      />
+      <AdvancedSearch
+        key={queryStringOf(params)}
+        value={params}
+        facets={facets}
+        open={advancedOpen && !res}
+      />
+
+      {chips.length > 0 && (
+        <ul className="flex flex-wrap gap-2">
+          {chips.map((c) => (
+            <li key={c.name}>
+              <Link
+                href={`/search?${queryStringOf({ ...params, ...c.without })}`}
+                aria-label={t("Search.removeFilter", { name: c.name })}
+                className="border-border-strong hover:border-fg flex items-center gap-2 rounded-[3px] border py-1 pr-2 pl-3 text-sm"
+              >
+                {c.name}
+                <span aria-hidden className="text-muted text-base leading-none">
+                  ×
+                </span>
+              </Link>
+            </li>
+          ))}
+        </ul>
+      )}
+
+      {!res ? (
+        <EmptyState icon={<SearchIcon />} title={t("Search.prompt")}>
+          <p>{t("Search.lead")}</p>
+          <ul className="mt-3 flex flex-col gap-1 text-left text-sm">
+            <li>{t("SearchBox.tipCitation")}</li>
+            <li>{t("SearchBox.tipWords")}</li>
+            <li>{t("SearchBox.tipPhrase")}</li>
           </ul>
-        </section>
+        </EmptyState>
+      ) : (
+        <>
+          {interp && (
+            <section
+              aria-label={t("Search.understood")}
+              className="border-primary bg-surface-2 flex flex-col gap-2 border-l-4 px-4 py-3 sm:flex-row sm:items-center sm:justify-between sm:gap-6"
+            >
+              {(interp.kind === "norm" || interp.kind === "act") &&
+                interp.act && (
+                  <>
+                    <div className="min-w-0">
+                      <p className="text-muted text-sm">
+                        {t("Search.understood")}
+                      </p>
+                      <p className="font-semibold">
+                        {titleIn(interp.act)}
+                        {interp.article && (
+                          <span className="num ml-3 font-normal">
+                            {t("Search.article")} {interp.article}
+                            {interp.part &&
+                              `, ${t("DocSearch.part", { n: interp.part })}`}
+                            {interp.point &&
+                              `, ${t("DocSearch.point", { n: interp.point })}`}
+                          </span>
+                        )}
+                      </p>
+                      {interp.articleTitle && (
+                        <p className="text-sm">{interp.articleTitle}</p>
+                      )}
+                    </div>
+                    <Link
+                      href={interp.href!}
+                      className="bg-primary text-primary-fg shrink-0 rounded-[3px] px-4 py-2 text-center text-sm font-semibold hover:opacity-90"
+                    >
+                      {interp.kind === "norm"
+                        ? t("Search.openArticle")
+                        : t("Search.openAct")}
+                    </Link>
+                  </>
+                )}
+              {interp.kind === "missing" && interp.act && (
+                <div>
+                  <p className="font-semibold">
+                    {t("Search.missingArticle", {
+                      act: titleIn(interp.act),
+                      article: interp.article ?? "",
+                    })}
+                  </p>
+                  <Link
+                    href={`/acts/${interp.act.arlis_id}`}
+                    className="text-primary text-sm hover:underline"
+                  >
+                    {t("Search.openAct")}
+                  </Link>
+                </div>
+              )}
+              {interp.kind === "acts" && interp.acts && (
+                <div className="flex flex-col gap-1">
+                  <p className="font-semibold">{t("Search.severalActs")}</p>
+                  <ul className="flex flex-col gap-0.5 text-sm">
+                    {interp.acts.map((a) => (
+                      <li key={a.arlis_id}>
+                        <Link
+                          href={`/acts/${a.arlis_id}`}
+                          className="text-primary hover:underline"
+                        >
+                          {titleIn(a)}
+                        </Link>{" "}
+                        <span className="text-muted num">{a.number}</span>
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+              )}
+            </section>
+          )}
+
+          {res.acts.length > 0 && (
+            <section aria-labelledby="acts-h">
+              <h2
+                id="acts-h"
+                className="display border-fg border-b-2 pb-1 text-xl"
+              >
+                {t("Search.actsTitle")}
+              </h2>
+              <ul>
+                {res.acts.slice(0, 5).map((a) => (
+                  <ActRow key={a.arlis_id} act={asRow(a)} />
+                ))}
+              </ul>
+            </section>
+          )}
+
+          {/* A bare reference ("ГК 15") is answered by the banner; no empty list under it. */}
+          {!(
+            res.groups.length === 0 &&
+            (interp?.kind === "norm" || interp?.kind === "act")
+          ) && (
+            <section
+              aria-labelledby="norms-h"
+              aria-live="polite"
+              className="flex flex-col gap-3"
+            >
+              <div className="border-fg flex flex-wrap items-baseline justify-between gap-x-4 border-b-2 pb-1">
+                <h2 id="norms-h" className="display text-xl">
+                  {t("Search.normsTitle")}
+                </h2>
+                <p className="text-muted num text-sm">
+                  {t("Search.results", {
+                    count: res.totalHits,
+                    ms: Math.max(1, Math.round(res.tookMs)),
+                  })}
+                </p>
+              </div>
+              {res.widened && (
+                <p className="bg-surface-2 border-focus border-l-4 px-3 py-2 text-sm">
+                  {t("Search.widened")}
+                </p>
+              )}
+              {res.groups.length === 0 ? (
+                <EmptyState
+                  icon={<SearchIcon />}
+                  title={t("Search.noResults")}
+                />
+              ) : (
+                <ol className="flex flex-col">
+                  {res.groups.map((g) => (
+                    <li
+                      key={g.act.arlis_id}
+                      className="border-border border-b py-4"
+                    >
+                      <div className="mb-2 flex flex-wrap items-baseline gap-x-3 gap-y-0.5">
+                        <Link
+                          href={`/acts/${g.act.arlis_id}`}
+                          lang={g.act.lang}
+                          className="hover:text-primary font-semibold hover:underline"
+                        >
+                          {g.act.title}
+                        </Link>
+                        {g.act.number && (
+                          <span className="text-muted num text-sm">
+                            {g.act.number}
+                          </span>
+                        )}
+                        <span className="text-muted num text-sm">
+                          {t("Search.foundIn", { count: g.total })}
+                        </span>
+                      </div>
+                      <ul className="flex flex-col gap-3" lang={g.act.lang}>
+                        {g.hits.map((h) => (
+                          <li
+                            key={h.id}
+                            className="sm:grid sm:grid-cols-[6.5rem_minmax(0,1fr)] sm:gap-x-4"
+                          >
+                            <Link
+                              href={normHref(h.actId, h.anchor, params.q)}
+                              className="text-primary num text-sm font-semibold hover:underline sm:pt-0.5 sm:text-right"
+                            >
+                              {/^\d/.test(h.label)
+                                ? `${ARTICLE[g.act.lang]} ${h.label}`
+                                : h.label}
+                            </Link>
+                            <div className="min-w-0">
+                              <Link
+                                href={normHref(h.actId, h.anchor, params.q)}
+                                className="font-medium hover:underline"
+                              >
+                                <Highlighted segments={h.title} />
+                              </Link>
+                              {h.snippet.length > 0 && (
+                                <p className="prose-law text-muted mt-0.5 text-[15px] leading-relaxed">
+                                  <Highlighted segments={h.snippet} />
+                                </p>
+                              )}
+                            </div>
+                          </li>
+                        ))}
+                      </ul>
+                      {g.total > g.hits.length && !params.actId && (
+                        <Link
+                          href={`/search?${queryStringOf({ ...params, actId: g.act.arlis_id })}`}
+                          className="text-primary mt-3 inline-block text-sm font-medium hover:underline sm:ml-[7.5rem]"
+                        >
+                          {t("Search.moreInAct", { count: g.total })}
+                        </Link>
+                      )}
+                    </li>
+                  ))}
+                </ol>
+              )}
+            </section>
+          )}
+        </>
       )}
     </div>
   );

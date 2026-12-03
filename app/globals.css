@@ -156,3 +156,31 @@ html {
     scroll-behavior: auto !important;
   }
 }
+
+/* In-document search (CSS Custom Highlight API) and the mark left by a jump. */
+::highlight(doc-search) {
+  background-color: color-mix(in srgb, var(--focus) 38%, transparent);
+  color: inherit;
+}
+::highlight(doc-search-current) {
+  background-color: var(--focus);
+  color: #0d1424;
+}
+@keyframes flash-norm {
+  from {
+    background-color: color-mix(in srgb, var(--focus) 30%, transparent);
+  }
+  to {
+    background-color: transparent;
+  }
+}
+[data-flash] {
+  animation: flash-norm 1.6s ease-out;
+}
+@media (prefers-reduced-motion: reduce) {
+  [data-flash] {
+    animation: none;
+    outline: 2px solid var(--focus);
+    outline-offset: 4px;
+  }
+}
