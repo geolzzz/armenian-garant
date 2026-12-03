@@ -1,0 +1,40 @@
+{
+  "Site": {
+    "name": "RA Legal System",
+    "description": "Legislation database of the Republic of Armenia"
+  },
+  "Nav": {
+    "home": "Home",
+    "acts": "Legal acts",
+    "search": "Search",
+    "ask": "AI lawyer",
+    "faq": "FAQ"
+  },
+  "LocaleSwitcher": {
+    "label": "Language"
+  },
+  "Stub": {
+    "inProgress": "This section is under development."
+  },
+  "Home": {
+    "title": "RA Legal System",
+    "actsLoaded": "Acts loaded: {count}"
+  },
+  "Acts": {
+    "title": "Legal acts",
+    "empty": "No acts have been loaded yet."
+  },
+  "Act": {
+    "title": "Act {id}",
+    "notLoaded": "This act has not been loaded yet."
+  },
+  "Search": {
+    "title": "Search"
+  },
+  "Ask": {
+    "title": "AI lawyer"
+  },
+  "Faq": {
+    "title": "FAQ"
+  }
+}

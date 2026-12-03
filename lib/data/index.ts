@@ -1,0 +1,50 @@
+import "server-only";
+
+import { cacheLife } from "next/cache";
+import { fileSource } from "./file-source";
+import type { ActListFilters, DataSource } from "./types";
+
+// The only place that picks the implementation. Step 13 replaces fileSource
+// with a database-backed DataSource; components keep importing from here.
+const source: DataSource = fileSource;
+
+// The working set changes only when scripts/ republish public/data, so results are cached.
+
+export async function getActList(filters?: ActListFilters) {
+  "use cache";
+  cacheLife("hours");
+  return source.getActList(filters);
+}
+
+export async function getAct(arlisId: number) {
+  "use cache";
+  cacheLife("hours");
+  return source.getAct(arlisId);
+}
+
+export async function getArticle(address: string) {
+  "use cache";
+  cacheLife("hours");
+  return source.getArticle(address);
+}
+
+export async function getEditions(arlisId: number) {
+  "use cache";
+  cacheLife("hours");
+  return source.getEditions(arlisId);
+}
+
+export async function getPractice(address: string) {
+  "use cache";
+  cacheLife("hours");
+  return source.getPractice(address);
+}
+
+export async function getFaq(id: string) {
+  "use cache";
+  cacheLife("hours");
+  return source.getFaq(id);
+}
+
+export { formatAddress, parseAddress } from "./address";
+export type * from "./types";

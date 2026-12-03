@@ -8,6 +8,9 @@
 
 ## Стек
 
+Next.js здесь новой версии (16+): перед кодом сверяйся с `AGENTS.md` и документацией в `node_modules/next/dist/docs/`.
+
+
 - Next.js (App Router) + TypeScript + Tailwind CSS.
 - Скрипты сбора и обработки данных — Python 3.11+ в папке `scripts/`.
 - Поиск в прототипе — MiniSearch или FlexSearch по заранее собранным индексам.
