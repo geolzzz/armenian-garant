@@ -78,3 +78,40 @@ export const ListIcon = (p: P) => (
     <path d="M9 6h11M9 12h11M9 18h11M4 6h.01M4 12h.01M4 18h.01" />
   </svg>
 );
+export const LinkIcon = (p: P) => (
+  <svg {...base(p)}>
+    <path d="M10 14a4 4 0 0 0 5.66 0l3-3a4 4 0 0 0-5.66-5.66l-1 1" />
+    <path d="M14 10a4 4 0 0 0-5.66 0l-3 3a4 4 0 0 0 5.66 5.66l1-1" />
+  </svg>
+);
+export const QuoteIcon = (p: P) => (
+  <svg {...base(p)}>
+    <path d="M7 7h4v4c0 3-1.5 5-4 6" />
+    <path d="M14 7h4v4c0 3-1.5 5-4 6" />
+  </svg>
+);
+export const CheckIcon = (p: P) => (
+  <svg {...base(p)}>
+    <path d="m5 12 4.5 4.5L19 7" />
+  </svg>
+);
+export const PrintIcon = (p: P) => (
+  <svg {...base(p)}>
+    <path d="M7 9V3h10v6" />
+    <rect x="3" y="9" width="18" height="8" rx="1.5" />
+    <path d="M7 14h10v7H7z" />
+  </svg>
+);
+export const DownloadIcon = (p: P) => (
+  <svg {...base(p)}>
+    <path d="M12 4v11m0 0-4-4m4 4 4-4" />
+    <path d="M4 19h16" />
+  </svg>
+);
+/** Incoming references: an arrow pointing back into a page. */
+export const BacklinkIcon = (p: P) => (
+  <svg {...base(p)}>
+    <path d="M14 4h4a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2h-4" />
+    <path d="M4 12h11M10 7l5 5-5 5" />
+  </svg>
+);

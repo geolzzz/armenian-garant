@@ -201,6 +201,24 @@ export interface FaqEntry {
   updated_at: string;
 }
 
+/** An act referred to by a working-set act (relations, changing acts), from the ARLIS dump. */
+export interface RelatedAct {
+  id: number;
+  number: string | null;
+  type: string | null;
+  titles: Partial<Record<Lang, string>>;
+  adopted: string | null;
+  status: string | null;
+}
+
+/** Lookups for recognising references to other acts inside texts. */
+export interface RefIndex {
+  /** Act number -> [base act id, adoption date]; numbers repeat across years. */
+  numbers: Record<string, [number, string | null][]>;
+  /** Normalised law title (see lib/xref/titles.ts) -> base act id. */
+  lawTitles: Record<string, number>;
+}
+
 /**
  * Everything the UI may ask of the data store. The prototype implements it over
  * JSON files; step 13 swaps in a database implementation behind the same shape.
@@ -213,4 +231,6 @@ export interface DataSource {
   getEditions(arlisId: number): Promise<Edition[]>;
   getPractice(address: string): Promise<PracticeItem[]>;
   getFaq(id: string): Promise<FaqEntry | null>;
+  getRelatedActs(ids: number[]): Promise<Record<number, RelatedAct>>;
+  getRefIndex(): Promise<RefIndex>;
 }

@@ -8,6 +8,7 @@ import type { Hit } from "@/lib/search/engine";
 import { normAnchor, parseJump } from "@/lib/search/citation";
 import { cn } from "../ui/cn";
 import { CloseIcon, SearchIcon } from "../ui/icons";
+import { ACT_LOADED } from "./ActChunks";
 
 type Scope = "all" | "titles";
 
@@ -88,13 +89,21 @@ export default function DocSearch({
     i: 0,
   });
   const [markers, setMarkers] = useState<number[]>([]);
+  // Bumped when the rest of a long act arrives, so matches and jumps see the whole text.
+  const [loaded, setLoaded] = useState(0);
+  useEffect(() => {
+    const on = () => setLoaded((n) => n + 1);
+    window.addEventListener(ACT_LOADED, on);
+    return () => window.removeEventListener(ACT_LOADED, on);
+  }, []);
 
   const words = q.trim();
   // Coming from a search result: land on the match inside the linked norm, not the first one.
   const landOnHash = Boolean(initialFind) && words === initialFind.trim();
   const jump = useMemo(
     () => (words && typeof document !== "undefined" ? jumpTarget(words) : null),
-    [words],
+    // eslint-disable-next-line react-hooks/exhaustive-deps -- `loaded`: the DOM grew
+    [words, loaded],
   );
   const key = `${scope}|${words}`;
   const wantsWords = words.length >= 2 && !jump;
@@ -160,7 +169,8 @@ export default function DocSearch({
       if (idx >= 0) start = idx;
     }
     return { list, start };
-  }, [hits, scope, landOnHash]);
+    // eslint-disable-next-line react-hooks/exhaustive-deps -- `loaded`: the DOM grew
+  }, [hits, scope, landOnHash, loaded]);
   const ranges = found.list;
   const current = pos.of === found ? pos.i : found.start;
 

@@ -5,6 +5,7 @@ import { ActStatusBadge, TranslationBadge } from "../badges";
 import { formatDate } from "../format";
 import { cn } from "../ui/cn";
 import { ExternalIcon } from "../ui/icons";
+import ActActions from "./ActActions";
 
 const LANGS: Lang[] = ["hy", "ru", "en"];
 
@@ -28,6 +29,10 @@ export default function ActHeader({
     ? t(`ActType.${act.type}` as never)
     : act.type;
   const organ = act.organs?.enacted_by;
+  const past = [...act.editions]
+    .filter((e) => e.date && e.date !== ev?.from)
+    .sort((a, b) => b.date!.localeCompare(a.date!))
+    .slice(0, 30);
 
   const meta: [string, string][] = [];
   meta.push([
@@ -94,6 +99,7 @@ export default function ActHeader({
         >
           {act.title}
         </h1>
+        <ActActions actId={act.arlis_id} />
       </div>
 
       <div className="grid grid-cols-1 gap-6 lg:grid-cols-[minmax(0,1fr)_16rem]">
@@ -145,6 +151,39 @@ export default function ActHeader({
                 );
               })}
             </nav>
+          </div>
+          <div className="flex flex-col gap-1.5">
+            <label htmlFor="edition" className="text-muted text-sm">
+              {t("Act.editionOnDate")}
+            </label>
+            {/* Choosing an edition by date arrives with the edition history (step 08). */}
+            <select
+              id="edition"
+              defaultValue="current"
+              aria-describedby="edition-note"
+              className="border-border-strong bg-surface h-9 w-full rounded-[4px] border px-2 text-sm"
+            >
+              <option value="current">
+                {t("Act.editionCurrent", {
+                  from: d(ev?.from ?? act.dates.in_force),
+                })}
+              </option>
+              {past.length > 0 && (
+                <optgroup label={t("Act.editionPast")}>
+                  {past.map((e, i) => (
+                    <option key={i} disabled>
+                      {d(e.date)}
+                      {e.changing_act
+                        ? ` (${e.changing_act.replace(/^[\d.]+,\s*/, "")})`
+                        : ""}
+                    </option>
+                  ))}
+                </optgroup>
+              )}
+            </select>
+            <p id="edition-note" className="text-muted text-[13px]">
+              {t("Act.editionsLater")}
+            </p>
           </div>
           <div className="flex flex-col gap-1 text-sm">
             <a

@@ -2,13 +2,16 @@ import type { Metadata } from "next";
 import { getTranslations } from "next-intl/server";
 import { Suspense } from "react";
 import ActHeader from "@/components/act/ActHeader";
-import ActText from "@/components/act/ActText";
-import ActToc, { flattenToc } from "@/components/act/ActToc";
+import ActBody from "@/components/act/ActBody";
 import DocSearch from "@/components/act/DocSearch";
-import TocFilter from "@/components/act/TocFilter";
+import NormActions from "@/components/act/NormActions";
+import RelationsPanel from "@/components/act/RelationsPanel";
+import TocPanel from "@/components/act/TocPanel";
 import EmptyState from "@/components/EmptyState";
 import { BookIcon } from "@/components/ui/icons";
+import { tocHtml } from "@/lib/act-html";
 import { getAct, getActList } from "@/lib/data";
+import { xrefContext } from "@/lib/xref/context";
 import type { ActListItem, Lang } from "@/lib/data/types";
 import ActSkeleton from "./skeleton";
 
@@ -52,7 +55,21 @@ async function ActDetails({ params }: { params: Props["params"] }) {
     act.lang === "hy" ? act.arlis_id : act.original_id,
   );
   const hasToc = act.structure.length > 0;
-  const tocItems = hasToc ? flattenToc(act.structure, act.lang) : [];
+  const xref = await xrefContext(act);
+  // Base act of this document (a translation shares its Armenian original's base).
+  // A translation without its own relations shows the Armenian original's.
+  const relationsOf =
+    act.lang !== "hy" &&
+    !act.editions.length &&
+    !Object.values(act.relations).some((v) => v.length)
+      ? ((await getAct(act.original_id)) ?? act)
+      : act;
+  const base =
+    [...xref.workingSet].find(([, v]) =>
+      Object.values(v).includes(act.arlis_id),
+    )?.[0] ??
+    act.base_id ??
+    null;
 
   return (
     <div className="flex flex-col gap-6">
@@ -60,39 +77,46 @@ async function ActDetails({ params }: { params: Props["params"] }) {
       <div
         className={
           hasToc
-            ? "grid grid-cols-1 gap-8 lg:grid-cols-[18rem_minmax(0,1fr)] lg:gap-10"
-            : ""
+            ? "grid grid-cols-1 gap-8 lg:grid-cols-[17rem_minmax(0,1fr)] lg:gap-10 xl:grid-cols-[15rem_minmax(0,1fr)_16rem] xl:gap-x-12"
+            : "grid grid-cols-1 gap-8 xl:grid-cols-[minmax(0,1fr)_16rem] xl:gap-x-12"
         }
       >
         {hasToc && (
-          <aside className="lg:sticky lg:top-20 lg:max-h-[calc(100dvh-6rem)] lg:overflow-y-auto">
-            {/* Collapsed on phones, always open on desktop. */}
-            <details className="border-fg group border-y-2 lg:hidden">
-              <summary className="cursor-pointer list-none py-3 font-semibold">
-                {t("contents")}
-              </summary>
-              <div className="max-h-[60vh] overflow-y-auto px-2 pb-3">
-                <TocFilter items={tocItems}>
-                  <ActToc structure={act.structure} lang={act.lang} />
-                </TocFilter>
-              </div>
-            </details>
-            <div className="hidden lg:block">
-              <p className="border-fg mb-2 border-b-2 px-2 pb-2 font-semibold">
-                {t("contents")}
-              </p>
-              <TocFilter items={tocItems}>
-                <ActToc structure={act.structure} lang={act.lang} />
-              </TocFilter>
-            </div>
+          <aside
+            data-toc-scroll
+            data-print-hide
+            className="lg:sticky lg:top-20 lg:max-h-[calc(100dvh-6rem)] lg:overflow-y-auto"
+          >
+            <TocPanel html={tocHtml(act)} title={t("contents")} />
           </aside>
         )}
-        <div className="max-w-[52rem] min-w-0">
+        <div className="max-w-[46rem] min-w-0">
           <Suspense fallback={<div className="h-[74px]" />}>
             <DocSearch actId={act.arlis_id} lang={act.lang} />
           </Suspense>
-          <ActText act={act} />
+          <ActBody act={act} xref={xref} />
+          <NormActions
+            actId={act.arlis_id}
+            act={{
+              lang: act.lang,
+              title: act.title,
+              number: act.number || null,
+              adopted: act.dates.adopted,
+              base,
+              style: xref.style,
+            }}
+          />
         </div>
+        <aside
+          data-print-hide
+          aria-label={t("relations")}
+          className={`min-w-0 xl:sticky xl:top-20 xl:row-start-1 xl:max-h-[calc(100dvh-6rem)] xl:overflow-y-auto ${hasToc ? "lg:col-start-2 xl:col-start-3" : "xl:col-start-2"}`}
+        >
+          <RelationsPanel
+            act={{ ...relationsOf, arlis_id: act.arlis_id, lang: act.lang }}
+            xref={xref}
+          />
+        </aside>
       </div>
     </div>
   );

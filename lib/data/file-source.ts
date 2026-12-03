@@ -16,6 +16,8 @@ import type {
   Edition,
   FaqEntry,
   PracticeItem,
+  RefIndex,
+  RelatedAct,
   StructureNode,
 } from "./types";
 
@@ -190,4 +192,34 @@ export const fileSource: DataSource = {
     if (!SAFE_ID.test(id)) return null;
     return readJson<FaqEntry>("faq", `${id}.json`);
   },
+
+  async getRelatedActs(ids: number[]): Promise<Record<number, RelatedAct>> {
+    const refs = await loadRefs();
+    const out: Record<number, RelatedAct> = {};
+    for (const id of ids) {
+      const r = refs.acts[String(id)];
+      if (r) out[id] = { id, ...r };
+    }
+    return out;
+  },
+
+  async getRefIndex(): Promise<RefIndex> {
+    const refs = await loadRefs();
+    return { numbers: refs.numbers, lawTitles: refs.law_titles };
+  },
 };
+
+interface RefsFile {
+  acts: Record<string, Omit<RelatedAct, "id">>;
+  numbers: RefIndex["numbers"];
+  law_titles: RefIndex["lawTitles"];
+}
+
+// refs.json (scripts/build_refs.py) is read once per server process.
+let refsPromise: Promise<RefsFile> | null = null;
+function loadRefs(): Promise<RefsFile> {
+  refsPromise ??= readJson<RefsFile>("refs.json").then(
+    (r) => r ?? { acts: {}, numbers: {}, law_titles: {} },
+  );
+  return refsPromise;
+}

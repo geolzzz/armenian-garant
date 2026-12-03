@@ -65,14 +65,14 @@ function cut(s: string, m: RegExpMatchArray): string {
 
 export function normalizeActNumber(raw: string): string {
   const m = lower(raw).match(
-    /(հօ|зр|zr|ho|хо)\s*[-‐–—]?\s*(\d{1,4})(?:\s*[-‐–—]\s*(ն|н|n))?/u,
+    /(հօ|зр|zr|ho|хо|но|нo|hо)\s*[-‐–—]?\s*(\d{1,4})(?:\s*[-‐–—]\s*(ն|н|n))?/u,
   );
   if (!m) return raw.trim().toUpperCase();
   return `ՀՕ-${m[2]}${m[3] ? "-Ն" : ""}`;
 }
 
 /** Matches a code abbreviation as a whole word, or a code name by word prefixes. */
-function findCode(
+export function findCode(
   s: string,
 ): { base: number; start: number; end: number } | null {
   const words = [...s.matchAll(/[\p{L}-]+/gu)];

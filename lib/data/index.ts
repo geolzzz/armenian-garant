@@ -52,6 +52,17 @@ export async function getFaq(id: string) {
   return source.getFaq(id);
 }
 
+export async function getRelatedActs(ids: number[]) {
+  "use cache";
+  cacheLife("hours");
+  return source.getRelatedActs(ids);
+}
+
+/** Large and read once per process by the source itself, so not put through "use cache". */
+export function getRefIndex() {
+  return source.getRefIndex();
+}
+
 export { formatAddress, parseAddress } from "./address";
 export type * from "./types";
 

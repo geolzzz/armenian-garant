@@ -184,3 +184,51 @@ html {
     outline-offset: 4px;
   }
 }
+
+/* Table of contents on the act page (markup from lib/act-html.ts). */
+.toc-link:hover {
+  background: var(--surface-2);
+  color: var(--fg);
+}
+.toc-link[data-current] {
+  background: color-mix(in srgb, var(--primary) 10%, transparent);
+  color: var(--fg);
+  box-shadow: inset 2px 0 0 var(--primary);
+}
+details[open] > summary .toc-caret {
+  transform: rotate(90deg);
+}
+
+/* Printing and "save as PDF": the act's text and requisites only, everything rendered. */
+@media print {
+  body > header,
+  body > footer,
+  header.sticky,
+  footer,
+  [data-print-hide],
+  [role="toolbar"],
+  [role="search"],
+  nav[aria-label="breadcrumb"] {
+    display: none !important;
+  }
+  html,
+  body {
+    background: #fff !important;
+    color: #000 !important;
+  }
+  #act-text article {
+    content-visibility: visible !important;
+  }
+  #act-text h2,
+  #act-text h3 {
+    break-after: avoid;
+  }
+  #act-text a {
+    color: inherit !important;
+    text-decoration: none !important;
+  }
+  main {
+    max-width: none !important;
+    padding: 0 !important;
+  }
+}
