@@ -67,8 +67,8 @@ export default function ActInfiniteList({
   }, [loadMore, done, error]);
 
   return (
-    <div className="flex flex-col gap-3">
-      <ul className="flex flex-col gap-3">
+    <div className="flex flex-col">
+      <ul className="border-fg flex flex-col border-t-2">
         {items.map((a) => (
           <ActRow key={a.arlis_id} act={a} />
         ))}

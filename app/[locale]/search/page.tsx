@@ -105,7 +105,7 @@ export default async function SearchPage({ searchParams }: Props) {
       <Suspense
         fallback={
           <div className="flex flex-col gap-6">
-            <Skeleton className="h-16 rounded-xl" />
+            <Skeleton className="h-16 rounded-[4px]" />
             <Skeleton className="h-10" />
             <ActListSkeleton rows={3} />
           </div>

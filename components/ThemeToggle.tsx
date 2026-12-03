@@ -20,7 +20,7 @@ export default function ThemeToggle() {
       onClick={toggle}
       aria-label={t("toggle")}
       title={t("toggle")}
-      className="text-muted hover:text-fg hover:bg-surface-2 inline-flex size-10 items-center justify-center rounded-lg"
+      className="text-band-muted hover:text-band-fg inline-flex size-10 items-center justify-center"
     >
       <SunIcon className="hidden dark:block" />
       <MoonIcon className="dark:hidden" />

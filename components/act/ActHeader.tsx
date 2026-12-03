@@ -1,13 +1,14 @@
 import { useFormatter, useTranslations } from "next-intl";
 import { Link } from "@/i18n/navigation";
 import type { Act, ActListItem, Lang } from "@/lib/data/types";
-import { ActStatusBadge, ActTypeBadge, TranslationBadge } from "../badges";
+import { ActStatusBadge, TranslationBadge } from "../badges";
 import { formatDate } from "../format";
 import { cn } from "../ui/cn";
 import { ExternalIcon } from "../ui/icons";
 
 const LANGS: Lang[] = ["hy", "ru", "en"];
 
+/** Document card head: title, then the requisites as a ruled two-column register. */
 export default function ActHeader({
   act,
   versions,
@@ -23,8 +24,21 @@ export default function ActHeader({
   const newest = [...act.editions]
     .filter((e) => e.date)
     .sort((a, b) => b.date!.localeCompare(a.date!))[0];
+  const typeLabel = t.has(`ActType.${act.type}` as never)
+    ? t(`ActType.${act.type}` as never)
+    : act.type;
+  const organ = act.organs?.enacted_by;
 
   const meta: [string, string][] = [];
+  meta.push([
+    t("Acts.type"),
+    [typeLabel, act.number].filter(Boolean).join(", "),
+  ]);
+  if (organ)
+    meta.push([
+      t("Acts.organ"),
+      t.has(`Organ.${organ}` as never) ? t(`Organ.${organ}` as never) : organ,
+    ]);
   if (act.dates.adopted) meta.push([t("Act.adopted"), d(act.dates.adopted)]);
   if (act.dates.signed) meta.push([t("Act.signed"), d(act.dates.signed)]);
   if (act.dates.in_force) meta.push([t("Act.inForce"), d(act.dates.in_force)]);
@@ -40,104 +54,114 @@ export default function ActHeader({
   if (newest)
     meta.push([
       t("Act.lastChange"),
-      [d(newest.date), newest.changing_act?.replace(/^[\d.]+,\s*/, "")]
+      [
+        d(newest.date),
+        newest.changing_act?.replace(/^[\d.]+,\s*/, "").replace(/,$/, ""),
+      ]
         .filter(Boolean)
         .join(", "),
-    ]);
-  const organ = act.organs?.enacted_by;
-  if (organ)
-    meta.push([
-      t("Acts.organ"),
-      t.has(`Organ.${organ}` as never) ? t(`Organ.${organ}` as never) : organ,
     ]);
   if (act.publication) meta.push([t("Act.publication"), act.publication]);
 
   return (
-    <header className="flex flex-col gap-4">
+    <header className="flex flex-col gap-5">
       <nav aria-label="breadcrumb" className="text-muted text-sm">
-        <Link href="/acts" className="hover:text-fg hover:underline">
+        <Link
+          href="/acts"
+          className="hover:text-fg underline-offset-4 hover:underline"
+        >
           {t("Nav.acts")}
         </Link>
         <span aria-hidden className="mx-2">
           /
         </span>
-        <span>{act.number || act.arlis_id}</span>
+        <span className="num">{act.number || act.arlis_id}</span>
       </nav>
-      <div className="flex flex-wrap items-center gap-2">
-        <ActTypeBadge type={act.type} />
-        <ActStatusBadge status={act.status} />
-        {act.lang !== "hy" && (
-          <TranslationBadge
-            official={act.translation_official}
-            outdated={act.translation_outdated}
-          />
-        )}
-        {act.number && <span className="text-muted text-sm">{act.number}</span>}
-      </div>
-      <h1
-        lang={act.lang}
-        className="font-serif text-2xl leading-tight font-semibold text-balance sm:text-3xl"
-      >
-        {act.title}
-      </h1>
 
-      <dl className="border-border bg-surface grid grid-cols-2 gap-x-6 gap-y-3 rounded-xl border p-4 text-sm lg:grid-cols-3">
-        {meta.map(([k, v]) => (
-          <div key={k} className="flex flex-col gap-0.5">
-            <dt className="text-muted text-xs">{k}</dt>
-            <dd className="font-medium">{v}</dd>
+      <div className="flex flex-col gap-3">
+        <div className="flex flex-wrap items-center gap-2">
+          <ActStatusBadge status={act.status} />
+          {act.lang !== "hy" && (
+            <TranslationBadge
+              official={act.translation_official}
+              outdated={act.translation_outdated}
+            />
+          )}
+        </div>
+        <h1
+          lang={act.lang}
+          className="display max-w-[30ch] text-[28px] text-balance sm:text-[40px]"
+        >
+          {act.title}
+        </h1>
+      </div>
+
+      <div className="grid grid-cols-1 gap-6 lg:grid-cols-[minmax(0,1fr)_16rem]">
+        <dl className="border-fg num border-t-2 text-sm">
+          {meta.map(([k, v]) => (
+            <div
+              key={k}
+              className="border-border grid grid-cols-[9rem_minmax(0,1fr)] gap-4 border-b py-2 sm:grid-cols-[12rem_minmax(0,1fr)]"
+            >
+              <dt className="text-muted">{k}</dt>
+              <dd className="font-medium">{v}</dd>
+            </div>
+          ))}
+        </dl>
+        <div className="flex flex-col gap-4">
+          <div className="flex flex-col gap-2">
+            <p className="text-muted text-sm">{t("Act.languages")}</p>
+            <nav
+              aria-label={t("Act.languages")}
+              className="flex flex-wrap gap-1.5 text-sm"
+            >
+              {LANGS.map((l) => {
+                const v = versions[l];
+                const current = l === act.lang;
+                if (!v)
+                  return (
+                    <span
+                      key={l}
+                      aria-disabled
+                      className="text-muted/60 border-border rounded-[3px] border border-dashed px-2.5 py-1"
+                    >
+                      {t(`Lang.${l}`)}
+                    </span>
+                  );
+                return (
+                  <Link
+                    key={l}
+                    href={`/acts/${v.arlis_id}`}
+                    aria-current={current ? "page" : undefined}
+                    className={cn(
+                      "rounded-[3px] border px-2.5 py-1 font-medium",
+                      current
+                        ? "bg-primary text-primary-fg border-primary"
+                        : "border-border-strong hover:border-fg",
+                    )}
+                  >
+                    {t(`Lang.${l}`)}
+                  </Link>
+                );
+              })}
+            </nav>
           </div>
-        ))}
-      </dl>
-
-      <div className="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
-        <nav
-          aria-label={t("Act.languages")}
-          className="border-border bg-surface-2 flex w-fit rounded-lg border p-0.5 text-sm"
-        >
-          {LANGS.map((l) => {
-            const v = versions[l];
-            const current = l === act.lang;
-            if (!v)
-              return (
-                <span
-                  key={l}
-                  className="text-muted/60 cursor-not-allowed rounded-md px-3 py-1.5"
-                  aria-disabled
-                >
-                  {t(`Lang.${l}`)}
-                </span>
-              );
-            return (
-              <Link
-                key={l}
-                href={`/acts/${v.arlis_id}`}
-                aria-current={current ? "page" : undefined}
-                className={cn(
-                  "rounded-md px-3 py-1.5 font-medium",
-                  current
-                    ? "bg-surface text-fg shadow-card"
-                    : "text-muted hover:text-fg",
-                )}
-              >
-                {t(`Lang.${l}`)}
-              </Link>
-            );
-          })}
-        </nav>
-        <a
-          href={act.source_url}
-          target="_blank"
-          rel="noopener noreferrer"
-          className="text-primary inline-flex items-center gap-1.5 text-sm font-medium hover:underline"
-        >
-          {t("Act.openSource")} <ExternalIcon className="size-4" />
-        </a>
+          <div className="flex flex-col gap-1 text-sm">
+            <a
+              href={act.source_url}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-primary inline-flex items-center gap-1.5 font-medium underline-offset-4 hover:underline"
+            >
+              {t("Act.openSource")} <ExternalIcon className="size-4" />
+            </a>
+            <p className="text-muted text-[13px]">{act.data_source}</p>
+            <p className="text-muted text-[13px]">
+              {t("Act.fetched", { date: d(act.fetched_at.slice(0, 10)) })}
+            </p>
+          </div>
+        </div>
       </div>
-      <p className="text-muted text-xs">
-        {t("Act.source")}: {act.data_source} ·{" "}
-        {t("Act.fetched", { date: d(act.fetched_at.slice(0, 10)) })}
-      </p>
     </header>
   );
 }

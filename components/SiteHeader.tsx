@@ -8,6 +8,7 @@ import MobileMenu from "./MobileMenu";
 import NavLinks from "./NavLinks";
 import ThemeToggle from "./ThemeToggle";
 
+/** Blue band across the top, like the binding of a code book. */
 export default async function SiteHeader() {
   const t = await getTranslations();
   const links = [
@@ -18,17 +19,15 @@ export default async function SiteHeader() {
   ];
 
   return (
-    <header className="border-border bg-bg/85 sticky top-0 z-30 border-b backdrop-blur">
-      <div className="mx-auto flex h-16 max-w-7xl items-center gap-3 px-4">
+    <header className="bg-band text-band-fg sticky top-0 z-30 border-b-[3px] border-[var(--accent)]">
+      <div className="mx-auto flex h-14 max-w-[1240px] items-center gap-3 px-4 sm:h-16">
         <Link href="/" className="flex shrink-0 items-center gap-2.5">
           <Logo className="size-8" />
-          <span className="font-serif text-[15px] leading-tight font-semibold sm:text-base">
-            {t("Site.name")}
-          </span>
+          <span className="display text-lg sm:text-xl">{t("Site.name")}</span>
         </Link>
         <nav
           aria-label={t("Nav.main")}
-          className="ml-4 hidden items-center gap-1 md:flex"
+          className="ml-6 hidden h-full items-stretch md:flex"
         >
           <Suspense>
             <NavLinks links={links} />
@@ -44,7 +43,7 @@ export default async function SiteHeader() {
           <ThemeToggle />
           <Suspense>
             <MobileMenu links={[{ href: "/", label: t("Nav.home") }, ...links]}>
-              <LocaleSwitcher className="w-fit" />
+              <LocaleSwitcher tone="page" className="w-fit" />
             </MobileMenu>
           </Suspense>
         </div>

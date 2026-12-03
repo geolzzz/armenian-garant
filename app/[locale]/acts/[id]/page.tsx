@@ -57,15 +57,15 @@ async function ActDetails({ params }: { params: Props["params"] }) {
       <div
         className={
           hasToc
-            ? "grid grid-cols-1 gap-8 lg:grid-cols-[20rem_minmax(0,1fr)]"
+            ? "grid grid-cols-1 gap-8 lg:grid-cols-[18rem_minmax(0,1fr)] lg:gap-10"
             : ""
         }
       >
         {hasToc && (
           <aside className="lg:sticky lg:top-20 lg:max-h-[calc(100dvh-6rem)] lg:overflow-y-auto">
             {/* Collapsed on phones, always open on desktop. */}
-            <details className="border-border bg-surface group rounded-xl border lg:hidden">
-              <summary className="cursor-pointer list-none px-4 py-3 font-medium">
+            <details className="border-fg group border-y-2 lg:hidden">
+              <summary className="cursor-pointer list-none py-3 font-semibold">
                 {t("contents")}
               </summary>
               <div className="max-h-[60vh] overflow-y-auto px-2 pb-3">
@@ -73,14 +73,14 @@ async function ActDetails({ params }: { params: Props["params"] }) {
               </div>
             </details>
             <div className="hidden lg:block">
-              <p className="text-muted mb-2 px-2 text-xs font-semibold tracking-wider uppercase">
+              <p className="border-fg mb-2 border-b-2 px-2 pb-2 font-semibold">
                 {t("contents")}
               </p>
               <ActToc structure={act.structure} lang={act.lang} />
             </div>
           </aside>
         )}
-        <div className="border-border bg-surface min-w-0 rounded-xl border px-4 py-4 sm:px-8 sm:py-6">
+        <div className="max-w-[52rem] min-w-0">
           <ActText act={act} />
         </div>
       </div>

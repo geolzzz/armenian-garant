@@ -96,7 +96,7 @@ export default function ActFilters({
       <div
         id="act-filters"
         className={cn(
-          "border-border bg-surface grid-cols-1 gap-4 rounded-xl border p-4 sm:grid-cols-2 lg:grid lg:grid-cols-1",
+          "border-border grid-cols-1 gap-4 border-y py-4 sm:grid-cols-2 lg:grid lg:grid-cols-1 lg:border-t-0 lg:pt-0",
           open ? "grid" : "hidden",
           pending && "opacity-70",
         )}

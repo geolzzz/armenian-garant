@@ -74,38 +74,40 @@ function Node({
       <article
         id={id}
         aria-labelledby={`${id}-h`}
-        className="border-border scroll-mt-24 border-t py-6 first:border-t-0"
+        className="scroll-mt-24 py-5 md:grid md:grid-cols-[6.5rem_minmax(0,1fr)] md:gap-x-6"
       >
-        <h4
-          id={`${id}-h`}
-          className="mb-3 flex flex-wrap items-baseline gap-x-2 gap-y-1 font-sans"
+        <a
+          href={`#${id}`}
+          className="text-primary num mb-1 block font-sans text-sm font-semibold hover:underline md:mb-0 md:pt-1 md:text-right"
         >
-          <a
-            href={`#${id}`}
-            className="text-primary shrink-0 font-semibold hover:underline"
+          {label}
+        </a>
+        <div className="min-w-0">
+          <h4
+            id={`${id}-h`}
+            className="mb-3 flex flex-wrap items-baseline gap-x-2 gap-y-1 font-sans text-[17px] leading-snug"
           >
-            {label}.
-          </a>
-          <span className="font-semibold">{node.title}</span>
-          {node.status === "repealed" && (
-            <Badge tone="danger">{t("repealed")}</Badge>
+            <span className="font-semibold">{node.title}</span>
+            {node.status === "repealed" && (
+              <Badge tone="danger">{t("repealed")}</Badge>
+            )}
+          </h4>
+          {node.intro?.map((x, i) => (
+            <p key={i} className="mb-2 whitespace-pre-line">
+              {x}
+            </p>
+          ))}
+          {node.parts && node.parts.length > 0 && (
+            <Parts parts={node.parts} prefix={id} />
           )}
-        </h4>
-        {node.intro?.map((x, i) => (
-          <p key={i} className="mb-2 whitespace-pre-line">
-            {x}
-          </p>
-        ))}
-        {node.parts && node.parts.length > 0 && (
-          <Parts parts={node.parts} prefix={id} />
-        )}
-        {node.notes && node.notes.length > 0 && (
-          <div className="text-muted mt-3 flex flex-col gap-0.5 font-sans text-xs">
-            {node.notes.map((n, i) => (
-              <p key={i}>{n}</p>
-            ))}
-          </div>
-        )}
+          {node.notes && node.notes.length > 0 && (
+            <div className="text-muted mt-3 flex flex-col gap-0.5 font-sans text-xs">
+              {node.notes.map((n, i) => (
+                <p key={i}>{n}</p>
+              ))}
+            </div>
+          )}
+        </div>
       </article>
     );
   }
@@ -117,17 +119,17 @@ function Node({
         id={`${id}-h`}
         className={
           node.kind === "section"
-            ? "bg-primary-soft text-primary mt-8 mb-2 rounded-lg px-4 py-3 text-center font-sans text-sm font-bold tracking-wide"
-            : "mt-6 mb-2 text-center font-sans text-sm font-semibold tracking-wide"
+            ? "border-fg mt-10 mb-2 border-y-2 py-3 font-sans md:ml-[7.5rem]"
+            : "border-border mt-8 mb-1 border-b pb-2 font-sans md:ml-[7.5rem]"
         }
       >
-        <span className="block text-xs opacity-80">{label}</span>
-        {node.title}
+        <span className="text-muted block text-sm font-medium">{label}</span>
+        <span className="display block text-xl">{node.title}</span>
       </Heading>
       {node.intro?.map((x, i) => (
         <p
           key={i}
-          className="text-muted my-2 text-center text-sm whitespace-pre-line"
+          className="text-muted my-2 text-sm whitespace-pre-line md:ml-[7.5rem]"
         >
           {x}
         </p>
@@ -154,7 +156,7 @@ export default function ActText({ act }: { act: Act }) {
   return (
     <div lang={act.lang} className="prose-law">
       {act.preamble.length > 0 && (
-        <div className="text-muted mb-4 flex flex-col gap-1 text-center text-sm">
+        <div className="text-muted mb-4 flex flex-col gap-1 text-sm md:ml-[7.5rem]">
           {act.preamble.map((x, i) => (
             <p key={i} className="whitespace-pre-line">
               {x}

@@ -7,10 +7,7 @@ export default function Card({
 }: HTMLAttributes<HTMLDivElement>) {
   return (
     <div
-      className={cn(
-        "border-border bg-surface shadow-card rounded-xl border",
-        className,
-      )}
+      className={cn("border-border bg-surface rounded-[4px] border", className)}
       {...props}
     />
   );

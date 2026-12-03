@@ -29,7 +29,7 @@ function Items({
             <a
               href={`#${nodeId(n, p)}`}
               className={cn(
-                "hover:bg-surface-2 hover:text-fg block rounded-md px-2 py-1 text-[13px] leading-snug",
+                "hover:bg-surface-2 hover:text-fg block rounded-[3px] px-2 py-1 text-[13px] leading-snug",
                 article ? "text-muted" : "text-fg mt-1 font-medium",
                 n.status === "repealed" && "line-through opacity-60",
               )}

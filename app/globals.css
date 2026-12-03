@@ -4,60 +4,67 @@
 @custom-variant dark (&:where([data-theme="dark"], [data-theme="dark"] *));
 
 /*
- * Design tokens. Palette: deep "ink" teal for structure, apricot as the accent,
- * warm paper background for long reading. All text pairs meet WCAG AA.
+ * Design tokens. Idea: an official statute book / legal gazette. White paper, black ink,
+ * deep blue of the national palette as the binding colour, red for amendments and
+ * repeals, apricot only for focus and highlights. Rules instead of cards, no soft shadows.
  */
 :root {
-  --bg: #f8f6f1;
+  --bg: #ffffff;
   --surface: #ffffff;
-  --surface-2: #f1eee6;
-  --border: #e2ddd1;
-  --border-strong: #c9c2b2;
-  --fg: #1c2326;
-  --muted: #5b6468;
-  --primary: #0e4a4f;
-  --primary-hover: #0a3a3e;
+  --surface-2: #f2f4f8;
+  --border: #dde1e8;
+  --border-strong: #b9c0cc;
+  --fg: #0d1424;
+  --muted: #4d576b;
+  --primary: #0b3a8f;
+  --primary-hover: #082c6e;
   --primary-fg: #ffffff;
-  --primary-soft: #e3efee;
-  --accent: #b5541b;
-  --accent-soft: #fbeadd;
-  --ok: #1d6b3a;
-  --ok-soft: #e2f2e6;
-  --warn: #8a5a00;
-  --warn-soft: #fbf0d4;
-  --danger: #a3262c;
-  --danger-soft: #fae3e2;
-  --info: #2c4f8a;
-  --info-soft: #e4ebf7;
-  --focus: #d4741f;
-  --shadow: 0 1px 2px rgb(28 35 38 / 0.06), 0 4px 16px rgb(28 35 38 / 0.05);
+  --primary-soft: #e8eefa;
+  --band: #0b3a8f;
+  --band-fg: #ffffff;
+  --band-muted: #c4d3f2;
+  --accent: #c41230;
+  --accent-soft: #fde8eb;
+  --ok: #17663a;
+  --ok-soft: #e3f3e8;
+  --warn: #8a5300;
+  --warn-soft: #fcf0d9;
+  --danger: #c41230;
+  --danger-soft: #fde8eb;
+  --info: #0b3a8f;
+  --info-soft: #e8eefa;
+  --focus: #f2a900;
+  --shadow: 0 0 0 transparent;
   color-scheme: light;
 }
 
 [data-theme="dark"] {
-  --bg: #111618;
-  --surface: #181f22;
-  --surface-2: #1f282b;
-  --border: #2c373b;
-  --border-strong: #3d4a4f;
-  --fg: #e6e9e7;
-  --muted: #9aa5a8;
-  --primary: #5fc0b8;
-  --primary-hover: #7fd0c9;
-  --primary-fg: #08201f;
-  --primary-soft: #16312f;
-  --accent: #f0a066;
-  --accent-soft: #3a2616;
-  --ok: #74cf93;
-  --ok-soft: #173022;
-  --warn: #e8c068;
-  --warn-soft: #33290f;
-  --danger: #f08a8a;
-  --danger-soft: #3a1b1c;
-  --info: #93b4ee;
-  --info-soft: #1b2740;
-  --focus: #f0a066;
-  --shadow: 0 1px 2px rgb(0 0 0 / 0.3), 0 4px 16px rgb(0 0 0 / 0.25);
+  --bg: #0c1018;
+  --surface: #0c1018;
+  --surface-2: #161c28;
+  --border: #252d3c;
+  --border-strong: #3a4558;
+  --fg: #e8ebf1;
+  --muted: #9ba6b9;
+  --primary: #93b3ff;
+  --primary-hover: #b4caff;
+  --primary-fg: #0c1018;
+  --primary-soft: #16223d;
+  --band: #10182a;
+  --band-fg: #e8ebf1;
+  --band-muted: #9ba6b9;
+  --accent: #ff7286;
+  --accent-soft: #3a1820;
+  --ok: #6fd296;
+  --ok-soft: #13291c;
+  --warn: #f0c063;
+  --warn-soft: #2f2410;
+  --danger: #ff7286;
+  --danger-soft: #3a1820;
+  --info: #93b3ff;
+  --info-soft: #16223d;
+  --focus: #f2a900;
+  --shadow: 0 0 0 transparent;
   color-scheme: dark;
 }
 
@@ -84,9 +91,15 @@
   --color-info: var(--info);
   --color-info-soft: var(--info-soft);
   --color-focus: var(--focus);
+  --color-band: var(--band);
+  --color-band-fg: var(--band-fg);
+  --color-band-muted: var(--band-muted);
   --shadow-card: var(--shadow);
   /* Armenian glyphs come from the Armenian families, Latin and Cyrillic from Noto Sans/Serif. */
   --font-sans:
+    var(--font-sans-hy), var(--font-sans-base), system-ui, "Segoe UI", Arial,
+    sans-serif;
+  --font-display:
     var(--font-sans-hy), var(--font-sans-base), system-ui, "Segoe UI", Arial,
     sans-serif;
   --font-serif:
@@ -109,7 +122,20 @@ html {
 }
 
 ::selection {
-  background: var(--accent-soft);
+  background: color-mix(in srgb, var(--focus) 35%, transparent);
+}
+
+/* Condensed bold headings, like the cover lettering of a code book. */
+.display {
+  font-family: var(--font-display);
+  font-stretch: 82%;
+  font-weight: 700;
+  letter-spacing: -0.015em;
+  line-height: 1.08;
+}
+
+.num {
+  font-variant-numeric: tabular-nums;
 }
 
 /* Long legal text: comfortable measure and leading. */

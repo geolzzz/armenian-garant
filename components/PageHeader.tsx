@@ -11,10 +11,8 @@ export default function PageHeader({
 }) {
   return (
     <div className="mb-6 flex flex-col gap-2 sm:mb-8">
-      <h1 className="font-serif text-2xl font-semibold tracking-tight sm:text-3xl">
-        {title}
-      </h1>
-      {lead && <p className="text-muted max-w-3xl">{lead}</p>}
+      <h1 className="display text-[34px] sm:text-[44px]">{title}</h1>
+      {lead && <p className="text-muted max-w-[62ch]">{lead}</p>}
       {children}
     </div>
   );

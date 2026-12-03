@@ -5,11 +5,11 @@ export default function ActSkeleton() {
     <div className="flex flex-col gap-6">
       <Skeleton className="h-4 w-40" />
       <div className="flex gap-2">
-        <Skeleton className="h-5 w-20 rounded-full" />
-        <Skeleton className="h-5 w-20 rounded-full" />
+        <Skeleton className="h-5 w-20 rounded-[3px]" />
+        <Skeleton className="h-5 w-20 rounded-[3px]" />
       </div>
       <Skeleton className="h-8 w-3/4" />
-      <Skeleton className="h-24 w-full rounded-xl" />
+      <Skeleton className="h-24 w-full rounded-[4px]" />
       <div className="grid grid-cols-1 gap-8 lg:grid-cols-[20rem_1fr]">
         <SkeletonText lines={10} className="hidden lg:flex" />
         <div className="flex flex-col gap-6">

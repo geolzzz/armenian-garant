@@ -2,7 +2,6 @@
   "Site": {
     "name": "RA Legal System",
     "description": "Legislation database of the Republic of Armenia",
-    "tagline": "Laws, editions, translations",
     "sourceNote": "Texts from arlis.am (the official RA legal information system). This is a prototype, not an official publication."
   },
   "Nav": {
@@ -37,14 +36,14 @@
   },
   "SearchBox": {
     "label": "Search legislation",
-    "placeholder": "A question in plain words or act details",
+    "placeholder": "A question or act details",
     "placeholderShort": "Search…",
     "submit": "Search",
     "hotkey": "Press “/” to jump to search"
   },
   "Home": {
-    "title": "RA Legal System",
-    "lead": "Armenian legislation in force, with amendment history and exact references to norms.",
+    "title": "Legislation of the Republic of Armenia",
+    "lead": "Codes and laws in force, their amendment history and exact references to norms.",
     "examples": "Try:",
     "example1": "Civil Code",
     "example2": "ՀՕ-124-Ն",
@@ -60,7 +59,14 @@
     "faqGo": "Open section",
     "askTitle": "Ask the AI lawyer",
     "askLead": "Answers only from norms in our database, with verified references.",
-    "stats": "{acts} acts · {translations} translations · data as of {date}"
+    "stats": "{acts} acts · {translations} translations · data as of {date}",
+    "figActs": "acts in the working set",
+    "figTranslations": "translations into Russian and English",
+    "figDate": "data fetched on",
+    "changedBy": "amended by {act}",
+    "codesLegend": "Spine length shows the number of articles",
+    "freshTab": "Amended in the last 30 days",
+    "askGo": "Ask a question"
   },
   "Acts": {
     "title": "Legal acts",

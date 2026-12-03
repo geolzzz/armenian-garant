@@ -20,10 +20,12 @@ import "../globals.css";
 // so all three scripts share one design.
 const sansHy = Noto_Sans_Armenian({
   subsets: ["armenian"],
+  axes: ["wdth"],
   variable: "--font-sans-hy",
 });
 const sans = Noto_Sans({
   subsets: ["latin", "cyrillic"],
+  axes: ["wdth"],
   variable: "--font-sans-base",
 });
 const serifHy = Noto_Serif_Armenian({
@@ -49,8 +51,8 @@ export async function generateMetadata(): Promise<Metadata> {
 
 export const viewport: Viewport = {
   themeColor: [
-    { media: "(prefers-color-scheme: light)", color: "#f8f6f1" },
-    { media: "(prefers-color-scheme: dark)", color: "#111618" },
+    { media: "(prefers-color-scheme: light)", color: "#0b3a8f" },
+    { media: "(prefers-color-scheme: dark)", color: "#10182a" },
   ],
 };
 

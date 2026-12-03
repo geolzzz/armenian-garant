@@ -24,7 +24,7 @@ export function buttonClass(
   extra?: string,
 ): string {
   return cn(
-    "inline-flex shrink-0 items-center justify-center rounded-lg font-medium transition-colors",
+    "inline-flex shrink-0 items-center justify-center rounded-[4px] font-medium transition-colors",
     "disabled:pointer-events-none disabled:opacity-50",
     VARIANTS[variant],
     SIZES[size],

@@ -10,14 +10,14 @@ export default function EmptyState({
   children?: ReactNode;
 }) {
   return (
-    <div className="border-border-strong flex flex-col items-center gap-3 rounded-xl border border-dashed px-6 py-12 text-center">
-      {icon && (
-        <div className="text-muted bg-surface-2 rounded-full p-3">{icon}</div>
-      )}
-      <p className="font-medium">{title}</p>
-      {children && (
-        <div className="text-muted max-w-md text-sm">{children}</div>
-      )}
+    <div className="border-border flex items-start gap-4 border-y py-8">
+      {icon && <div className="text-primary shrink-0">{icon}</div>}
+      <div className="flex flex-col gap-1">
+        <p className="font-semibold">{title}</p>
+        {children && (
+          <div className="text-muted max-w-[60ch] text-sm">{children}</div>
+        )}
+      </div>
     </div>
   );
 }

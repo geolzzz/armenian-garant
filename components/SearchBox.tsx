@@ -55,17 +55,17 @@ export default function SearchBox({
         aria-keyshortcuts="/"
         enterKeyHint="search"
         className={cn(
-          "border-border-strong bg-surface text-fg placeholder:text-muted focus-visible:border-primary w-full rounded-xl border",
+          "bg-surface text-fg placeholder:text-muted w-full rounded-[4px] border",
           "[&::-webkit-search-cancel-button]:hidden",
           lg
-            ? "shadow-card h-14 pr-32 pl-13 text-base sm:h-16 sm:text-lg"
-            : "h-10 pr-10 pl-10 text-sm",
+            ? "border-fg h-14 border-2 pr-28 pl-12 text-base sm:h-16 sm:pr-36 sm:pl-13 sm:text-lg"
+            : "h-9 border-transparent pr-9 pl-9 text-sm",
         )}
       />
       {lg ? (
         <button
           type="submit"
-          className="bg-primary text-primary-fg hover:bg-primary-hover absolute top-2 right-2 bottom-2 rounded-lg px-4 font-medium sm:px-6"
+          className="bg-primary text-primary-fg hover:bg-primary-hover absolute top-1.5 right-1.5 bottom-1.5 rounded-[3px] px-4 font-semibold sm:px-7"
         >
           {t("submit")}
         </button>

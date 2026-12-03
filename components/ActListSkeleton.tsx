@@ -2,18 +2,17 @@ import Skeleton from "./ui/Skeleton";
 
 export default function ActListSkeleton({ rows = 5 }: { rows?: number }) {
   return (
-    <ul aria-hidden className="flex flex-col gap-3">
+    <ul aria-hidden className="border-border flex flex-col border-t">
       {Array.from({ length: rows }, (_, i) => (
         <li
           key={i}
-          className="border-border bg-surface flex flex-col gap-3 rounded-xl border p-5"
+          className="border-border grid grid-cols-1 gap-x-6 gap-y-2 border-b py-4 sm:grid-cols-[7.5rem_1fr]"
         >
-          <div className="flex gap-2">
-            <Skeleton className="h-5 w-16 rounded-full" />
-            <Skeleton className="h-5 w-20 rounded-full" />
+          <Skeleton className="h-4 w-20" />
+          <div className="flex flex-col gap-2">
+            <Skeleton className="h-4 w-4/5" />
+            <Skeleton className="h-3 w-1/2" />
           </div>
-          <Skeleton className="h-5 w-4/5" />
-          <Skeleton className="h-3 w-1/3" />
         </li>
       ))}
     </ul>

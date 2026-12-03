@@ -34,12 +34,12 @@ async function ActsContent({
   ]);
 
   return (
-    <div className="grid grid-cols-1 gap-6 lg:grid-cols-[18rem_1fr] lg:items-start">
+    <div className="grid grid-cols-1 gap-6 lg:grid-cols-[16rem_minmax(0,1fr)] lg:items-start lg:gap-12">
       <div className="lg:sticky lg:top-24">
         <ActFilters facets={facets} value={filters} />
       </div>
       <section aria-live="polite" className="flex min-w-0 flex-col gap-3">
-        <p className="text-muted text-sm">
+        <p className="num text-sm font-medium">
           {t("found", { count: page.total })}
         </p>
         {page.total === 0 ? (

@@ -29,7 +29,7 @@ export default function MobileMenu({
         type="button"
         onClick={() => ref.current?.showModal()}
         aria-label={t("menu")}
-        className="hover:bg-surface-2 inline-flex size-10 items-center justify-center rounded-lg md:hidden"
+        className="text-band-fg inline-flex size-10 items-center justify-center md:hidden"
       >
         <MenuIcon />
       </button>
@@ -45,7 +45,7 @@ export default function MobileMenu({
               type="button"
               onClick={() => ref.current?.close()}
               aria-label={t("closeMenu")}
-              className="hover:bg-surface-2 inline-flex size-10 items-center justify-center rounded-lg"
+              className="hover:bg-surface-2 inline-flex size-10 items-center justify-center"
             >
               <CloseIcon />
             </button>
@@ -60,10 +60,10 @@ export default function MobileMenu({
                   href={l.href}
                   aria-current={active ? "page" : undefined}
                   className={cn(
-                    "rounded-lg px-3 py-3 text-base",
+                    "border-border border-b px-1 py-3.5 text-base",
                     active
-                      ? "bg-primary-soft text-primary font-semibold"
-                      : "hover:bg-surface-2",
+                      ? "text-primary font-semibold"
+                      : "hover:text-primary",
                   )}
                 >
                   {l.label}

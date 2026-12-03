@@ -6,7 +6,7 @@ import type {
 import { cn } from "./cn";
 
 const CONTROL =
-  "h-10 w-full rounded-lg border border-border-strong bg-surface px-3 text-sm text-fg " +
+  "h-10 w-full rounded-[4px] border border-border-strong bg-surface px-3 text-sm text-fg " +
   "placeholder:text-muted focus-visible:border-primary";
 
 export function Input({
@@ -45,7 +45,7 @@ export function Field({
 }) {
   return (
     <div className={cn("flex flex-col gap-1.5", className)}>
-      <label htmlFor={htmlFor} className="text-muted text-xs font-medium">
+      <label htmlFor={htmlFor} className="text-fg text-sm font-medium">
         {label}
       </label>
       {children}

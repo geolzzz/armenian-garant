@@ -19,10 +19,10 @@ export default function NavLinks({
             href={l.href}
             aria-current={active ? "page" : undefined}
             className={cn(
-              "rounded-lg px-3 py-2 text-sm whitespace-nowrap transition-colors",
+              "flex items-center border-b-[3px] px-3 pt-[3px] text-sm whitespace-nowrap",
               active
-                ? "text-primary bg-primary-soft font-semibold"
-                : "text-muted hover:text-fg hover:bg-surface-2",
+                ? "border-band-fg text-band-fg font-semibold"
+                : "text-band-muted hover:text-band-fg border-transparent",
             )}
           >
             {l.label}
