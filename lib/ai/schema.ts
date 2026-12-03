@@ -1,0 +1,117 @@
+// Shapes exchanged with the model (validated with zod) and with the browser.
+import { z } from "zod";
+import type { Lang } from "../data/types";
+
+/** Step 1: the question rewritten into search keywords. */
+export const RewriteSchema = z.object({
+  hy: z
+    .array(z.string())
+    .describe(
+      "2–5 keyword queries in Armenian, in the vocabulary of Armenian legislation",
+    ),
+  other: z
+    .array(z.string())
+    .describe(
+      "1–3 keyword queries in the language of the question (empty if it is Armenian)",
+    ),
+  codes: z
+    .array(z.string())
+    .describe(
+      "Codes or laws the question most likely belongs to, by their Armenian title, e.g. ՔԱՂԱՔԱՑԻԱԿԱՆ ՕՐԵՆՍԳԻՐՔ",
+    ),
+});
+export type Rewrite = z.infer<typeof RewriteSchema>;
+
+/** Step 2: the answer, before the citations are checked. */
+export const AnswerSchema = z.object({
+  answer_found: z
+    .boolean()
+    .describe("false when the provided norms do not answer the question"),
+  short: z.string().describe("The answer in one to three sentences"),
+  explanation: z
+    .string()
+    .describe(
+      "Fuller explanation in plain language. Mark each statement about the law with the number of the citation it rests on, like [1] or [2][3].",
+    ),
+  citations: z
+    .array(
+      z.object({
+        address: z
+          .string()
+          .describe(
+            "Address of the norm exactly as given in the sources, e.g. 233594:art332:p1",
+          ),
+        quote: z
+          .string()
+          .describe(
+            "A verbatim fragment of that norm's Armenian text, copied character for character",
+          ),
+      }),
+    )
+    .describe("Citations in the order of their numbers in the explanation"),
+  caveats: z
+    .array(z.string())
+    .describe("What follows only from interpretation, exceptions, risks"),
+  missing: z
+    .array(z.string())
+    .describe(
+      "Facts the user should clarify, or what the provided norms do not cover",
+    ),
+  more_queries: z
+    .array(z.string())
+    .describe(
+      "If the provided norms are not enough: Armenian keyword queries to search for more",
+    ),
+});
+export type ModelAnswer = z.infer<typeof AnswerSchema>;
+
+export interface VerifiedCitation {
+  n: number;
+  address: string;
+  href: string;
+  /** Citation with requisites in the question's language when a translation exists. */
+  label: string;
+  actTitle: string;
+  quote: string;
+  quoteLang: Lang;
+  translation?: {
+    lang: Lang;
+    text: string;
+    official: boolean | null;
+    outdated: boolean;
+  };
+}
+
+export interface AskAnswer {
+  id: string;
+  question: string;
+  lang: Lang;
+  status: "ok" | "not_found";
+  short: string;
+  explanation: string;
+  citations: VerifiedCitation[];
+  caveats: string[];
+  missing: string[];
+  /** Citations dropped by the check (address missing, quote not in the text, act not in force). */
+  rejected: number;
+  /** Date of the newest text in the base. */
+  asOf: string;
+}
+
+export type AskEvent =
+  | {
+      t: "status";
+      step: "rewrite" | "search" | "answer" | "verify" | "retry";
+      n?: number;
+    }
+  | { t: "draft"; short: string; explanation: string }
+  | { t: "done"; answer: AskAnswer }
+  | {
+      t: "error";
+      code:
+        | "not_configured"
+        | "rate_limited"
+        | "bad_request"
+        | "failed"
+        | "refused";
+    };

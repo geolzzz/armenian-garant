@@ -1,0 +1,121 @@
+import "server-only";
+
+// Retrieval for the AI lawyer: the question's keyword queries run through the search index of
+// step 04, results are merged (reciprocal rank fusion), mapped to the Armenian original of each
+// article, and limited to acts in force. The model then reads these articles and nothing else.
+import { dataSource } from "../data";
+import type { Act, Lang, StructureNode } from "../data/types";
+import { getSearchEngine } from "../search";
+import { parseCitation } from "../search/citation";
+import { articleForModel, articlePlain, findArticle, inForce } from "./norms";
+
+export interface Source {
+  /** Address of the article in the Armenian original, e.g. 233594:art332. */
+  address: string;
+  act: Act;
+  article: StructureNode;
+  translation?: { act: Act; article: StructureNode };
+}
+
+const RRF_K = 60;
+const PER_QUERY = 15;
+const ARTICLE_CHARS = 8000;
+const TRANSLATION_CHARS = 5000;
+
+const g = globalThis as { __acts?: Map<number, Promise<Act | null>> };
+
+/** Acts read once per process (a code is several megabytes of JSON). */
+export function loadAct(id: number): Promise<Act | null> {
+  g.__acts ??= new Map();
+  let p = g.__acts.get(id);
+  if (!p) {
+    p = dataSource.getAct(id);
+    g.__acts.set(id, p);
+  }
+  return p;
+}
+
+export async function retrieve(
+  queries: string[],
+  question: string,
+  opts: { lang: Lang; limit: number; today: string; scope?: number[] },
+): Promise<Source[]> {
+  const engine = await getSearchEngine();
+  const score = new Map<string, number>();
+  const add = (actId: number, anchor: string, rank: number, weight = 1) => {
+    const summary = engine.summary(actId);
+    if (!summary) return;
+    const hyId = summary.lang === "hy" ? summary.arlis_id : summary.original_id;
+    const art = anchor.match(/^art-([\d.]+)/)?.[1];
+    if (!art) return;
+    const key = `${hyId}:art${art}`;
+    score.set(key, (score.get(key) ?? 0) + weight / (RRF_K + rank));
+  };
+
+  const scopes = opts.scope?.length ? opts.scope : [undefined];
+  for (const q of queries)
+    for (const actId of scopes)
+      engine
+        .rankArticles(q, { prefer: "hy", limit: PER_QUERY, actId })
+        .forEach((h, i) => add(h.actId, h.anchor, i));
+
+  // An article named in the question itself ("ст. 332 ГК") goes first.
+  const cit = parseCitation(question);
+  if (cit.article && cit.codeBase) {
+    const lists = await Promise.all(
+      (["hy"] as Lang[]).map((lang) =>
+        dataSource.getActList({ lang, limit: 100_000 }),
+      ),
+    );
+    const hy = lists[0].items.find(
+      (a) => (a.base_id ?? a.arlis_id) === cit.codeBase,
+    );
+    if (hy) add(hy.arlis_id, `art-${cit.article}`, 0, 10);
+  }
+
+  const ranked = [...score.entries()].sort((a, b) => b[1] - a[1]);
+  const out: Source[] = [];
+  for (const [address] of ranked) {
+    if (out.length >= opts.limit) break;
+    const [idPart, artPart] = address.split(":art");
+    const act = await loadAct(Number(idPart));
+    if (!act || !inForce(act, opts.today)) continue;
+    const article = findArticle(act.structure, artPart);
+    if (!article || article.status === "repealed" || !article.parts?.length)
+      continue;
+    const trId = opts.lang !== "hy" ? act.translations?.[opts.lang] : null;
+    const trAct = trId ? await loadAct(trId) : null;
+    const trArticle = trAct ? findArticle(trAct.structure, artPart) : undefined;
+    out.push({
+      address,
+      act,
+      article,
+      translation:
+        trAct && trArticle ? { act: trAct, article: trArticle } : undefined,
+    });
+  }
+  return out;
+}
+
+const attr = (s: string) => s.replace(/[<>"&]/g, " ");
+
+/** The sources block of the prompt. */
+export function sourcesForModel(sources: Source[]): string {
+  const body = sources
+    .map((s) => {
+      const head = `<source act="${attr(s.act.title)}" number="${attr(s.act.number)}" article="${attr(s.article.number)}" title="${attr(s.article.title ?? "")}">`;
+      let text = articleForModel(s.act, s.article);
+      if (text.length > ARTICLE_CHARS)
+        text = `${text.slice(0, ARTICLE_CHARS)} […]`;
+      let tr = "";
+      if (s.translation) {
+        let t = articlePlain(s.translation.article);
+        if (t.length > TRANSLATION_CHARS)
+          t = `${t.slice(0, TRANSLATION_CHARS)} […]`;
+        tr = `\n<translation lang="${s.translation.act.lang}" note="unofficial aid for understanding; never quote it">\n${t}\n</translation>`;
+      }
+      return `${head}\n${text}${tr}\n</source>`;
+    })
+    .join("\n");
+  return `<sources>\n${body}\n</sources>`;
+}

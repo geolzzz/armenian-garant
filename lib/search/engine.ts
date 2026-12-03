@@ -190,7 +190,7 @@ function snippetOf(
 }
 
 /** Language of the query by the script most of its letters are in. */
-function queryLang(q: string): Lang {
+export function queryLang(q: string): Lang {
   const hy = (q.match(/[\u0531-\u058F]/g) ?? []).length;
   const ru = (q.match(/[\u0400-\u04FF]/g) ?? []).length;
   const en = (q.match(/[a-z]/gi) ?? []).length;
@@ -222,7 +222,9 @@ function slotsOf(queryTerms: string[]): Slot[] {
       // The words actually typed go first: synonyms count for less (see buildQuery).
       const typed = queryTerms.slice(i, i + best.len).join(" ");
       const alts = best.group.filter((p) => p.length);
-      alts.sort((a, b) => Number(b.join(" ") === typed) - Number(a.join(" ") === typed));
+      alts.sort(
+        (a, b) => Number(b.join(" ") === typed) - Number(a.join(" ") === typed),
+      );
       slots.push(alts);
       i += best.len;
     } else {
@@ -514,7 +516,9 @@ export class SearchEngine {
       if (!m?.title) continue;
       const titleWords = tokenize(m.title).filter((w) => !isStop(w)).length;
       if (!titleWords) continue;
-      const inTitle = Object.values(r.match).filter((f) => f.includes("title")).length;
+      const inTitle = Object.values(r.match).filter((f) =>
+        f.includes("title"),
+      ).length;
       r.score *= 1 + 0.8 * Math.min(1, inTitle / titleWords);
     }
     return results.sort((a, b) => b.score - a.score);
@@ -613,6 +617,23 @@ export class SearchEngine {
       widened,
       tookMs: Math.round(performance.now() - t0),
     };
+  }
+
+  /**
+   * Articles ranked for a set of keywords, one entry per article: the retrieval step of the AI
+   * assistant (lib/ai). Any of the words may match; BM25 and the boosts above rank them.
+   */
+  rankArticles(
+    q: string,
+    p: SearchFilters & { prefer?: Lang; limit?: number; mode?: MatchMode } = {},
+  ): { actId: number; anchor: string; score: number }[] {
+    const words = q.trim().slice(0, 300);
+    if (!words) return [];
+    const r = this.runText(words, { ...p, q: words, mode: p.mode ?? "any" });
+    return r.results.slice(0, p.limit ?? 20).map((res) => {
+      const m = this.meta.get(res.id as string)!;
+      return { actId: m.actId, anchor: m.anchor, score: res.score };
+    });
   }
 
   /** Autocomplete. `direct` is set when the whole query is a reference: Enter opens it at once. */

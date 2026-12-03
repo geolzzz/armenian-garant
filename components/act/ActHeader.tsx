@@ -5,6 +5,7 @@ import { ActStatusBadge, TranslationBadge } from "../badges";
 import { formatDate } from "../format";
 import { cn } from "../ui/cn";
 import { ExternalIcon } from "../ui/icons";
+import AskPanel from "../ask/AskPanel";
 import ActActions from "./ActActions";
 
 const LANGS: Lang[] = ["hy", "ru", "en"];
@@ -99,7 +100,10 @@ export default function ActHeader({
         >
           {act.title}
         </h1>
-        <ActActions actId={act.arlis_id} />
+        <div className="flex flex-wrap items-center gap-2">
+          <ActActions actId={act.arlis_id} />
+          <AskPanel actId={act.arlis_id} />
+        </div>
       </div>
 
       <div className="grid grid-cols-1 gap-6 lg:grid-cols-[minmax(0,1fr)_16rem]">

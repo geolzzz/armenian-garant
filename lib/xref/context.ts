@@ -42,7 +42,7 @@ function allText(nodes: StructureNode[], parts: Part[]): string {
  * How the act names the levels of an article, judged by its references to itself:
  * the Civil Code says "пункт 2 настоящей статьи" for a part, newer codes "часть 2".
  */
-function styleOf(act: Act): XrefContext["style"] {
+export function styleOf(act: Act): XrefContext["style"] {
   const text = allText(act.structure, act.parts);
   const count = (re: RegExp) => text.match(re)?.length ?? 0;
   const [punkt, part] =
