@@ -3,16 +3,13 @@ import "server-only";
 // The AI lawyer, end to end: rewrite the question into keyword queries, retrieve articles, ask
 // the model for a structured answer (streamed, so the text shows while it is written), check
 // every citation, retry once with a wider search if nothing survives the check.
-import Anthropic from "@anthropic-ai/sdk";
-import { betaZodOutputFormat } from "@anthropic-ai/sdk/helpers/beta/zod";
-import { zodOutputFormat } from "@anthropic-ai/sdk/helpers/zod";
 import { citation as citeNorm, type CiteAct } from "../cite";
 import { dataSource } from "../data";
 import type { Act, Lang } from "../data/types";
 import { normAnchor } from "../search/citation";
 import { styleOf } from "../xref/context";
-import { aiClient, aiModel, fallbackParams } from "./client";
 import { loadAct, retrieve, sourcesForModel, type Source } from "./context";
+import { errorSummary, isAbort, llm } from "./llm";
 import { normText } from "./norms";
 import { partialString } from "./partial-json";
 import { ASK_SYSTEM, REWRITE_SYSTEM } from "./prompts/ask";
@@ -48,27 +45,18 @@ async function rewrite(
   signal?: AbortSignal,
 ): Promise<Rewrite | null> {
   try {
-    const res = await aiClient().messages.parse(
-      {
-        model: aiModel(),
-        max_tokens: 4000,
-        system: REWRITE_SYSTEM,
-        output_config: {
-          effort: "low",
-          format: zodOutputFormat(RewriteSchema),
-        },
-        messages: [{ role: "user", content: question }],
-      },
-      { signal },
-    );
-    return res.parsed_output;
+    return await llm().json({
+      system: REWRITE_SYSTEM,
+      user: question,
+      schema: RewriteSchema,
+      effort: "low",
+      maxTokens: 4000,
+      signal,
+    });
   } catch (err) {
-    if (err instanceof Anthropic.APIUserAbortError) throw err;
+    if (isAbort(err, signal)) throw err;
     // Without the rewrite the question's own words still go to the index.
-    console.error(
-      "[ask] rewrite failed",
-      err instanceof Anthropic.APIError ? err.status : err,
-    );
+    console.error("[ask] rewrite failed:", errorSummary(err));
     return null;
   }
 }
@@ -79,53 +67,32 @@ async function* answer(
   sources: Source[],
   signal?: AbortSignal,
 ): AsyncGenerator<AskEvent, ModelAnswer | "refused" | null> {
-  const model = aiModel();
-  const stream = aiClient().beta.messages.stream(
-    {
-      model,
-      max_tokens: 32000,
-      system: ASK_SYSTEM,
-      thinking: { type: "adaptive" },
-      output_config: {
-        effort: "medium",
-        format: betaZodOutputFormat(AnswerSchema),
-      },
-      messages: [
-        {
-          role: "user",
-          content: `${sourcesForModel(sources)}\n\n<question>\n${question}\n</question>`,
-        },
-      ],
-      ...fallbackParams(model),
-    },
-    { signal },
-  );
-  let json = "";
+  const gen = llm().stream({
+    system: ASK_SYSTEM,
+    user: `${sourcesForModel(sources)}\n\n<question>\n${question}\n</question>`,
+    schema: AnswerSchema,
+    effort: "medium",
+    maxTokens: 32000,
+    signal,
+  });
   let last = 0;
   let shown = "";
-  for await (const event of stream) {
-    if (
-      event.type === "content_block_delta" &&
-      event.delta.type === "text_delta"
-    ) {
-      json += event.delta.text;
-      const now = Date.now();
-      if (now - last > 120) {
-        last = now;
-        const short = partialString(json, "short");
-        const explanation = partialString(json, "explanation");
-        if (short + explanation !== shown) {
-          shown = short + explanation;
-          yield { t: "draft", short, explanation };
-        }
-      }
+  let res: IteratorResult<
+    string,
+    { parsed: ModelAnswer | null; refused: boolean }
+  >;
+  while (!(res = await gen.next()).done) {
+    const now = Date.now();
+    if (now - last < 120) continue;
+    last = now;
+    const short = partialString(res.value, "short");
+    const explanation = partialString(res.value, "explanation");
+    if (short + explanation !== shown) {
+      shown = short + explanation;
+      yield { t: "draft", short, explanation };
     }
   }
-  const final = await stream.finalMessage();
-  if (final.stop_reason === "refusal") return "refused";
-  if (final.parsed_output) return final.parsed_output;
-  console.error("[ask] answer not parsed, stop_reason:", final.stop_reason);
-  return null;
+  return res.value.refused ? "refused" : res.value.parsed;
 }
 
 function citeActFor(act: Act, lang: Lang, translation: Act | null): CiteAct {

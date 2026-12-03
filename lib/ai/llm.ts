@@ -1,0 +1,274 @@
+import "server-only";
+
+// One interface over the two kinds of model API (see client.ts): a structured answer at once,
+// or streamed so that the text shows while it is written.
+import Anthropic from "@anthropic-ai/sdk";
+import { betaZodOutputFormat } from "@anthropic-ai/sdk/helpers/beta/zod";
+import { zodOutputFormat } from "@anthropic-ai/sdk/helpers/zod";
+import type { z } from "zod";
+import {
+  aiApiKey,
+  aiBaseUrl,
+  aiExtraBody,
+  aiModel,
+  aiProvider,
+  anthropicClient,
+  fallbackParams,
+} from "./client";
+import {
+  jsonInstruction,
+  parseModelJson,
+  sseData,
+  stripThinking,
+} from "./model-text";
+
+export interface StructuredRequest<T> {
+  system: string;
+  user: string;
+  schema: z.ZodObject & z.ZodType<T>;
+  /** How much the model may think: low for query rewriting, medium for the answer. */
+  effort: "low" | "medium";
+  maxTokens: number;
+  signal?: AbortSignal;
+}
+
+export interface StreamResult<T> {
+  parsed: T | null;
+  refused: boolean;
+}
+
+export interface Llm {
+  /** The parsed answer, or null if the model's output could not be read. */
+  json<T>(r: StructuredRequest<T>): Promise<T | null>;
+  /** Yields the answer's JSON text as it grows; returns the parsed answer. */
+  stream<T>(r: StructuredRequest<T>): AsyncGenerator<string, StreamResult<T>>;
+}
+
+/** Errors that mean the request was cancelled by the caller, not that the model failed. */
+export function isAbort(err: unknown, signal?: AbortSignal): boolean {
+  return (
+    Boolean(signal?.aborted) ||
+    err instanceof Anthropic.APIUserAbortError ||
+    (err instanceof Error && err.name === "AbortError")
+  );
+}
+
+// --- Claude API -----------------------------------------------------------------------------
+
+const anthropic: Llm = {
+  async json(r) {
+    const res = await anthropicClient().messages.parse(
+      {
+        model: aiModel(),
+        max_tokens: r.maxTokens,
+        system: r.system,
+        output_config: { effort: r.effort, format: zodOutputFormat(r.schema) },
+        messages: [{ role: "user", content: r.user }],
+      },
+      { signal: r.signal },
+    );
+    return (res.parsed_output ?? null) as never;
+  },
+
+  async *stream(r) {
+    const model = aiModel();
+    const stream = anthropicClient().beta.messages.stream(
+      {
+        model,
+        max_tokens: r.maxTokens,
+        system: r.system,
+        thinking: { type: "adaptive" },
+        output_config: {
+          effort: r.effort,
+          format: betaZodOutputFormat(r.schema),
+        },
+        messages: [{ role: "user", content: r.user }],
+        ...fallbackParams(model),
+      },
+      { signal: r.signal },
+    );
+    let text = "";
+    for await (const event of stream) {
+      if (
+        event.type === "content_block_delta" &&
+        event.delta.type === "text_delta"
+      ) {
+        text += event.delta.text;
+        yield text;
+      }
+    }
+    const final = await stream.finalMessage();
+    if (final.stop_reason === "refusal") return { parsed: null, refused: true };
+    if (!final.parsed_output)
+      console.error("[ai] answer not parsed, stop_reason:", final.stop_reason);
+    return {
+      parsed: (final.parsed_output ?? null) as never,
+      refused: false,
+    };
+  },
+};
+
+// --- OpenAI-compatible chat completions (NVIDIA NIM, DeepSeek, vLLM, …) ----------------------
+
+/** AI_JSON_MODE: how the JSON shape is asked for. */
+type JsonMode = "prompt" | "json_object" | "json_schema";
+
+function jsonMode(): JsonMode {
+  const m = process.env.AI_JSON_MODE;
+  return m === "json_object" || m === "json_schema" ? m : "prompt";
+}
+
+/** Upper bound for max_tokens (many hosted models accept less than the answer asks for). */
+function maxTokens(asked: number): number {
+  const cap = Number(process.env.AI_MAX_TOKENS) || 16384;
+  return Math.min(asked, cap);
+}
+
+const TIMEOUT_MS = Number(process.env.AI_TIMEOUT_MS) || 300_000;
+const RETRIES = 2;
+
+class ApiError extends Error {
+  constructor(
+    readonly status: number,
+    body: string,
+  ) {
+    super(`HTTP ${status}: ${body.slice(0, 300)}`);
+  }
+}
+
+async function post(
+  body: Record<string, unknown>,
+  signal?: AbortSignal,
+): Promise<Response> {
+  for (let attempt = 0; ; attempt++) {
+    const res = await fetch(`${aiBaseUrl()}/chat/completions`, {
+      method: "POST",
+      headers: {
+        "content-type": "application/json",
+        accept: "text/event-stream",
+        authorization: `Bearer ${aiApiKey()}`,
+      },
+      body: JSON.stringify(body),
+      signal: AbortSignal.any([
+        AbortSignal.timeout(TIMEOUT_MS),
+        ...(signal ? [signal] : []),
+      ]),
+    });
+    if (res.ok) return res;
+    const text = await res.text().catch(() => "");
+    const retry = res.status === 429 || res.status >= 500;
+    if (!retry || attempt >= RETRIES) throw new ApiError(res.status, text);
+    await new Promise((ok) => setTimeout(ok, 1500 * 2 ** attempt));
+  }
+}
+
+function requestBody<T>(r: StructuredRequest<T>): Record<string, unknown> {
+  const mode = jsonMode();
+  const format =
+    mode === "json_schema"
+      ? {
+          response_format: {
+            type: "json_schema",
+            json_schema: { name: "answer", schema: r.schema.toJSONSchema() },
+          },
+        }
+      : mode === "json_object"
+        ? { response_format: { type: "json_object" } }
+        : {};
+  return {
+    model: aiModel(),
+    messages: [
+      {
+        role: "system",
+        content: `${r.system}\n\n${jsonInstruction(r.schema)}`,
+      },
+      { role: "user", content: r.user },
+    ],
+    max_tokens: maxTokens(r.maxTokens),
+    temperature: r.effort === "low" ? 0.3 : 0.6,
+    stream: true,
+    ...format,
+    ...aiExtraBody(),
+  };
+}
+
+interface ChunkChoice {
+  delta?: { content?: string | null };
+  finish_reason?: string | null;
+}
+
+/** Reads the event stream; yields the visible content (reasoning is skipped) as it grows. */
+async function* chat<T>(
+  r: StructuredRequest<T>,
+): AsyncGenerator<string, { text: string; finish: string | null }> {
+  const res = await post(requestBody(r), r.signal);
+  if (!res.body) throw new Error("empty response body");
+  let buffer = "";
+  let text = "";
+  let finish: string | null = null;
+  const reader = res.body.pipeThrough(new TextDecoderStream()).getReader();
+  for (;;) {
+    const { done, value: chunk } = await reader.read();
+    if (done) break;
+    const { events, rest } = sseData(buffer + chunk);
+    buffer = rest;
+    for (const data of events) {
+      if (data === "[DONE]") continue;
+      let choice: ChunkChoice | undefined;
+      try {
+        choice = (JSON.parse(data) as { choices?: ChunkChoice[] }).choices?.[0];
+      } catch {
+        continue;
+      }
+      if (choice?.finish_reason) finish = choice.finish_reason;
+      const piece = choice?.delta?.content;
+      if (piece) {
+        text += piece;
+        yield stripThinking(text);
+      }
+    }
+  }
+  return { text, finish };
+}
+
+const openaiCompatible: Llm = {
+  async json(r) {
+    const gen = chat(r);
+    let res: IteratorResult<string, { text: string; finish: string | null }>;
+    while (!(res = await gen.next()).done);
+    const parsed = parseModelJson(res.value.text, r.schema);
+    if (!parsed)
+      console.error("[ai] output not parsed, finish:", res.value.finish);
+    return parsed;
+  },
+
+  async *stream(r) {
+    const gen = chat(r);
+    let res: IteratorResult<string, { text: string; finish: string | null }>;
+    while (!(res = await gen.next()).done) yield res.value;
+    const { text, finish } = res.value;
+    if (finish === "content_filter") return { parsed: null, refused: true };
+    const parsed = parseModelJson(text, r.schema);
+    if (!parsed) console.error("[ai] answer not parsed, finish:", finish);
+    return { parsed, refused: false };
+  },
+};
+
+export function llm(): Llm {
+  return aiProvider() === "openai-compatible" ? openaiCompatible : anthropic;
+}
+
+/** Short description of an error for the log: never the request, which may hold the key. */
+export function errorSummary(err: unknown): string {
+  if (err instanceof Anthropic.APIError) return `HTTP ${err.status}`;
+  if (err instanceof ApiError) return err.message;
+  return err instanceof Error ? err.message : String(err);
+}
+
+/** The model API itself is out of quota or throttling us (after its own retries). */
+export function isRateLimited(err: unknown): boolean {
+  return (
+    (err instanceof Anthropic.APIError || err instanceof ApiError) &&
+    err.status === 429
+  );
+}

@@ -2,6 +2,7 @@ import type { NextRequest } from "next/server";
 import { routing } from "@/i18n/routing";
 import { ask } from "@/lib/ai/ask";
 import { aiConfigured } from "@/lib/ai/client";
+import { errorSummary, isRateLimited } from "@/lib/ai/llm";
 import { loadAct } from "@/lib/ai/context";
 import type { AskEvent } from "@/lib/ai/schema";
 import { queryLang } from "@/lib/search/engine";
@@ -75,8 +76,11 @@ export async function POST(request: NextRequest) {
           send(e);
       } catch (err) {
         if (!signal.aborted) {
-          console.error("[ask] failed", err);
-          send({ t: "error", code: "failed" });
+          console.error("[ask] failed:", errorSummary(err));
+          send({
+            t: "error",
+            code: isRateLimited(err) ? "rate_limited" : "failed",
+          });
         }
       } finally {
         controller.close();

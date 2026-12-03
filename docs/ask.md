@@ -20,10 +20,39 @@
    не засчитывается. Не прошедшие ссылки удаляются вместе с метками. Если не осталось ни одной —
    один повтор с расширенным поиском, затем честный ответ «в базе не нашлось нормы».
 
-Промпты: `lib/ai/prompts/ask.ts`. Модель и ключ: `AI_MODEL` (по умолчанию `claude-opus-5-5`),
-`AI_API_KEY`, необязательный `AI_BASE_URL`. Ключ читается только на сервере (`lib/ai/client.ts`,
-`server-only`); в клиентском бандле нет ни ключа, ни SDK. Для моделей, которые это поддерживают,
-включён серверный fallback при отказе модели (`fallbacks: "default"`).
+Промпты: `lib/ai/prompts/ask.ts`. Ключ читается только на сервере (`lib/ai/client.ts`,
+`server-only`); в клиентском бандле нет ни ключа, ни SDK.
+
+### Провайдер модели
+
+Два вида API (`lib/ai/llm.ts`, общий интерфейс «структурный ответ» / «потоковый ответ»):
+
+| `AI_PROVIDER` | API | Модель по умолчанию | Адрес по умолчанию |
+|---|---|---|---|
+| `anthropic` (по умолчанию) | Claude API, нативный структурный вывод | `claude-opus-5-5` | `https://api.anthropic.com` |
+| `openai-compatible` | любой `/chat/completions`: NVIDIA NIM, DeepSeek, vLLM | `nvidia/nemotron-3.5-super-vl-120b-a12b` | `https://integrate.api.nvidia.com/v1` |
+
+Общие переменные: `AI_API_KEY`, `AI_MODEL`, `AI_BASE_URL`. Для `openai-compatible` ещё:
+
+- `AI_EXTRA_BODY` — JSON-объект, добавляется в каждый запрос. Для Nemotron:
+  `{"chat_template_kwargs":{"enable_thinking":true}}`.
+- `AI_JSON_MODE` — как просить JSON: `prompt` (по умолчанию: JSON Schema в системном промпте),
+  `json_object` или `json_schema` (`response_format`, если сервер его поддерживает).
+- `AI_MAX_TOKENS` (по умолчанию 16384), `AI_TIMEOUT_MS` (по умолчанию 300000).
+
+Рассуждения модели (`reasoning_content`, блоки `<think>`) не показываются и не разбираются. Ответ
+извлекается из текста (первый JSON-объект, в том числе внутри ```json) и проверяется схемой zod;
+пропущенные массивы считаются пустыми. Проверка ссылок одна и та же для любого провайдера.
+Для Claude включён серверный fallback при отказе модели (`fallbacks: "default"`).
+
+Пример для NVIDIA (ключ с build.nvidia.com, хранится только в окружении сервера, не в репозитории):
+
+```bash
+AI_PROVIDER=openai-compatible
+AI_API_KEY=…            # ключ NVIDIA
+AI_MODEL=nvidia/nemotron-3.5-super-vl-120b-a12b
+AI_EXTRA_BODY='{"chat_template_kwargs":{"enable_thinking":true}}'
+```
 
 Ограничение: 20 вопросов за 10 минут с одного адреса (`ASK_PER_10MIN`, `0` — без ограничения).
 Отзывы «полезно / неточно» пишутся в `data/feedback/YYYY-MM.jsonl` (не коммитится), история
