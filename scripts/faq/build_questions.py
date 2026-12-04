@@ -71,6 +71,7 @@ Reply with JSON only: {"questions": [{"hy": "...", "ru": "...", "en": "...", "ke
 MERGE_SYSTEM = """You get a numbered list of questions about Armenian law from one topic. Some ask the same thing in different words. Group the numbers of questions that ask the same thing (same situation, same legal issue). Questions about different situations stay apart. Reply with JSON only: {"groups": [[1, 7], [3, 4, 9]]} listing only groups of two or more."""
 
 CHUNK = 110
+FOREIGN_LAW = re.compile(r"\b(in|of) (Russia|the Russian Federation|Georgia|Kazakhstan|Belarus|Ukraine|the EU)\b", re.I)
 
 
 def topics_line() -> str:
@@ -328,6 +329,8 @@ def main() -> int:
     today = date.today()
     out = []
     for q in qs:
+        if FOREIGN_LAW.search(q["en"]):
+            continue  # a question about another country's law (the model kept it by mistake)
         sc = score(q, recent_acts, today)
         srcs = []
         for s in q["signal_objs"]:
