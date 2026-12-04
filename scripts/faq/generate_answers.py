@@ -1,0 +1,308 @@
+"""Step 11: editorial answers to frequent questions, written by the model from our base only.
+
+    NVIDIA_API_KEY=... python3 -m scripts.faq.generate_answers --top 100 [--server http://localhost:3123]
+
+For each question of faq/questions.json (in score order):
+  1. norms and practice: the AI lawyer of the running app (/api/ask, step 06) retrieves the norms,
+     answers and checks its citations; the verified addresses and the Court of Cassation positions
+     it attached are the material of the editorial answer;
+  2. the full texts of the cited articles (every part and point with its address) go to the model,
+     which writes the answer in the handbook format (hy main text, ru and en translations with the
+     glossary of step 07), citing only these addresses with verbatim quotes;
+  3. automatic check (scripts/faq/verify.py, a copy of lib/ai/verify.ts): every address exists,
+     the edition is in force, every quote is verbatim; every amount, percentage and term in days,
+     months or years stated in the answer is found in a cited norm; markers [n] point to norms.
+     One retry with the list of problems. Passed -> "auto_verified", otherwise "needs_fix" with
+     the reasons.
+Output: faq/answers/{id}.json; `related` is filled for all answers at the end (tree + shared norms).
+"""
+
+from __future__ import annotations
+
+import argparse
+import json
+import re
+import sys
+import urllib.request
+from concurrent.futures import ThreadPoolExecutor
+from datetime import date
+from pathlib import Path
+
+from scripts import llm
+from scripts.faq import verify
+from scripts.translate_acts import Glossary
+
+REPO = Path(__file__).resolve().parents[2]
+FAQ = REPO / "faq"
+OUT = FAQ / "answers"
+MAX_ARTICLES = 7
+
+SYSTEM = """You write editorial answers for a legal reference service on the law of the Republic of Armenia, in the style of a practical handbook for lawyers, accountants and ordinary people. You answer ONE question using only the norms given in <norms> (texts of the edition in force) and, when given, the court positions in <practice>.
+
+Rules:
+- Rely only on <norms> and <practice>. Do not use knowledge of other countries' law, of earlier editions or of norms that are not given, even if you remember them. If the norms do not settle a point, say so in "caveats".
+- "norms": every norm you rely on: "address" exactly as in the square brackets in <norms> (the most specific level: point rather than part, part rather than article), "quote": the words that carry the point copied character for character from the Armenian text after that address (one sentence or a clause; mark a gap with "…"), and "why": one sentence on what this norm establishes and why it applies here, in hy, ru and en.
+- "short_answer": 1-3 sentences that answer the question at once.
+- "full_answer": plain words, no bureaucratic language, 2-6 short paragraphs separated by a blank line. Every rule you state has a marker of its norm, [1], [2], numbered in the order of "norms". Say who does what, by when, under which conditions.
+- "steps": if the matter has a procedure, the steps in order (where to go, which documents, deadlines, state duties). Amounts, percentages and deadlines only if they are written in the given norms, with the marker of that norm. Otherwise an empty list.
+- "caveats": when the answer changes (status of the person, amount, dates, a special law), and what the given norms do not cover.
+- "practice": the ids of the <practice> positions you relied on (like "P1"); mention them in the text only through their content, never as norms.
+- Armenian is the main text; "ru" and "en" are faithful translations of it. Use the glossary terms below for the legal terms.
+- Do not promise the outcome of a case.
+Reply with JSON only:
+{"short_answer": {"hy": "", "ru": "", "en": ""}, "full_answer": {"hy": "", "ru": "", "en": ""}, "steps": [{"hy": "", "ru": "", "en": ""}], "norms": [{"address": "", "quote": "", "why": {"hy": "", "ru": "", "en": ""}}], "practice": ["P1"], "caveats": [{"hy": "", "ru": "", "en": ""}]}"""
+
+NUM_RE = re.compile(
+    r"(\d[\d\s.,]*\d|\d)\s*(?:-?ր?դ\s*)?(%|տոկոս|դրամ|ՀՀ դրամ|ամսական|օրացուցային|աշխատանքային օր|օր|ամիս|տարի|շաբաթ|ժամ)"
+)
+
+
+def ask(server: str, question: str) -> dict | None:
+    req = urllib.request.Request(
+        f"{server}/api/ask",
+        data=json.dumps({"question": question, "locale": "hy", "mode": "general"}).encode(),
+        headers={"content-type": "application/json"},
+    )
+    try:
+        with urllib.request.urlopen(req, timeout=900) as r:
+            for line in r:
+                e = json.loads(line)
+                if e.get("t") == "done":
+                    return e["answer"]
+                if e.get("t") == "error":
+                    return None
+    except Exception as ex:  # noqa: BLE001
+        print(f"    ask failed: {ex}", flush=True)
+    return None
+
+
+def article_for_model(act: dict, art: dict) -> str:
+    base = f"{act['arlis_id']}:art{art['number']}"
+    lines = [f"[{base}] {x}" for x in art.get("intro") or []]
+    for p in art.get("parts") or []:
+        lines.append(f"[{base}:p{p['number']}] {p.get('text', '')}")
+        for pt in p.get("points") or []:
+            sub = "".join(f" {s['number']}) {s.get('text', '')}" for s in pt.get("subpoints") or [])
+            lines.append(f"[{base}:p{p['number']}:pt{pt['number']}] {pt.get('text', '')}{sub}")
+    return f"{act['title']}, հոդված {art['number']}. {art.get('title') or ''}\n" + "\n".join(lines)
+
+
+def material(answer: dict) -> tuple[str, list[str], str, list[dict]]:
+    """Norm texts (cited articles), their addresses, practice block, practice refs."""
+    seen, blocks, arts = set(), [], []
+    for c in answer.get("citations", []):
+        a = verify.parse_address(c["address"])
+        if not a or not a[1]:
+            continue
+        key = (a[0], a[1])
+        if key in seen or len(seen) >= MAX_ARTICLES:
+            continue
+        act = verify.load_act(a[0])
+        art = verify.find_article(act.get("structure"), a[1]) if act else None
+        if not art:
+            continue
+        seen.add(key)
+        arts.append(f"{a[0]}:art{a[1]}")
+        blocks.append(article_for_model(act, art))
+    practice = answer.get("practice") or []
+    prac = "\n\n".join(
+        f"[{p['pid']}] Court of Cassation, {p.get('date') or ''}, case {p.get('caseNumber') or ''}, on {p['address']}\n"
+        f"Position: {p['text']}\nQuote: «{p['quote']}»"
+        for p in practice
+    )
+    return "\n\n".join(blocks), arts, prac, practice
+
+
+def problems(ans: dict, norm_texts: str, articles: list[str]) -> tuple[list[dict], list[str]]:
+    """Kept norms and the list of problems found by the automatic check."""
+    issues, kept = [], []
+    for i, n in enumerate(ans.get("norms") or [], 1):
+        addr, quote = (n.get("address") or "").strip(), (n.get("quote") or "").strip()
+        why = verify.check(addr, quote)
+        if not why and not any(verify.addressWithin(addr, a) for a in articles):
+            why = "not_in_material"
+        if why:
+            issues.append(f"norm [{i}] {addr}: {why}")
+        else:
+            kept.append({"address": addr, "quote": re.sub(r"\s+", " ", quote), "why": n.get("why") or {}, "n": i})
+    if not kept:
+        issues.append("no verified norm")
+    full = (ans.get("full_answer") or {}).get("hy", "")
+    marks = {int(x) for x in re.findall(r"\[(\d+)\]", full)}
+    total = len(ans.get("norms") or [])
+    bad = sorted(m for m in marks if m < 1 or m > total)
+    if bad:
+        issues.append(f"markers without a norm: {bad}")
+    if total and not marks:
+        issues.append("full answer has no norm markers")
+    # amounts, percentages and terms must be written in a cited norm
+    cited_text = " ".join(
+        verify.norm_text(verify.load_act(a[0]), a[1], a[2], a[3]) or ""
+        for k in kept if (a := verify.parse_address(k["address"]))
+    )
+    hay = re.sub(r"\s", "", verify.normalize(cited_text))
+    hy_text = " ".join([full, (ans.get("short_answer") or {}).get("hy", "")] +
+                       [s.get("hy", "") for s in ans.get("steps") or [] if isinstance(s, dict)])
+    for m in NUM_RE.finditer(hy_text):
+        num = re.sub(r"[\s]", "", m.group(1)).rstrip(".,")
+        if num and num not in hay:
+            issues.append(f"amount or term not found in the cited norms: {m.group(0).strip()}")
+    return kept, issues
+
+
+def trilingual(x) -> bool:
+    return isinstance(x, dict) and all(isinstance(x.get(k), str) and x[k].strip() for k in ("hy", "ru", "en"))
+
+
+def write_answer(q: dict, tree_path: list[str], ans: dict, kept: list[dict], issues: list[str],
+                 practice_refs: list[dict], today: str) -> dict:
+    # renumber markers after dropped norms
+    mapping = {k["n"]: i + 1 for i, k in enumerate(kept)}
+
+    def renum(s: str) -> str:
+        s = re.sub(r"\[(\d+)\]", lambda m: f"[{mapping[int(m.group(1))]}]" if int(m.group(1)) in mapping else "", s)
+        return re.sub(r" +([.,;:։])", r"\1", s)
+
+    def tri(x):
+        return {k: renum(x.get(k, "")) for k in ("hy", "ru", "en")} if isinstance(x, dict) else {"hy": "", "ru": "", "en": ""}
+
+    used = set(ans.get("practice") or [])
+    pr = [{"source": "cassation", "id": p["href"].rsplit("/", 1)[-1], "position": p["text"],
+           "address": p["address"], "date": p.get("date"), "case_number": p.get("caseNumber"),
+           "quote": p.get("quote"), "used": p["pid"] in used}
+          for p in practice_refs if p["pid"] in used or len(used) == 0]
+    status = "auto_verified" if not issues else "needs_fix"
+    doc = {
+        "id": q["id"],
+        "tree_path": tree_path,
+        "related": [],
+        "question": q["question"],
+        "topic": q["topic"],
+        "score": q["score"],
+        "short_answer": tri(ans.get("short_answer")),
+        "full_answer": tri(ans.get("full_answer")),
+        "steps": [tri(s) for s in ans.get("steps") or [] if trilingual(s)],
+        "norms": [{"address": k["address"], "quote": k["quote"], "why": k["why"]} for k in kept],
+        "practice": pr[:4],
+        "caveats": [tri(c) for c in ans.get("caveats") or [] if trilingual(c)],
+        "as_of": today,
+        "status": status,
+        "fix_reasons": issues,
+        "generated_by": llm.MODEL,
+        "reviewed_by": None,
+        "translation": "ai_unofficial",
+    }
+    OUT.mkdir(parents=True, exist_ok=True)
+    (OUT / f"{q['id']}.json").write_text(json.dumps(doc, ensure_ascii=False, indent=1), "utf-8")
+    return doc
+
+
+def generate(q: dict, tree_path: list[str], server: str, glossary_ru: Glossary, glossary_en: Glossary) -> str:
+    today = date.today().isoformat()
+    base = ask(server, q["question"]["hy"])
+    if not base or not base.get("citations"):
+        base = ask(server, q["question"]["ru"]) or base
+    if not base or not base.get("citations"):
+        doc = {"id": q["id"], "tree_path": tree_path, "related": [], "question": q["question"], "topic": q["topic"],
+               "score": q["score"], "short_answer": None, "full_answer": None, "steps": [], "norms": [],
+               "practice": [], "caveats": [], "as_of": today, "status": "needs_fix",
+               "fix_reasons": ["no norms found in the base for this question"],
+               "generated_by": llm.MODEL, "reviewed_by": None}
+        OUT.mkdir(parents=True, exist_ok=True)
+        (OUT / f"{q['id']}.json").write_text(json.dumps(doc, ensure_ascii=False, indent=1), "utf-8")
+        return "needs_fix (no norms)"
+    norms, articles, prac, practice_refs = material(base)
+    gl_ru = glossary_ru.for_text(norms)[:40]
+    gl_en = glossary_en.for_text(norms)[:40]
+    glossary = "\n\nGlossary (hy = ru):\n" + "\n".join(f"{h} = {t}" for h, t in gl_ru) + \
+               "\n\nGlossary (hy = en):\n" + "\n".join(f"{h} = {t}" for h, t in gl_en)
+    user = (f"Question (hy): {q['question']['hy']}\nQuestion (ru): {q['question']['ru']}\n\n"
+            f"<norms>\n{norms}\n</norms>" + (f"\n\n<practice>\n{prac}\n</practice>" if prac else ""))
+    ans = llm.chat_json(SYSTEM + glossary, user, max_tokens=16000, effort="low")
+    if not isinstance(ans, dict):
+        ans = {}
+    kept, issues = problems(ans, norms, articles)
+    if issues:
+        fix = (user + "\n\nYour previous answer:\n" + json.dumps(ans, ensure_ascii=False) +
+               "\n\nThe automatic check found these problems; return the corrected full JSON:\n- " + "\n- ".join(issues) +
+               "\nQuotes must be copied exactly from the text after the address; amounts and terms only as written in a cited norm.")
+        ans2 = llm.chat_json(SYSTEM + glossary, fix, max_tokens=16000, effort="low")
+        if isinstance(ans2, dict):
+            kept2, issues2 = problems(ans2, norms, articles)
+            if len(issues2) <= len(issues):
+                ans, kept, issues = ans2, kept2, issues2
+    write_answer(q, tree_path, ans, kept, issues, practice_refs, today)
+    return "auto_verified" if not issues else f"needs_fix: {'; '.join(issues)[:200]}"
+
+
+def tree_paths() -> dict[str, list[str]]:
+    path = FAQ / "tree.json"
+    if not path.exists():
+        return {}
+    out: dict[str, list[str]] = {}
+
+    def walk(node, trail):
+        for qid in node.get("questions", []):
+            out[qid] = trail
+        for ch in node.get("children", []):
+            walk(ch, trail + [ch["id"]])
+
+    for sp in json.loads(path.read_text("utf-8"))["spheres"]:
+        walk(sp, [sp["id"]])
+    return out
+
+
+def fill_related() -> None:
+    """related: siblings in the tree node first, then questions that cite the same articles."""
+    paths = tree_paths()
+    docs = {p.stem: json.loads(p.read_text("utf-8")) for p in OUT.glob("*.json")}
+    by_node: dict[tuple, list[str]] = {}
+    for qid, path in paths.items():
+        by_node.setdefault(tuple(path), []).append(qid)
+    arts = {qid: {":".join(n["address"].split(":")[:2]) for n in d.get("norms", [])} for qid, d in docs.items()}
+    for qid, d in docs.items():
+        rel = [x for x in by_node.get(tuple(paths.get(qid, [])), []) if x != qid and x in docs][:3]
+        shared = sorted((x for x in docs if x != qid and x not in rel and arts[qid] & arts[x]),
+                        key=lambda x: -len(arts[qid] & arts[x]))
+        rel += shared[: 5 - len(rel)]
+        if len(rel) < 2:  # not yet written siblings are still worth showing (greyed in the UI)
+            rel += [x for x in by_node.get(tuple(paths.get(qid, [])), []) if x != qid and x not in rel][: 2 - len(rel)]
+        d["related"] = rel[:5]
+        (OUT / f"{qid}.json").write_text(json.dumps(d, ensure_ascii=False, indent=1), "utf-8")
+
+
+def main() -> int:
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--top", type=int, default=100)
+    ap.add_argument("--server", default="http://localhost:3123")
+    ap.add_argument("--workers", type=int, default=3)
+    ap.add_argument("--redo", action="store_true", help="regenerate answers that exist")
+    ap.add_argument("--only", nargs="*", help="question ids")
+    args = ap.parse_args()
+    qs = json.loads((FAQ / "questions.json").read_text("utf-8"))["questions"]
+    todo = [q for q in qs if not args.only or q["id"] in args.only][: args.top]
+    if not args.redo:
+        todo = [q for q in todo if not (OUT / f"{q['id']}.json").exists()]
+    paths = tree_paths()
+    g_ru, g_en = Glossary("ru"), Glossary("en")
+    print(f"{len(todo)} questions to answer", flush=True)
+
+    def run(iq):
+        i, q = iq
+        try:
+            res = generate(q, paths.get(q["id"], []), args.server, g_ru, g_en)
+        except Exception as ex:  # noqa: BLE001
+            res = f"error: {ex}"
+        print(f"[{i + 1}/{len(todo)}] {q['id']}: {res}", flush=True)
+
+    with ThreadPoolExecutor(args.workers) as ex:
+        list(ex.map(run, enumerate(todo)))
+    fill_related()
+    docs = [json.loads(p.read_text("utf-8")) for p in OUT.glob("*.json")]
+    ok = sum(d["status"] == "auto_verified" for d in docs)
+    print(f"{len(docs)} answers, {ok} auto_verified, {len(docs) - ok} needs_fix")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

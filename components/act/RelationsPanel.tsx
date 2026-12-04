@@ -7,6 +7,8 @@ import { formatDate } from "../format";
 import MentionsPanel from "./MentionsPanel";
 import PracticePanel from "./PracticePanel";
 import { practiceActId } from "@/lib/practice";
+import { faqForAct, faqText } from "@/lib/faq";
+import { ARTICLE } from "./labels";
 
 const ARLIS = "https://www.arlis.am/hy/acts/";
 /** Entries shown before "show all". */
@@ -132,7 +134,7 @@ function Section({
 /**
  * Links of the document: amending acts (from the edition history), related acts, official
  * clarifications and Constitutional Court decisions from ARLIS, and where the article in view
- * is cited, and court practice on it. Editorial answers arrive in a later step.
+ * is cited, court practice on it, and editorial answers (step 11) that cite its articles.
  */
 export default async function RelationsPanel({
   act,
@@ -142,9 +144,21 @@ export default async function RelationsPanel({
   xref: XrefContext;
 }) {
   const t = await getTranslations("Act");
+  const tf = await getTranslations("Faq");
   const format = await getFormatter();
   const locale = (await getLocale()) as Lang;
   const d = (iso?: string | null) => formatDate(format, iso);
+
+  const answers: Entry[] = (await faqForAct(practiceActId(act))).map(
+    ({ article, question }) => ({
+      key: question.id,
+      href: `/faq/${question.id}`,
+      external: false,
+      title: faqText(question.question, locale),
+      titleLang: locale,
+      meta: `${ARTICLE[locale]} ${article}`,
+    }),
+  );
 
   const ids = GROUPS.flatMap((g) => act.relations[g.key] ?? []);
   const related = ids.length ? await getRelatedActs(ids) : {};
@@ -232,11 +246,20 @@ export default async function RelationsPanel({
         </Section>
       ))}
 
-      {(["answers"] as const).map((k) => (
-        <Section key={k} id={`rel-${k}`} title={t(k)}>
-          <p className="text-muted py-2 text-[13px]">{t("comingLater")}</p>
-        </Section>
-      ))}
+      <Section
+        id="rel-answers"
+        title={tf("panelTitle")}
+        count={answers.length || undefined}
+      >
+        {answers.length ? (
+          <EntryList
+            entries={answers}
+            showAll={t("showAll", { count: answers.length })}
+          />
+        ) : (
+          <p className="text-muted py-2 text-[13px]">{tf("panelEmpty")}</p>
+        )}
+      </Section>
     </div>
   );
 }

@@ -10,6 +10,7 @@ import AdvancedSearch from "@/components/search/AdvancedSearch";
 import AiSearch from "@/components/search/AiSearch";
 import AskCard from "@/components/search/AskCard";
 import { searchPractice } from "@/lib/practice-search";
+import { faqText, searchFaq } from "@/lib/faq";
 import { cn } from "@/components/ui/cn";
 import Highlighted from "@/components/search/Highlighted";
 import Skeleton from "@/components/ui/Skeleton";
@@ -60,7 +61,12 @@ async function Results({
     getActFacets(),
   ]);
   const res = params.q ? engine.search(params) : null;
-  const practice = params.q ? await searchPractice({ q: params.q }) : null;
+  const [practice, faq] = params.q
+    ? await Promise.all([
+        searchPractice({ q: params.q }),
+        searchFaq(params.q, 3),
+      ])
+    : [null, null];
   const titles = (a: ActSummary) => engine.titlesOf(a);
   const titleIn = (a: ActSummary) => titles(a)[locale] ?? a.title;
   const asRow = (a: ActSummary): ActListItem => ({ ...a, titles: titles(a) });
@@ -163,7 +169,13 @@ async function Results({
         : undefined,
       current: false,
     },
-    { key: "faq", label: t("Search.kind_faq"), count: 0 },
+    {
+      key: "faq",
+      label: t("Search.kind_faq"),
+      count: faq?.total ?? 0,
+      href: faq?.total ? `/faq?q=${encodeURIComponent(params.q)}` : undefined,
+      current: false,
+    },
     { key: "clarifications", label: t("Search.kind_clarifications"), count: 0 },
     { key: "drafts", label: t("Search.kind_drafts"), count: 0 },
   ];
@@ -273,6 +285,39 @@ async function Results({
             </nav>
           </aside>
           <div className="flex min-w-0 flex-col gap-5">
+            {faq && faq.items.length > 0 && !params.actId && !params.within && (
+              <section
+                aria-labelledby="faq-hits"
+                className="border-border flex flex-col gap-1 border-b pb-3"
+              >
+                <h2
+                  id="faq-hits"
+                  className="text-muted flex items-baseline justify-between gap-3 text-sm font-semibold"
+                >
+                  {t("Search.kind_faq")}
+                  {faq.total > faq.items.length && (
+                    <Link
+                      href={`/faq?q=${encodeURIComponent(params.q)}`}
+                      className="text-primary font-medium hover:underline"
+                    >
+                      {t("Search.faqAll", { count: faq.total })}
+                    </Link>
+                  )}
+                </h2>
+                <ul className="flex flex-col">
+                  {faq.items.map((q) => (
+                    <li key={q.id}>
+                      <Link
+                        href={`/faq/${q.id}`}
+                        className="text-primary block py-1 leading-snug underline-offset-2 hover:underline"
+                      >
+                        {faqText(q.question, locale)}
+                      </Link>
+                    </li>
+                  ))}
+                </ul>
+              </section>
+            )}
             {aiConfigured() &&
               !interp &&
               !params.actId &&

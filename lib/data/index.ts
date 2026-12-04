@@ -82,10 +82,34 @@ export async function getPracticeActs() {
   return source.getPracticeActs();
 }
 
-export async function getFaq(id: string) {
+export async function getFaqQuestions() {
   "use cache";
   cacheLife("hours");
-  return source.getFaq(id);
+  return source.getFaqQuestions();
+}
+
+export async function getFaqTree() {
+  "use cache";
+  cacheLife("hours");
+  return source.getFaqTree();
+}
+
+export async function getFaqAnswer(id: string) {
+  "use cache";
+  cacheLife("hours");
+  return source.getFaqAnswer(id);
+}
+
+export async function getFaqArticleIndex() {
+  "use cache";
+  cacheLife("hours");
+  return source.getFaqArticleIndex();
+}
+
+export async function getFaqByArticle(article: string) {
+  "use cache";
+  cacheLife("hours");
+  return source.getFaqByArticle(article);
 }
 
 export async function getRelatedActs(ids: number[]) {

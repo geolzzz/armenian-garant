@@ -14,7 +14,9 @@ import type {
   ArticleResult,
   DataSource,
   Edition,
-  FaqEntry,
+  FaqAnswer,
+  FaqQuestion,
+  FaqTree,
   Decision,
   DecisionListItem,
   DecisionPositions,
@@ -155,7 +157,10 @@ const SORTERS: Record<NonNullable<ActListFilters["sort"]>, (a: ActListItem, b: A
  *   index.json               ActSummary[]
  *   acts/{arlis_id}.json     Act
  *   practice/{arlis_id}.json PracticeItem[]
- *   faq/{id}.json            FaqEntry
+ *   faq/questions.json       FaqQuestion[]  (step 10-11)
+ *   faq/tree.json            FaqTree
+ *   faq/answers/{id}.json    FaqAnswer (published only)
+ *   faq/by_article.json      article -> answer ids
  */
 export const fileSource: DataSource = {
   async getActList(filters: ActListFilters = {}): Promise<ActListResult> {
@@ -305,9 +310,28 @@ export const fileSource: DataSource = {
     return (await readJson<Record<string, PracticeAct>>("practice", "acts.json")) ?? {};
   },
 
-  async getFaq(id: string): Promise<FaqEntry | null> {
+  async getFaqQuestions(): Promise<FaqQuestion[]> {
+    return (await readJson<FaqQuestion[]>("faq", "questions.json")) ?? [];
+  },
+
+  async getFaqTree(): Promise<FaqTree | null> {
+    return readJson<FaqTree>("faq", "tree.json");
+  },
+
+  async getFaqAnswer(id: string): Promise<FaqAnswer | null> {
     if (!SAFE_ID.test(id)) return null;
-    return readJson<FaqEntry>("faq", `${id}.json`);
+    return readJson<FaqAnswer>("faq", "answers", `${id}.json`);
+  },
+
+  async getFaqArticleIndex(): Promise<Record<string, string[]>> {
+    return (await readJson<Record<string, string[]>>("faq", "by_article.json")) ?? {};
+  },
+
+  async getFaqByArticle(article: string): Promise<FaqQuestion[]> {
+    const map = await this.getFaqArticleIndex();
+    const ids = new Set(map[article] ?? []);
+    if (!ids.size) return [];
+    return (await this.getFaqQuestions()).filter((q) => ids.has(q.id));
   },
 
   async getRelatedActs(ids: number[]): Promise<Record<number, RelatedAct>> {

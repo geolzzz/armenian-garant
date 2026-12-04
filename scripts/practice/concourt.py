@@ -95,6 +95,16 @@ def fetch(_args) -> int:
     return 0
 
 
+def html_text(data: bytes) -> str:
+    """Text of an old decision page: one line per paragraph, heading or line break."""
+    t = data.decode("utf-8", "replace")
+    t = re.sub(r"(?is)<(script|style|head)\b.*?</\1>", " ", t)
+    t = re.sub(r"\s+", " ", t)
+    t = re.sub(r"(?i)<br\s*/?>|</?(p|h\d|div|tr|li|table)\b[^>]*>", "\n", t)
+    t = html.unescape(re.sub(r"<[^>]+>", " ", t))
+    return "\n".join(re.sub(r"[ \t]+", " ", ln).strip() for ln in t.split("\n"))
+
+
 def parse(_args) -> int:
     client = PoliteClient()
     OUT.mkdir(parents=True, exist_ok=True)
@@ -104,8 +114,14 @@ def parse(_args) -> int:
         num = re.search(r"(\d+)$", x["number"] or "")
         key = num.group(1) if num else re.sub(r"\W", "", x["pdf"].rsplit("/", 1)[-1])
         r = cached(client, x["pdf"])
-        text = to_unicode(pdf_text(r.content)) if r is not None and r.ok else ""
-        paras = paragraphs(text, from_pdf=True)
+        is_html = x["pdf"].lower().endswith((".htm", ".html"))
+        if r is None or not r.ok:
+            text = ""
+        elif is_html:  # decisions before 2007 are published as HTML pages
+            text = to_unicode(html_text(r.content))
+        else:
+            text = to_unicode(pdf_text(r.content))
+        paras = paragraphs(text, from_pdf=not is_html)
         empty += not paras
         doc = {
             "id": f"cc-{key}",

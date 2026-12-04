@@ -330,16 +330,71 @@ export interface NormPracticeEntry {
   edition_id: number | null;
 }
 
-export interface FaqEntry {
+/** A text in the three languages of the interface. */
+export type Tri = Record<Lang, string>;
+
+/** Status of an editorial answer (step 11). Only verified or approved answers are published. */
+export type FaqStatus = "draft" | "auto_verified" | "lawyer_approved" | "needs_fix";
+
+/** A frequent question (step 10); status is null while no published answer exists. */
+export interface FaqQuestion {
   id: string;
-  lang: Lang;
-  question: string;
-  answer: string;
-  /** Norm addresses cited in the answer. */
-  addresses: string[];
-  /** Editorial material: shown with its review status (CLAUDE.md rule 4). */
-  review_status: "draft" | "ai_checked" | "lawyer_approved";
-  updated_at: string;
+  question: Tri;
+  topic: string;
+  score: number;
+  signals_count: number;
+  status: FaqStatus | null;
+}
+
+/** Node of the tree of situations: sphere, topic or subtopic; leaves are question ids. */
+export interface FaqTreeNode {
+  id: string;
+  title: Tri;
+  children?: FaqTreeNode[];
+  questions?: string[];
+}
+
+export interface FaqTree {
+  generated_at: string;
+  spheres: FaqTreeNode[];
+}
+
+export interface FaqNorm {
+  address: string;
+  /** Verbatim quote of the Armenian text in force (checked by scripts/faq/verify.py). */
+  quote: string;
+  why: Partial<Tri>;
+}
+
+export interface FaqPractice {
+  source: "cassation" | "constitutional";
+  /** Decision id (cass-N). */
+  id: string;
+  position: string;
+  address: string;
+  date: string | null;
+  case_number: string | null;
+  quote: string | null;
+  used: boolean;
+}
+
+/** Editorial answer prepared by AI from our base (CLAUDE.md rule 4: "материал редакции"). */
+export interface FaqAnswer {
+  id: string;
+  tree_path: string[];
+  related: string[];
+  question: Tri;
+  topic: string;
+  short_answer: Tri;
+  full_answer: Tri;
+  steps: Tri[];
+  norms: FaqNorm[];
+  practice: FaqPractice[];
+  caveats: Tri[];
+  as_of: string;
+  status: FaqStatus;
+  generated_by: string;
+  reviewed_by: string | null;
 }
 
 /** An act referred to by a working-set act (relations, changing acts), from the ARLIS dump. */
@@ -380,7 +435,15 @@ export interface DataSource {
   /** Legal positions of every decision that has them, by decision id. */
   getPracticePositions(): Promise<Record<string, DecisionPositions>>;
   getPracticeActs(): Promise<Record<string, PracticeAct>>;
-  getFaq(id: string): Promise<FaqEntry | null>;
+  /** Frequent questions in score order, with the status of their published answer. */
+  getFaqQuestions(): Promise<FaqQuestion[]>;
+  getFaqTree(): Promise<FaqTree | null>;
+  /** A published editorial answer, null if there is none. */
+  getFaqAnswer(id: string): Promise<FaqAnswer | null>;
+  /** Published answers citing an article ("{arlis_id}:art{N}"), as questions. */
+  getFaqByArticle(article: string): Promise<FaqQuestion[]>;
+  /** "{arlis_id}:art{N}" -> ids of published answers citing that article. */
+  getFaqArticleIndex(): Promise<Record<string, string[]>>;
   getRelatedActs(ids: number[]): Promise<Record<number, RelatedAct>>;
   getRefIndex(): Promise<RefIndex>;
   /** AI translation of an Armenian act (public/data/translations), null if there is none. */
