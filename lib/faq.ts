@@ -3,7 +3,8 @@ import "server-only";
 // Editorial answers (step 11): the tree of situations with the questions in it, a word search
 // over the questions, and the place of an answer in the tree.
 import { getFaqArticleIndex, getFaqQuestions, getFaqTree } from "./data";
-import type { FaqQuestion, FaqTreeNode, Lang } from "./data/types";
+import type { FaqAnswer, FaqNorm, FaqQuestion, FaqTreeNode, Lang, Tri } from "./data/types";
+import { legacyToAddress, markerAddresses, normOrder, renderMarkers } from "./ai/markers";
 
 export interface FaqNodeView {
   node: FaqTreeNode;
@@ -131,4 +132,41 @@ export async function faqForAct(
       }
     }
   return out;
+}
+
+export interface NumberedFaq {
+  short: string;
+  full: string;
+  steps: string[];
+  caveats: string[];
+  /** The norms in the order their footnotes first appear in the shown language. */
+  norms: FaqNorm[];
+}
+
+/**
+ * The answer in one language with its footnotes numbered for display (fix-review-01, A2): the
+ * stored texts carry [[address]] markers; [1], [2]… are given here by first appearance, and the
+ * list of norms follows the same order. Older answers with [n] markers are read through the
+ * stored norm list first.
+ */
+export function numberFaq(answer: FaqAnswer, locale: string): NumberedFaq {
+  const addrs = answer.norms.map((n) => n.address);
+  const tx = (x: Tri | Partial<Record<Lang, string>>) => {
+    const t = faqText(x, locale);
+    return markerAddresses(t).length ? t : legacyToAddress(t, addrs);
+  };
+  const short = tx(answer.short_answer);
+  const full = tx(answer.full_answer);
+  const steps = answer.steps.map(tx);
+  const caveats = answer.caveats.map(tx);
+  const order = normOrder([short, full, ...steps, ...caveats], addrs);
+  const byAddr = new Map(answer.norms.map((n) => [n.address, n]));
+  const r = (t: string) => renderMarkers(t, order);
+  return {
+    short: r(short),
+    full: r(full),
+    steps: steps.map(r),
+    caveats: caveats.map(r),
+    norms: order.map((a) => byAddr.get(a)!),
+  };
 }

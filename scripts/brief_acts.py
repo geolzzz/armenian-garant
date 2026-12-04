@@ -22,6 +22,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
 import llm  # noqa: E402
+from common import lang  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 ACTS = ROOT / "public" / "data" / "acts"
@@ -81,14 +82,28 @@ def text_of(act) -> str:
     return "\n".join(parts)[:TEXT_CHARS]
 
 
+def brief_lang(res: dict) -> list[str]:
+    keys = [k.get("why") for k in res.get("key_articles") or [] if isinstance(k, dict)]
+    return lang.wrong_fields(res, ["summary"]) + [f"key_articles.{x}" for x in lang.wrong_fields({"why": keys}, ["why"])]
+
+
 def brief(act: dict) -> dict | None:
     contents = "\n".join(toc(act.get("structure") or []))
     if len(contents) > TOC_CHARS:
         contents = contents[:TOC_CHARS] + "\n[…]"
     user = f"Title: {act['title']}\nNumber: {act.get('number') or ''}\nAdopted: {(act.get('dates') or {}).get('adopted') or ''}\n\nTable of contents:\n{contents or '(no articles)'}\n\nOpening text:\n{text_of(act)}"
-    res = llm.chat_json(SYSTEM, user, max_tokens=6000)
+    res = llm.chat_json(SYSTEM + "\n- " + lang.rule(), user, max_tokens=6000)
     if not isinstance(res, dict) or not isinstance(res.get("summary"), dict):
         return None
+    # Each language version in its own language (fix-review-01, A1): one more try, then a mark.
+    wrong = brief_lang(res)
+    if wrong:
+        again = llm.chat_json(SYSTEM + "\n- " + lang.rule(strict=True), user, max_tokens=6000)
+        if isinstance(again, dict) and isinstance(again.get("summary"), dict) and len(brief_lang(again)) < len(wrong):
+            res = again
+        wrong = brief_lang(res)
+        if wrong:
+            print(f"{act['arlis_id']}: wrong language in {', '.join(wrong)}", file=sys.stderr)
     summary = {l: str(res["summary"].get(l) or "").strip() for l in ("hy", "ru", "en")}
     if not summary["hy"]:
         return None
@@ -108,7 +123,8 @@ def brief(act: dict) -> dict | None:
         "model": llm.MODEL,
         "generated_at": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
         "source_fetched_at": act.get("fetched_at"),
-        "status": "needs_fix" if bad else "auto_verified",
+        "status": "needs_fix" if bad or wrong else "auto_verified",
+        **({"fix_reasons": [f"wrong language in: {', '.join(wrong)}"]} if wrong else {}),
         "summary": summary,
         "key_articles": keys[:8],
     }

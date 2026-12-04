@@ -12,7 +12,7 @@ import { Link } from "@/i18n/navigation";
 import { compareActs } from "@/lib/compare";
 import { getActOrEdition, getEditionHistory } from "@/lib/data";
 import type { StoredEdition } from "@/lib/data/types";
-import type { DiffPiece } from "@/lib/diff";
+import { withContext, type DiffPiece } from "@/lib/diff";
 
 type Props = PageProps<"/[locale]/acts/[id]/compare">;
 
@@ -21,11 +21,31 @@ export async function generateMetadata(): Promise<Metadata> {
   return { title: t("title") };
 }
 
+/** "N unchanged lines left out" in the changes-only view. */
+function Gap({ lines, label }: { lines: number; label: string }) {
+  return (
+    <span className="text-muted my-1 block text-xs select-none" data-gap={lines}>
+      ⋯ {label}
+    </span>
+  );
+}
+
+/** Index of the first highlighted piece of a side: the place the "next change" button scrolls to. */
+function firstMark(pieces: DiffPiece[], side: "del" | "ins") {
+  const i = pieces.findIndex((p) => p.op === side && /\S/.test(p.text));
+  return i >= 0 ? i : pieces.findIndex((p) => p.op === "del" || p.op === "ins");
+}
+
 /** Old text: unchanged words and deletions. */
-function Left({ pieces }: { pieces: DiffPiece[] }) {
+function Left({ pieces, gap }: { pieces: DiffPiece[]; gap: (n: number) => string }) {
+  const mark = firstMark(pieces, "del");
   return pieces.map((p, i) =>
-    p.op === "ins" ? null : p.op === "del" ? (
-      <del key={i} className="diff-del">
+    p.op === "gap" ? (
+      <Gap key={i} lines={p.lines ?? 0} label={gap(p.lines ?? 0)} />
+    ) : p.op === "ins" ? (
+      i === mark ? <span key={i} data-change-at="" /> : null
+    ) : p.op === "del" ? (
+      <del key={i} className="diff-del" data-change-at={i === mark ? "" : undefined}>
         {p.text}
       </del>
     ) : (
@@ -35,14 +55,21 @@ function Left({ pieces }: { pieces: DiffPiece[] }) {
 }
 
 /** New text with insertions; on phones the deletions are shown here too (one column). */
-function Right({ pieces }: { pieces: DiffPiece[] }) {
+function Right({ pieces, gap }: { pieces: DiffPiece[]; gap: (n: number) => string }) {
+  const mark = firstMark(pieces, "ins");
   return pieces.map((p, i) =>
-    p.op === "del" ? (
-      <del key={i} className="diff-del md:hidden">
+    p.op === "gap" ? (
+      <Gap key={i} lines={p.lines ?? 0} label={gap(p.lines ?? 0)} />
+    ) : p.op === "del" ? (
+      <del
+        key={i}
+        className="diff-del md:hidden"
+        data-change-at={i === mark ? "" : undefined}
+      >
         {p.text}
       </del>
     ) : p.op === "ins" ? (
-      <ins key={i} className="diff-ins">
+      <ins key={i} className="diff-ins" data-change-at={i === mark ? "" : undefined}>
         {p.text}
       </ins>
     ) : (
@@ -86,6 +113,7 @@ async function Body({ params, searchParams }: Props) {
           : "all";
   const shown = view === "changes" ? changed : rows;
   const art = ARTICLE[b.lang];
+  const gap = (n: number) => t("gap", { n });
 
   const label = (e: StoredEdition) =>
     e.current
@@ -237,10 +265,10 @@ async function Body({ params, searchParams }: Props) {
                 className="prose-law grid grid-cols-1 gap-x-8 text-[15px] leading-relaxed whitespace-pre-line md:grid-cols-2"
               >
                 <div className="hidden md:block">
-                  <Left pieces={r.pieces} />
+                  <Left pieces={view === "changes" ? withContext(r.pieces) : r.pieces} gap={gap} />
                 </div>
                 <div>
-                  <Right pieces={r.pieces} />
+                  <Right pieces={view === "changes" ? withContext(r.pieces) : r.pieces} gap={gap} />
                 </div>
               </div>
             </section>

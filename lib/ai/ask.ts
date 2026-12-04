@@ -22,6 +22,7 @@ import { partialString } from "./partial-json";
 import { ASK_SYSTEM } from "./prompts/ask";
 import { KNOWN_ERRORS } from "./prompts/known-errors.gen";
 import { rewriteQuestion } from "./rewrite";
+import { langRule, wrongLangFields } from "./lang";
 import {
   AnswerSchema,
   type AskAnswer,
@@ -29,8 +30,13 @@ import {
   type ModelAnswer,
   type VerifiedCitation,
 } from "./schema";
+import { judgeClaims } from "./claims";
 import {
-  renumberMarkers,
+  checkFootnotes,
+  keepMarkers,
+  legacyToAddress,
+  normOrder,
+  renderMarkers,
   verifyCitations,
   type CheckedCitation,
 } from "./verify";
@@ -79,13 +85,16 @@ async function* answer(
   practice: PracticeSource[],
   lang: Lang,
   signal?: AbortSignal,
+  strict = false,
 ): AsyncGenerator<AskEvent, ModelAnswer | "refused" | null> {
   const courts = practiceForModel(practice);
   // The sources are Armenian; without this a model tends to answer a Russian question in Armenian.
   const write = `Write "short", "explanation", "caveats" and "missing" in ${ANSWER_LANG[lang]}. Quotes stay in Armenian.`;
+  // Typical errors found by the reviewing lawyer (step 12.3, scripts/verify/known_errors.py).
+  const base = KNOWN_ERRORS ? `${ASK_SYSTEM}\n\n${KNOWN_ERRORS}` : ASK_SYSTEM;
   const gen = llm(t).stream({
-    // Typical errors found by the reviewing lawyer (step 12.3, scripts/verify/known_errors.py).
-    system: KNOWN_ERRORS ? `${ASK_SYSTEM}\n\n${KNOWN_ERRORS}` : ASK_SYSTEM,
+    // The answer language is a hard rule of the system prompt, not a wish in the question (A1).
+    system: `${base}\n\n${langRule(lang, strict)}`,
     user: `${sourcesForModel(sources)}${courts ? `\n\n${courts}` : ""}\n\n<question>\n${question}\n</question>\n\n${write}`,
     schema: AnswerSchema,
     effort: "medium",
@@ -102,8 +111,10 @@ async function* answer(
     const now = Date.now();
     if (now - last < 120) continue;
     last = now;
-    const short = partialString(res.value, "short");
-    const explanation = partialString(res.value, "explanation");
+    // Address markers are numbered only after the check; the draft shows the text without them.
+    const bare = (x: string) => x.replace(/\[\[[^\]]*\]?\]?/g, "");
+    const short = bare(partialString(res.value, "short"));
+    const explanation = bare(partialString(res.value, "explanation"));
     if (short + explanation !== shown) {
       shown = short + explanation;
       yield { t: "draft", short, explanation };
@@ -181,6 +192,7 @@ export async function* ask(o: AskOptions): AsyncGenerator<AskEvent> {
 
   let rejected = 0;
   let tried = 0;
+  let langWrong: string[] = [];
   let lastError: unknown = null;
   let refused = false;
   // Models that gave a readable answer in round 1; round 2 (wider search) asks the first of them.
@@ -207,17 +219,24 @@ export async function* ask(o: AskOptions): AsyncGenerator<AskEvent> {
       if (tried++ && round === 1) yield { t: "status", step: "recheck" };
       let model: ModelAnswer | "refused" | null;
       try {
-        const gen = answer(
-          target,
-          o.question,
-          sources,
-          practice,
-          o.lang,
-          o.signal,
-        );
-        let res: IteratorResult<AskEvent, ModelAnswer | "refused" | null>;
-        while (!(res = await gen.next()).done) yield res.value;
-        model = res.value;
+        const run = async function* (strict: boolean) {
+          const gen = answer(target, o.question, sources, practice, o.lang, o.signal, strict);
+          let res: IteratorResult<AskEvent, ModelAnswer | "refused" | null>;
+          while (!(res = await gen.next()).done) yield res.value;
+          return res.value;
+        };
+        model = yield* run(false);
+        // Every text field must be in the language of the question: one more try, then a mark (A1).
+        if (model && model !== "refused" && wrongLangFields(model, o.lang).length) {
+          console.warn(
+            `[ask] ${target.label}: answer not in ${o.lang} (${wrongLangFields(model, o.lang).join(", ")}), retrying`,
+          );
+          const again = yield* run(true);
+          if (again && again !== "refused") model = again;
+          langWrong = wrongLangFields(model, o.lang);
+          if (langWrong.length)
+            console.warn(`[ask] ${target.label}: answer still not in ${o.lang}: ${langWrong.join(", ")}`);
+        } else langWrong = [];
       } catch (err) {
         if (isAbort(err, o.signal)) throw err;
         console.error(`[ask] ${target.label}: failed:`, errorSummary(err));
@@ -245,11 +264,32 @@ export async function* ask(o: AskOptions): AsyncGenerator<AskEvent> {
           ),
         );
 
-      if (checked.kept.length) {
-        const citations = await Promise.all(
-          checked.kept.map((c, i) => present(c, i + 1, o.lang, o.locale)),
+      // Footnotes point at addresses (A2): an old-style [n] is turned into its address first.
+      const listed = model.citations.map((c) => c.address.trim());
+      const byAddress = new Map<string, CheckedCitation>();
+      for (const c of checked.kept) if (!byAddress.has(c.address)) byAddress.set(c.address, c);
+      const keep = new Set(byAddress.keys());
+      const fields = [model.short, model.explanation, ...model.caveats, ...model.missing].map((x) =>
+        keepMarkers(legacyToAddress(x, listed), keep),
+      );
+      // Second check: does the norm of each footnote support its sentence?
+      const foot = await checkFootnotes(fields, (claims) => judgeClaims(claims, loadAct, o.signal));
+      if (foot.removed.length)
+        console.warn(
+          `[ask] ${target.label}: footnotes not supported by their norm: ${foot.removed.length}`,
+          JSON.stringify(foot.removed.map((r) => ({ address: r.address, why: r.why }))),
         );
-        const keptOld = checked.kept.map((c) => c.n);
+      // A norm whose every footnote was taken away supports nothing in the answer.
+      const marked = new Set(foot.texts.flatMap((x) => [...x.matchAll(/\[\[([^\]]+)\]\]/g)].map((m) => m[1])));
+      const dropped = new Set(foot.removed.map((r) => r.address).filter((a) => !marked.has(a)));
+      const order = normOrder(foot.texts, [...keep].filter((a) => !dropped.has(a)));
+      rejected += dropped.size;
+
+      if (order.length) {
+        const citations = await Promise.all(
+          order.map((a, i) => present(byAddress.get(a)!, i + 1, o.lang, o.locale)),
+        );
+        const [short, explanation, ...rest] = foot.texts.map((x) => renderMarkers(x, order));
         yield {
           t: "done",
           answer: {
@@ -257,16 +297,19 @@ export async function* ask(o: AskOptions): AsyncGenerator<AskEvent> {
             question: o.question,
             lang: o.lang,
             status: "ok",
-            short: renumberMarkers(model.short, keptOld),
-            explanation: renumberMarkers(model.explanation, keptOld),
+            short,
+            explanation,
             citations,
-            caveats: model.caveats.map((x) => renumberMarkers(x, keptOld)),
-            missing: model.missing.map((x) => renumberMarkers(x, keptOld)),
+            caveats: rest.slice(0, model.caveats.length),
+            missing: rest.slice(model.caveats.length),
+            footnotesChecked: foot.checked,
+            footnotesRemoved: foot.removed.length,
             rejected,
+            ...(langWrong.length ? { langMismatch: true } : {}),
             practice: practiceRefs(
               practice,
               model.practice ?? [],
-              checked.kept.map((c) => c.address),
+              order,
               o.locale,
             ),
             asOf: await baseDate(),

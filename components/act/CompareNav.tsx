@@ -1,12 +1,15 @@
 "use client";
 
 import { useTranslations } from "next-intl";
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 
 /** "Previous / next change" for the comparison screen; keys n and p (or Alt+↓ / Alt+↑). */
 export default function CompareNav({ total }: { total: number }) {
   const t = useTranslations("Compare");
   const [at, setAt] = useState(0);
+  // The change last jumped to: while it is on screen, next/previous step from it, since a long
+  // article scrolled to its middle no longer has its top below the header.
+  const cur = useRef(-1);
 
   useEffect(() => {
     const go = (dir: 1 | -1) => {
@@ -16,7 +19,11 @@ export default function CompareNav({ total }: { total: number }) {
       if (!items.length) return;
       const y = 120;
       let i: number;
-      if (dir > 0) {
+      const c = cur.current;
+      const r = c >= 0 && items[c] ? items[c].getBoundingClientRect() : null;
+      if (r && r.bottom > 0 && r.top < window.innerHeight) {
+        i = Math.min(items.length - 1, Math.max(0, c + dir));
+      } else if (dir > 0) {
         i = items.findIndex((el) => el.getBoundingClientRect().top > y + 4);
         if (i < 0) i = items.length - 1;
       } else {
@@ -25,8 +32,19 @@ export default function CompareNav({ total }: { total: number }) {
         );
         i = Math.max(0, before.length - 1);
       }
-      items[i].scrollIntoView({ block: "start", behavior: "smooth" });
+      // To the highlighted words themselves (fix-review-01, A5): in a long article the change can
+      // be screens below the article's start. The column shown (the right one on phones) is used.
+      const marks = [
+        ...items[i].querySelectorAll<HTMLElement>("[data-change-at]"),
+      ].filter((el) => el.offsetParent !== null || el.getClientRects().length);
+      const target = marks[0] ?? items[i];
+      const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+      target.scrollIntoView({
+        block: marks[0] ? "center" : "start",
+        behavior: reduce ? "auto" : "smooth",
+      });
       items[i].focus({ preventScroll: true });
+      cur.current = i;
       setAt(i + 1);
     };
     const onKey = (e: KeyboardEvent) => {

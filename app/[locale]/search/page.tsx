@@ -130,8 +130,11 @@ async function Results({
   const advancedOpen = chips.length > 0;
 
   const interp = res?.interpretation;
-  // Counters by kind of material; kinds the base has no data for yet are shown greyed out.
-  const all = res ? res.groupCounts.laws + res.groupCounts.sub : 0;
+  // Counters by kind of material, all from this query and its filters; kinds the base has no data
+  // for yet are shown greyed out. "All" is the sum of the kinds (fix-review-01, A4).
+  const all = res
+    ? res.groupCounts.laws + res.groupCounts.sub + (practice?.total ?? 0) + (faq?.total ?? 0)
+    : 0;
   const kinds: {
     key: string;
     label: string;
@@ -227,7 +230,10 @@ async function Results({
           </ul>
         </EmptyState>
       ) : (
-        <div className="grid grid-cols-1 gap-8 lg:grid-cols-[13rem_minmax(0,1fr)] lg:gap-10">
+        <div
+          className="grid grid-cols-1 gap-8 lg:grid-cols-[13rem_minmax(0,1fr)] lg:gap-10"
+          data-total={res?.totalHits ?? 0}
+        >
           <aside
             aria-label={t("Search.kindsTitle")}
             className="flex flex-wrap gap-x-6 gap-y-2 text-sm lg:flex-col lg:flex-nowrap lg:gap-6"
@@ -248,7 +254,9 @@ async function Results({
                     )}
                   >
                     <span>{k.label}</span>
-                    <span className="num">{k.count}</span>
+                    <span className="num" data-kind={k.key} data-count={k.count}>
+                      {k.count}
+                    </span>
                   </Link>
                 ) : (
                   <span
@@ -257,7 +265,9 @@ async function Results({
                     className="border-border text-muted hidden justify-between gap-3 border-b py-2 lg:flex"
                   >
                     <span>{k.label}</span>
-                    <span className="num">0</span>
+                    <span className="num" data-kind={k.key} data-count={k.count}>
+                      {k.count}
+                    </span>
                   </span>
                 ),
               )}

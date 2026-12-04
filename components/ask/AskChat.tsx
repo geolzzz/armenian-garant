@@ -245,6 +245,11 @@ function AnswerView({ answer }: { answer: AskAnswer }) {
 
   return (
     <div className="flex flex-col gap-5">
+      {answer.langMismatch && (
+        <p role="note" className="bg-warn-soft text-warn rounded-[3px] px-3 py-2 text-sm">
+          {t("langMismatch")}
+        </p>
+      )}
       <p className="text-[17px] leading-relaxed font-semibold">
         <WithMarkers text={answer.short} prefix={prefix} />
       </p>
@@ -409,6 +414,11 @@ function AnswerView({ answer }: { answer: AskAnswer }) {
       )}
 
       <Feedback answer={answer} />
+      {answer.footnotesChecked !== undefined && (
+        <p className="text-muted text-xs">
+          {answer.footnotesChecked ? t("footnotesChecked") : t("footnotesQuoteOnly")}
+        </p>
+      )}
       <p className="text-muted text-xs">{t("footer", { date })}</p>
     </div>
   );

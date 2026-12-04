@@ -41,7 +41,7 @@ export const AnswerSchema = z.object({
   explanation: z
     .string()
     .describe(
-      "Fuller explanation in plain language. Mark each statement about the law with the number of the citation it rests on, like [1] or [2][3].",
+      "Fuller explanation in plain language. Mark each statement about the law with the address of the norm it rests on in double brackets, like [[233594:art332:p1]].",
     ),
   citations: z
     .array(
@@ -58,7 +58,7 @@ export const AnswerSchema = z.object({
           ),
       }),
     )
-    .describe("Citations in the order of their numbers in the explanation"),
+    .describe("Every norm marked in the text, with its quote"),
   caveats: z
     .array(z.string())
     .describe("What follows only from interpretation, exceptions, risks"),
@@ -125,6 +125,15 @@ export interface AskAnswer {
   missing: string[];
   /** Citations dropped by the check (address missing, quote not in the text, act not in force). */
   rejected: number;
+  /**
+   * Every footnote was judged by a reviewer model against its norm (A2). False when the reviewer
+   * could not be asked: the footnotes then passed only the quote check.
+   */
+  footnotesChecked?: boolean;
+  /** Footnotes taken away because their norm does not support the statement. */
+  footnotesRemoved?: number;
+  /** Some text fields are not in the language of the question even after a retry (A1). */
+  langMismatch?: boolean;
   /** Legal positions of the Court of Cassation (AI-extracted, unreviewed). */
   practice?: PracticeRef[];
   /** Date of the newest text in the base. */
@@ -203,3 +212,15 @@ export const CheckMeaningSchema = z.object({
   ),
 });
 export type CheckMeaning = z.infer<typeof CheckMeaningSchema>;
+
+/** fix-review-01, A2: does the norm of a footnote support the statement it stands at? */
+export const ClaimCheckSchema = z.object({
+  items: z.array(
+    z.object({
+      id: z.string(),
+      verdict: z.enum(["yes", "partial", "no"]),
+      why: z.string(),
+    }),
+  ),
+});
+export type ClaimCheck = z.infer<typeof ClaimCheckSchema>;

@@ -1,8 +1,8 @@
 // Two editions of an act side by side (step 08): articles matched by number, each pair diffed
 // word by word. Notes on amendments are left out: they change with every edition and would
 // mark every article as changed.
-import type { Act, Part, StructureNode } from "./data/types";
-import { diffWords, type DiffPiece } from "./diff";
+import type { Act, Part, StructureNode } from "./data/types.ts";
+import { diffWords, hasVisibleChange, normalizeText, type DiffPiece } from "./diff.ts";
 
 export interface CompareRow {
   key: string;
@@ -102,19 +102,22 @@ export function compareActs(from: Act, to: Act): CompareRow[] {
         ? "added"
         : !neu || (before && !after)
           ? "removed"
-          : before === after
+          : normalizeText(before) === normalizeText(after)
             ? "same"
             : "changed";
+    let pieces =
+      state === "same" ? [{ op: "eq" as const, text: after }] : diffWords(before, after);
+    // Texts equal in compared form (spacing, quote and comma variants) are not a change, and an
+    // article is never marked "changed" without a highlighted word to show for it.
+    const shownState = state === "changed" && !hasVisibleChange(pieces) ? "same" : state;
+    if (shownState === "same") pieces = [{ op: "eq", text: after }];
     return {
       key: u.key,
       kind: u.kind,
       number: u.number,
       title: (neu ?? old)!.title,
-      state,
-      pieces:
-        state === "same"
-          ? [{ op: "eq", text: after }]
-          : diffWords(before, after),
+      state: shownState,
+      pieces,
     };
   });
 }

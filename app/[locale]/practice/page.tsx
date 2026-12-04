@@ -19,10 +19,12 @@ import { searchPractice } from "@/lib/practice-search";
 
 type Props = PageProps<"/[locale]/practice">;
 const COURTS: Court[] = ["cassation", "constitutional"];
+// The civil and administrative chamber worked until 2022; then civil and administrative chambers.
 const CHAMBERS: Chamber[] = [
+  "civil_admin",
   "civil",
-  "criminal",
   "administrative",
+  "criminal",
   "anticorruption",
 ];
 

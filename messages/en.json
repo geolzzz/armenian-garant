@@ -486,7 +486,10 @@
     "practiceBadge": "AI · not reviewed",
     "practiceCourt": "Court of Cassation, {date}, case {number}",
     "practiceAttached": "on a cited norm",
-    "practiceNote": "Positions are extracted by AI from decisions of the Court of Cassation (summaries in Russian); quotes are checked against the decisions. They are not norms: the answer rests on the norms above."
+    "practiceNote": "Positions are extracted by AI from decisions of the Court of Cassation (summaries in Russian); quotes are checked against the decisions. They are not norms: the answer rests on the norms above.",
+    "langMismatch": "The model wrote part of the answer in a language other than the question's, and a second try did not help. Check the answer more carefully.",
+    "footnotesChecked": "Every footnote is checked twice: the quote is in the norm, and the norm supports the statement it stands at.",
+    "footnotesQuoteOnly": "The footnotes passed only the quote check: whether the norms support the statements could not be checked now."
   },
   "Faq": {
     "title": "Editorial answers",
@@ -729,6 +732,7 @@
     "viewLabel": "View",
     "viewAll": "Full comparison",
     "viewChanges": "Changes only ({n})",
+    "gap": "{n, plural, one {# unchanged line} other {# unchanged lines}}",
     "navLabel": "Move between changes",
     "prevChange": "↑ Previous change",
     "nextChange": "↓ Next change",
@@ -750,7 +754,7 @@
     "none": "No decisions on this article in the database.",
     "court_cassation": "Court of Cassation",
     "court_constitutional": "Constitutional Court",
-    "chamber_civil": "Civil and Administrative Chamber",
+    "chamber_civil": "Civil Chamber",
     "chamber_criminal": "Criminal Chamber",
     "chamber_administrative": "Administrative Chamber",
     "chamber_anticorruption": "Anti-Corruption Chamber",
@@ -807,7 +811,8 @@
     "prev": "Previous",
     "next": "Next",
     "pageOf": "Page {page} of {pages}",
-    "privacyNote": "The search covers the case number, topic, legal positions and the official title. There is no search by people's names: decisions contain personal data."
+    "privacyNote": "The search covers the case number, topic, legal positions and the official title. There is no search by people's names: decisions contain personal data.",
+    "chamber_civil_admin": "Civil and Administrative Chamber"
   },
   "Admin": {
     "title": "Lawyer review",

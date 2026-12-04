@@ -9,8 +9,8 @@ import { Link } from "@/i18n/navigation";
 import { citation, type CiteAct } from "@/lib/cite";
 import { getAct, getFaqAnswer, getFaqQuestions } from "@/lib/data";
 import { parseAddress } from "@/lib/data/address";
-import type { FaqAnswer, Lang } from "@/lib/data/types";
-import { faqText, faqTrail, isPublished } from "@/lib/faq";
+import type { Lang } from "@/lib/data/types";
+import { faqText, faqTrail, isPublished, numberFaq, type NumberedFaq } from "@/lib/faq";
 import { normAnchor } from "@/lib/search/citation";
 import { styleOf } from "@/lib/xref/context";
 
@@ -36,9 +36,9 @@ interface NormView {
 }
 
 /** Requisites of a cited norm in the interface language when a translation of the act exists. */
-async function normViews(answer: FaqAnswer, locale: Lang): Promise<NormView[]> {
+async function normViews(shown: NumberedFaq, locale: Lang): Promise<NormView[]> {
   return Promise.all(
-    answer.norms.map(async (n, i) => {
+    shown.norms.map(async (n, i) => {
       const a = parseAddress(n.address);
       const act = a ? await getAct(a.arlisId) : null;
       const trId = act && locale !== "hy" ? act.translations?.[locale] : null;
@@ -115,9 +115,11 @@ async function Body({ id }: { id: string }) {
   ]);
   if (!answer) notFound();
   const lang = locale as Lang;
+  // Footnotes are numbered here, by first appearance in this language (fix-review-01, A2).
+  const shown = numberFaq(answer, locale);
   const [trail, norms] = await Promise.all([
     faqTrail(answer.tree_path),
-    normViews(answer, lang),
+    normViews(shown, lang),
   ]);
   const byId = new Map(questions.map((q) => [q.id, q]));
   const related = answer.related
@@ -156,7 +158,10 @@ async function Body({ id }: { id: string }) {
             {tx(answer.question)}
           </h1>
           <div className="flex flex-wrap items-center gap-2">
-            <ReviewBadge status={approved ? "lawyer_approved" : "ai_checked"} />
+            {/* "Links checked" only when both checks passed: quotes and statement-norm (A2). */}
+            <ReviewBadge
+              status={approved ? "lawyer_approved" : answer.checks?.footnotes ? "ai_checked" : "draft"}
+            />
             {locale !== "hy" && <TranslationBadge official={false} />}
           </div>
           {!approved && (
@@ -171,7 +176,7 @@ async function Body({ id }: { id: string }) {
             {t("short")}
           </h2>
           <p className="border-primary border-l-4 pl-4 text-[18px] leading-snug font-medium">
-            <Marked text={tx(answer.short_answer)} />
+            <Marked text={shown.short} />
           </p>
         </section>
 
@@ -180,7 +185,7 @@ async function Body({ id }: { id: string }) {
             {t("full")}
           </h2>
           <div className="flex max-w-[68ch] flex-col gap-3 leading-relaxed">
-            {paragraphs(tx(answer.full_answer)).map((p, i) => (
+            {paragraphs(shown.full).map((p, i) => (
               <p key={i}>
                 <Marked text={p} />
               </p>
@@ -194,10 +199,10 @@ async function Body({ id }: { id: string }) {
               {t("steps")}
             </h2>
             <ol className="flex max-w-[68ch] list-decimal flex-col gap-2 pl-6 leading-relaxed marker:font-semibold">
-              {answer.steps.map((s, i) => (
+              {shown.steps.map((s, i) => (
                 <li key={i}>
                   {/* the list numbers the steps; drop a number the model wrote itself */}
-                  <Marked text={tx(s).replace(/^\s*\d+[.)]\s*/, "")} />
+                  <Marked text={s.replace(/^\s*\d+[.)]\s*/, "")} />
                 </li>
               ))}
             </ol>
@@ -286,9 +291,9 @@ async function Body({ id }: { id: string }) {
               {t("caveats")}
             </h2>
             <ul className="flex max-w-[68ch] list-disc flex-col gap-2 pl-6 leading-relaxed">
-              {answer.caveats.map((c, i) => (
+              {shown.caveats.map((c, i) => (
                 <li key={i}>
-                  <Marked text={tx(c)} />
+                  <Marked text={c} />
                 </li>
               ))}
             </ul>

@@ -92,8 +92,13 @@ export interface SearchResponse {
   acts: ActSummary[];
   groups: HitGroup[];
   totalHits: number;
-  /** Matching articles by group of acts, before the group filter (the counters of the page). */
+  /**
+   * Matching articles by group of acts, before the group filter (the counters of the page). A hit
+   * by requisites ("ГК 15" -> the article itself) counts in its group too (fix-review-01, A4).
+   */
   groupCounts: Record<ActGroup, number>;
+  /** Group of the act found by requisites, when the query is a reference to an act or a norm. */
+  directGroup: ActGroup | null;
   /** "any" when strict matching found too little and the search widened. */
   widened: boolean;
   tookMs: number;
@@ -624,6 +629,16 @@ export class SearchEngine {
       }));
     }
 
+    // The act or article found by requisites is a result of its own group: the counters and the
+    // number of results include it, so "All" is the sum of the kinds and a filter shows as many as
+    // its counter (A4).
+    let directGroup: ActGroup | null = null;
+    if ((interp?.kind === "norm" || interp?.kind === "act") && interp.act) {
+      directGroup = actGroup(interp.act.type);
+      groupCounts[directGroup]++;
+      if (!p.group || p.group === directGroup) totalHits++;
+    }
+
     // Acts whose title matches the words (or the whole query when nothing else matched).
     const titleQuery = words || (interp ? "" : q);
     const acts = titleQuery
@@ -652,6 +667,7 @@ export class SearchEngine {
       groups,
       totalHits,
       groupCounts,
+      directGroup,
       widened,
       tookMs: Math.round(performance.now() - t0),
     };

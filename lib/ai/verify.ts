@@ -9,6 +9,7 @@
 import { parseAddress } from "../data/address";
 import type { Act } from "../data/types";
 import { inForce, normText } from "./norms";
+import { claimsOf, dropClaim, type Claim } from "./markers";
 
 /** Comparison form: NFC, one spelling of և and of each punctuation mark, one kind of space. */
 export function normalizeForQuote(s: string): string {
@@ -201,4 +202,41 @@ export function renumberMarkers(text: string, keptOld: number[]): string {
     })
     .replace(/ +([.,;:])/g, "$1")
     .replace(/ {2,}/g, " ");
+}
+
+// ---------- fix-review-01, A2: footnote markers by address and the "statement — norm" check ----------
+
+export {
+  claimsOf,
+  keepMarkers,
+  legacyToAddress,
+  normOrder,
+  renderMarkers,
+} from "./markers";
+
+export interface FootnoteVerdict {
+  text: number;
+  raw: string;
+  sentence: string;
+  address: string;
+  verdict: "yes" | "partial" | "no";
+  why: string;
+}
+
+/**
+ * The second check of an answer: every sentence with a footnote is judged by a reviewer model
+ * (`judge`) against the norm of the footnote. "no" removes that footnote from that sentence.
+ * `checked` is false when the reviewer could not be asked: then the answer must not be shown as
+ * having its footnotes checked. The first check (the quote exists in the norm) is verifyCitations.
+ */
+export async function checkFootnotes(
+  texts: string[],
+  judge: (claims: Claim[]) => Promise<FootnoteVerdict[] | null>,
+): Promise<{ texts: string[]; checked: boolean; removed: FootnoteVerdict[]; verdicts: FootnoteVerdict[] }> {
+  const verdicts = await judge(claimsOf(texts));
+  if (!verdicts) return { texts, checked: false, removed: [], verdicts: [] };
+  const out = [...texts];
+  const removed = verdicts.filter((v) => v.verdict === "no");
+  for (const v of removed) out[v.text] = dropClaim(out[v.text], v.raw, v.address);
+  return { texts: out, checked: true, removed, verdicts };
 }

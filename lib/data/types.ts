@@ -223,7 +223,8 @@ export interface ArticleResult {
 // ---- Court practice (step 09, scripts/practice) ----------------------------------------
 
 export type Court = "cassation" | "constitutional";
-export type Chamber = "civil" | "criminal" | "administrative" | "anticorruption";
+/** Chamber of the Court of Cassation; civil_admin until 2022, then civil and administrative (A3). */
+export type Chamber = "civil_admin" | "civil" | "criminal" | "administrative" | "anticorruption";
 export type Outcome = "satisfied" | "partly" | "rejected" | "returned" | "other";
 
 /** A decision in the practice index (public/data/practice/index.json). No names of parties. */
@@ -395,6 +396,11 @@ export interface FaqAnswer {
   status: FaqStatus;
   generated_by: string;
   reviewed_by: string | null;
+  /**
+   * fix-review-01, A2: quotes are verbatim, and a reviewer model confirmed that the norm of every
+   * footnote supports its sentence. Missing in answers made before these checks.
+   */
+  checks?: { quotes: boolean; footnotes: boolean; footnotes_partial?: number };
 }
 
 /** An act referred to by a working-set act (relations, changing acts), from the ARLIS dump. */

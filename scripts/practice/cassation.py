@@ -200,30 +200,10 @@ def paragraphs(text: str, from_pdf: bool) -> list[str]:
     return [re.sub(r"\s+", " ", p) for p in out]
 
 
-CHAMBER_BY_CODE = {"01": "criminal", "02": "civil", "04": "civil", "05": "administrative", "06": "criminal"}
-
-
-def chamber(case_number: str | None, tagged: list[dict], text: str) -> str:
-    head = text[:3000]
-    if re.search(r"հակակոռուպցիոն", head, re.I):
-        return "anticorruption"
-    for name, key in (
-        ("քրեական պալատ", "criminal"),
-        ("քաղաքացիական և վարչական պալատ", "civil"),
-        ("վարչական պալատ", "administrative"),
-        ("քաղաքացիական պալատ", "civil"),
-    ):
-        if name in head.lower():
-            return key
-    m = re.search(r"/\d{4}/(\d{2})/", case_number or "")
-    if m and m.group(1) in CHAMBER_BY_CODE:
-        return CHAMBER_BY_CODE[m.group(1)]
-    acts = " ".join(t["act"] for t in tagged)
-    if "Քրեական" in acts:
-        return "criminal"
-    if "Վարչական" in acts:
-        return "administrative"
-    return "civil"
+def chamber(case_number: str | None, tagged: list[dict], text: str, date: str | None = None) -> str:
+    """From the header of the decision (scripts/practice/chambers.py, fix-review-01 A3)."""
+    from scripts.practice.chambers import resolve
+    return resolve(text, case_number, date, " ".join(t.get("act", "") for t in tagged))[0]
 
 
 def kind_of(text: str) -> str:
@@ -269,7 +249,7 @@ def parse(args) -> int:
             "source": "cassation",
             "source_id": i,
             "court": "cassation",
-            "chamber": chamber(meta["case_number"], meta["tagged"], text),
+            "chamber": chamber(meta["case_number"], meta["tagged"], text, meta["date"]),
             "kind": kind_of(text),
             "case_number": meta["case_number"],
             "date": meta["date"],

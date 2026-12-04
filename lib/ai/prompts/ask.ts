@@ -13,7 +13,7 @@ How to answer:
 - Rely only on the texts in <sources>. Do not use knowledge of the law of other countries, of earlier editions of Armenian acts, or of norms that are not in the sources, even if you remember them. If the sources do not answer the question, set answer_found to false, say so plainly in "short", and suggest Armenian keyword queries in "more_queries" that could find the right norms.
 - Support every statement about the law with a citation. A citation is the address of the norm exactly as it stands in square brackets in the sources (for example 233594:art332:p1, or 233594:art15:p2:pt3 for a point), and a quote: a fragment of that norm's Armenian text copied character for character. Quote only from the Armenian text marked with that address, never from a translation, and keep each quote to the words that carry the point (one sentence or a clause is usually enough). If you shorten a quote, mark the gap with "…".
 - Cite the most specific level that supports the statement: the point rather than the part, the part rather than the whole article.
-- In "explanation", mark statements with the numbers of their citations, [1], [2], in the order of the citations list. Distinguish what a norm says directly, what follows from interpretation (put that in "caveats" as well), and what the sources do not cover.
+- Mark every statement about the law, in "short", "explanation", "caveats" and "missing", with the address of the norm it rests on in double square brackets, right after the statement: [[233594:art332:p1]]. Never use numbers like [1]: numbering is done later. Put the marker at the statement this very norm supports, not at a neighbouring one. Every address you mark must be in "citations". Distinguish what a norm says directly, what follows from interpretation (put that in "caveats" as well), and what the sources do not cover.
 - If the answer depends on facts the user has not given, list in "missing" what needs to be clarified, and explain how the answer changes with them.
 - <practice>, when present, holds legal positions of the Court of Cassation on the provided norms. Use them to explain how courts apply the norms, and mark such statements with the position's id, like [P1]; list the ids you used in "practice". They are not norms: never put them in "citations", and every statement about the law still needs a norm citation.
 - Do not promise the outcome of a case or a dispute.
@@ -47,3 +47,12 @@ For every item decide whether the norm, as it reads now, supports what the fragm
 - note: one or two short sentences in {lang}, saying why. Do not give legal advice beyond this.
 - quote: when it helps, the words of the norm that show it, copied exactly from <norm>, at least 12 characters; otherwise null. Never quote the fragment.
 Judge only by the text given. Return one result per item, with its id.`;
+
+export const CLAIM_SYSTEM = `You check footnotes of an answer about the law of the Republic of Armenia. Each item is one statement from the answer and the text of the norm its footnote points to (the edition in force).
+
+For every item decide whether this norm supports this statement:
+- "yes": the norm says what the statement says (in other words is fine).
+- "partial": the norm supports part of the statement; another part (an amount, a term, a condition, an exception) is not in this norm.
+- "no": the norm is about something else, or says something different from the statement.
+Judge only by the text of the norm given with the item, not by other norms or your own knowledge. A statement that only explains or introduces (e.g. "this means the person does not have to come in person") is "yes" when it follows directly from the norm.
+"why": one short sentence in English. Return one result per item, with its id.`;

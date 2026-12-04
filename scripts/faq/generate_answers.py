@@ -28,8 +28,9 @@ from concurrent.futures import ThreadPoolExecutor
 from datetime import date
 from pathlib import Path
 
+from scripts.common import lang
 from scripts import llm
-from scripts.faq import verify
+from scripts.faq import footnotes, verify
 from scripts.translate_acts import Glossary
 
 REPO = Path(__file__).resolve().parents[2]
@@ -55,12 +56,13 @@ Rules:
 - Rely only on <norms> and <practice>. Do not use knowledge of other countries' law, of earlier editions or of norms that are not given, even if you remember them. If the norms do not settle a point, say so in "caveats".
 - "norms": every norm you rely on: "address" exactly as in the square brackets in <norms> (the most specific level: point rather than part, part rather than article), "quote": the words that carry the point copied character for character from the Armenian text after that address (one sentence or a clause; mark a gap with "…"), and "why": one sentence on what this norm establishes and why it applies here, in hy, ru and en.
 - "short_answer": 1-3 sentences that answer the question at once.
-- "full_answer": plain words, no bureaucratic language, 2-6 short paragraphs separated by a blank line. Every rule you state has a marker of its norm, [1], [2], numbered in the order of "norms". Say who does what, by when, under which conditions.
-- "steps": if the matter has a procedure, the steps in order (where to go, which documents, deadlines, state duties). Amounts, percentages and deadlines only if they are written in the given norms, with the marker of that norm. Otherwise an empty list.
+- "full_answer": plain words, no bureaucratic language, 2-6 short paragraphs separated by a blank line. Every rule you state has, right after it, the address of the norm that supports it in double square brackets: [[218933:art27:p3]]. Never write numbers like [1]: numbering is done later. Put the marker at the statement this very norm says, not at a neighbouring one. Say who does what, by when, under which conditions.
+- "steps": if the matter has a procedure, the steps in order, ONE step per list item, without a number in front (where to go, which documents, deadlines, state duties). Amounts, percentages and deadlines only if they are written in the given norms, with the [[address]] marker of that norm. Otherwise an empty list.
 - "caveats": when the answer changes (status of the person, amount, dates, a special law), and what the given norms do not cover.
 - "practice": the ids of the <practice> positions you relied on (like "P1"); mention them in the text only through their content, never as norms.
 - Armenian is the main text; "ru" and "en" are faithful translations of it. Use the glossary terms below for the legal terms.
 - Do not promise the outcome of a case.
+- LANGUAGES: every "hy" field is in Armenian, every "ru" field in Russian, every "en" field in English. Never mix languages inside one field; only quotes of norms stay in Armenian.
 Reply with JSON only:
 {"short_answer": {"hy": "", "ru": "", "en": ""}, "full_answer": {"hy": "", "ru": "", "en": ""}, "steps": [{"hy": "", "ru": "", "en": ""}], "norms": [{"address": "", "quote": "", "why": {"hy": "", "ru": "", "en": ""}}], "practice": ["P1"], "caveats": [{"hy": "", "ru": "", "en": ""}]}"""
 
@@ -149,6 +151,14 @@ def unit_text(address: str) -> str | None:
     return re.sub(r"\s+", " ", text).strip()
 
 
+def hy_texts(ans: dict) -> list[str]:
+    """Armenian texts in reading order: short answer, full answer, steps, caveats."""
+    def hy(x):
+        return x.get("hy", "") if isinstance(x, dict) else ""
+    return [hy(ans.get("short_answer")), hy(ans.get("full_answer"))] + \
+        [hy(x) for x in ans.get("steps") or []] + [hy(x) for x in ans.get("caveats") or []]
+
+
 def problems(ans: dict, norm_texts: str, articles: list[str]) -> tuple[list[dict], list[str]]:
     """Kept norms and the list of problems found by the automatic check."""
     issues, kept = [], []
@@ -170,12 +180,14 @@ def problems(ans: dict, norm_texts: str, articles: list[str]) -> tuple[list[dict
     if not kept:
         issues.append("no verified norm")
     full = (ans.get("full_answer") or {}).get("hy", "")
-    marks = {int(x) for x in re.findall(r"\[(\d+)\]", full)}
-    total = len(ans.get("norms") or [])
-    bad = sorted(m for m in marks if m < 1 or m > total)
+    # Footnotes carry the address of their norm (A2); an old-style [n] is read as the n-th norm.
+    listed = [re.sub(r"[\[\]\s]", "", n.get("address") or "") for n in ans.get("norms") or [] if isinstance(n, dict)]
+    marks = set(footnotes.addresses(footnotes.legacy_to_address(" ".join(hy_texts(ans)), listed)))
+    good = {k["address"] for k in kept}
+    bad = sorted(marks - good)
     if bad:
-        issues.append(f"markers without a norm: {bad}")
-    if total and not marks:
+        issues.append(f"markers of norms that did not pass the check: {bad}")
+    if good and not footnotes.addresses(footnotes.legacy_to_address(full, listed)):
         issues.append("full answer has no norm markers")
     # amounts, percentages and terms must be written in a cited norm
     cited_text = " ".join(
@@ -189,6 +201,12 @@ def problems(ans: dict, norm_texts: str, articles: list[str]) -> tuple[list[dict
         num = re.sub(r"[\s]", "", m.group(1)).rstrip(".,")
         if num and num not in hay:
             issues.append(f"amount or term not found in the cited norms: {m.group(0).strip()}")
+    # Every language version in its own language (A1): Russian in "ru", English in "en", Armenian in "hy".
+    norms_why = [n.get("why") for n in ans.get("norms") or [] if isinstance(n, dict)]
+    wrong = lang.wrong_fields(ans, ["short_answer", "full_answer", "steps", "caveats"]) + \
+        [f"norms.{x}" for x in lang.wrong_fields({"why": norms_why}, ["why"])]
+    if wrong:
+        issues.append(f"wrong language in: {', '.join(wrong[:8])}")
     return kept, issues
 
 
@@ -196,24 +214,110 @@ def trilingual(x) -> bool:
     return isinstance(x, dict) and all(isinstance(x.get(k), str) and x[k].strip() for k in ("hy", "ru", "en"))
 
 
-def write_answer(q: dict, tree_path: list[str], ans: dict, kept: list[dict], issues: list[str],
-                 practice_refs: list[dict], today: str) -> dict:
-    # renumber markers after dropped norms
-    mapping = {k["n"]: i + 1 for i, k in enumerate(kept)}
+STEP_NUM = re.compile(r"(?:^|\s)(\d{1,2})[.)]\s+(?=\S)")
 
-    def renum(s: str) -> str:
-        s = re.sub(r"\[(\d+)\]", lambda m: f"[{mapping[int(m.group(1))]}]" if int(m.group(1)) in mapping else "", s)
-        return re.sub(r" +([.,;:։])", r"\1", s)
+
+def split_steps(steps: list[dict]) -> list[dict]:
+    """One step per item (B3): a step that holds "1. … 2. … 3. …" is split by its numbering, in every
+    language alike; the list itself numbers the steps, so a leading number is dropped."""
+    out = []
+    for s in steps:
+        parts = {}
+        for lang in ("hy", "ru", "en"):
+            text = (s.get(lang) or "").strip()
+            nums = [m for m in STEP_NUM.finditer(text)]
+            seq = [int(m.group(1)) for m in nums]
+            if len(nums) >= 2 and seq == list(range(seq[0], seq[0] + len(seq))):
+                cuts = [m.start(1) for m in nums] + [len(text)]
+                parts[lang] = [text[a:b].strip() for a, b in zip(cuts, cuts[1:])]
+            else:
+                parts[lang] = [text]
+        n = len(parts["hy"])
+        if n > 1 and all(len(parts[l]) == n for l in ("ru", "en")):
+            out += [{l: parts[l][i] for l in ("hy", "ru", "en")} for i in range(n)]
+        else:
+            out.append({l: (s.get(l) or "").strip() for l in ("hy", "ru", "en")})
+    return [{l: re.sub(r"^\s*\d{1,2}[.)]\s*", "", x[l]) for l in x} for x in out]
+
+
+def address_texts(ans: dict, kept: list[dict]) -> dict:
+    """The answer's texts with footnotes as [[address]] of verified norms only (A2)."""
+    listed = [re.sub(r"[\[\]\s]", "", n.get("address") or "") for n in ans.get("norms") or [] if isinstance(n, dict)]
+    keep = {k["address"] for k in kept}
+
+    def one(x: str) -> str:
+        return footnotes.keep_markers(footnotes.legacy_to_address(x, listed), keep)
 
     def tri(x):
-        return {k: renum(x.get(k, "")) for k in ("hy", "ru", "en")} if isinstance(x, dict) else {"hy": "", "ru": "", "en": ""}
+        return {k: one(x.get(k, "")) for k in ("hy", "ru", "en")} if isinstance(x, dict) else {"hy": "", "ru": "", "en": ""}
 
+    return {
+        "short_answer": tri(ans.get("short_answer")),
+        "full_answer": tri(ans.get("full_answer")),
+        "steps": split_steps([tri(s) for s in ans.get("steps") or [] if trilingual(s)]),
+        "caveats": [tri(c) for c in ans.get("caveats") or [] if trilingual(c)],
+    }
+
+
+def texts_list(t: dict, lang: str) -> list[str]:
+    return [t["short_answer"][lang], t["full_answer"][lang]] + [x[lang] for x in t["steps"]] + [x[lang] for x in t["caveats"]]
+
+
+def put_texts(t: dict, lang: str, values: list[str]) -> None:
+    t["short_answer"][lang], t["full_answer"][lang] = values[0], values[1]
+    k = 2
+    for x in t["steps"]:
+        x[lang] = values[k]
+        k += 1
+    for x in t["caveats"]:
+        x[lang] = values[k]
+        k += 1
+
+
+def check_footnotes(t: dict) -> tuple[list[dict] | None, list[dict]]:
+    """Reviewer check of the Armenian footnotes; unsupported ones are removed in all three languages
+    (in ru/en from the sentence with the same number, or wholly when the norm is left with no
+    footnote in Armenian). Returns (verdicts or None, removed)."""
+    hy = texts_list(t, "hy")
+    new_hy, verdicts = footnotes.check(hy)
+    if verdicts is None:
+        return None, []
+    removed = [v for v in verdicts if v["verdict"] == "no"]
+    if not removed:
+        return verdicts, []
+    put_texts(t, "hy", new_hy)
+    still = set(footnotes.addresses(" ".join(new_hy)))
+    for lang in ("ru", "en"):
+        vals = texts_list(t, lang)
+        for v in removed:
+            hs, ls = footnotes.sentences(hy[v["text"]]), footnotes.sentences(vals[v["text"]])
+            i = hs.index(v["raw"]) if v["raw"] in hs else -1
+            if len(hs) == len(ls) and i >= 0:
+                vals[v["text"]] = footnotes.drop_claim(vals[v["text"]], ls[i], v["address"])
+            elif v["address"] not in still:
+                vals[v["text"]] = footnotes.keep_markers(vals[v["text"]], set(footnotes.addresses(vals[v["text"]])) - {v["address"]})
+        put_texts(t, lang, vals)
+    return verdicts, removed
+
+
+def write_answer(q: dict, tree_path: list[str], ans: dict, kept: list[dict], issues: list[str],
+                 practice_refs: list[dict], today: str, texts: dict | None = None,
+                 verdicts: list[dict] | None = None) -> dict:
+    t = texts or address_texts(ans, kept)
+    by_addr = {}
+    for k in kept:
+        by_addr.setdefault(k["address"], k)
+    # Norms in the order the reader meets their footnotes; a norm left with no footnote is dropped.
+    marked = set(footnotes.addresses(" ".join(texts_list(t, "hy"))))
+    order = [a for a in footnotes.norm_order(texts_list(t, "hy"), list(by_addr)) if a in marked]
     used = set(ans.get("practice") or [])
     pr = [{"source": "cassation", "id": p["href"].rsplit("/", 1)[-1], "position": p["text"],
            "address": p["address"], "date": p.get("date"), "case_number": p.get("caseNumber"),
            "quote": p.get("quote"), "used": p["pid"] in used}
           for p in practice_refs if p["pid"] in used or len(used) == 0]
-    status = "auto_verified" if not issues else "needs_fix"
+    status = "auto_verified" if not issues and verdicts is not None else "needs_fix"
+    if verdicts is None and not issues:
+        issues = ["footnotes were not checked by the reviewer"]
     doc = {
         "id": q["id"],
         "tree_path": tree_path,
@@ -221,12 +325,19 @@ def write_answer(q: dict, tree_path: list[str], ans: dict, kept: list[dict], iss
         "question": q["question"],
         "topic": q["topic"],
         "score": q["score"],
-        "short_answer": tri(ans.get("short_answer")),
-        "full_answer": tri(ans.get("full_answer")),
-        "steps": [tri(s) for s in ans.get("steps") or [] if trilingual(s)],
-        "norms": [{"address": k["address"], "quote": k["quote"], "why": k["why"]} for k in kept],
+        "short_answer": t["short_answer"],
+        "full_answer": t["full_answer"],
+        "steps": t["steps"],
+        "norms": [{"address": a, "quote": by_addr[a]["quote"], "why": by_addr[a]["why"]} for a in order],
         "practice": pr[:4],
-        "caveats": [tri(c) for c in ans.get("caveats") or [] if trilingual(c)],
+        "caveats": t["caveats"],
+        # Both checks of A2: quotes are verbatim (always, or the norm is dropped) and the reviewer
+        # confirmed every footnote's norm supports its sentence (None: reviewer not asked or failed).
+        "checks": {
+            "quotes": True,
+            "footnotes": verdicts is not None,
+            "footnotes_partial": sum(v["verdict"] == "partial" for v in verdicts or []),
+        },
         "as_of": today,
         "status": status,
         "fix_reasons": issues,
@@ -277,13 +388,35 @@ def generate(q: dict, tree_path: list[str], server: str, glossary_ru: Glossary, 
             break
         fix = (user + "\n\nYour previous answer:\n" + json.dumps(ans, ensure_ascii=False) +
                "\n\nThe automatic check found these problems; return the corrected full JSON:\n- " + "\n- ".join(issues) +
-               "\nQuotes must be copied exactly from the text after the address; amounts and terms only as written in a cited norm.")
+               "\nQuotes must be copied exactly from the text after the address; amounts and terms only as written in a cited norm." +
+               ("\n" + lang.rule(strict=True) if any(i.startswith("wrong language") for i in issues) else ""))
         ans2 = llm.chat_json(SYSTEM + known_errors() + glossary, fix, max_tokens=16000, effort="low", temperature=0.3 + 0.2 * _attempt)
         if isinstance(ans2, dict):
             kept2, issues2 = problems(ans2, norms, articles)
             if len(issues2) <= len(issues):
                 ans, kept, issues = ans2, kept2, issues2
-    write_answer(q, tree_path, ans, kept, issues, practice_refs, today)
+    # Second check (A2): does the norm of each footnote support its sentence? The model gets one
+    # chance to move or rewrite the footnotes the reviewer rejected; what is still rejected goes.
+    texts = address_texts(ans, kept)
+    verdicts, removed = check_footnotes(texts) if kept else (None, [])
+    if removed and not issues:
+        remarks = "\n- ".join(f"«{v['sentence'][:300]}» — footnote [[{v['address']}]]: {v['why']}" for v in removed)
+        fix = (user + "\n\nYour previous answer:\n" + json.dumps(ans, ensure_ascii=False) +
+               "\n\nA reviewer found footnotes whose norm does not say what the sentence says. Put each marker "
+               "at the statement its norm supports, use another given norm, or drop the statement; return the full JSON:\n- " + remarks)
+        ans2 = llm.chat_json(SYSTEM + known_errors() + glossary, fix, max_tokens=16000, effort="low", temperature=0.3)
+        if isinstance(ans2, dict):
+            kept2, issues2 = problems(ans2, norms, articles)
+            if not issues2:
+                texts2 = address_texts(ans2, kept2)
+                verdicts2, removed2 = check_footnotes(texts2)
+                if verdicts2 is not None and len(removed2) < len(removed):
+                    ans, kept, texts, verdicts, removed = ans2, kept2, texts2, verdicts2, removed2
+    if removed:
+        issues = issues + [f"footnote not supported by its norm: [[{v['address']}]] «{v['sentence'][:120]}»" for v in removed]
+    write_answer(q, tree_path, ans, kept, issues, practice_refs, today, texts, verdicts)
+    if verdicts is None and not issues:
+        return "needs_fix: footnotes were not checked by the reviewer"
     return "auto_verified" if not issues else f"needs_fix: {'; '.join(issues)[:200]}"
 
 
