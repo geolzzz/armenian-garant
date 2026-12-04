@@ -27,6 +27,7 @@ import lxml.html
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT))
 
+from scripts.arlis.preamble import clean_preamble  # noqa: E402
 from scripts.arlis.parse_structure import LANG, STATUS, TYPE, doc_kind, iso  # noqa: E402
 from scripts.arlis.textparse import html_to_lines, normalize, parse_lines  # noqa: E402
 from scripts.arlis.validate import check_act, iter_articles  # noqa: E402
@@ -152,6 +153,9 @@ def parse_card(html: str, url: str, fetched_at: str) -> dict:
         lang = "en"
     kind, official_pub = doc_kind(info.get("doc_type"))
     uid = canonical
+    # B2: the header of the source file (contents, spaced capitals, adoption line) is not text
+    preamble, removed = clean_preamble(res.preamble, title, res.structure)
+    header = [x["text"] for x in removed]
     act = {
         "arlis_id": uid,
         "lang": lang,
@@ -178,7 +182,8 @@ def parse_card(html: str, url: str, fetched_at: str) -> dict:
         "files": [{"url": BASE + h, "title": None} for h in root.xpath("//*[@id='act_body']//a/@href") if h.startswith("/acts/files/")][:50],
         "data_source": "arlis.am",
         "fetched_at": fetched_at,
-        "preamble": res.preamble,
+        "preamble": preamble,
+        "source_header": header,
         "structure": res.structure,
         "parts": res.parts,
         "annexes": res.annexes,

@@ -1,1 +1,75 @@
-{"arlis_id":145779,"lang":"en","original_id":230464,"translations":{"hy":122467},"translation_official":null,"number":"HO-54-N","type":"code","type_raw":"Code","title":"ELECTORAL CODE OF THE REPUBLIC OF ARMENIA","status":"active","status_raw":"Active","dates":{"adopted":"2016-05-25","signed":"2016-05-28","ratified":null,"in_force":"2016-06-01","lost_force":null},"doc_kind":"original","official_publication":false,"base_id":105967,"latest_in_source":true,"organs":{"enacted_by":"Republic of Armenia","signed_by":"President of the Republic of Armenia","ratified_by":null,"place":"Yerevan"},"publication":null,"special_note":null,"source_url":"https://www.arlis.am/en/acts/145779","pdf_url":"https://pdf.arlis.am/145779","files":[{"url":"https://www.arlis.am/Annexes/5/Electoral_Code_angleren.pdf","title":"ELECTORAL CODE "},{"url":"https://www.arlis.am/Annexes/5/Electoral_Code_angleren.pdf","title":"OF THE REPUBLIC OF ARMENIA"},{"url":"https://www.arlis.am/Annexes/5/Electoral_Code_angleren.pdf","title":"(Constitutional Law)"}],"data_source":"opendata.am arlis-db dump (2023-04-14)","fetched_at":"2023-04-14T09:49:11Z","preamble":["ELECTORAL CODE","OF THE REPUBLIC OF ARMENIA","(Constitutional Law)"],"structure":[],"parts":[],"annexes":[],"editions":[],"relations":{"amended_by":[],"amends":[],"related":[108723],"precedents":[],"clarifications":[],"unconstitutional":[]},"translation_of":122467,"translation_outdated":true}
+{
+ "arlis_id": 145779,
+ "lang": "en",
+ "original_id": 230464,
+ "translations": {
+  "hy": 122467
+ },
+ "translation_official": null,
+ "number": "HO-54-N",
+ "type": "code",
+ "type_raw": "Code",
+ "title": "ELECTORAL CODE OF THE REPUBLIC OF ARMENIA",
+ "status": "active",
+ "status_raw": "Active",
+ "dates": {
+  "adopted": "2016-05-25",
+  "signed": "2016-05-28",
+  "ratified": null,
+  "in_force": "2016-06-01",
+  "lost_force": null
+ },
+ "doc_kind": "original",
+ "official_publication": false,
+ "base_id": 105967,
+ "latest_in_source": true,
+ "organs": {
+  "enacted_by": "Republic of Armenia",
+  "signed_by": "President of the Republic of Armenia",
+  "ratified_by": null,
+  "place": "Yerevan"
+ },
+ "publication": null,
+ "special_note": null,
+ "source_url": "https://www.arlis.am/en/acts/145779",
+ "pdf_url": "https://pdf.arlis.am/145779",
+ "files": [
+  {
+   "url": "https://www.arlis.am/Annexes/5/Electoral_Code_angleren.pdf",
+   "title": "ELECTORAL CODE "
+  },
+  {
+   "url": "https://www.arlis.am/Annexes/5/Electoral_Code_angleren.pdf",
+   "title": "OF THE REPUBLIC OF ARMENIA"
+  },
+  {
+   "url": "https://www.arlis.am/Annexes/5/Electoral_Code_angleren.pdf",
+   "title": "(Constitutional Law)"
+  }
+ ],
+ "data_source": "opendata.am arlis-db dump (2023-04-14)",
+ "fetched_at": "2023-04-14T09:49:11Z",
+ "preamble": [
+  "(Constitutional Law)"
+ ],
+ "structure": [],
+ "parts": [],
+ "annexes": [],
+ "editions": [],
+ "relations": {
+  "amended_by": [],
+  "amends": [],
+  "related": [
+   108723
+  ],
+  "precedents": [],
+  "clarifications": [],
+  "unconstitutional": []
+ },
+ "translation_of": 122467,
+ "translation_outdated": true,
+ "source_header": [
+  "ELECTORAL CODE",
+  "OF THE REPUBLIC OF ARMENIA"
+ ]
+}

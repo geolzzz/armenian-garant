@@ -38,11 +38,7 @@
  "files": [],
  "data_source": "arlis.am",
  "fetched_at": "2026-12-03T14:35:47Z",
- "preamble": [
-  "РЕСПУБЛИКИ АРМЕНИЯ",
-  "З А К О Н",
-  "Принят 4 декабря 2001 года"
- ],
+ "preamble": [],
  "structure": [
   {
    "kind": "section",
@@ -4540,5 +4536,10 @@
   "glossary_terms": 430,
   "units": 138,
   "untranslated": []
- }
+ },
+ "source_header": [
+  "РЕСПУБЛИКИ АРМЕНИЯ",
+  "З А К О Н",
+  "Принят 4 декабря 2001 года"
+ ]
 }

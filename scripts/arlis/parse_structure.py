@@ -32,6 +32,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT))
 
+from scripts.arlis.preamble import clean_preamble  # noqa: E402
 from scripts.arlis.textparse import html_to_lines, normalize, parse_lines  # noqa: E402
 from scripts.arlis.validate import REFERENCES, check_act, iter_articles  # noqa: E402
 
@@ -156,6 +157,9 @@ def build_act(rec: dict, ctx: dict, keep_raw: bool = False):
         for a in iter_articles(res.structure):
             pass  # _raw removed after validation below
 
+    # B2: the header of the source file (contents, spaced capitals, adoption line) is not text
+    preamble, removed = clean_preamble(res.preamble, normalize(rec.get("title") or ""), res.structure)
+    header = [x["text"] for x in removed]
     act = {
         "arlis_id": int(uid),
         "lang": lang,
@@ -193,7 +197,8 @@ def build_act(rec: dict, ctx: dict, keep_raw: bool = False):
         "files": [{"url": a.get("url", "").replace("\\", "/"), "title": a.get("title")} for a in rec.get("annexes") or []],
         "data_source": DUMP_SOURCE,
         "fetched_at": DUMP_FETCHED_AT,
-        "preamble": res.preamble,
+        "preamble": preamble,
+        "source_header": header,
         "structure": res.structure,
         "parts": res.parts,
         "annexes": res.annexes,

@@ -38,11 +38,7 @@
  "files": [],
  "data_source": "arlis.am",
  "fetched_at": "2026-12-03T14:35:36Z",
- "preamble": [
-  "РЕСПУБЛИКИ АРМЕНИЯ",
-  "З А К О Н",
-  "Принят 17 ноября 2017 года"
- ],
+ "preamble": [],
  "structure": [
   {
    "kind": "section",
@@ -4282,5 +4278,10 @@
   "glossary_terms": 332,
   "units": 100,
   "untranslated": []
- }
+ },
+ "source_header": [
+  "РЕСПУБЛИКИ АРМЕНИЯ",
+  "З А К О Н",
+  "Принят 17 ноября 2017 года"
+ ]
 }
