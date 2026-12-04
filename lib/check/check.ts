@@ -147,7 +147,8 @@ function unitOf(act: Act, article: StructureNode, levels: DocRef["levels"]): Uni
       if (parts.length === 1) part = parts[0].number;
       else if (holders.length === 1) part = holders[0].number;
     }
-    const text = normText(act, article.number, part, point);
+    // A point needs its part: without one, normText would answer with the whole article.
+    const text = point && !part ? null : normText(act, article.number, part, point);
     const missing: "part" | "point" | undefined =
       text === null
         ? part && !article.parts?.some((p) => p.number === part)

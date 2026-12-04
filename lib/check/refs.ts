@@ -86,8 +86,8 @@ export function findDocRefs(paragraphs: string[]): DocRef[] {
       const start = m.index!;
       const end = start + m[0].length;
       if (mine.some((r) => r.start < end && start < r.end)) continue;
-      // "статьи 9 Закона РА «О …»": the title belongs to the norm before it.
-      if (mine.some((r) => r.level === "norm" && r.end <= start && start - r.end < 12)) continue;
+      // "статьи 9 Закона РА «О …»": the title belongs to the norm right before it.
+      if (mine.some((r) => r.level === "norm" && r.end <= start && /^\s*$/.test(text.slice(r.end, start)))) continue;
       mine.push({
         para,
         start,
@@ -101,12 +101,22 @@ export function findDocRefs(paragraphs: string[]): DocRef[] {
     // "Закон РА «О …» от 26.12.2002 ЗР-515-Н": the number names the act more exactly than the
     // title (titles of replaced laws are reused), so the title gives way to it.
     const numbers = mine.filter((r) => r.level === "act" && r.target.kind === "number");
+    // «… մասին» ՀՀ օրենքի 8-րդ հոդված, ՀՕ-320 օրենքի 37-րդ հոդված: the act named for a norm right
+    // after (hy) or before it is that norm's act, not a reference of its own.
+    const ofNorm = (r: DocRef) =>
+      mine.some(
+        (n) =>
+          n.level === "norm" &&
+          (n.target.kind === "law" || n.target.kind === "number") &&
+          Math.max(n.start - r.end, r.start - n.end) < 15,
+      );
     const kept = mine.filter(
       (r) =>
         !(
           r.level === "act" &&
-          r.target.kind === "law" &&
-          numbers.some((n) => Math.max(n.start - r.end, r.start - n.end) < 60)
+          ((r.target.kind === "law" &&
+            numbers.some((n) => Math.max(n.start - r.end, r.start - n.end) < 60)) ||
+            ofNorm(r))
         ),
     );
     out.push(...kept.sort((a, b) => a.start - b.start));
