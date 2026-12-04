@@ -196,7 +196,8 @@ async function Body({ id }: { id: string }) {
             <ol className="flex max-w-[68ch] list-decimal flex-col gap-2 pl-6 leading-relaxed marker:font-semibold">
               {answer.steps.map((s, i) => (
                 <li key={i}>
-                  <Marked text={tx(s)} />
+                  {/* the list numbers the steps; drop a number the model wrote itself */}
+                  <Marked text={tx(s).replace(/^\s*\d+[.)]\s*/, "")} />
                 </li>
               ))}
             </ol>
