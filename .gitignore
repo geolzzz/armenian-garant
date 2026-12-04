@@ -50,3 +50,6 @@ next-env.d.ts
 __pycache__/
 *.pyc
 /data/feedback/
+
+# review screenshots (sent in chat, not part of the code)
+/screenshots/
