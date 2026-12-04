@@ -78,10 +78,27 @@ function WithMarkers({
   live?: boolean;
 }) {
   const t = useTranslations("Ask");
-  const parts = text.split(/(\[\d+\])/g);
+  const parts = text.split(/(\[P?\d+\])/g);
   return (
     <>
       {parts.map((p, i) => {
+        const pm = p.match(/^\[P(\d+)\]$/);
+        if (pm)
+          return live ? (
+            <sup key={i} className="text-muted">
+              {p}
+            </sup>
+          ) : (
+            <sup key={i}>
+              <a
+                href={`#${prefix}-practice-${pm[1]}`}
+                aria-label={t("practiceRef", { n: pm[1] })}
+                className="text-accent num px-px font-sans font-semibold hover:underline"
+              >
+                P{pm[1]}
+              </a>
+            </sup>
+          );
         const m = p.match(/^\[(\d+)\]$/);
         if (!m) return <span key={i}>{p}</span>;
         if (live)
@@ -332,6 +349,65 @@ function AnswerView({ answer }: { answer: AskAnswer }) {
         )}
       </section>
 
+      {answer.practice && answer.practice.length > 0 && (
+        <section
+          aria-labelledby={`${prefix}-practice`}
+          className="flex flex-col"
+        >
+          <div className="border-fg flex flex-wrap items-baseline justify-between gap-2 border-b-2 pb-1.5">
+            <h3
+              id={`${prefix}-practice`}
+              className="font-sans text-sm font-semibold"
+            >
+              {t("practice")}
+            </h3>
+            <span className="bg-warn-soft text-warn rounded-[3px] px-1.5 font-sans text-xs leading-5 font-medium">
+              {t("practiceBadge")}
+            </span>
+          </div>
+          <ol className="flex flex-col">
+            {answer.practice.map((p) => (
+              <li
+                key={p.pid}
+                id={`${prefix}-practice-${p.pid.slice(1)}`}
+                className="border-border grid scroll-mt-24 grid-cols-[2rem_minmax(0,1fr)] gap-x-2 border-b py-3"
+              >
+                <span className="text-accent num pt-0.5 font-sans text-sm font-semibold">
+                  {p.pid}
+                </span>
+                <div className="flex min-w-0 flex-col gap-1.5">
+                  <div className="flex flex-wrap items-baseline justify-between gap-x-3 gap-y-1 font-sans text-sm">
+                    <span className="num text-muted">
+                      {t("practiceCourt", {
+                        date: p.date ?? "",
+                        number: p.caseNumber ?? "",
+                      })}
+                      {!p.cited && ` · ${t("practiceAttached")}`}
+                    </span>
+                    <a
+                      href={p.href}
+                      className="text-primary shrink-0 font-medium hover:underline"
+                    >
+                      {t("open")}
+                    </a>
+                  </div>
+                  <p lang={p.textLang} className="text-[15px] leading-relaxed">
+                    {p.text}
+                  </p>
+                  <blockquote
+                    lang="hy"
+                    className="border-primary border-l-2 pl-3 text-sm leading-relaxed"
+                  >
+                    «{p.quote}»
+                  </blockquote>
+                </div>
+              </li>
+            ))}
+          </ol>
+          <p className="text-muted mt-2 text-xs">{t("practiceNote")}</p>
+        </section>
+      )}
+
       <Feedback answer={answer} />
       <p className="text-muted text-xs">{t("footer", { date })}</p>
     </div>
@@ -430,7 +506,7 @@ export default function AskChat({
           locale,
           actId,
           focus,
-          mode: mode === "tax" ? "tax" : "general",
+          mode: mode === "tax" || mode === "practice" ? mode : "general",
           clarify: opts.clarify ?? true,
         }),
         signal: c.signal,
@@ -514,8 +590,6 @@ export default function AskChat({
                 type="button"
                 role="radio"
                 aria-checked={mode === m}
-                disabled={m === "practice"}
-                title={m === "practice" ? t("modePracticeSoon") : undefined}
                 onClick={() => setMode(m)}
                 className={cn(
                   "rounded-[3px] border px-3 py-1.5 text-sm disabled:cursor-not-allowed disabled:opacity-50",

@@ -14,6 +14,7 @@ import {
   QuoteIcon,
 } from "../ui/icons";
 import { ACT_MENTIONS } from "./MentionsPanel";
+import { ACT_PRACTICE } from "./PracticePanel";
 
 type Copied = "link" | "quote" | null;
 
@@ -125,6 +126,12 @@ export default function NormActions({
       // Counters under article titles (lib/act-html.ts).
       const hub = el.closest<HTMLButtonElement>("[data-hub]");
       if (hub) {
+        if (hub.dataset.hub === "practice")
+          window.dispatchEvent(
+            new CustomEvent(ACT_PRACTICE, {
+              detail: { article: hub.dataset.article },
+            }),
+          );
         if (hub.dataset.hub === "mentions")
           window.dispatchEvent(
             new CustomEvent(ACT_MENTIONS, {

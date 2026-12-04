@@ -12,6 +12,12 @@ import { loadAct, retrieve, sourcesForModel, type Source } from "./context";
 import { readyTargets, type Target } from "./client";
 import { errorSummary, isAbort, isRateLimited, llm } from "./llm";
 import { normText } from "./norms";
+import {
+  practiceFor,
+  practiceForModel,
+  practiceRefs,
+  type PracticeSource,
+} from "./practice";
 import { partialString } from "./partial-json";
 import { ASK_SYSTEM } from "./prompts/ask";
 import { rewriteQuestion } from "./rewrite";
@@ -36,7 +42,8 @@ export interface AskOptions {
   scope?: number[];
   /** Address of the article the question is about (233594:art15), put first. */
   focus?: string;
-  /** "tax": the Tax Code and accounting acts rank first. */
+  /** "tax": the Tax Code and accounting acts rank first; "practice": the codes courts apply
+   * most rank first and more legal positions of the Court of Cassation go to the model. */
   mode?: AskMode;
   /** false: never stop to ask a clarifying question (the answer card of the search page, a
    * question that already answers one). */
@@ -44,12 +51,14 @@ export interface AskOptions {
   signal?: AbortSignal;
 }
 
-export type AskMode = "general" | "tax";
+export type AskMode = "general" | "tax" | "practice";
 
 // Tax Code, accounting, audit, customs, state duty, minimum wage, funded pensions (base ids).
 const MODE_ACTS: Record<AskMode, number[]> = {
   general: [],
   tax: [109017, 137754, 137752, 169292, 487, 1457, 64546],
+  // Codes the Court of Cassation applies most: civil, civil and administrative procedure, labour.
+  practice: [29, 120057, 87705, 51],
 };
 
 const FIRST_ROUND = 30;
@@ -60,11 +69,13 @@ async function* answer(
   t: Target,
   question: string,
   sources: Source[],
+  practice: PracticeSource[],
   signal?: AbortSignal,
 ): AsyncGenerator<AskEvent, ModelAnswer | "refused" | null> {
+  const courts = practiceForModel(practice);
   const gen = llm(t).stream({
     system: ASK_SYSTEM,
-    user: `${sourcesForModel(sources)}\n\n<question>\n${question}\n</question>`,
+    user: `${sourcesForModel(sources)}${courts ? `\n\n${courts}` : ""}\n\n<question>\n${question}\n</question>`,
     schema: AnswerSchema,
     effort: "medium",
     maxTokens: 32000,
@@ -178,13 +189,14 @@ export async function* ask(o: AskOptions): AsyncGenerator<AskEvent> {
     });
     yield { t: "status", step: "answer", n: sources.length };
     if (!sources.length) break;
+    const practice = await practiceFor(sources, o.mode === "practice" ? 10 : 6);
 
     const moreQueries: string[] = [];
     for (const target of chain) {
       if (tried++ && round === 1) yield { t: "status", step: "recheck" };
       let model: ModelAnswer | "refused" | null;
       try {
-        const gen = answer(target, o.question, sources, o.signal);
+        const gen = answer(target, o.question, sources, practice, o.signal);
         let res: IteratorResult<AskEvent, ModelAnswer | "refused" | null>;
         while (!(res = await gen.next()).done) yield res.value;
         model = res.value;
@@ -233,6 +245,12 @@ export async function* ask(o: AskOptions): AsyncGenerator<AskEvent> {
             caveats: model.caveats.map((x) => renumberMarkers(x, keptOld)),
             missing: model.missing.map((x) => renumberMarkers(x, keptOld)),
             rejected,
+            practice: practiceRefs(
+              practice,
+              model.practice ?? [],
+              checked.kept.map((c) => c.address),
+              o.locale,
+            ),
             asOf: await baseDate(),
             model: target.label,
           },

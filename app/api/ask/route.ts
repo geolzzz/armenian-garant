@@ -72,7 +72,10 @@ export async function POST(request: NextRequest) {
           locale,
           scope,
           focus,
-          mode: body.mode === "tax" ? "tax" : "general",
+          mode:
+            body.mode === "tax" || body.mode === "practice"
+              ? body.mode
+              : "general",
           // Clients that can show a clarifying question ask for one; scripts get answers.
           mayClarify: body.clarify === true,
           signal,

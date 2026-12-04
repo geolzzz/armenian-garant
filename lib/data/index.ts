@@ -46,6 +46,42 @@ export async function getPractice(address: string) {
   return source.getPractice(address);
 }
 
+export async function getPracticeIndex() {
+  "use cache";
+  cacheLife("hours");
+  return source.getPracticeIndex();
+}
+
+export async function getPracticeByAct(actId: number) {
+  "use cache";
+  cacheLife("hours");
+  return source.getPracticeByAct(actId);
+}
+
+export async function getDecision(id: string) {
+  "use cache";
+  cacheLife("hours");
+  return source.getDecision(id);
+}
+
+export async function getDecisionPositions(id: string) {
+  "use cache";
+  cacheLife("hours");
+  return source.getDecisionPositions(id);
+}
+
+export async function getPracticePositions() {
+  "use cache";
+  cacheLife("hours");
+  return source.getPracticePositions();
+}
+
+export async function getPracticeActs() {
+  "use cache";
+  cacheLife("hours");
+  return source.getPracticeActs();
+}
+
 export async function getFaq(id: string) {
   "use cache";
   cacheLife("hours");

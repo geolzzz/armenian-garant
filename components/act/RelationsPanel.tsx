@@ -5,6 +5,8 @@ import type { Act, Lang, RelatedAct } from "@/lib/data/types";
 import type { XrefContext } from "@/lib/xref/resolve";
 import { formatDate } from "../format";
 import MentionsPanel from "./MentionsPanel";
+import PracticePanel from "./PracticePanel";
+import { practiceActId } from "@/lib/practice";
 
 const ARLIS = "https://www.arlis.am/hy/acts/";
 /** Entries shown before "show all". */
@@ -130,7 +132,7 @@ function Section({
 /**
  * Links of the document: amending acts (from the edition history), related acts, official
  * clarifications and Constitutional Court decisions from ARLIS, and where the article in view
- * is cited. Court practice and editorial answers arrive in later steps.
+ * is cited, and court practice on it. Editorial answers arrive in a later step.
  */
 export default async function RelationsPanel({
   act,
@@ -205,6 +207,8 @@ export default async function RelationsPanel({
 
       <MentionsPanel actId={act.arlis_id} />
 
+      <PracticePanel actId={practiceActId(act)} />
+
       {changes.length > 0 && (
         <Section id="rel-changes" title={t("changes")} count={changes.length}>
           <EntryList
@@ -228,7 +232,7 @@ export default async function RelationsPanel({
         </Section>
       ))}
 
-      {(["practice", "answers"] as const).map((k) => (
+      {(["answers"] as const).map((k) => (
         <Section key={k} id={`rel-${k}`} title={t(k)}>
           <p className="text-muted py-2 text-[13px]">{t("comingLater")}</p>
         </Section>

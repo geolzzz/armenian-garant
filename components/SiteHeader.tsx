@@ -27,6 +27,7 @@ export default async function SiteHeader() {
   ];
   // Only in the menu (the home page and the header icons lead to them on wide screens).
   const more = [
+    { href: "/practice", label: t("Nav.practice") },
     { href: "/translate", label: t("Nav.translate") },
     { href: "/changes", label: t("Nav.changes") },
     { href: "/check", label: t("Nav.check") },

@@ -220,17 +220,114 @@ export interface ArticleResult {
   point?: Point;
 }
 
-export interface PracticeItem {
+// ---- Court practice (step 09, scripts/practice) ----------------------------------------
+
+export type Court = "cassation" | "constitutional";
+export type Chamber = "civil" | "criminal" | "administrative" | "anticorruption";
+export type Outcome = "satisfied" | "partly" | "rejected" | "returned" | "other";
+
+/** A decision in the practice index (public/data/practice/index.json). No names of parties. */
+export interface DecisionListItem {
   id: string;
-  court: string;
-  case_number: string;
-  date: string;
-  title: string;
-  summary?: string;
-  /** Norm addresses this decision applies. */
+  court: Court;
+  chamber: Chamber | null;
+  case_number: string | null;
+  date: string | null;
+  /** Constitutional Court: the official title without the applicant. */
+  title: string | null;
+  topic_hy: string | null;
+  topic_ru: string | null;
+  /** The first norms on the court's card, «ՀՀ Քրեական օրենսգիրք, Հոդված 243.1. …». */
+  subject: string | null;
+  outcome: Outcome | null;
+  /** Number of extracted legal positions. */
+  positions: number;
+  /** Norm addresses in the working set the decision cites. */
   addresses: string[];
+  /** Working-set act ids the decision cites. */
+  acts: number[];
+  has_text: boolean;
   source_url: string;
-  fetched_at: string;
+}
+
+/** A legal position of the court extracted by the model; the quote is verified verbatim. */
+export interface LegalPosition {
+  hy: string;
+  ru: string;
+  quote: string;
+  norms: string[];
+}
+
+export interface DecisionPositions {
+  positions: LegalPosition[];
+  /** "ai_unreviewed": material of the editorial office, not reviewed by a lawyer. */
+  status: string;
+  model: string;
+  generated_at: string;
+}
+
+/** A norm cited by a decision; address is set when the act is in the working set. */
+export interface DecisionNorm {
+  base: number;
+  act_id: number | null;
+  article: string;
+  part: string | null;
+  point: string | null;
+  address: string | null;
+  /** Stored edition in force on the decision date (acts with an edition history). */
+  edition_id: number | null;
+  /** Times the text cites it; 0 when only the court's card lists it. */
+  count: number;
+  /** Listed among the norms on the court's card. */
+  tagged: boolean;
+}
+
+/** An act cited by decisions: the working-set act, or the latest ARLIS document otherwise. */
+export interface PracticeAct {
+  act_id: number | null;
+  arlis_id: number | null;
+  title: string | null;
+  number: string | null;
+}
+
+export interface Decision {
+  id: string;
+  source: string;
+  court: Court;
+  chamber: Chamber | null;
+  case_number: string | null;
+  date: string | null;
+  title: string | null;
+  /** Norms the court listed on the decision card. */
+  tagged: { act: string; articles: { number: string | null; title: string }[] }[];
+  files: string[];
+  text_file: string | null;
+  paragraphs: string[];
+  /** [paragraph, start, end, address]: references in the text that point into the working set. */
+  links: [number, number, number, string][];
+  norms: DecisionNorm[];
+  source_url: string;
+  fetched_at: string | null;
+  data_source: string;
+}
+
+/** A decision citing a norm, with what the article panel and the AI need. */
+export interface PracticeHit {
+  decision: DecisionListItem;
+  part: string | null;
+  point: string | null;
+  count: number;
+  tagged: boolean;
+  positions: LegalPosition[];
+}
+
+export interface NormPracticeEntry {
+  id: string;
+  part: string | null;
+  point: string | null;
+  count: number;
+  tagged: boolean;
+  edition_id: number | null;
 }
 
 export interface FaqEntry {
@@ -273,7 +370,16 @@ export interface DataSource {
   getAct(arlisId: number): Promise<Act | null>;
   getArticle(address: string): Promise<ArticleResult | null>;
   getEditions(arlisId: number): Promise<Edition[]>;
-  getPractice(address: string): Promise<PracticeItem[]>;
+  /** Decisions citing a norm or anything inside it, those with legal positions first. */
+  getPractice(address: string): Promise<PracticeHit[]>;
+  getPracticeIndex(): Promise<DecisionListItem[]>;
+  /** Article number -> decisions citing it, for a working-set act (current Armenian id). */
+  getPracticeByAct(actId: number): Promise<Record<string, NormPracticeEntry[]>>;
+  getDecision(id: string): Promise<Decision | null>;
+  getDecisionPositions(id: string): Promise<DecisionPositions | null>;
+  /** Legal positions of every decision that has them, by decision id. */
+  getPracticePositions(): Promise<Record<string, DecisionPositions>>;
+  getPracticeActs(): Promise<Record<string, PracticeAct>>;
   getFaq(id: string): Promise<FaqEntry | null>;
   getRelatedActs(ids: number[]): Promise<Record<number, RelatedAct>>;
   getRefIndex(): Promise<RefIndex>;

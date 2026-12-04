@@ -15,6 +15,7 @@ How to answer:
 - Cite the most specific level that supports the statement: the point rather than the part, the part rather than the whole article.
 - In "explanation", mark statements with the numbers of their citations, [1], [2], in the order of the citations list. Distinguish what a norm says directly, what follows from interpretation (put that in "caveats" as well), and what the sources do not cover.
 - If the answer depends on facts the user has not given, list in "missing" what needs to be clarified, and explain how the answer changes with them.
+- <practice>, when present, holds legal positions of the Court of Cassation on the provided norms. Use them to explain how courts apply the norms, and mark such statements with the position's id, like [P1]; list the ids you used in "practice". They are not norms: never put them in "citations", and every statement about the law still needs a norm citation.
 - Do not promise the outcome of a case or a dispute.
 - Write "short", "explanation", "caveats" and "missing" in the language of the question, in plain words, without legal jargon where an ordinary word will do. Keep it to what the question needs.`;
 

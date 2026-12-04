@@ -15,7 +15,12 @@ import type {
   DataSource,
   Edition,
   FaqEntry,
-  PracticeItem,
+  Decision,
+  DecisionListItem,
+  DecisionPositions,
+  NormPracticeEntry,
+  PracticeAct,
+  PracticeHit,
   RefIndex,
   RelatedAct,
   StructureNode, ActBrief, ChangesFeed, EditionHistory, Part, StoredEdition } from "./types";
@@ -50,6 +55,24 @@ async function readJson<T>(...segments: string[]): Promise<T | null> {
 }
 
 const SAFE_ID = /^[\w-]+$/;
+const DECISION_ID = /^(cass|cc)-(\d{1,6})$/;
+const PROCESSED_PRACTICE = path.join(process.cwd(), "data", "processed", "practice");
+
+// The practice index and the positions are read once per process.
+let practiceIndexP: Promise<Map<string, DecisionListItem>> | null = null;
+function practiceIndex(): Promise<Map<string, DecisionListItem>> {
+  practiceIndexP ??= readJson<DecisionListItem[]>("practice", "index.json").then(
+    (list) => new Map((list ?? []).map((d) => [d.id, d])),
+  );
+  return practiceIndexP;
+}
+let practicePositionsP: Promise<Record<string, DecisionPositions>> | null = null;
+function practicePositions(): Promise<Record<string, DecisionPositions>> {
+  practicePositionsP ??= readJson<Record<string, DecisionPositions>>("practice", "positions.json").then(
+    (x) => x ?? {},
+  );
+  return practicePositionsP;
+}
 
 function findArticle(nodes: StructureNode[], number: string): StructureNode | undefined {
   for (const node of nodes) {
@@ -195,13 +218,91 @@ export const fileSource: DataSource = {
     return (await this.getAct(arlisId))?.editions ?? [];
   },
 
-  async getPractice(address: string): Promise<PracticeItem[]> {
+  async getPractice(address: string): Promise<PracticeHit[]> {
     const parsed = parseAddress(address);
     if (!parsed) return [];
     const scope = formatAddress(parsed);
-    const items = (await readJson<PracticeItem[]>("practice", `${parsed.arlisId}.json`)) ?? [];
-    // Decisions on the norm itself or on anything inside it (an article includes its parts).
-    return items.filter((item) => item.addresses.some((a) => addressWithin(a, scope)));
+    const byArt = await this.getPracticeByAct(parsed.arlisId);
+    const [index, positions] = await Promise.all([practiceIndex(), practicePositions()]);
+    const hits: PracticeHit[] = [];
+    const seen = new Set<string>();
+    for (const [art, entries] of Object.entries(byArt)) {
+      for (const e of entries) {
+        const addr = formatAddress({
+          arlisId: parsed.arlisId,
+          article: art,
+          part: e.part ?? undefined,
+          point: e.point ?? undefined,
+        });
+        // The norm itself or anything inside it; a decision on the whole article counts for its parts.
+        const inside =
+          addressWithin(addr, scope) ||
+          (parsed.article === art && !e.part);
+        if (!inside || seen.has(e.id)) continue;
+        const decision = index.get(e.id);
+        if (!decision) continue;
+        seen.add(e.id);
+        hits.push({
+          decision,
+          part: e.part,
+          point: e.point,
+          count: e.count,
+          tagged: e.tagged,
+          positions: positions[e.id]?.positions ?? [],
+        });
+      }
+    }
+    return hits.sort(
+      (a, b) =>
+        Number(b.positions.length > 0) - Number(a.positions.length > 0) ||
+        Number(b.tagged) - Number(a.tagged) ||
+        (b.decision.date ?? "").localeCompare(a.decision.date ?? ""),
+    );
+  },
+
+  async getPracticeIndex(): Promise<DecisionListItem[]> {
+    return [...(await practiceIndex()).values()];
+  },
+
+  async getPracticeByAct(actId: number): Promise<Record<string, NormPracticeEntry[]>> {
+    if (!Number.isInteger(actId)) return {};
+    return (
+      (await readJson<Record<string, NormPracticeEntry[]>>("practice", "by_norm", `${actId}.json`)) ?? {}
+    );
+  },
+
+  async getDecision(id: string): Promise<Decision | null> {
+    if (!DECISION_ID.test(id)) return null;
+    const pub = await readJson<Decision>("practice", "decisions", `${id}.json`);
+    if (pub) return pub;
+    // Decisions without legal positions are not in the committed set; the full download
+    // (data/processed, not committed) has them when it is present.
+    const [, prefix, n] = id.match(DECISION_ID)!;
+    const dir = prefix === "cass" ? "cassation" : "concourt";
+    const item = (await practiceIndex()).get(id);
+    if (!item) return null;
+    try {
+      const raw = JSON.parse(
+        await readFile(path.join(PROCESSED_PRACTICE, dir, `${n}.json`), "utf8"),
+      ) as Decision & { parties?: unknown; api_url?: unknown };
+      delete raw.parties;
+      delete raw.api_url;
+      return { ...raw, title: item.title };
+    } catch {
+      return null;
+    }
+  },
+
+  async getDecisionPositions(id: string): Promise<DecisionPositions | null> {
+    return (await practicePositions())[id] ?? null;
+  },
+
+  async getPracticePositions(): Promise<Record<string, DecisionPositions>> {
+    return practicePositions();
+  },
+
+  async getPracticeActs(): Promise<Record<string, PracticeAct>> {
+    return (await readJson<Record<string, PracticeAct>>("practice", "acts.json")) ?? {};
   },
 
   async getFaq(id: string): Promise<FaqEntry | null> {

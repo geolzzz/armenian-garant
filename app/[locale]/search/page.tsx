@@ -9,6 +9,7 @@ import SearchBox from "@/components/SearchBox";
 import AdvancedSearch from "@/components/search/AdvancedSearch";
 import AiSearch from "@/components/search/AiSearch";
 import AskCard from "@/components/search/AskCard";
+import { searchPractice } from "@/lib/practice-search";
 import { cn } from "@/components/ui/cn";
 import Highlighted from "@/components/search/Highlighted";
 import Skeleton from "@/components/ui/Skeleton";
@@ -59,6 +60,7 @@ async function Results({
     getActFacets(),
   ]);
   const res = params.q ? engine.search(params) : null;
+  const practice = params.q ? await searchPractice({ q: params.q }) : null;
   const titles = (a: ActSummary) => engine.titlesOf(a);
   const titleIn = (a: ActSummary) => titles(a)[locale] ?? a.title;
   const asRow = (a: ActSummary): ActListItem => ({ ...a, titles: titles(a) });
@@ -152,7 +154,15 @@ async function Results({
       href: `/search?${queryStringOf({ ...params, group: "sub" })}`,
       current: params.group === "sub",
     },
-    { key: "practice", label: t("Search.kind_practice"), count: 0 },
+    {
+      key: "practice",
+      label: t("Search.kind_practice"),
+      count: practice?.total ?? 0,
+      href: practice?.total
+        ? `/practice?q=${encodeURIComponent(params.q)}`
+        : undefined,
+      current: false,
+    },
     { key: "faq", label: t("Search.kind_faq"), count: 0 },
     { key: "clarifications", label: t("Search.kind_clarifications"), count: 0 },
     { key: "drafts", label: t("Search.kind_drafts"), count: 0 },

@@ -72,6 +72,12 @@ export const AnswerSchema = z.object({
     .describe(
       "If the provided norms are not enough: Armenian keyword queries to search for more",
     ),
+  practice: z
+    .array(z.string())
+    .optional()
+    .describe(
+      "Ids of the court positions from <practice> (like P1) the answer relies on; empty if none",
+    ),
 });
 export type ModelAnswer = z.infer<typeof AnswerSchema>;
 
@@ -92,6 +98,21 @@ export interface VerifiedCitation {
   };
 }
 
+/** A legal position of the Court of Cassation shown with an answer (separately from norms). */
+export interface PracticeRef {
+  pid: string;
+  /** The model relied on it ([P1] in the text); otherwise it is attached to a cited norm. */
+  cited: boolean;
+  href: string;
+  court: string;
+  date: string | null;
+  caseNumber: string | null;
+  address: string;
+  text: string;
+  textLang: Lang;
+  quote: string;
+}
+
 export interface AskAnswer {
   id: string;
   question: string;
@@ -104,6 +125,8 @@ export interface AskAnswer {
   missing: string[];
   /** Citations dropped by the check (address missing, quote not in the text, act not in force). */
   rejected: number;
+  /** Legal positions of the Court of Cassation (AI-extracted, unreviewed). */
+  practice?: PracticeRef[];
   /** Date of the newest text in the base. */
   asOf: string;
   /** endpoint:model that wrote the answer (empty when nothing was found). */

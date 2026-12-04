@@ -24,6 +24,7 @@ export interface ActHtmlLabels {
   prevEdition: string;
   hubMentions: string;
   hubChanges: string;
+  hubPractice: string;
 }
 
 const LABEL_KEYS: (keyof ActHtmlLabels)[] = [
@@ -39,6 +40,7 @@ const LABEL_KEYS: (keyof ActHtmlLabels)[] = [
   "prevEdition",
   "hubMentions",
   "hubChanges",
+  "hubPractice",
 ];
 
 /** Labels from the "Act" messages of a locale (pages and the chunk route share this). */
@@ -54,6 +56,8 @@ export function actHtmlLabels(
 export interface ActHtmlExtras {
   /** Articles citing each article (lib/xref/backlinks.ts). */
   citations: Map<string, number>;
+  /** Court decisions citing each article (public/data/practice/by_norm). */
+  practice?: Map<string, number>;
   /** ISO date that decides which adopted changes are still ahead. */
   today: string;
 }
@@ -229,6 +233,9 @@ function article(node: StructureNode, id: string, env: Env): string {
   const hub: string[] = [];
   const hubBtn = (what: string, text: string, controls?: string) =>
     `<button type="button" data-hub="${what}" data-article="${esc(node.number)}"${controls ? ` aria-controls="${controls}" aria-expanded="false"` : ""} class="text-primary hover:underline">${text}</button>`;
+  const practice = env.extras.practice?.get(node.number) ?? 0;
+  if (practice)
+    hub.push(hubBtn("practice", fill(env.labels.hubPractice, { n: practice })));
   if (cites)
     hub.push(hubBtn("mentions", fill(env.labels.hubMentions, { n: cites })));
   if (hy && node.notes?.length)
