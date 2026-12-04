@@ -7,6 +7,7 @@ import "server-only";
 // Anchors follow the norm address: art-15, art-15-p2, art-15-p2-pt3, body-p4, annex-1.
 import type { Act, Part, StructureNode } from "./data/types";
 import { nodeId, nodeLabel } from "../components/act/labels";
+import { findDecisionLinks, type DecisionIndex } from "./xref/decisions";
 import { linkRefs, type XrefContext } from "./xref/resolve";
 import { readNotes, type NoteFacts } from "./act-notes";
 
@@ -15,6 +16,7 @@ export interface ActHtmlLabels {
   repealed: string;
   annexes: string;
   onArlis: string;
+  decisionLink: string;
   plaqueRepealed: string;
   plaqueWording: string;
   plaqueAmended: string;
@@ -31,6 +33,7 @@ const LABEL_KEYS: (keyof ActHtmlLabels)[] = [
   "repealed",
   "annexes",
   "onArlis",
+  "decisionLink",
   "plaqueRepealed",
   "plaqueWording",
   "plaqueAmended",
@@ -60,6 +63,8 @@ export interface ActHtmlExtras {
   practice?: Map<string, number>;
   /** ISO date that decides which adopted changes are still ahead. */
   today: string;
+  /** Court decisions that references in the text can open (lib/xref/decisions.ts). */
+  decisions?: DecisionIndex;
 }
 
 const esc = (s: string) =>
@@ -167,14 +172,26 @@ function plaques(facts: NoteFacts, repealed: boolean, env: Env): string {
 
 /** Text with references turned into links. */
 function linked(text: string, env: Env, article?: string): string {
-  const links = linkRefs(text, env.xref, article);
+  const decisions = env.extras.decisions
+    ? findDecisionLinks(text, env.extras.decisions)
+    : [];
+  // A decision we hold beats a link to the same number on arlis.am.
+  const norms = linkRefs(text, env.xref, article).filter(
+    (l) => !decisions.some((d) => d.start < l.end && l.start < d.end),
+  );
+  const links = [
+    ...norms,
+    ...decisions.map((d) => ({ ...d, kind: "decision" as const })),
+  ].sort((a, b) => a.start - b.start);
   if (!links.length) return esc(text);
   let out = "";
   let at = 0;
   for (const l of links) {
     out += esc(text.slice(at, l.start));
     const label = esc(text.slice(l.start, l.end));
-    if (l.kind === "external")
+    if (l.kind === "decision")
+      out += `<a href="/${env.locale}${esc(l.href)}" title="${esc(env.labels.decisionLink)}" class="${LINK}" data-xref="decision">${label}</a>`;
+    else if (l.kind === "external")
       out += `<a href="${esc(l.href)}" target="_blank" rel="noopener noreferrer" title="${esc(env.labels.onArlis)}" class="${LINK} decoration-dotted">${label}</a>`;
     else if (l.kind === "internal")
       out += `<a href="/${env.locale}${esc(l.href)}" class="${LINK}">${label}</a>`;
@@ -336,7 +353,7 @@ export function actHtmlChunks(
   labels: ActHtmlLabels,
   extras: ActHtmlExtras,
 ): string[] {
-  const key = `${act.arlis_id}:${act.fetched_at}:${locale}:${extras.today}:${extras.citations.size}`;
+  const key = `${act.arlis_id}:${act.fetched_at}:${locale}:${extras.today}:${extras.citations.size}:${extras.decisions?.cc.size ?? 0}`;
   const hit = cache.get(key);
   if (hit) return hit;
   const chunks = cut(

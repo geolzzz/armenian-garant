@@ -5,7 +5,7 @@ import hy from "@/messages/hy.json";
 import ru from "@/messages/ru.json";
 import { actHtmlChunks, actHtmlLabels } from "@/lib/act-html";
 import { citationCounts } from "@/lib/xref/backlinks";
-import { practiceCounts } from "@/lib/practice-counts";
+import { decisionIndex, practiceCounts } from "@/lib/practice-counts";
 import { getActOrEdition } from "@/lib/data";
 import { xrefContext } from "@/lib/xref/context";
 
@@ -32,6 +32,7 @@ export async function GET(
     {
       citations: await citationCounts(act.arlis_id),
       practice: await practiceCounts(act),
+      decisions: await decisionIndex(),
       today: new Date().toISOString().slice(0, 10),
     },
   );

@@ -3,7 +3,7 @@ import { connection } from "next/server";
 import { getLocale, getMessages, getTranslations } from "next-intl/server";
 import { actHtmlChunks, actHtmlLabels } from "@/lib/act-html";
 import { citationCounts } from "@/lib/xref/backlinks";
-import { practiceCounts } from "@/lib/practice-counts";
+import { decisionIndex, practiceCounts } from "@/lib/practice-counts";
 import type { Act } from "@/lib/data/types";
 import type { XrefContext } from "@/lib/xref/resolve";
 import ActChunks from "./ActChunks";
@@ -28,6 +28,7 @@ export default async function ActBody({
     {
       citations: await citationCounts(act.arlis_id),
       practice: await practiceCounts(act),
+      decisions: await decisionIndex(),
       today: new Date().toISOString().slice(0, 10),
     },
   );

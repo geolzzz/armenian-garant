@@ -1,8 +1,9 @@
 import "server-only";
 
-import { getPracticeByAct } from "./data";
+import { getPracticeByAct, getPracticeIndex } from "./data";
 import type { Act } from "./data/types";
 import { practiceActId } from "./practice";
+import { buildDecisionIndex, type DecisionIndex } from "./xref/decisions";
 
 /** Article number -> number of decisions citing it, for the counters under article titles. */
 export async function practiceCounts(act: Act): Promise<Map<string, number>> {
@@ -13,4 +14,14 @@ export async function practiceCounts(act: Act): Promise<Map<string, number>> {
       new Set(list.map((e) => e.id)).size,
     ]),
   );
+}
+
+const decisionIndexes = new WeakMap<object, DecisionIndex>();
+
+/** Decision numbers and case numbers of the practice index, for links in texts. */
+export async function decisionIndex(): Promise<DecisionIndex> {
+  const items = await getPracticeIndex();
+  let ix = decisionIndexes.get(items);
+  if (!ix) decisionIndexes.set(items, (ix = buildDecisionIndex(items)));
+  return ix;
 }

@@ -20,7 +20,13 @@ import {
 } from "@/lib/data";
 import { parseAddress } from "@/lib/data/address";
 import type { Decision, DecisionNorm, Lang } from "@/lib/data/types";
+import { decisionIndex } from "@/lib/practice-counts";
 import { normAnchor } from "@/lib/search/citation";
+import {
+  findDecisionLinks,
+  type DecisionIndex,
+  type DecisionLink,
+} from "@/lib/xref/decisions";
 
 type Props = PageProps<"/[locale]/practice/[id]">;
 const ARLIS = "https://www.arlis.am/hy/acts/";
@@ -48,20 +54,28 @@ function normHref(address: string): string | null {
   return `/acts/${a.arlisId}#${normAnchor(a.article, a.part, a.point)}`;
 }
 
-/** A paragraph with its references to the working set turned into links. */
+/** A paragraph with its references to norms and to other decisions turned into links. */
 function Paragraph({
   text,
   links,
+  decisions,
 }: {
   text: string;
   links: [number, number, number, string][];
+  decisions: DecisionLink[];
 }) {
-  if (!links.length) return <>{text}</>;
+  const all = [
+    ...links.flatMap(([, start, end, address]) => {
+      const href = normHref(address);
+      return href ? [{ start, end, href }] : [];
+    }),
+    ...decisions,
+  ].sort((a, b) => a.start - b.start);
+  if (!all.length) return <>{text}</>;
   const out: React.ReactNode[] = [];
   let at = 0;
-  for (const [, start, end, address] of links) {
-    const href = normHref(address);
-    if (!href || start < at) continue;
+  for (const { start, end, href } of all) {
+    if (start < at) continue;
     out.push(text.slice(at, start));
     out.push(
       <Link
@@ -302,7 +316,11 @@ async function Body({ id }: { id: string }) {
           {t("text")}
         </h2>
         {decision?.paragraphs.length ? (
-          <DecisionText decision={decision} />
+          <DecisionText
+            decision={decision}
+            id={id}
+            index={await decisionIndex()}
+          />
         ) : (
           <p className="text-muted">{t("noText")}</p>
         )}
@@ -311,7 +329,15 @@ async function Body({ id }: { id: string }) {
   );
 }
 
-function DecisionText({ decision }: { decision: Decision }) {
+function DecisionText({
+  decision,
+  id,
+  index,
+}: {
+  decision: Decision;
+  id: string;
+  index: DecisionIndex;
+}) {
   const byPara = new Map<number, [number, number, number, string][]>();
   for (const l of decision.links ?? [])
     byPara.set(l[0], [...(byPara.get(l[0]) ?? []), l]);
@@ -319,7 +345,11 @@ function DecisionText({ decision }: { decision: Decision }) {
     <div lang="hy" className="prose-law flex flex-col gap-3">
       {decision.paragraphs.map((p, i) => (
         <p key={i}>
-          <Paragraph text={p} links={byPara.get(i) ?? []} />
+          <Paragraph
+            text={p}
+            links={byPara.get(i) ?? []}
+            decisions={findDecisionLinks(p, index, id)}
+          />
         </p>
       ))}
     </div>
