@@ -1,3 +1,4 @@
+import JournalRecorder from "@/components/JournalRecorder";
 import type { Metadata } from "next";
 import { getLocale, getTranslations } from "next-intl/server";
 import { Suspense } from "react";
@@ -117,6 +118,7 @@ async function Results({
 
   return (
     <div className="flex flex-col gap-5">
+      {params.q && <JournalRecorder kind="search" q={params.q} />}
       <SearchBox
         key={params.q}
         size="lg"

@@ -14,6 +14,7 @@ import KeyboardShortcuts from "@/components/KeyboardShortcuts";
 import SiteFooter from "@/components/SiteFooter";
 import SiteHeader from "@/components/SiteHeader";
 import ThemeScript from "@/components/ThemeScript";
+import HelpButton from "@/components/HelpButton";
 import SelectionTranslateGate from "@/components/translate/SelectionTranslateGate";
 import { routing } from "@/i18n/routing";
 import "../globals.css";
@@ -92,6 +93,7 @@ export default async function LocaleLayout({
             {children}
           </main>
           <SiteFooter />
+          <HelpButton />
           <Suspense fallback={null}>
             <SelectionTranslateGate />
           </Suspense>

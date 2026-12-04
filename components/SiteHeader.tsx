@@ -1,6 +1,7 @@
 import { getTranslations } from "next-intl/server";
 import { Suspense } from "react";
 import { Link } from "@/i18n/navigation";
+import HeaderMenus from "./HeaderMenus";
 import HeaderSearch from "./HeaderSearch";
 import LocaleSwitcher from "./LocaleSwitcher";
 import Logo from "./Logo";
@@ -11,12 +12,25 @@ import ThemeToggle from "./ThemeToggle";
 /** Blue band across the top, like the binding of a code book. */
 export default async function SiteHeader() {
   const t = await getTranslations();
+  // The header row uses short labels (Armenian ones are long); the menu has the full ones.
   const links = [
+    { href: "/acts", label: t("Nav.actsShort") },
+    { href: "/search", label: t("Nav.search") },
+    { href: "/ask", label: t("Nav.ask") },
+    { href: "/faq", label: t("Nav.faqShort") },
+  ];
+  const full = [
     { href: "/acts", label: t("Nav.acts") },
     { href: "/search", label: t("Nav.search") },
     { href: "/ask", label: t("Nav.ask") },
     { href: "/faq", label: t("Nav.faq") },
-    { href: "/translate", label: t("Nav.translate"), wide: true },
+  ];
+  // Only in the menu (the home page and the header icons lead to them on wide screens).
+  const more = [
+    { href: "/translate", label: t("Nav.translate") },
+    { href: "/changes", label: t("Nav.changes") },
+    { href: "/check", label: t("Nav.check") },
+    { href: "/journal", label: t("Nav.journal") },
   ];
 
   return (
@@ -28,7 +42,7 @@ export default async function SiteHeader() {
         </Link>
         <nav
           aria-label={t("Nav.main")}
-          className="ml-6 hidden h-full items-stretch md:flex"
+          className="ml-6 hidden h-full items-stretch xl:flex"
         >
           <Suspense>
             <NavLinks links={links} />
@@ -38,12 +52,15 @@ export default async function SiteHeader() {
           <Suspense>
             <HeaderSearch />
           </Suspense>
+          <HeaderMenus />
           <Suspense>
             <LocaleSwitcher className="hidden sm:flex" />
           </Suspense>
           <ThemeToggle />
           <Suspense>
-            <MobileMenu links={[{ href: "/", label: t("Nav.home") }, ...links]}>
+            <MobileMenu
+              links={[{ href: "/", label: t("Nav.home") }, ...full, ...more]}
+            >
               <LocaleSwitcher tone="page" className="w-fit" />
             </MobileMenu>
           </Suspense>

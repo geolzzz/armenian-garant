@@ -1,5 +1,6 @@
 "use client";
 
+import { record } from "@/lib/client/journal";
 import { useFormatter, useLocale, useTranslations } from "next-intl";
 import { useEffect, useRef, useState } from "react";
 import type { AskAnswer, AskEvent } from "@/lib/ai/schema";
@@ -398,6 +399,7 @@ export default function AskChat({
   async function submit(question: string) {
     const text = question.trim();
     if (text.length < 3 || busy) return;
+    record({ kind: "ask", q: text });
     ctrl.current?.abort();
     const c = new AbortController();
     ctrl.current = c;

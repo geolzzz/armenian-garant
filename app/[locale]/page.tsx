@@ -2,10 +2,21 @@ import { getFormatter, getLocale, getTranslations } from "next-intl/server";
 import { formatDate } from "@/components/format";
 import SearchBox from "@/components/SearchBox";
 import { shortTitle } from "@/components/titles";
-import { buttonClass } from "@/components/ui/Button";
+import ProfileHome, {
+  type FeedRow,
+  type ProfileVariant,
+} from "@/components/home/ProfileHome";
+import { ARTICLE } from "@/components/act/labels";
 import { Link } from "@/i18n/navigation";
-import { getActList } from "@/lib/data";
-import type { ActListItem } from "@/lib/data/types";
+import { PROFILES, type Profile } from "@/lib/client/profile-types";
+import { getActList, getChanges } from "@/lib/data";
+import type {
+  ActListItem,
+  ChangeItem,
+  ChangeKind,
+  Lang,
+} from "@/lib/data/types";
+import { PROFILE_ACTS } from "@/lib/profiles";
 
 const CODE_TYPES = new Set(["constitution", "code"]);
 const DAY = 86_400_000;
@@ -16,11 +27,11 @@ export default async function HomePage() {
     getFormatter(),
     getLocale(),
   ]);
-  const [all, recent, ru, en] = await Promise.all([
+  const [all, ru, en, changes] = await Promise.all([
     getActList({ limit: 1000, sort: "title" }),
-    getActList({ limit: 7, sort: "changed_desc" }),
     getActList({ lang: "ru", limit: 0 }),
     getActList({ lang: "en", limit: 0 }),
+    getChanges(),
   ]);
 
   const dataDate = all.items
@@ -44,6 +55,64 @@ export default async function HomePage() {
     .sort((a, b) => a.articles - b.articles);
   const maxArticles = Math.max(1, ...codes.map((a) => a.articles));
 
+  // Profile pages: the current edition of each profile's acts and the changes that concern them.
+  const byBase = new Map(all.items.map((a) => [a.base_id ?? a.arlis_id, a]));
+  const row = (c: ChangeItem): FeedRow => {
+    const a = byBase.get(c.base_id ?? c.act_id);
+    const d = formatDate(format, c.date);
+    return {
+      kind: c.kind,
+      day: d.slice(0, 5),
+      year: c.date.slice(0, 4),
+      actId: c.act_id,
+      title: a ? titleIn(a) : shortTitle(c.title),
+      article: c.article,
+      changingAct: c.changing_act,
+    };
+  };
+  // One line per act and day: a law coming into force touches many articles at once.
+  const firstPerAct = (items: ChangeItem[]) => {
+    const seen = new Set<string>();
+    return items.filter((c) => {
+      const k = `${c.act_id}|${c.date}|${c.kind}`;
+      return !seen.has(k) && !!seen.add(k);
+    });
+  };
+  const coming = firstPerAct(changes.items.filter((c) => c.kind !== "amended"));
+  const amended = changes.items.filter((c) => c.kind === "amended");
+  const variants = Object.fromEntries(
+    PROFILES.map((p): [Profile, ProfileVariant] => {
+      const mine = new Set(PROFILE_ACTS[p]);
+      const ofMine = (c: ChangeItem) => mine.has(c.base_id ?? -1);
+      const pick = (xs: ChangeItem[], n: number) =>
+        [...xs.filter(ofMine), ...xs.filter((c) => !ofMine(c))].slice(0, n);
+      return [
+        p,
+        {
+          acts: PROFILE_ACTS[p]
+            .map((b) => byBase.get(b))
+            .filter((a): a is ActListItem => !!a)
+            .map((a) => ({
+              id: a.arlis_id,
+              title: titleIn(a),
+              number: a.number,
+            })),
+          coming: pick(coming, 6)
+            .sort((a, b) => a.date.localeCompare(b.date))
+            .map(row),
+          recent: pick(amended, 6)
+            .sort((a, b) => b.date.localeCompare(a.date))
+            .map(row),
+        },
+      ];
+    }),
+  ) as Record<Profile, ProfileVariant>;
+  const counts = { in_force: 0, lost_force: 0, amended: 0 } as Record<
+    ChangeKind,
+    number
+  >;
+  for (const c of firstPerAct(changes.items)) counts[c.kind]++;
+
   const examples = [t("Home.example1"), t("Home.example2"), t("Home.example3")];
   const figures: [string, string][] = [
     [String(all.total), t("Home.figActs")],
@@ -54,8 +123,8 @@ export default async function HomePage() {
   return (
     <div className="flex flex-col gap-14 sm:gap-20">
       {/* First screen: search on the left, the register of changes on the right. */}
-      <section className="grid grid-cols-1 gap-10 lg:grid-cols-[minmax(0,7fr)_minmax(0,5fr)] lg:gap-14">
-        <div className="flex flex-col gap-6 lg:pt-4">
+      <section className="flex flex-col">
+        <div className="flex max-w-4xl flex-col gap-6 lg:pt-4">
           <h1 className="display text-[38px] text-balance sm:text-[52px]">
             {t("Home.title")}
           </h1>
@@ -86,56 +155,13 @@ export default async function HomePage() {
             ))}
           </dl>
         </div>
-
-        <section aria-labelledby="recent" className="flex flex-col">
-          <div className="border-fg flex items-baseline justify-between gap-4 border-b-2 pb-2">
-            <h2 id="recent" className="display text-2xl">
-              {t("Home.recentTitle")}
-            </h2>
-            <Link
-              href="/acts?sort=changed_desc"
-              className="text-primary shrink-0 text-sm hover:underline"
-            >
-              {t("Home.recentAll")}
-            </Link>
-          </div>
-          <ol>
-            {recent.items.map((a) => {
-              const d = changedAt(a);
-              const change = a.last_change?.changing_act
-                ?.replace(/^[\d.]+,\s*/, "")
-                .replace(/,$/, "");
-              return (
-                <li key={a.arlis_id} className="border-border border-b">
-                  <Link
-                    href={`/acts/${a.arlis_id}`}
-                    className="group grid grid-cols-[4.25rem_minmax(0,1fr)] gap-x-4 py-3"
-                  >
-                    <span className="num leading-none">
-                      <span className="display block text-[22px]">
-                        {d ? formatDate(format, d).slice(0, 5) : ""}
-                      </span>
-                      <span className="text-muted text-xs">
-                        {d?.slice(0, 4)}
-                      </span>
-                    </span>
-                    <span className="flex min-w-0 flex-col gap-0.5">
-                      <span className="group-hover:text-primary leading-snug font-medium group-hover:underline">
-                        {titleIn(a)}
-                      </span>
-                      {change && (
-                        <span className="text-muted num text-[13px]">
-                          {t("Home.changedBy", { act: change })}
-                        </span>
-                      )}
-                    </span>
-                  </Link>
-                </li>
-              );
-            })}
-          </ol>
-        </section>
       </section>
+
+      <ProfileHome
+        variants={variants}
+        counts={counts}
+        article={ARTICLE[locale as Lang]}
+      />
 
       {/* Codes as a pile of books */}
       <section aria-labelledby="codes" className="flex flex-col gap-4">
@@ -188,31 +214,6 @@ export default async function HomePage() {
           />
           {t("Home.freshTab")}
         </p>
-      </section>
-
-      {/* Editorial answers and the AI lawyer */}
-      <section className="border-fg grid grid-cols-1 border-t-2 md:grid-cols-2">
-        <div className="border-border flex flex-col gap-3 py-6 md:border-r md:pr-10">
-          <h2 className="display text-2xl">{t("Home.faqTitle")}</h2>
-          <p className="text-muted max-w-[52ch]">{t("Home.faqLead")}</p>
-          <p className="text-sm">{t("Home.faqEmpty")}</p>
-          <Link
-            href="/faq"
-            className={buttonClass("secondary", "md", "self-start")}
-          >
-            {t("Home.faqGo")}
-          </Link>
-        </div>
-        <div className="border-border flex flex-col gap-3 border-t py-6 md:border-t-0 md:pl-10">
-          <h2 className="display text-2xl">{t("Home.askTitle")}</h2>
-          <p className="text-muted max-w-[52ch]">{t("Home.askLead")}</p>
-          <Link
-            href="/ask"
-            className={buttonClass("primary", "md", "self-start")}
-          >
-            {t("Home.askGo")}
-          </Link>
-        </div>
       </section>
     </div>
   );

@@ -14,7 +14,12 @@
     "menu": "Menu",
     "closeMenu": "Close menu",
     "skipToContent": "Skip to content",
-    "main": "Main navigation"
+    "main": "Main navigation",
+    "changes": "Changes",
+    "check": "Document check",
+    "journal": "Work journal",
+    "actsShort": "Acts",
+    "faqShort": "Answers"
   },
   "LocaleSwitcher": {
     "label": "Language"
@@ -79,7 +84,25 @@
     "changedBy": "amended by {act}",
     "codesLegend": "Spine length shows the number of articles",
     "freshTab": "Amended in the last 30 days",
-    "askGo": "Ask a question"
+    "askGo": "Ask a question",
+    "quickTitle": "Quick access",
+    "myDocs": "My documents",
+    "myDocsEmpty": "Bookmarked documents will be here.",
+    "mainActs": "Main acts",
+    "changesTitle": "Changes in legislation",
+    "changes_in_force": "Coming into force",
+    "changes_lost_force": "Ceasing to apply",
+    "changes_amended": "Recently amended",
+    "toolsTitle": "Tools",
+    "checkTitle": "Document check",
+    "translateTitle": "Translation",
+    "comingTitle": "Coming changes",
+    "comingNone": "No coming changes in your acts.",
+    "kind_in_force": "Comes into force",
+    "kind_lost_force": "Ceases to apply",
+    "kind_amended": "New edition",
+    "openedTitle": "Recently opened",
+    "openedAll": "Work journal"
   },
   "Acts": {
     "title": "Legal acts",
@@ -449,5 +472,87 @@
     "filter": "Article or chapter: number or word",
     "noMatch": "Nothing found",
     "matches": "{count, plural, one {# match} other {# matches}}"
+  },
+  "Header": {
+    "journal": "Work journal",
+    "journalEmpty": "Documents you open and queries you run will appear here.",
+    "journalAll": "Full journal",
+    "kindSearch": "Search",
+    "kindAsk": "Question to the AI lawyer",
+    "bookmarks": "Bookmarks",
+    "bookmarksEmpty": "To add a document, press “Bookmark” on its page.",
+    "bookmarksAll": "All bookmarks"
+  },
+  "Profile": {
+    "lawyer": "Lawyer",
+    "accountant": "Accountant",
+    "relocant": "Foreigner, relocated",
+    "lawyerLead": "Codes, procedure, the bar and enforcement.",
+    "accountantLead": "Taxes, accounting, payroll, customs.",
+    "relocantLead": "Status of foreigners, work, taxes, company registration, banks.",
+    "homeFor": "Home page for:",
+    "pickLead": "Choose who you are and we will show the acts and changes you need. The choice is kept in this browser."
+  },
+  "Feedback": {
+    "useful": "Useful?",
+    "yes": "Yes",
+    "no": "No",
+    "thanks": "Thank you!",
+    "commentYes": "What helped? (optional)",
+    "commentNo": "What was missing or wrong? (optional)",
+    "send": "Send",
+    "skip": "No comment",
+    "failed": "Could not send. Try again a little later.",
+    "help": "Help",
+    "helpTitle": "Help",
+    "helpAsk": "Ask the AI lawyer",
+    "helpFaq": "Editorial answers",
+    "errorTitle": "Report an error in the text",
+    "errorLead": "Select the wrong passage on the page, then open this window: it is added to the report.",
+    "errorMessage": "What is wrong?",
+    "errorPrivacy": "Only the message and the page address are stored.",
+    "errorSend": "Send report",
+    "errorSent": "The report has been sent to the editors."
+  },
+  "Journal": {
+    "title": "Work journal",
+    "lead": "Documents you opened, searches, questions to the AI lawyer, and bookmarks.",
+    "tab_all": "All",
+    "tab_doc": "Documents",
+    "tab_search": "Searches",
+    "tab_ask": "Questions",
+    "tab_bookmarks": "Bookmarks",
+    "kind_doc": "Document",
+    "kind_search": "Search",
+    "kind_ask": "Question",
+    "empty": "Nothing yet.",
+    "bookmarksEmpty": "No bookmarks yet.",
+    "remove": "Remove",
+    "clear": "Clear the list",
+    "clearConfirm": "Clear the list?",
+    "privacy": "The journal is kept only in this browser and is not sent to the server."
+  },
+  "Changes": {
+    "title": "Changes in legislation",
+    "lead": "What comes into force, what ceases to apply and what changed recently. Source: texts and notes of acts in ARLIS.",
+    "tab_in_force": "Coming into force",
+    "tab_lost_force": "Ceasing to apply",
+    "tab_amended": "Amended",
+    "lead_in_force": "Provisions coming into force after {date}.",
+    "lead_lost_force": "Provisions that apply until a set date, and acts that lost force in the last {days} days.",
+    "lead_amended": "New editions in the last {days} days up to {date}.",
+    "by": "by {act}",
+    "more": "and {n} more",
+    "none": "Nothing in this list yet.",
+    "source": "Dates come from notes in the acts' texts. When in doubt, check the act's text."
+  },
+  "Check": {
+    "title": "Document check",
+    "lead": "Upload a contract or another document: the system finds references to norms in it and checks their status.",
+    "point1": "Finds references to articles and acts",
+    "point2": "Shows which norms were amended or lost force",
+    "point3": "Points to clauses that depend on changed norms",
+    "soon": "This section is being prepared.",
+    "meanwhile": "Meanwhile, ask the AI lawyer"
   }
 }

@@ -7,5 +7,5 @@ import SearchBox from "./SearchBox";
 export default function HeaderSearch() {
   const pathname = usePathname();
   if (pathname === "/" || pathname.startsWith("/search")) return null;
-  return <SearchBox className="hidden w-56 lg:block xl:w-72" />;
+  return <SearchBox className="hidden w-48 2xl:block" />;
 }

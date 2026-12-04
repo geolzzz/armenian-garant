@@ -252,6 +252,30 @@ export interface DataSource {
   getAiTranslationIndex(): Promise<Record<number, Lang[]>>;
   /** Short AI annotation of an Armenian act (public/data/briefs), null if there is none. */
   getActBrief(originalId: number): Promise<ActBrief | null>;
+  /** Feed of coming and recent changes (public/data/changes.json, scripts/build_changes.py). */
+  getChanges(): Promise<ChangesFeed>;
+}
+
+export type ChangeKind = "in_force" | "lost_force" | "amended";
+
+export interface ChangeItem {
+  kind: ChangeKind;
+  date: string;
+  act_id: number;
+  base_id: number | null;
+  title: string;
+  number: string | null;
+  /** Set when the change concerns one article (from its notes). */
+  article?: string;
+  changing_act?: string | null;
+  changing_act_id?: number | null;
+}
+
+export interface ChangesFeed {
+  data_date: string | null;
+  window_days: number;
+  /** Coming changes nearest first, then recent editions newest first. */
+  items: ChangeItem[];
 }
 
 /** "Briefly" tab: an editorial AI annotation of an act (scripts/brief_acts.py). */

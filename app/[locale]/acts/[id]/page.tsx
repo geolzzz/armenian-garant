@@ -1,3 +1,5 @@
+import UsefulVote from "@/components/UsefulVote";
+import JournalRecorder from "@/components/JournalRecorder";
 import { aiConfigured } from "@/lib/ai/client";
 import type { Metadata } from "next";
 import { getTranslations } from "next-intl/server";
@@ -84,6 +86,13 @@ async function ActDetails({ params, searchParams }: Props) {
 
   return (
     <div className="flex flex-col gap-6">
+      <JournalRecorder
+        kind="doc"
+        id={act.arlis_id}
+        title={act.title}
+        number={act.number || null}
+        lang={act.lang}
+      />
       <ActHeader act={act} versions={versions} aiLangs={aiLangs} tab={tab} />
       <div
         className={
@@ -127,6 +136,10 @@ async function ActDetails({ params, searchParams }: Props) {
               />
             </Suspense>
             <ActBody act={act} xref={xref} />
+            <UsefulVote
+              target={`act:${act.arlis_id}`}
+              className="border-border mt-8 border-t pt-4"
+            />
             <MarksPainter actId={act.arlis_id} />
             <NormActions
               actId={act.arlis_id}

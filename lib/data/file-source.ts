@@ -18,7 +18,7 @@ import type {
   PracticeItem,
   RefIndex,
   RelatedAct,
-  StructureNode, ActBrief } from "./types";
+  StructureNode, ActBrief, ChangesFeed } from "./types";
 
 const DATA_DIR = path.join(process.cwd(), "public", "data");
 
@@ -215,6 +215,12 @@ export const fileSource: DataSource = {
   async getActBrief(originalId: number): Promise<ActBrief | null> {
     if (!Number.isInteger(originalId) || originalId <= 0) return null;
     return readJson<ActBrief>("briefs", `${originalId}.json`);
+  },
+
+  async getChanges(): Promise<ChangesFeed> {
+    return (
+      (await readJson<ChangesFeed>("changes.json")) ?? { data_date: null, window_days: 0, items: [] }
+    );
   },
 
   async getAiTranslationIndex(): Promise<Record<number, Lang[]>> {

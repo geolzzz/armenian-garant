@@ -29,7 +29,7 @@ export default function MobileMenu({
         type="button"
         onClick={() => ref.current?.showModal()}
         aria-label={t("menu")}
-        className="text-band-fg inline-flex size-10 items-center justify-center md:hidden"
+        className="text-band-fg inline-flex size-10 items-center justify-center xl:hidden"
       >
         <MenuIcon />
       </button>
