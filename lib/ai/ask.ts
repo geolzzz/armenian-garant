@@ -65,17 +65,26 @@ const FIRST_ROUND = 30;
 const SECOND_ROUND = 40;
 
 /** Streams the answer; yields drafts, returns the parsed answer (null when it cannot be read). */
+const ANSWER_LANG: Record<Lang, string> = {
+  hy: "Armenian",
+  ru: "Russian",
+  en: "English",
+};
+
 async function* answer(
   t: Target,
   question: string,
   sources: Source[],
   practice: PracticeSource[],
+  lang: Lang,
   signal?: AbortSignal,
 ): AsyncGenerator<AskEvent, ModelAnswer | "refused" | null> {
   const courts = practiceForModel(practice);
+  // The sources are Armenian; without this a model tends to answer a Russian question in Armenian.
+  const write = `Write "short", "explanation", "caveats" and "missing" in ${ANSWER_LANG[lang]}. Quotes stay in Armenian.`;
   const gen = llm(t).stream({
     system: ASK_SYSTEM,
-    user: `${sourcesForModel(sources)}${courts ? `\n\n${courts}` : ""}\n\n<question>\n${question}\n</question>`,
+    user: `${sourcesForModel(sources)}${courts ? `\n\n${courts}` : ""}\n\n<question>\n${question}\n</question>\n\n${write}`,
     schema: AnswerSchema,
     effort: "medium",
     maxTokens: 32000,
@@ -196,7 +205,14 @@ export async function* ask(o: AskOptions): AsyncGenerator<AskEvent> {
       if (tried++ && round === 1) yield { t: "status", step: "recheck" };
       let model: ModelAnswer | "refused" | null;
       try {
-        const gen = answer(target, o.question, sources, practice, o.signal);
+        const gen = answer(
+          target,
+          o.question,
+          sources,
+          practice,
+          o.lang,
+          o.signal,
+        );
         let res: IteratorResult<AskEvent, ModelAnswer | "refused" | null>;
         while (!(res = await gen.next()).done) yield res.value;
         model = res.value;
