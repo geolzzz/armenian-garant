@@ -1,6 +1,8 @@
 "use client";
 
 import { record } from "@/lib/client/journal";
+import { Link } from "@/i18n/navigation";
+import VoiceButton from "../VoiceButton";
 import { useFormatter, useLocale, useTranslations } from "next-intl";
 import { useEffect, useRef, useState } from "react";
 import type { AskAnswer, AskEvent } from "@/lib/ai/schema";
@@ -17,7 +19,12 @@ interface Run {
   draft: { short: string; explanation: string } | null;
   answer: AskAnswer | null;
   error: ErrorCode | null;
+  /** The model asked one clarifying question before answering. */
+  clarify?: string;
 }
+
+type Mode = "general" | "practice" | "tax" | "check";
+const MODES: Mode[] = ["general", "practice", "tax", "check"];
 
 const HISTORY_KEY = "ask:history:v1";
 const HISTORY_MAX = 30;
@@ -357,7 +364,9 @@ export default function AskChat({
   const input = useRef<HTMLTextAreaElement>(null);
   const submitRef = useRef<((question: string) => Promise<void>) | null>(null);
   const [focus, setFocus] = useState<string | undefined>(undefined);
-  const busy = !!run && !run.answer && !run.error;
+  const [mode, setMode] = useState<Mode>("general");
+  const [reply, setReply] = useState("");
+  const busy = !!run && !run.answer && !run.error && !run.clarify;
 
   // History lives in localStorage, which the server cannot read: load it after mounting.
   // A question passed in the address (/ask?q=…, from the search page) is asked at once.
@@ -396,10 +405,11 @@ export default function AskChat({
     return () => cancelAnimationFrame(id);
   }, [seed]);
 
-  async function submit(question: string) {
+  async function submit(question: string, opts: { clarify?: boolean } = {}) {
     const text = question.trim();
     if (text.length < 3 || busy) return;
     record({ kind: "ask", q: text });
+    setReply("");
     ctrl.current?.abort();
     const c = new AbortController();
     ctrl.current = c;
@@ -415,7 +425,14 @@ export default function AskChat({
       const res = await fetch("/api/ask", {
         method: "POST",
         headers: { "content-type": "application/json" },
-        body: JSON.stringify({ question: text, locale, actId, focus }),
+        body: JSON.stringify({
+          question: text,
+          locale,
+          actId,
+          focus,
+          mode: mode === "tax" ? "tax" : "general",
+          clarify: opts.clarify ?? true,
+        }),
         signal: c.signal,
       });
       const ndjson = res.headers.get("content-type")?.includes("ndjson");
@@ -447,7 +464,10 @@ export default function AskChat({
             });
           else if (e.t === "draft")
             patch({ draft: { short: e.short, explanation: e.explanation } });
-          else if (e.t === "error") {
+          else if (e.t === "clarify") {
+            finished = true;
+            patch({ clarify: e.question });
+          } else if (e.t === "error") {
             finished = true;
             patch({ error: e.code });
           } else if (e.t === "done") {
@@ -472,7 +492,46 @@ export default function AskChat({
 
   return (
     <div className={cn("flex flex-col", compact ? "gap-4" : "gap-6")}>
+      {!actId && (
+        <div
+          role="radiogroup"
+          aria-label={t("modeLabel")}
+          data-print-hide
+          className="flex flex-wrap gap-1.5"
+        >
+          {MODES.map((m) =>
+            m === "check" ? (
+              <Link
+                key={m}
+                href="/check"
+                className="border-border hover:border-fg rounded-[3px] border px-3 py-1.5 text-sm"
+              >
+                {t("mode_check")}
+              </Link>
+            ) : (
+              <button
+                key={m}
+                type="button"
+                role="radio"
+                aria-checked={mode === m}
+                disabled={m === "practice"}
+                title={m === "practice" ? t("modePracticeSoon") : undefined}
+                onClick={() => setMode(m)}
+                className={cn(
+                  "rounded-[3px] border px-3 py-1.5 text-sm disabled:cursor-not-allowed disabled:opacity-50",
+                  mode === m
+                    ? "border-primary bg-primary text-primary-fg font-semibold"
+                    : "border-border hover:border-fg",
+                )}
+              >
+                {t(`mode_${m}`)}
+              </button>
+            ),
+          )}
+        </div>
+      )}
       <form
+        data-print-hide
         className="flex flex-col gap-2"
         onSubmit={(e) => {
           e.preventDefault();
@@ -506,14 +565,19 @@ export default function AskChat({
             placeholder={t("placeholder")}
             className="placeholder:text-muted min-h-16 flex-1 resize-none bg-transparent px-2 py-1 text-sm outline-none"
           />
+          <VoiceButton onText={setQ} />
           <Button type="submit" disabled={busy || q.trim().length < 3}>
             {busy ? t("sending") : t("send")}
           </Button>
         </div>
+        {!compact && <p className="text-muted text-xs">{t("hints")}</p>}
       </form>
 
       {!run && examples.length > 0 && (
-        <section className="border-fg flex flex-col gap-2 border-t-2 pt-4">
+        <section
+          data-print-hide
+          className="border-fg flex flex-col gap-2 border-t-2 pt-4"
+        >
           <h2 className="font-semibold">{t("examplesTitle")}</h2>
           <ul className="border-border flex flex-col border-t">
             {examples.map((x) => (
@@ -565,6 +629,48 @@ export default function AskChat({
               <Paragraphs text={run.draft.explanation} prefix="draft" live />
             </div>
           )}
+          {run.clarify && (
+            <form
+              data-print-hide
+              className="border-primary bg-surface-2 flex flex-col gap-2 border-l-4 px-4 py-3"
+              onSubmit={(e) => {
+                e.preventDefault();
+                if (reply.trim())
+                  void submit(
+                    `${run.question}\n${run.clarify}\n${reply.trim()}`,
+                    {
+                      clarify: false,
+                    },
+                  );
+              }}
+            >
+              <p className="text-muted text-xs">{t("clarifyLead")}</p>
+              <label htmlFor="ask-reply" className="font-medium">
+                {run.clarify}
+              </label>
+              <textarea
+                id="ask-reply"
+                rows={2}
+                maxLength={500}
+                value={reply}
+                onChange={(e) => setReply(e.target.value)}
+                className="border-border focus:border-primary bg-surface rounded-[3px] border px-2 py-1.5 text-sm"
+              />
+              <div className="flex flex-wrap gap-2">
+                <Button type="submit" size="sm" disabled={!reply.trim()}>
+                  {t("clarifySend")}
+                </Button>
+                <Button
+                  type="button"
+                  size="sm"
+                  variant="secondary"
+                  onClick={() => void submit(run.question, { clarify: false })}
+                >
+                  {t("clarifySkip")}
+                </Button>
+              </div>
+            </form>
+          )}
           {run.error && (
             <p
               role="alert"
@@ -574,11 +680,21 @@ export default function AskChat({
             </p>
           )}
           {run.answer && <AnswerView answer={run.answer} />}
+          {run.answer && (
+            <button
+              type="button"
+              data-print-hide
+              onClick={() => window.print()}
+              className="text-primary self-start text-sm font-medium hover:underline"
+            >
+              {t("savePdf")}
+            </button>
+          )}
         </article>
       )}
 
       {!actId && history.length > 0 && (
-        <section className="flex flex-col gap-2">
+        <section data-print-hide className="flex flex-col gap-2">
           <div className="border-border flex items-baseline justify-between gap-3 border-b pb-1.5">
             <h2 className="font-sans text-sm font-semibold">{t("history")}</h2>
             <button

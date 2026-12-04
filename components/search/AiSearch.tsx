@@ -65,6 +65,20 @@ export default function AiSearch({ q }: { q: string }) {
       )}
       {state.s === "ok" && (
         <>
+          {state.res.related.length > 0 && (
+            <div className="flex flex-wrap items-baseline gap-x-2 gap-y-1.5 text-sm">
+              <span className="text-muted">{t("related")}</span>
+              {state.res.related.map((x) => (
+                <Link
+                  key={x}
+                  href={`/search?${queryStringOf({ q: x })}`}
+                  className="bg-primary-soft hover:border-primary rounded-full border border-transparent px-3 py-0.5"
+                >
+                  {x}
+                </Link>
+              ))}
+            </div>
+          )}
           <div className="flex flex-wrap items-baseline gap-x-2 gap-y-1 text-sm">
             <span className="text-muted">{t("aiQueries")}</span>
             {state.res.queries.slice(0, 6).map((x) => (

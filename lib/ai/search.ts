@@ -20,6 +20,8 @@ export interface AiSearchResult {
   queries: string[];
   /** Codes the model thinks the question belongs to, by Armenian title. */
   codes: string[];
+  /** Related queries for the "similar queries" chips. */
+  related: string[];
   hits: AiSearchHit[];
 }
 
@@ -65,6 +67,9 @@ export async function aiSearch(
   return {
     queries,
     codes: rw.codes,
+    related: [...new Set(rw.related.map((x) => x.trim()))]
+      .filter((x) => x && x.toLowerCase() !== question.trim().toLowerCase())
+      .slice(0, 8),
     hits: top.flatMap((h) => {
       const a = engine.summary(h.actId);
       return a

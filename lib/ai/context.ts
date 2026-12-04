@@ -44,13 +44,17 @@ export async function retrieve(
     today: string;
     scope?: number[];
     focus?: string;
+    /** Base ids of acts to rank higher (a mode of the AI lawyer, e.g. taxes). */
+    prefer?: number[];
   },
 ): Promise<Source[]> {
   const engine = await getSearchEngine();
   const score = new Map<string, number>();
+  const preferred = new Set(opts.prefer ?? []);
   const add = (actId: number, anchor: string, rank: number, weight = 1) => {
     const summary = engine.summary(actId);
     if (!summary) return;
+    if (preferred.has(summary.base_id ?? summary.arlis_id)) weight *= 2;
     const hyId = summary.lang === "hy" ? summary.arlis_id : summary.original_id;
     const art = anchor.match(/^art-([\d.]+)/)?.[1];
     if (!art) return;
@@ -64,6 +68,19 @@ export async function retrieve(
       engine
         .rankArticles(q, { prefer: "hy", limit: PER_QUERY, actId })
         .forEach((h, i) => add(h.actId, h.anchor, i));
+
+  // A mode's main acts are also searched on their own, so their articles always take part.
+  if (preferred.size) {
+    const list = await dataSource.getActList({ lang: "hy", limit: 100_000 });
+    const ids = list.items
+      .filter((a) => preferred.has(a.base_id ?? a.arlis_id))
+      .map((a) => a.arlis_id);
+    for (const q of queries)
+      for (const actId of ids)
+        engine
+          .rankArticles(q, { prefer: "hy", limit: 5, actId })
+          .forEach((h, i) => add(h.actId, h.anchor, i));
+  }
 
   // An article named in the question itself ("ст. 332 ГК") goes first.
   const cit = parseCitation(question);

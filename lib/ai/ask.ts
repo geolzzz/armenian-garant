@@ -36,8 +36,21 @@ export interface AskOptions {
   scope?: number[];
   /** Address of the article the question is about (233594:art15), put first. */
   focus?: string;
+  /** "tax": the Tax Code and accounting acts rank first. */
+  mode?: AskMode;
+  /** false: never stop to ask a clarifying question (the answer card of the search page, a
+   * question that already answers one). */
+  mayClarify?: boolean;
   signal?: AbortSignal;
 }
+
+export type AskMode = "general" | "tax";
+
+// Tax Code, accounting, audit, customs, state duty, minimum wage, funded pensions (base ids).
+const MODE_ACTS: Record<AskMode, number[]> = {
+  general: [],
+  tax: [109017, 137754, 137752, 169292, 487, 1457, 64546],
+};
 
 const FIRST_ROUND = 30;
 const SECOND_ROUND = 40;
@@ -133,6 +146,10 @@ export async function* ask(o: AskOptions): AsyncGenerator<AskEvent> {
 
   yield { t: "status", step: "rewrite" };
   const rw = await rewriteQuestion(o.question, o.signal, targets);
+  if (o.mayClarify !== false && rw?.clarify?.trim()) {
+    yield { t: "clarify", question: rw.clarify.trim() };
+    return;
+  }
   let queries = [
     ...(rw?.hy ?? []),
     ...(rw?.other ?? []),
@@ -157,6 +174,7 @@ export async function* ask(o: AskOptions): AsyncGenerator<AskEvent> {
       today,
       scope: o.scope,
       focus: o.focus,
+      prefer: MODE_ACTS[o.mode ?? "general"],
     });
     yield { t: "status", step: "answer", n: sources.length };
     if (!sources.length) break;

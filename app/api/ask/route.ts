@@ -24,6 +24,8 @@ export async function POST(request: NextRequest) {
     locale?: unknown;
     actId?: unknown;
     focus?: unknown;
+    mode?: unknown;
+    clarify?: unknown;
   };
   try {
     body = await request.json();
@@ -70,6 +72,9 @@ export async function POST(request: NextRequest) {
           locale,
           scope,
           focus,
+          mode: body.mode === "tax" ? "tax" : "general",
+          // Clients that can show a clarifying question ask for one; scripts get answers.
+          mayClarify: body.clarify === true,
           signal,
         }))
           send(e);

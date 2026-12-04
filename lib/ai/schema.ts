@@ -19,6 +19,16 @@ export const RewriteSchema = z.object({
     .describe(
       "Codes or laws the question most likely belongs to, by their Armenian title, e.g. ՔԱՂԱՔԱՑԻԱԿԱՆ ՕՐԵՆՍԳԻՐՔ",
     ),
+  related: z
+    .array(z.string())
+    .describe(
+      "5–8 short related search queries a lawyer might type next, in the language of the question",
+    ),
+  clarify: z
+    .string()
+    .describe(
+      "One short clarifying question in the language of the question, ONLY if a key fact is missing without which the answer would be quite different (the user's role, a date, an amount, the type of contract); otherwise an empty string",
+    ),
 });
 export type Rewrite = z.infer<typeof RewriteSchema>;
 
@@ -107,6 +117,8 @@ export type AskEvent =
       n?: number;
     }
   | { t: "draft"; short: string; explanation: string }
+  /** The question lacks a key fact: one clarifying question before answering. */
+  | { t: "clarify"; question: string }
   | { t: "done"; answer: AskAnswer }
   | {
       t: "error";

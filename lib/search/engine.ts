@@ -35,7 +35,18 @@ export interface SearchParams extends SearchFilters {
   /** Language to rank first; by default the script the query is typed in. */
   prefer?: Lang;
   limit?: number;
+  /** "laws": constitution, codes and laws; "sub": everything else (subordinate acts). */
+  group?: ActGroup;
+  /** Search within the results of this earlier query: an article must match both. */
+  within?: string;
+  /** "date": acts newest first instead of by relevance. */
+  sort?: "relevance" | "date";
 }
+
+export type ActGroup = "laws" | "sub";
+const LAW_TYPES = new Set(["constitution", "code", "law"]);
+export const actGroup = (type: string): ActGroup =>
+  LAW_TYPES.has(type) ? "laws" : "sub";
 
 export interface Segment {
   t: string;
@@ -81,6 +92,8 @@ export interface SearchResponse {
   acts: ActSummary[];
   groups: HitGroup[];
   totalHits: number;
+  /** Matching articles by group of acts, before the group filter (the counters of the page). */
+  groupCounts: Record<ActGroup, number>;
   /** "any" when strict matching found too little and the search widened. */
   widened: boolean;
   tookMs: number;
@@ -565,12 +578,30 @@ export class SearchEngine {
     let groups: HitGroup[] = [];
     let totalHits = 0;
     let widened = false;
+    const groupCounts: Record<ActGroup, number> = { laws: 0, sub: 0 };
     if (words && !(interp?.kind === "norm" && !citation.rest)) {
       const r = this.runText(words, {
         ...p,
         actId: p.actId ?? (interp?.kind === "act" ? scopeAct : undefined),
       });
       widened = r.widened;
+      if (p.within?.trim()) {
+        const keep = new Set(
+          this.runText(p.within, {
+            ...p,
+            q: p.within,
+            within: undefined,
+          }).results.map((x) => x.id),
+        );
+        r.results = r.results.filter((x) => keep.has(x.id));
+      }
+      for (const res of r.results)
+        groupCounts[actGroup(this.acts.get(res.actId as number)?.type ?? "")]++;
+      if (p.group)
+        r.results = r.results.filter(
+          (x) =>
+            actGroup(this.acts.get(x.actId as number)?.type ?? "") === p.group,
+        );
       totalHits = r.results.length;
       const byAct = new Map<number, SearchResult[]>();
       for (const res of r.results) {
@@ -578,13 +609,19 @@ export class SearchEngine {
         list.push(res);
         byAct.set(res.actId as number, list);
       }
-      groups = [...byAct.entries()]
-        .slice(0, p.limit ?? 30)
-        .map(([actId, list]) => ({
-          act: this.acts.get(actId)!,
-          total: list.length,
-          hits: list.slice(0, 5).map((res) => this.toHit(res, r.wanted)),
-        }));
+      const entries = [...byAct.entries()];
+      if (p.sort === "date") {
+        const day = (id: number) => {
+          const a = this.acts.get(id);
+          return a?.edition_valid?.from ?? a?.dates.adopted ?? "";
+        };
+        entries.sort((a, b) => day(b[0]).localeCompare(day(a[0])));
+      }
+      groups = entries.slice(0, p.limit ?? 30).map(([actId, list]) => ({
+        act: this.acts.get(actId)!,
+        total: list.length,
+        hits: list.slice(0, 5).map((res) => this.toHit(res, r.wanted)),
+      }));
     }
 
     // Acts whose title matches the words (or the whole query when nothing else matched).
@@ -614,6 +651,7 @@ export class SearchEngine {
       acts,
       groups,
       totalHits,
+      groupCounts,
       widened,
       tookMs: Math.round(performance.now() - t0),
     };

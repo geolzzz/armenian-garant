@@ -5,6 +5,7 @@ import { useEffect, useId, useRef, useState } from "react";
 import { useRouter } from "@/i18n/navigation";
 import type { Suggestion } from "@/lib/search/engine";
 import Kbd from "./ui/Kbd";
+import VoiceButton from "./VoiceButton";
 import { cn } from "./ui/cn";
 import { SearchIcon } from "./ui/icons";
 
@@ -36,11 +37,17 @@ export default function SearchBox({
   defaultValue = "",
   autoFocus = false,
   className,
+  within,
+  keep,
 }: {
   size?: "md" | "lg";
   defaultValue?: string;
   autoFocus?: boolean;
   className?: string;
+  /** The query of the results on screen: offers "search in results". */
+  within?: string;
+  /** Query string of the filters to keep when searching in results. */
+  keep?: string;
 }) {
   const t = useTranslations("SearchBox");
   const locale = useLocale();
@@ -62,6 +69,7 @@ export default function SearchBox({
   const [active, setActive] = useState(-1);
   const box = useRef<HTMLFormElement>(null);
   const lg = size === "lg";
+  const [scope, setScope] = useState<"all" | "results">("all");
 
   // Fetch suggestions shortly after typing stops; ignore answers to older queries.
   useEffect(() => {
@@ -113,6 +121,12 @@ export default function SearchBox({
     if (opt?.kind === "recent") setValue(q);
     if (!q) return router.push("/search");
     saveRecent(q);
+    if (scope === "results" && within && q !== within) {
+      const u = new URLSearchParams(keep ?? "");
+      u.set("q", q);
+      u.set("within", within);
+      return router.push(`/search?${u}`);
+    }
     if (!opt && direct) return router.push(direct);
     router.push(`/search?q=${encodeURIComponent(q)}`);
   }
@@ -190,17 +204,44 @@ export default function SearchBox({
           "bg-surface text-fg placeholder:text-muted w-full rounded-[4px] border",
           "[&::-webkit-search-cancel-button]:hidden",
           lg
-            ? "border-fg h-14 border-2 pr-28 pl-12 text-base sm:h-16 sm:pr-36 sm:pl-13 sm:text-lg"
+            ? cn(
+                "border-fg h-14 border-2 pl-12 text-base sm:h-16 sm:pl-13 sm:text-lg",
+                within ? "pr-36 sm:pr-[19rem]" : "pr-36 sm:pr-48",
+              )
             : "h-9 border-transparent pr-9 pl-9 text-sm",
         )}
       />
       {lg ? (
-        <button
-          type="submit"
-          className="bg-primary text-primary-fg hover:bg-primary-hover absolute top-1.5 right-1.5 bottom-1.5 rounded-[3px] px-4 font-semibold sm:px-7"
-        >
-          {t("submit")}
-        </button>
+        <div className="absolute top-1.5 right-1.5 bottom-1.5 flex items-center gap-1">
+          {within && (
+            <>
+              <label htmlFor={`${id}-scope`} className="sr-only">
+                {t("scope")}
+              </label>
+              <select
+                id={`${id}-scope`}
+                value={scope}
+                onChange={(e) => setScope(e.target.value as "all" | "results")}
+                className="text-muted hover:text-fg hidden h-full bg-transparent px-1 text-sm sm:block"
+              >
+                <option value="all">{t("scopeAll")}</option>
+                <option value="results">{t("scopeResults")}</option>
+              </select>
+            </>
+          )}
+          <VoiceButton
+            onText={(text) => {
+              setValue(text);
+              setOpen(false);
+            }}
+          />
+          <button
+            type="submit"
+            className="bg-primary text-primary-fg hover:bg-primary-hover h-full rounded-[3px] px-4 font-semibold sm:px-7"
+          >
+            {t("submit")}
+          </button>
+        </div>
       ) : (
         <span
           className="absolute top-1/2 right-3 hidden -translate-y-1/2 sm:block"

@@ -57,7 +57,10 @@
     "tipWords": "words in any form: “termination of employment contract”",
     "tipPhrase": "exact phrase in quotes: “\"limitation period\"”",
     "enterToOpen": "Enter to open",
-    "noSuggestions": "Press Enter to search all texts"
+    "noSuggestions": "Press Enter to search all texts",
+    "scope": "Where to search",
+    "scopeAll": "Everywhere",
+    "scopeResults": "In results"
   },
   "Home": {
     "title": "Legislation of the Republic of Armenia",
@@ -380,7 +383,25 @@
     "widened": "Few documents contain every word, so partial matches are shown too.",
     "searchInAct": "Only in “{act}”",
     "actFilter": "Act",
-    "matchMode": "How to match words"
+    "matchMode": "How to match words",
+    "related": "Similar queries:",
+    "askCardTitle": "AI lawyer's answer",
+    "askCardMore": "More in the AI lawyer",
+    "askCardLoading": "The answer is being written and checked…",
+    "askCardNote": "Written by AI from the texts of RA laws; only checked references are shown. Not legal advice.",
+    "withinChip": "Within results: “{q}”",
+    "kindsTitle": "Type of material",
+    "kindSoon": "No materials of this type in the base yet",
+    "kind_all": "All",
+    "kind_laws": "Laws and codes",
+    "kind_sub": "Subordinate acts",
+    "kind_practice": "Constitutional and Cassation Court practice",
+    "kind_faq": "Editorial answers",
+    "kind_clarifications": "Official clarifications",
+    "kind_drafts": "Draft acts",
+    "sortTitle": "Sort",
+    "sort_relevance": "By relevance",
+    "sort_date": "By date"
   },
   "Ask": {
     "title": "AI lawyer",
@@ -432,7 +453,18 @@
     "askAboutAct": "Question about this document",
     "panelLead": "The answer uses only the articles of this document.",
     "close": "Close",
-    "citation": "Reference {n}"
+    "citation": "Reference {n}",
+    "modeLabel": "Mode",
+    "mode_general": "General",
+    "mode_practice": "Court practice",
+    "mode_tax": "Taxes and accounting",
+    "mode_check": "Document check",
+    "modePracticeSoon": "Will come with the court practice base",
+    "hints": "Say what your role is (tenant or landlord, employee or employer), the dates and the amounts: the answer will be more precise.",
+    "clarifyLead": "One detail is needed for a precise answer:",
+    "clarifySend": "Answer",
+    "clarifySkip": "Answer without it",
+    "savePdf": "Save as PDF"
   },
   "Faq": {
     "title": "Editorial answers",
@@ -554,5 +586,9 @@
     "point3": "Points to clauses that depend on changed norms",
     "soon": "This section is being prepared.",
     "meanwhile": "Meanwhile, ask the AI lawyer"
+  },
+  "Voice": {
+    "start": "Voice input",
+    "stop": "Stop recording"
   }
 }

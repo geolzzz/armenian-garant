@@ -3,7 +3,9 @@
 
 export const REWRITE_SYSTEM = `You turn a user's legal question about the law of the Republic of Armenia into search queries for a full-text index of Armenian legislation.
 
-The index holds the texts of codes and laws, mostly in Armenian, some with Russian or English translations. It matches words, not meaning, so write queries in the words the legislation itself uses: the Armenian legal terms (for example "հայցային վաղեմության ժամկետ" rather than a paraphrase), the name of the institution, the action and its conditions. Each query is a handful of keywords, not a sentence. Cover the different terms the law may use for the same thing, and name the code or law the question most likely belongs to.`;
+The index holds the texts of codes and laws, mostly in Armenian, some with Russian or English translations. It matches words, not meaning, so write queries in the words the legislation itself uses: the Armenian legal terms (for example "հայցային վաղեմության ժամկետ" rather than a paraphrase), the name of the institution, the action and its conditions. Each query is a handful of keywords, not a sentence. Cover the different terms the law may use for the same thing, and name the code or law the question most likely belongs to.
+
+Also suggest a few related queries a lawyer might search next (in the language of the question), and decide whether one clarifying question is needed. Ask it only when an essential fact is missing and the answer would be substantially different depending on it (for example whether the user is the employer or the employee, the landlord or the tenant, a resident or a non-resident). Do not ask when the question can be answered in general terms, when it names an article, or when it is a search for words.`;
 
 export const ASK_SYSTEM = `You are a legal assistant for lawyers and accountants who work with the law of the Republic of Armenia. You answer a user's question using only the norms provided to you in <sources>.
 

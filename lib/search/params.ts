@@ -30,6 +30,9 @@ export function searchParamsFrom(params: Params): SearchParams {
     mode: mode && MODES.includes(mode) ? mode : undefined,
     scope: get(params, "scope") === "titles" ? "titles" : undefined,
     actId: Number(get(params, "act")) || undefined,
+    group: (["laws", "sub"] as const).find((g) => g === get(params, "group")),
+    within: get(params, "within")?.slice(0, 300),
+    sort: get(params, "sort") === "date" ? "date" : undefined,
   };
 }
 
@@ -45,5 +48,8 @@ export function queryStringOf(p: Partial<SearchParams>): string {
   if (p.yearTo) u.set("to", String(p.yearTo));
   if (p.lang) u.set("lang", p.lang);
   if (p.actId) u.set("act", String(p.actId));
+  if (p.group) u.set("group", p.group);
+  if (p.within) u.set("within", p.within);
+  if (p.sort === "date") u.set("sort", "date");
   return u.toString();
 }
