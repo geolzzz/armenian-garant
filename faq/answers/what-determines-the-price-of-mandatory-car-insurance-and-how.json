@@ -1,0 +1,44 @@
+{
+ "id": "what-determines-the-price-of-mandatory-car-insurance-and-how",
+ "tree_path": [
+  "traffic",
+  "osago-accidents"
+ ],
+ "related": [],
+ "question": {
+  "hy": "Ինչի՞ց է կախված ԱՊՊԱ-ի գինը և ինչպե՞ս հաշվել",
+  "ru": "От чего зависит цена ОСАГО и как её рассчитать",
+  "en": "What determines the price of mandatory car insurance and how is it calculated?"
+ },
+ "topic": "traffic",
+ "score": 66,
+ "short_answer": {
+  "hy": "Տրված նորմաները չպεριέχουν ԱՊՊԱ-ի գնի ձևավորման կամ հաշվարկման կանոններ՝ դրանք միայն սահմանում են վարչական տուգաններ վավեր ԱՊՊԱ պայմանագիր չունենալու համար:",
+  "ru": "Приведённые нормы не содержат правил формирования или расчёта стоимости ОСАГО — они устанавливают только административные штрафы за отсутствие действующего договора ОСАГО.",
+  "en": "The provided norms do not contain rules on MTPL pricing or calculation; they only set administrative fines for driving without a valid MTPL policy."
+ },
+ "full_answer": {
+  "hy": "Տրված տեքստը վարչական իրավախախտումների օրենսգիրքի 129.2 հոդվածն է, որը սահմանում է տուգաններ՝ երբ տրանսպորտային միջոցը վարվում է վավեր ԱՊՊԱ պայմանագրի առանց, կամ երբ սեփականատերը ավելի քան 10 օր չունի պայմանագիր, ինչպես նաև երբ պաշտոնատար անձը թույլ է տալիս ԱՊՊԱ առանց տրանսպորտային միջոց ներմուծումը։ Նորմաները ոչ մի բան չասում ապահովագրական վճարի (ապահովագրական վճարի) չափի, տոկոսադրույքի, բոնուս-մալուսի գործակիցների կամ այլ գործոնների մասին, որոնք կախված են ԱՊՊԱ-ի գնուց։ ԱՊՊԱ-ի գինը սահմանվում է առանձին օրենսդրությամբ (օրինակ՝ «Ավտոտրանսպորտային միջոցի սեփականատերերի քաղաքացիական պատասխանատվության պարտադիր ապահովագրության մասին» օրենսգիրքով) և ապահովագրողի հաստատված տարիֆներով, որոնք այստեղ չեն տրված։",
+  "ru": "Приведённый текст — статья 129.2 Кодекса об административных правонарушениях, которая устанавливает штрафы за управление транспортным средством без действующего договора ОСАГО, за отсутствие договора у собственника более 10 дней, а также за допуск официальным лицом ввоз транспортного средства без ОСАГО. Нормы ничего не говорят о размере страховой премии, тарифных ставках, коэффициентах бонус-малус или иных факторах, влияющих на стоимость ОСАГО. Цена ОСАГО определяется отдельным законодательством (например, Законом «Об обязательном страховании гражданской ответственности владельцев автотранспортных средств») и утверждёнными страховщиком тарифами, которые здесь не приведены.",
+  "en": "The provided text is Article 129.2 of the Code of Administrative Offences, which establishes fines for driving a vehicle without a valid MTPL policy, for the owner lacking a policy for more than 10 days, and for an official allowing import of a vehicle without MTPL. The norms say nothing about the insurance premium amount, tariff rates, bonus-malus coefficients, or other factors that determine the MTPL price. MTPL pricing is governed by separate legislation (e.g., the Law on Compulsory Insurance of Civil Liability of Vehicle Owners) and the insurer's approved tariffs, which are not included here."
+ },
+ "steps": [],
+ "norms": [],
+ "practice": [],
+ "caveats": [
+  {
+   "hy": "Պատասխանն հիմնված է միայն տրված նորմաների վրա։ ԱՊՊԱ-ի գնի հաշվարկման մեթոդոլոգիան, տարիֆները, տրանսպորտային միջոցի կատեգորիան, գրանցման վայրը, բոնուս-մալուսի համակարգը և այլ գործոնները կարգավորվում են այլ օրենսդրական ակտերով, որոնք այստեղ չեն ներկայացված։",
+   "ru": "Ответ основан только на приведённых нормах. Методика расчёта стоимости ОСАГО, тарифы, категория транспортного средства, регион регистрации, система бонус-малус и другие факторы регулируются иными законодательными актами, не представленными здесь.",
+   "en": "The answer is based solely on the provided norms. The methodology for calculating MTPL premiums, tariffs, vehicle category, registration region, bonus-malus system, and other factors are regulated by other legislative acts not presented here."
+  }
+ ],
+ "as_of": "2026-12-04",
+ "status": "needs_fix",
+ "fix_reasons": [
+  "no verified norm",
+  "amount or term not found in the cited norms: 10 օր"
+ ],
+ "generated_by": "nvidia/nemotron-3-ultra-550b-a55b",
+ "reviewed_by": null,
+ "translation": "ai_unofficial"
+}

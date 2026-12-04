@@ -37,7 +37,8 @@ export function quoteMatches(quote: string, text: string): boolean {
   const hay = normalizeForQuote(text);
   const fragments = normalizeForQuote(quote)
     .split(/\s*(?:\.\.\.|…)\s*/)
-    .map((f) => f.replace(/^[\s"]+|[\s"]+$/g, ""))
+    // Punctuation at the end of a cut quote is not part of the norm's wording ("…, " -> ":").
+    .map((f) => f.replace(/^[\s"]+|[\s":;,.`]+$/g, ""))
     .filter(Boolean);
   if (!fragments.length || fragments.some((f) => f.length < MIN_QUOTE))
     return false;

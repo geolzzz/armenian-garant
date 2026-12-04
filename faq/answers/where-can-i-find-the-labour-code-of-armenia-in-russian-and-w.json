@@ -1,0 +1,53 @@
+{
+ "id": "where-can-i-find-the-labour-code-of-armenia-in-russian-and-w",
+ "tree_path": [
+  "labour",
+  "general-provisions"
+ ],
+ "related": [],
+ "question": {
+  "hy": "Որտե՞ղ գտնեմ Հայաստանի աշխատանքային օրենսգիրքը ռուսերեն և ի՞նչ փոփոխություններ կան",
+  "ru": "Где найти Трудовой кодекс Армении на русском языке и какие есть изменения",
+  "en": "Where can I find the Labour Code of Armenia in Russian and what are the recent changes?"
+ },
+ "topic": "labour",
+ "score": 66,
+ "short_answer": {
+  "hy": "Տրված նորմներում չկա տեղեկություն՝ որտեղ գտնել Աշխատանքային օրենսգիրքը ռուսերեն։ Նորմները պարունակում են հոդված 1, 60 և 142-ի ընթացիկ տեքստը, իսկ հոդված 142-ի վերջում նշված են երկու օրենքներ (ՀՕ-96-Ն, 22.06.15 և ՀՕ-160-Ն, 03.05.23), որոնք փոփոխություններ են կատարել և ունեն անցումային դրույթներ, բայց դրանք առանձին հասցեով նորմներ չեն։",
+  "ru": "В данных нормах нет информации о том, где найти Трудовой кодекс Армении на русском языке. Нормы содержат действующий текст статей 1, 60 и 142, а в конце статьи 142 упомянуты два закона (ХО-96-Н от 22.06.15 и ХО-160-Н от 03.05.23), внесшие изменения и имеющие переходные положения, однако они не являются отдельными адресуемыми нормами.",
+  "en": "The provided norms do not indicate where to find the Armenian Labour Code in Russian. They contain the current text of Articles 1, 60, and 142, while the end of Article 142 references two amending laws (HO-96-N of 22.06.15 and HO-160-N of 03.05.23) with transitional provisions, but these are not separately addressable norms."
+ },
+ "full_answer": {
+  "hy": "Տրված նորմների հատվածները (հոդված 1, 60, 142) չպարունակում են պաշտոնական աղբյուրների մասին տեղեկություն, որտեղ կարող է գտնվել Աշխատանքային օրենսգիրքի ռուսերեն տեքստը, [1]։ Հոդված 1-ի 1-ին մասը սահմանում է, որ օրենսգիրքը կարգավորում է կոլեկտիվ և անհատական աշխատանքային հարաբերությունները, նրանց ծագման, փոփոխման և դադարման հիմքերը, կողմերի իրավունքները և պատասխանատվությունը, ինչպես նաև անվտանգության և առողջության պահպանման պայմանները։ Հոդված 142-ի 7-րդ մասը սահմանում է, որ առողջապահական, խնամակալության, մանկական դաստիարակչական, էներգամատակարարման, գազամատակարարման, ջերմամատակարարման, կապի և այլ հատուկ բնագավառների աշխատողների աշխատանքի և հանգստի ռեժիմի առանձնահատկությունները սահմանում է Հայաստանի Հանրապետության կառավարությունը [1]։ Նորմներում չկա փոփոխությունների ամբողջական ցուցակ։",
+  "ru": "Приведённые фрагменты норм (статьи 1, 60, 142) не содержат сведений об официальных источниках, где можно найти текст Трудового кодекса на русском языке, [1]. Часть 1 статьи 1 устанавливает, что кодекс регулирует коллективные и индивидуальные трудовые отношения, основания их возникновения, изменения и прекращения, права и обязанности сторон, ответственность, а также условия обеспечения безопасности и сохранения здоровья работников. Часть 7 статьи 142 устанавливает, что особенности режима рабочего времени и отдыха работников в сфере здравоохранения, воспитания (обслуживания), детских дошкольных учреждений, энергоснабжения, газабжения, теплоснабжения, связи и других особих отраслях определяются Правительством Республики Армения [1]. В нормах отсутствует полный перечень изменений.",
+  "en": "The provided excerpts (Articles 1, 60, 142) do not contain information on official sources where the Russian text of the Labour Code can be found, [1]. Article 1, part 1 establishes that the Code regulates collective and individual labour relations, the grounds for their arising, modification and termination, the rights and obligations of the parties, liability, as well as conditions for ensuring safety and preservation of workers' health. Article 142, part 7 establishes that the specific features of the working time and rest regime for workers in healthcare, education (childcare), preschool institutions, energy supply, gas supply, heat supply, communications and other special sectors are defined by the Government of the Republic of Armenia [1]. The norms do not provide a complete list of amendments."
+ },
+ "steps": [],
+ "norms": [
+  {
+   "address": "227661:art142:p7",
+   "quote": "Առողջապահական, հոգաբարձության (խնամակալության), մանկական դաստիարակչական, էներգամատակարարման, գազամատակարարման, ջերմամատակարարման, կապի և աշխատանքի այլ առանձնահատուկ բնույթ ունեցող բնագավառների աշխատողների աշխատանքի և հանգստի ռեժիմի առանձնահատկությունները սահմանում է Հայաստանի Հանրապետության կառավարությունը:",
+   "why": {
+    "hy": "Այս նորմը հանձնում է կառավարությանը հատուկ բնագավառներում աշխատանքի և հանգստի ռեժիմի առանձնահատկությունները սահմանել։",
+    "ru": "Эта норма поручает Правительству определять особенности режима рабочего времени и отдыха в особых отраслях.",
+    "en": "This norm delegates to the Government the definition of specific working time and rest regimes in special sectors."
+   }
+  }
+ ],
+ "practice": [],
+ "caveats": [
+  {
+   "hy": "Տրված նորմները չպարունակում են պաշտոնական հրապարակման աղբյուրների (օրինակ՝ «Հայաստանի Հանրապետության պաշտոնական բուլետեն», Աշխատանքի և սոցիալ հարցերի նախարարության կայք) հղումներ, որտեղ կարող է գտնվել Աշխատանքային օրենսգիրքի ամբողջական տեքստը ռուսերեն։ Նաեւ նորմներում չկա բոլոր փոփոխությունների և լրացումների ամբողջական ցուցակը։ Հոդված 142-ի տեքստի հետո նշված են երկու օրենքներ (ՀՕ-96-Ն, 22.06.15 և ՀՕ-160-Ն, 03.05.23), որոնք ունեն անցումային դրույթներ, բայց դրանք առանձին հասցեով նորմներ չեն տրված հատվածում։",
+   "ru": "Данные нормы не содержат ссылок на официальные источники публикации (например, «Официальный бюллетень Республики Армения», сайт Министерства труда и социальных вопросов), где можно найти полный текст Трудового кодекса на русском языке. Также в нормах отсутствует полный перечень всех изменений и дополнений. В конце текста статьи 142 упомянуты два закона (ХО-96-Н от 22.06.15 и ХО-160-Н от 03.05.23), имеющие переходные положения, но они не представлены как отдельные адресуемые нормы в данном фрагменте.",
+   "en": "The provided norms do not include references to official publication sources (e.g., the Official Bulletin of the Republic of Armenia, the Ministry of Labour and Social Affairs website) where the full Russian text of the Labour Code can be found. They also do not contain a complete list of all amendments and supplements. The end of Article 142 mentions two laws (HO-96-N of 22.06.15 and HO-160-N of 03.05.23) with transitional provisions, but these are not presented as separately addressable norms in the given excerpt."
+  }
+ ],
+ "as_of": "2026-12-04",
+ "status": "needs_fix",
+ "fix_reasons": [
+  "norm [1] 227661:art1:p1: quote"
+ ],
+ "generated_by": "nvidia/nemotron-3-ultra-550b-a55b",
+ "reviewed_by": null,
+ "translation": "ai_unofficial"
+}

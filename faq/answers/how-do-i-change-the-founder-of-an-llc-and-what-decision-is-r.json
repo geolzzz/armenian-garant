@@ -1,0 +1,132 @@
+{
+ "id": "how-do-i-change-the-founder-of-an-llc-and-what-decision-is-r",
+ "tree_path": [
+  "company",
+  "corporate-governance"
+ ],
+ "related": [],
+ "question": {
+  "hy": "Ինչպե՞ս փոխել ՍՊԸ-ի հիմնադիրին կամ մասնաբաժինը և ի՞նչ որոշում է պետք",
+  "ru": "Как сменить учредителя ООО и какое решение нужно",
+  "en": "How do I change the founder of an LLC and what decision is required"
+ },
+ "topic": "company",
+ "score": 66,
+ "short_answer": {
+  "hy": "ՍՊԸ-ի հիմնադիրը փոխելը նշանակում է մասնակիցի բաժնemaisը այլ անձին փոխանցելը: Սա կարելի է կատարել վաճառքի, նվիրության կամ այլ գործարքի միջոցով, դотրումով կանոնադրությամբ սահմանված սահմանափակումներին և այլ մասնակիցների նախապատվության իրավունքին: Պետք է ընդունել ընդհանուր ժողովի որոշում՝ կանոնադրությանը փոփոխություններ կատարելու մասին (նոր մասնակիցի տվյալները և բաժնemaisը), ապա կատարել պետական գրանցում:",
+  "ru": "Смена учредителя ООО означает переход доли участника другому лицу. Это делается через сделку (продажу, дарение и т.д.) с соблюдением ограничений устава и преимущественного права покупки других участников. Необходимо решение общего собрания об изменении устава (внесении данных нового участника и размера доли), за которым следует государственная регистрация изменений.",
+  "en": "Changing the founder of an LLC means transferring a participant's share to another person. This is done via a transaction (sale, gift, etc.) subject to charter restrictions and other participants' preemptive rights. A general meeting decision to amend the charter (reflecting the new participant and share) is required, followed by state registration."
+ },
+ "full_answer": {
+  "hy": "Ընկերության պետական գրանցման պահը բաժանում է հիմնադիր և մասնակիցի կարգավիճակները: Գրանցման նախկին փուլում հիմնադիրներն են ընկերություն հիմնադրելու մասին պայմանագիր կնքած անձինք, իսկ գրանցման պահից` ընկերության բաժնemaisի նկատմամբ սեփականության իրավունք ունեցող անձինք դառնում են մասնակիցներ [1],: Դրա համար՝ անձը համարվում է մասնակից այն պահից, երբ նա գրանցվում է ընկերության մասնակիցների գրանցամատյանում [2]:\n\nՄասնակցի բաժնemaisը փոխանցելու համար՝ մասնակիցը իրավունք ունի այն վաճառել կամ այլ ձևով զիջել մեկ կամ մի քանի մասնակիցների: Եթե կանոնադրությունը չի արգելում, բաժնemaisը կարող է օտարվել նաև երրորդ անձանց: Այլ մասնակիցները ունեն նախապատվության իրավունք գնելու բաժնemaisը (կամ դրա մասը)՝ մեկ ամսվա ընթացքում տեղեկացվելուց հետո (կամ կանոնադրությամբ/համաձայնությամբ սահմանված այլ ժամկետում): Եթե նրանք չօգտագործեն այս իրավունքը, և կանոնադրությունը թույլատրում է օտարման երրորդ անձանց, բաժնemaisը կարող է վաճառվել արտաքին անձի: Եթե օտարման երրորդ անձանց արգելված է և մասնակիցները հրաժարվում են գնել, ընկերությունը պարտավոր է ձեռք բերել բաժնemaisը:\n\nԿանոնադրությունը կարող է սահմանել բաժնemais փոխանցելու հատուկ կարգ: Նոր մասնակիցի տվյալները և բաժնemaisի չափը կանոնադրության մեջ ներառելու համար՝ ընդհանուր ժողովը պետք է ընդունի որոշում՝ կանոնադրությանը փոփոխություններ կատարելու մասին [3]: Փոփոխությունները երրորդ անձանց համար օրինական ուժ են ստանում նրանց պետական գրանցման պահից [3]:\n\nՀետո՝ փոփոխությունները ներկայացվում են իրավաբանական անձանց պետական գրանցումն իրականացնող մարմին, որտեղ նոր մասնակիցը գրանցվում է մասնակիցների գրանցամատյանում [2]:",
+  "ru": "Момент государственной регистрации разделяет статусы учредителя и участника: До регистрации учредителями считаются лица, подписавшие учредительный договор (или принявшие решение об создании при единственном учредителе), а с момента регистрации — лица, имеющие право собственности на долю в уставном капитале, становятся участниками [1],. Лицо считается участником с момента его внесения в реестр участников общества [2].\n\nДля перехода доли участник имеет право продать или иным образом отчуждить свою долю одному или нескольким участникам. Если уставом не запрещено, долю можно отчуждать и третьим лицам. Остальные участники пользуются преимущественным правом покупки доли (или её части) в течение одного месяца со дня уведомления (или иного срока по уставу/соглашению). Если они не воспользуются этим правом, и устав допускает отчуждение третьим лицам, долю можно продать стороннему лицу. Если отчуждение третьим лицам запрещено и участники отказываются покупать, общество обязано выкупить долю.\n\nУстав может устанавливать специальный порядок перехода доли. Для включения в устав данных нового участника и размера его доли общее собрание должно принять решение о внесении изменений в устав [3]. Изменения вступают в силу для третьих лиц с момента их государственной регистрации [3].\n\nЗатем изменения представляются в регистрирующий орган юридических лиц, где новый участник вносится в реестр участников [2].",
+  "en": "The moment of state registration separates the statuses of founder and participant. Before registration, founders are those who signed the founding agreement (or adopted the decision on creation if a single founder), while from registration onwards, persons holding ownership rights to a share in the charter capital become participants [1],. A person is deemed a participant from the moment of entry in the register of participants maintained by the registering body [2].\n\nTo transfer a share, a participant has the right to sell or otherwise dispose of their share to one or several participants. Unless the charter prohibits, the share may also be transferred to third parties. Other participants enjoy a preemptive right to purchase the share (or part thereof) within one month of notification (or another period set by the charter/agreement). If they do not exercise this right, and the charter permits transfer to third parties, the share may be sold to an outsider. If transfer to third parties is prohibited and participants refuse to buy, the company must acquire the share.\n\nThe charter may establish a specific procedure for share transfer. To reflect the new participant and share size in the charter, the general meeting must adopt a decision to amend the charter [3]. Amendments become effective for third parties from the moment of their state registration [3].\n\nThereafter, the changes are submitted to the state register of legal entities, where the new participant is entered in the register of participants [2]."
+ },
+ "steps": [
+  {
+   "hy": "1. Изучить устав общества на предмет ограничений перехода доли и порядка реализации преимущественного права покупки.",
+   "ru": "1. Изучить устав общества на предмет ограничений перехода доли и порядка реализации преимущественного права покупки.",
+   "en": "1. Review the charter for restrictions on share transfer and the procedure for exercising preemptive rights."
+  },
+  {
+   "hy": "2. Уведомить остальных участников о намерении отчуждить долю (цена, условия) для реализации их преимущественного права.",
+   "ru": "2. Уведомить остальных участников о намерении отчуждить долю (цена, условия) для реализации их преимущественного права.",
+   "en": "2. Notify other participants of the intent to transfer the share (price, terms) for them to exercise preemptive rights."
+  },
+  {
+   "hy": "3. Подождать истечения срока преимущественного права (1 месяц со дня уведомления или иной срок по уставу/соглашению).",
+   "ru": "3. Подождать истечения срока преимущественного права (1 месяц со дня уведомления или иной срок по уставу/соглашению).",
+   "en": "3. Wait for the preemptive right period to expire (1 month from notification or other period per charter/agreement)."
+  },
+  {
+   "hy": "4. Если участники не воспользовались правом, заключить сделку перехода доли с третьим лицом (или общество выкупает долю, если отчуждение третьим лицам запрещено),.",
+   "ru": "4. Если участники не воспользовались правом, заключить сделку перехода доли с третьим лицом (или общество выкупает долю, если отчуждение третьим лицам запрещено),.",
+   "en": "4. If participants did not exercise the right, conclude a share transfer transaction with a third party (or the company buys back the share if transfer to third parties is prohibited),."
+  },
+  {
+   "hy": "5. Провести общее собрание участников и принять решение о внесении изменений в устав (внести данные нового участника и размер его доли) [3].",
+   "ru": "5. Провести общее собрание участников и принять решение о внесении изменений в устав (внести данные нового участника и размер его доли) [3].",
+   "en": "5. Hold a general meeting and adopt a decision to amend the charter (include new participant data and share size) [3]."
+  },
+  {
+   "hy": "6. Подать заявление в регистрирующий орган для государственной регистрации изменений в уставе и реестре участников [3], [2].",
+   "ru": "6. Подать заявление в регистрирующий орган для государственной регистрации изменений в уставе и реестре участников [3], [2].",
+   "en": "6. Submit an application to the registering body for state registration of charter amendments and participant register update [3], [2]."
+  },
+  {
+   "hy": "7. Регистрирующий орган вносит нового участника в реестр участников общества [2].",
+   "ru": "7. Регистрирующий орган вносит нового участника в реестр участников общества [2].",
+   "en": "7. The registering body enters the new participant in the register of participants [2]."
+  }
+ ],
+ "norms": [
+  {
+   "address": "218832:art11:p1",
+   "quote": "Ընկերության հիմնադիր են համարվում մինչև ընկերության պետական գրանցման պահն ընկերություն հիմնադրելու մասին պայմանագիր կնքած անձինք, իսկ ընկերությունը մեկ անձի կողմից հիմնադրվելու դեպքում` ընկերության ստեղծման մասին որոշում կայացրած անձը:",
+   "why": {
+    "hy": "Սա սահմանում է, ով է հիմնադիրը ընկերության գրանցման նախկին փուլում:",
+    "ru": "Это определяет, кто является учредителем до регистрации компании.",
+    "en": "This defines who is a founder before company registration."
+   }
+  },
+  {
+   "address": "218832:art11:p7",
+   "quote": "Անձը համարվում է ընկերության մասնակից իրավաբանական անձանց պետական գրանցումն իրականացնող մարմնի կողմից ընկերության մասնակիցների գրանցամատյանում նրա` որպես այդպիսին գրանցվելու պահից:",
+   "why": {
+    "hy": "Սա սահմանում է մասնակիցի կարգավիճակի առաջացման պահը և գրանցման կարգը:",
+    "ru": "Это определяет момент возникновения статуса участника и порядок регистрации.",
+    "en": "This defines the moment of acquiring participant status and the registration procedure."
+   }
+  },
+  {
+   "address": "218832:art10:p4",
+   "quote": "Ընկերության կանոնադրությունում փոփոխությունները կատարվում են ընդհանուր ժողովի կողմից: Ընկերության կանոնադրությունում կատարված փոփոխությունները երրորդ անձանց համար իրավաբանական ուժ են ձեռք բերում նրանց պետական գրանցման պահից, իսկ օրենքով նախատեսված դեպքերում` իրավաբանական անձանց պետական գրանցում իրականացնող մարմնին տեղյակ պահելուց հետո:",
+   "why": {
+    "hy": "Սա սահմանում է, որ կանոնադրության փոփոխությունները (включая новый участника) приймаються ընդհանուր собранием и вступают в силу для третьих лиц с момента регистрации:",
+    "ru": "Это определяет, что изменения устава (включая нового участника) принимаются общим собранием и вступают в силу для третьих лиц с момента регистрации.",
+    "en": "This provides that charter amendments (including new participant) are adopted by the general meeting and become effective for third parties upon registration."
+   }
+  }
+ ],
+ "practice": [],
+ "caveats": [
+  {
+   "hy": "Եթե ընկերությունը մեկ մասնակից ունի, հատուկ կանոններ են կիրառվում (հոդված 11, կետ 4):",
+   "ru": "Если у компании один участник, применяются специальные правила (статья 11, пункт 4).",
+   "en": "If the company has a single participant, special rules apply (Article 11, paragraph 4)."
+  },
+  {
+   "hy": "Կանոնադրությունը կարող է պահանջել համաձայնություն բոլոր մասնակիցների բաժնemaisի փոխանցման համար (հոդված 10, կետ 2, ենթակետ ե):",
+   "ru": "Устав может требовать согласия всех участников для перехода доли (статья 10, пункт 2, подпункт е).",
+   "en": "The charter may require consent of all participants for share transfer (Article 10, paragraph 2, subparagraph e)."
+  },
+  {
+   "hy": "Բանկեր, վարկային կազմակերպություններ, ապահովագրական ընկերություններ, ներդրումային ընկերություններ և ներդրումային ֆոնդի կառավարիչներ ունեն հատուկ ռեեստրի վարող (Կենտրոնական բանկ) (հոդված 11, կետ 7):",
+   "ru": "Банки, кредитные организации, страховые компании, инвестиционные компании и управляющие инвестиционными фондами имеют специального ведомого реестра (Центральный банк) (статья 11, пункт 7).",
+   "en": "Banks, credit organizations, insurance companies, investment firms and investment fund managers have a special register keeper (Central Bank) (Article 11, paragraph 7)."
+  },
+  {
+   "hy": "Պետական пошлины և գրանցման ժամկետները տրված կանոններում չեն սահմանված:",
+   "ru": "Госпошлины и сроки регистрации в данных нормах не установлены.",
+   "en": "State duties and registration deadlines are not specified in the given norms."
+  },
+  {
+   "hy": "Ժառանգման կամ իրավահաջորդության դեպքում բաժնemaisը կարող է անցնել ժառանգникам/իրավահաջորդникам՝ կանոնադրության համաձայնությամբ (հոդված 101, կետ 6):",
+   "ru": "При наследовании или правопреемстве доля может перейти к наследникам/правопреемникам при согласии по уставу (статья 101, пункт 6).",
+   "en": "In case of inheritance or succession, the share may pass to heirs/successors subject to charter consent (Article 101, paragraph 6)."
+  }
+ ],
+ "as_of": "2026-12-04",
+ "status": "needs_fix",
+ "fix_reasons": [
+  "norm [2] 218832:art11:p2: quote",
+  "norm [4] 233594:art101:p1: quote",
+  "norm [5] 233594:art101:p2: quote",
+  "norm [6] 233594:art101:p3: quote",
+  "norm [7] 233594:art101:p4: quote",
+  "norm [8] 218832:art10:p2: quote"
+ ],
+ "generated_by": "nvidia/nemotron-3-ultra-550b-a55b",
+ "reviewed_by": null,
+ "translation": "ai_unofficial"
+}

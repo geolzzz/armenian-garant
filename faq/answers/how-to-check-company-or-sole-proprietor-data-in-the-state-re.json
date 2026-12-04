@@ -1,0 +1,62 @@
+{
+ "id": "how-to-check-company-or-sole-proprietor-data-in-the-state-re",
+ "tree_path": [
+  "company",
+  "registry-modifications-liquidation"
+ ],
+ "related": [],
+ "question": {
+  "hy": "Ինչպե՞ս ստուգել գրանցված ընկերության կամ անհատ ձեռնարկատիրոջ տվյալները պետական ռեեստրում և ստանալ քաղվածք",
+  "ru": "Как проверить данные компании или ИП в государственном реестре и получить выписку?",
+  "en": "How to check company or sole proprietor data in the state register and obtain an extract?"
+ },
+ "topic": "company",
+ "score": 69,
+ "short_answer": {
+  "hy": "Տրված կանոնները կարգավորում են անշարժ գույքի իրավունքների պետական գրանցման և տեղեկատվության տրամադրման ժամկետները, և չեն վերաբերում ընկերությունների կամ անհատ ձեռնարկատիրոջ տվյալների ստուգման և քաղվածք ստացման կարգին:",
+  "ru": "Данные нормы регулируют сроки государственной регистрации прав на недвижимое имущество и предоставления информации, и не касаются порядка проверки данных компаний или ИП и получения выписки.",
+  "en": "The provided norms regulate time limits for state registration of rights to immovable property and provision of information, and do not cover the procedure for checking company or individual entrepreneur data and obtaining an extract."
+ },
+ "full_answer": {
+  "hy": "ՀՀ ՕՐԵՆՔԸ ԳՈՒՅՔԻ ՆԿԱՏՄԱՄԲ ԻՐԱՎՈՒՆՔՆԵՐԻ ՊԵՏԱԿԱՆ ԳՐԱՆՑՄԱՆ ՄԱՍԻՆ հոդված 74-ը սահմանում է անշարժ գույքի միավորների վերաբերյալ տեղեկատվության տրամադրման ժամկետները (3-րդ աշխատանքային օր, արագացված կարգով 2-րդ աշխատանքային օր կամ նույն օրը 2 ժամվա ընթացքում), ինչպես նաև որոշ այլ տեղեկատվության տրամադրման ժամկետներ [1], [2]: Սակայն այս օրենքը և տրված հատվածները վերաբերում են միայն անշարժ գույքի իրավունքների պետական ռեգիստրին, ոչ թե ընկերությունների կամ անհատ ձեռնարկատիրոջ պետական գրանցման ռեեստրին: Կանոններում չկա ոչ մի դրույթ, որը կարգավորի ընկերության կամ ԻՊ-ի տվյալների ստուգման կամ քաղվածք ստացման կարգը:",
+  "ru": "Статья 74 Закона РА о государственной регистрации прав на имущество устанавливает сроки предоставления информации об единицах недвижимого имущества (3-й рабочий день, в ускоренном порядке 2-й рабочий день или в день обращения в течение 2 часов), а также определенные другие сроки предоставления информации [1], [2]. Однако данный закон и предоставленные фрагменты касаются только государственного реестра прав на недвижимое имущество, а не государственного реестра регистрации компаний или ИП. В нормах отсутствует какое-либо положение, регулирующее порядок проверки данных компании или ИП и получения выписки.",
+  "en": "Article 74 of the RA Law on State Registration of Rights to Property sets time limits for provision of information on immovable property units (3 working days, expedited 2 working days or same day within 2 hours), and certain other information provision time limits [1], [2]. However, this law and the provided excerpts concern only the state register of rights to immovable property, not the state register of companies or individual entrepreneurs. The norms contain no provision regulating the procedure for checking company or IE data and obtaining an extract."
+ },
+ "steps": [],
+ "norms": [
+  {
+   "address": "232731:art74:p11",
+   "quote": "Սույն օրենքի 73-րդ հոդվածի 15-25-րդ կետերով նախատեսված տեղեկատվությունը տրամադրվում է դիմումը ներկայացվելու օրվանից 3-րդ աշխատանքային օրը, իսկ դիմողի ցանկությամբ` նաև դիմումը ներկայացվելու օրվա հաջորդ աշխատանքային օրը` տեղեկատվության վճարի նկատմամբ կիրառելով երկու գործակիցը:",
+   "why": {
+    "hy": "Դրույթը նշում է տեղեկատվության տրամադրման ժամկետներ՝ հոդված 73-ի 15-25 կետերի համար, բայց այն նույնպես վերաբերում է անշարժ գույքի ռեգիստրին:",
+    "ru": "Положение упоминает сроки предоставления информации по пунктам 15-25 статьи 73, но оно также относится к реестру недвижимости.",
+    "en": "The provision mentions time limits for providing information under points 15-25 of Article 73, but it likewise pertains to the immovable property register."
+   }
+  },
+  {
+   "address": "232731:art74:p13",
+   "quote": "Սույն օրենքի 73-րդ հոդվածի 1-ին մասի 27-րդ և 28-րդ կետերով նախատեսված տեղեկատվությունը տրամադրվում է անմիջապես՝ անշարժ գույքի պետական ռեգիստրի պաշտոնական կայքէջում հասանելի վճարահաշվարկային համակարգի միջոցով նույն կետով սահմանված վճարը կատարելուց հետո, բացառությամբ ֆիզիկական անձանց մասով սույն օրենքի 75-րդ հոդվածի 3.1-ին մասով սահմանված դեպքերի:",
+   "why": {
+    "hy": "Դրույթը սահմանում է անմիջական տեղեկատվության տրամադրման հնարավորություն՝ անշարժ գույքի պետական ռեգիստրի կայքէջով, բայց ոչ ընկերությունների ռեեստրով:",
+    "ru": "Положение устанавливает возможность немедленного предоставления информации через сайт государственного реестра недвижимости, но не реестра компаний.",
+    "en": "The provision establishes the possibility of immediate information provision via the state register of immovable property website, but not the company register."
+   }
+  }
+ ],
+ "practice": [],
+ "caveats": [
+  {
+   "hy": "Տրված կանոնները Vollständig վերաբերում են անշարժ գույքի իրավունքների պետական գրանցման և տեղեկատվության տրամադրմանը: Ընկերությունների կամ անհատ ձեռնարկատիրոջ տվյալների ստուգման և քաղվածք ստացման կարգը կարգավորվում է այլ օրենսդրությամբ (օրինակ՝ ՀՀ Օրենքի «Վճարային ծառայության մասին», «Ընկերությունների և ընկերությունների միությունների մասին», «Անհատ ձեռնարկատիրոջ մասին» և այլն), որոնք չկան տրված նորմներում:",
+   "ru": "Данные нормы полностью касаются государственной регистрации прав на недвижимое имущество и предоставления информации. Порядок проверки данных компаний или ИП и получения выписки регулируется иным законодательством (например, Законами РА «О налоговой службе», «О обществах и товариществах», «Об индивидуальном предпринимателе» и др.), которых нет в предоставленных нормах.",
+   "en": "The given norms exclusively concern state registration of rights to immovable property and information provision. The procedure for checking company or individual entrepreneur data and obtaining an extract is regulated by other legislation (e.g., RA Laws on 'Tax Service', 'Companies and Partnerships', 'Individual Entrepreneur', etc.), which are not included in the provided norms."
+  }
+ ],
+ "as_of": "2026-12-04",
+ "status": "needs_fix",
+ "fix_reasons": [
+  "norm [1] 232731:art74:p8: quote"
+ ],
+ "generated_by": "nvidia/nemotron-3-ultra-550b-a55b",
+ "reviewed_by": null,
+ "translation": "ai_unofficial"
+}

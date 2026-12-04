@@ -121,6 +121,22 @@ def repair_quote(address: str, quote: str) -> str | None:
     return verify.repair_quote(quote, text) if text else None
 
 
+UNIT_MAX = 700
+
+
+def unit_text(address: str) -> str | None:
+    """The whole text of a cited part or point, when it is short: the model's address is exact but
+    its quote is not, so the norm's own words are shown instead (still checked like any quote)."""
+    a = verify.parse_address(address)
+    if not a or not a[2]:  # an article as a whole is too long to show as a quote
+        return None
+    act = verify.load_act(a[0])
+    text = verify.norm_text(act, a[1], a[2], a[3]) if act else None
+    if not text or len(text) > UNIT_MAX:
+        return None
+    return re.sub(r"\s+", " ", text).strip()
+
+
 def problems(ans: dict, norm_texts: str, articles: list[str]) -> tuple[list[dict], list[str]]:
     """Kept norms and the list of problems found by the automatic check."""
     issues, kept = [], []
@@ -130,7 +146,7 @@ def problems(ans: dict, norm_texts: str, articles: list[str]) -> tuple[list[dict
         quote = (n.get("quote") or "").strip()
         why = verify.check(addr, quote)
         if why == "quote":
-            fixed = repair_quote(addr, quote)
+            fixed = repair_quote(addr, quote) or unit_text(addr)
             if fixed and not verify.check(addr, fixed):
                 quote, why = fixed, None
         if not why and not any(verify.addressWithin(addr, a) for a in articles):

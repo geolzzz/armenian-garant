@@ -1,0 +1,47 @@
+{
+ "id": "how-do-i-buy-mandatory-car-insurance-online-in-armenia",
+ "tree_path": [
+  "traffic",
+  "osago-accidents"
+ ],
+ "related": [],
+ "question": {
+  "hy": "Ինչպե՞ս գնել ԱՊՊԱ առցանց",
+  "ru": "Как купить ОСАГО онлайн в Армении",
+  "en": "How do I buy mandatory car insurance online in Armenia?"
+ },
+ "topic": "traffic",
+ "score": 66,
+ "short_answer": {
+  "hy": "Տրված կանոնները չպεριγράφում են ԱՊՊԱ առցանց գնումի կարգը՝ միայն սահմանում են պատասխանատվությունը վաղորդական ապահովագրություն չունենալու համար:",
+  "ru": "Приведенные нормы не описывают процедуру покупки ОСАГО онлайн — они устанавливают лишь ответственность за отсутствие действующего полиса.",
+  "en": "The provided norms do not describe the procedure for buying MTPL online; they only set penalties for lacking a valid policy."
+ },
+ "full_answer": {
+  "hy": "ՀՀ Վարչական իրավախախտումների օրենսգիրքի 129.2-րդ հոդվածը սահմանում է տուգաններ՝ տրանսպորտային միջոցի սեփականատիրոջ (վարձակալի) կողմից ԱՊՊԱ գործող պայմանագիր չունենալու, առանց այն վարելու, ինչպես նաև ԱՊՊԱ չունեցող տրանսպորտային միջոցը ՀՀ տարածք ներմուծելու թույլատրման համար: Հոդվածը նշում է տուգանների չափերը (նվազագույն աշխատավարձի հինգապատիկի, հարյուրապատիկի, հինգհարյուրապատիկի) և ազատում 75 տոկոսի վճարման պարտականությունից, եթե իրավախախտումը վերացվել է 24 ժամվա ընթացքում: Կանոններում չկա տեղեկություն ԱՊՊԱ պայմանագիր կնքելու, առցանց վճարելու, ապահովագրող ընտրելու, անհրաժեշտ փաստաթղթերի կամ պաշտոնական պլատֆորմների մասին:",
+  "ru": "Статья 129.2 КоАП РА устанавливает штрафы за отсутствие действующего договора ОСАГО у собственника (арендатора) ТС, за вождение без полиса, а также за допуск ТС без ОСАГО на территорию РА. Указаны размеры штрафов (кратные МРОТ) и освобождение от 75% штрафа при устранении нарушения в течение 24 часов. В нормах нет сведений о порядке заключения договора ОСАГО, онлайн-оплате, выборе страховщика, необходимых документах или официальных платформах.",
+  "en": "Article 129.2 of the Administrative Offences Code sets fines for the owner (lessee) not having a valid MTPL policy, driving without one, and allowing a vehicle without MTPL to enter Armenia. It specifies fine amounts (multiples of the minimum wage) and a 75% reduction if the violation is remedied within 24 hours. The norms contain no information on how to conclude an MTPL contract, pay online, choose an insurer, required documents, or official platforms."
+ },
+ "steps": [],
+ "norms": [],
+ "practice": [],
+ "caveats": [
+  {
+   "hy": "Տրված կանոններում չկա տեղեկություն ԱՊՊԱ առցանց գնելու մասին: Կարգավորումը կարող է լինել այլ օրենսգիրքերում կամ ենթականոնական ակտներում, որոնք այստեղ չկան:",
+   "ru": "В данных нормах нет информации о покупке ОСАГО онлайн: Регулирование может находиться в других законах или подзаконных актах, не приведённых здесь.",
+   "en": "The provided norms contain no information on buying MTPL online. The procedure may be regulated by other laws or by-laws not included here."
+  }
+ ],
+ "as_of": "2026-12-04",
+ "status": "needs_fix",
+ "fix_reasons": [
+  "norm [1] 232726:art129.2:p1: quote",
+  "norm [2] 232726:art129.2:p1: quote",
+  "no verified norm",
+  "amount or term not found in the cited norms: 75 տոկոս",
+  "amount or term not found in the cited norms: 24 ժամ"
+ ],
+ "generated_by": "nvidia/nemotron-3-ultra-550b-a55b",
+ "reviewed_by": null,
+ "translation": "ai_unofficial"
+}

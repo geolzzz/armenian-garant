@@ -88,7 +88,8 @@ def normalize(s: str) -> str:
 
 def quote_matches(quote: str, text: str) -> bool:
     hay = normalize(text)
-    frags = [re.sub(r'^[\s"]+|[\s"]+$', "", f) for f in re.split(r"\s*(?:\.\.\.|…)\s*", normalize(quote))]
+    # punctuation at the end of a cut quote is not part of the norm's wording
+    frags = [re.sub(r'^[\s"]+|[\s":;,.`]+$', "", f) for f in re.split(r"\s*(?:\.\.\.|…)\s*", normalize(quote))]
     frags = [f for f in frags if f]
     if not frags or any(len(f) < MIN_QUOTE for f in frags):
         return False
