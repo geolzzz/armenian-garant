@@ -199,13 +199,17 @@ def merge_duplicates(topic: str, qs: list[dict]) -> list[dict]:
 
 
 def related_acts(search: str, keywords: list[str], limit: int = 5) -> list[dict]:
-    """Acts found by our search (step 04) for the Armenian keywords."""
+    """Acts found by our search (step 04) for the Armenian keywords.
+
+    The combined query and each keyword are searched; an act counts when it is the best hit of the
+    combined query or is found by at least two queries (a single stray hit is noise). Armenian
+    originals in force only: translations are separate documents of the same act."""
     found: dict[int, dict] = {}
-    queries = [" ".join(keywords[:3])] + keywords[:4]
-    for q in queries:
+    queries = [" ".join(keywords[:3])] + keywords[:5]
+    for qi, q in enumerate(queries):
         if not q.strip():
             continue
-        url = f"{search}/api/search?" + urllib.parse.urlencode({"q": q, "mode": "auto"})
+        url = f"{search}/api/search?" + urllib.parse.urlencode({"q": q, "mode": "auto", "lang": "hy"})
         try:
             with urllib.request.urlopen(url, timeout=60) as r:
                 data = json.load(r)
@@ -213,17 +217,18 @@ def related_acts(search: str, keywords: list[str], limit: int = 5) -> list[dict]
             continue
         for rank, g in enumerate(data.get("groups", [])[:5]):
             act = g["act"]
-            if act.get("status") not in (None, "active"):
+            if act.get("status") not in (None, "active") or act.get("lang", "hy") != "hy":
                 continue
             e = found.setdefault(act["arlis_id"], {"arlis_id": act["arlis_id"], "title": act["title"],
-                                                    "number": act.get("number"), "weight": 0.0})
-            e["weight"] += 1.0 / (rank + 1)
-        if len(found) >= limit * 2 and q != queries[0]:
-            break
-    ranked = sorted(found.values(), key=lambda e: -e["weight"])[:limit]
-    for e in ranked:
-        e["weight"] = round(e["weight"], 2)
-    return ranked
+                                                    "number": act.get("number"), "weight": 0.0, "hits": 0,
+                                                    "top": False})
+            e["weight"] += (1.5 if qi == 0 else 1.0) / (rank + 1)
+            e["hits"] += 1
+            e["top"] = e["top"] or (qi == 0 and rank == 0)
+    kept = [e for e in found.values() if e["top"] or e["hits"] >= 2]
+    ranked = sorted(kept, key=lambda e: -e["weight"])[:limit]
+    return [{"arlis_id": e["arlis_id"], "title": e["title"], "number": e["number"],
+             "weight": round(e["weight"], 2)} for e in ranked]
 
 
 def host(url: str) -> str:
@@ -256,11 +261,16 @@ def score(q: dict, recent_acts: dict[int, str], today: date) -> int:
     if dates:
         age = (today - date.fromisoformat(max(dates)[:10])).days
         s += 6 if age <= 90 else 3 if age <= 365 else 0
-    # link with recent amendments of the related acts (or the question was made from one)
-    recent = q.get("change_act") or next((a["arlis_id"] for a in q["related_acts"] if a["arlis_id"] in recent_acts), None)
-    if recent:
-        s += 12 if q.get("change_act") else 8
-        q["recent_change"] = {"act_id": recent, "date": recent_acts.get(recent)}
+    # link with recent amendments: the question was made from an amendment of our base (full
+    # bonus), or the main related act was amended in the window (small bonus: big codes change
+    # often, so this says little about the question itself)
+    if q.get("change_act"):
+        s += 12
+        q["recent_change"] = {"act_id": q["change_act"], "date": recent_acts.get(q["change_act"]), "kind": "source"}
+    elif q["related_acts"] and q["related_acts"][0]["arlis_id"] in recent_acts:
+        top = q["related_acts"][0]["arlis_id"]
+        s += 3
+        q["recent_change"] = {"act_id": top, "date": recent_acts.get(top), "kind": "related"}
     return max(1, min(100, round(s)))
 
 

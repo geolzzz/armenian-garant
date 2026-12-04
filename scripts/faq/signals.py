@@ -191,6 +191,43 @@ def collect_suggest(client: PoliteClient) -> list[dict]:
     return out
 
 
+# Topics with few signals: the seed followed by a letter brings up the real queries that start
+# that way (the usual way of reading suggestions in depth).
+EXPAND = {
+    "consumer": {"ru": ["возврат товара", "права потребителя"], "hy": ["ապրանքի վերադարձ", "սպառողի"], "en": ["consumer rights armenia"]},
+    "data": {"ru": ["персональные данные"], "hy": ["անձնական տվյալներ"], "en": ["personal data armenia"]},
+    "debt": {"ru": ["долг армения", "исполнительное производство армения"], "hy": ["պարտք", "հարկադիր կատարում"], "en": ["debt armenia"]},
+    "court": {"ru": ["суд армения", "госпошлина армения"], "hy": ["դատարան", "պետական տուրք"], "en": ["court armenia"]},
+    "company": {"ru": ["ооо армения", "ип армения"], "hy": ["ՍՊԸ", "անհատ ձեռնարկատեր"], "en": ["llc armenia"]},
+    "labour": {"ru": ["трудовой договор армения"], "hy": ["աշխատանքային պայմանագիր", "աշխատողի"], "en": ["employment armenia"]},
+    "family": {"ru": ["алименты армения", "наследство армения"], "hy": ["ալիմենտ", "ժառանգություն"], "en": []},
+}
+ARMENIA = re.compile(r"армени|ереван|armenia|yerevan|\bрa\b|\bra\b", re.I)
+COMPANY_NAME = re.compile(r"^[\w\-]+ (սպը|ՍՊԸ|llc armenia|ооо армения)$", re.I)
+LETTERS = {"ru": "абвдзиккмнопрстучш", "hy": "աբգդեզիլխկհմնշոպսվտր", "en": "abcdefhilmnoprstw"}
+
+
+def collect_expand(client: PoliteClient) -> list[dict]:
+    out: list[dict] = []
+    today = date.today().isoformat()
+    for topic, by_lang in EXPAND.items():
+        rx = re.compile(TOPIC_WORDS[topic], re.I)
+        for lang, seeds in by_lang.items():
+            for seed in seeds:
+                for letter in dict.fromkeys(LETTERS[lang]):
+                    q = f"{seed} {letter}"
+                    url, items = suggestions(client, q, lang)
+                    for s in items:
+                        if NOISE.search(s) or not rx.search(s) or COMPANY_NAME.match(s.strip()):
+                            continue
+                        # Russian and English queries are about Armenia only when they say so
+                        if lang != "hy" and not ARMENIA.search(s):
+                            continue
+                        out.append({"question": s, "lang": lang, "topic_hint": topic, "source": url,
+                                    "date": today, "type": "search_suggest", "seed": q})
+    return out
+
+
 def collect_changes() -> list[dict]:
     """Signals from recent amendments in our base: one per important changed act."""
     path = REPO / "public" / "data" / "changes.json"
@@ -216,6 +253,7 @@ def main() -> int:
     manual = FAQ / "manual_signals.json"
     if manual.exists():
         signals += json.loads(manual.read_text("utf-8"))
+    signals += collect_expand(client)
     signals += collect_changes()
     # one signal per (question, source)
     seen, uniq = set(), []
