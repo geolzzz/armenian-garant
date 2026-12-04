@@ -1,0 +1,78 @@
+{
+ "act_id": 224823,
+ "model": "z-ai/glm-5.3-flash",
+ "generated_at": "2026-12-03T22:55:08Z",
+ "source_fetched_at": "2026-12-03T14:36:29Z",
+ "status": "auto_verified",
+ "summary": {
+  "hy": "Օրենքը կարգավորում է ՀՀ կենսաթոշակային համակարգի կուտակային և կամավոր կենսաթոշակային բաղադրիչների հետ կապված հարաբերությունները։ Սահմանում է սոցիալական վճար կատարողներին, վճարի հաշվարկման օբյեկտը և դրույքաչափերը, կենսաթոշակային հաշիվների բացումն ու վարումը, կուտակային հատկացումների փոխանցումը։ Կարգավորում է մասնակիցների ռեեստրը վարողի, կենսաթոշակային ֆոնդի կառավարչի, պահառուի և հաշվի օպերատորի գործառույթները, ֆոնդերի ակտիվների ներդրումը, կենսաթոշակային գաղտնիքը։ Ամրագրում է կուտակային կենսաթոշակների տեսակները, դրանց վճարման կարգը, երաշխիքային ֆոնդի միջոցով վերադարձելիության երաշխավորումը, ժառանգումը և օրենքի խախտման համար պատասխանատվությունը։ Վերաբերում է սոցիալական վճար կատարող անձանց, գործատուներին, ֆոնդերի կառավարիչներին, պահառուներին, ապահովագրական ընկերություններին և բանկերին։",
+  "ru": "Закон регулирует отношения, возникающие в связи с накопительным и добровольным пенсионным компонентами пенсионной системы РА. Он определяет круг лиц, осуществляющих социальные платежи, объект и ставки платежей, порядок открытия и ведения пенсионных счетов, перечисления накопительных взносов. Регулируются функции ведущего реестр участников, управляющих пенсионными фондами, хранителя и оператора счетов, инвестирование активов фондов, пенсионная тайна. Закреплены виды накопительных пенсий, порядок их выплаты, гарантия возвратности через гарантийный фонд, наследование и ответственность за нарушение закона. Закон касается лиц, уплачивающих социальные платежи, работодателей, управляющих фондами, хранителей, страховых компаний и банков.",
+  "en": "The law regulates relations arising from the funded and voluntary pension components of the RA pension system. It defines who makes social payments, the object and rates of such payments, the opening and keeping of pension accounts, and the transfer of funded allocations. It regulates the functions of the participants' registry keeper, pension fund managers, custodian and account operators, investment of fund assets, and pension secrecy. It establishes types of funded pensions, their payment procedure, guarantee of return through a guarantee fund, inheritance, and liability for violations. The law concerns persons making social payments, employers, fund managers, custodians, insurance companies and banks."
+ },
+ "key_articles": [
+  {
+   "article": "5",
+   "why": {
+    "hy": "Սոցիալական վճար կատարողների շրջանակը և պարտականության առաջացումը",
+    "ru": "Круг плательщиков социальных платежей и возникновение обязанности",
+    "en": "Scope of social payment payers and when the obligation arises"
+   }
+  },
+  {
+   "article": "6",
+   "why": {
+    "hy": "Սոցիալական վճարի հաշվարկման օբյեկտը և դրույքաչափերը",
+    "ru": "Объект и ставки исчисления социального платежа",
+    "en": "Object and rates for calculating the social payment"
+   }
+  },
+  {
+   "article": "7",
+   "why": {
+    "hy": "Սոցիալական վճար կատարելու կարգը",
+    "ru": "Порядок уплаты социального платежа",
+    "en": "Procedure for making the social payment"
+   }
+  },
+  {
+   "article": "10",
+   "why": {
+    "hy": "Կենսաթոշակային հաշիվ բացելը և վարելը",
+    "ru": "Открытие и ведение пенсионного счета",
+    "en": "Opening and keeping of the pension account"
+   }
+  },
+  {
+   "article": "32",
+   "why": {
+    "hy": "Մասնակցի իրավունքը ընտրելու պարտադիր կենսաթոշակային ֆոնդ",
+    "ru": "Право участника выбрать обязательный пенсионный фонд",
+    "en": "Participant's right to choose a mandatory pension fund"
+   }
+  },
+  {
+   "article": "38",
+   "why": {
+    "hy": "Պարտադիր ֆոնդերի ակտիվների թույլատրելի ներդրումները",
+    "ru": "Допустимые инвестиции активов обязательных фондов",
+    "en": "Permitted investments of mandatory fund assets"
+   }
+  },
+  {
+   "article": "48",
+   "why": {
+    "hy": "Կուտակային կենսաթոշակների տեսակները",
+    "ru": "Виды накопительных пенсий",
+    "en": "Types of funded pensions"
+   }
+  },
+  {
+   "article": "71",
+   "why": {
+    "hy": "Պատասխանատվությունը սոցիալական վճարները չկատարելու համար",
+    "ru": "Ответственность за неуплату социальных платежей",
+    "en": "Liability for failure to make social payments"
+   }
+  }
+ ]
+}

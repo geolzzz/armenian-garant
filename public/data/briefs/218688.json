@@ -1,0 +1,78 @@
+{
+ "act_id": 218688,
+ "model": "z-ai/glm-5.3-flash",
+ "generated_at": "2026-12-03T22:53:28Z",
+ "source_fetched_at": "2026-12-03T14:36:36Z",
+ "status": "auto_verified",
+ "summary": {
+  "hy": "Օրենքը կարգավորում է տեղեկատվության ազատության հետ կապված հարաբերությունները, սահմանում է տեղեկատվություն տնօրինողների իրավասությունը, ինչպես նաև տեղեկություններ ստանալու կարգը, ձևերը և պայմանները։ Այն տարածվում է պետական և տեղական ինքնակառավարման մարմինների, պետական հիմնարկների, բյուջեներից ֆինանսավորվող կազմակերպությունների, հանրային նշանակության կազմակերպությունների և դրանց պաշտոնատար անձանց վրա։ Օրենքը սահմանում է հարցում ներկայացնելու և քննարկելու կարգը, տեղեկությունների մատչելիության և հրապարակայնության ապահովումը, տեղեկատվության ազատության սահմանափակումները, տրամադրումը մերժելու հիմքերը, ինչպես նաև տեղեկատվություն տնօրինողների պարտականություններն ու խախտումների համար պատասխանատվությունը։",
+  "ru": "Закон регулирует отношения, связанные со свободой информации, определяет компетенцию распорядителей информацией, а также порядок, формы и условия получения сведений. Он распространяется на органы государственного и местного самоуправления, государственные учреждения, организации, финансируемые из бюджетов, организации общественного значения и их должностных лиц. Закон устанавливает порядок подачи и рассмотрения запроса, обеспечение доступности и гласности сведений, ограничения свободы информации, основания и порядок отказа в предоставлении, а также обязанности распорядителей информацией и ответственность за нарушения.",
+  "en": "The law regulates relations related to freedom of information, defines the competence of information holders, as well as the procedure, forms and conditions for obtaining information. It applies to state and local self-government bodies, state institutions, budget-funded organizations, public significance organizations and their officials. The law establishes the procedure for submitting and processing requests, ensuring accessibility and publicity of information, restrictions on freedom of information, grounds and procedure for refusal to provide information, as well as the duties of information holders and liability for violations."
+ },
+ "key_articles": [
+  {
+   "article": "1",
+   "why": {
+    "hy": "Օրենքի կարգավորման առարկան և գործողության ոլորտը",
+    "ru": "Предмет регулирования и сфера действия закона",
+    "en": "Subject of regulation and scope of the law"
+   }
+  },
+  {
+   "article": "3",
+   "why": {
+    "hy": "Հիմնական հասկացությունների սահմանումները",
+    "ru": "Определения основных понятий",
+    "en": "Definitions of key concepts"
+   }
+  },
+  {
+   "article": "6",
+   "why": {
+    "hy": "Տեղեկատվության ազատության իրականացման իրավունքը",
+    "ru": "Право на реализацию свободы информации",
+    "en": "Right to exercise freedom of information"
+   }
+  },
+  {
+   "article": "7",
+   "why": {
+    "hy": "Տեղեկությունների մատչելիության և հրապարակայնության ապահովումը",
+    "ru": "Обеспечение доступности и гласности сведений",
+    "en": "Ensuring accessibility and publicity of information"
+   }
+  },
+  {
+   "article": "8",
+   "why": {
+    "hy": "Տեղեկատվության ազատության սահմանափակումները",
+    "ru": "Ограничения свободы информации",
+    "en": "Restrictions on freedom of information"
+   }
+  },
+  {
+   "article": "9",
+   "why": {
+    "hy": "Հարցումը ներկայացնելու և քննարկելու կարգը և ժամկետները",
+    "ru": "Порядок подачи и рассмотрения запроса и сроки",
+    "en": "Procedure and time limits for submitting and processing requests"
+   }
+  },
+  {
+   "article": "11",
+   "why": {
+    "hy": "Տեղեկության տրամադրումը մերժելու հիմքերը և կարգը",
+    "ru": "Основания и порядок отказа в предоставлении сведений",
+    "en": "Grounds and procedure for refusing to provide information"
+   }
+  },
+  {
+   "article": "14",
+   "why": {
+    "hy": "Պատասխանատվությունը խախտումների համար",
+    "ru": "Ответственность за нарушения",
+    "en": "Liability for violations"
+   }
+  }
+ ]
+}

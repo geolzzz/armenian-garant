@@ -1,0 +1,78 @@
+{
+ "act_id": 229131,
+ "model": "z-ai/glm-5.3-flash",
+ "generated_at": "2026-12-03T22:57:23Z",
+ "source_fetched_at": "2026-12-03T14:36:35Z",
+ "status": "auto_verified",
+ "summary": {
+  "hy": "Օրենքը կարգավորում է անձնական տվյալների մշակումը պետական և տեղական ինքնակառավարման մարմինների, հիմնարկների, կազմակերպությունների, իրավաբանական և ֆիզիկական անձանց կողմից, ինչպես նաև դրանց նկատմամբ պետական հսկողության կարգը։ Սահմանում է տվյալների մշակման հիմնական սկզբունքները՝ օրինականություն, համաչափություն, հավաստիություն և սուբյեկտների նվազագույն ներգրավում։ Կարգավորում է տվյալների սուբյեկտի համաձայնությունը, նրա իրավունքները և մշակողի պարտականությունները, այդ թվում՝ անվտանգության ապահովումը։ Նախատեսում է անձնական տվյալների պաշտպանության լիազոր մարմին և տվյալների փոխանցման կարգը երրորդ անձանց և այլ պետություններ։ Առանձին բնագավառների (բանկային, նոտարական, ապահովագրական գաղտնիքներ, օպերատիվ-հետախուզական գործունեություն և այլն) առանձնահատկությունները կարգավորվում են այլ օրենքներով։",
+  "ru": "Закон регулирует обработку персональных данных органами государственного управления и местного самоуправления, учреждениями, организациями, юридическими и физическими лицами, а также порядок государственного контроля за такой обработкой. Устанавливает основные принципы обработки данных — законность, соразмерность, достоверность и минимальное вовлечение субъектов. Регулирует согласие субъекта данных, его права и обязанности обработчика, включая обеспечение безопасности данных. Предусматривает уполномоченный орган по защите персональных данных и порядок передачи данных третьим лицам и в другие государства. Особенности обработки данных, составляющих государственную, банковскую, нотариальную, адвокатскую, страховую тайну, а также используемых в оперативно-розыскной деятельности и судопроизводстве, регулируются иными законами.",
+  "en": "The law regulates the processing of personal data by state and local self-government bodies, institutions, organizations, legal and natural persons, as well as the procedure for state supervision over such processing. It establishes the basic principles of data processing: legality, proportionality, accuracy and minimal involvement of subjects. It regulates the data subject's consent, the subject's rights and the controller's obligations, including ensuring data security. It provides for an authorized body for personal data protection and the procedure for transferring data to third parties and to other states. Specifics concerning data constituting state, banking, notarial, advocacy or insurance secrets, as well as data used in operational-investigative activities and court proceedings, are regulated by other laws."
+ },
+ "key_articles": [
+  {
+   "article": "3",
+   "why": {
+    "hy": "Օրենքի հիմնական հասկացությունների սահմանումները",
+    "ru": "Определения основных понятий закона",
+    "en": "Definitions of the law's key concepts"
+   }
+  },
+  {
+   "article": "8",
+   "why": {
+    "hy": "Տվյալներ մշակելու օրինականության հիմքերը",
+    "ru": "Основания законности обработки данных",
+    "en": "Grounds for lawful data processing"
+   }
+  },
+  {
+   "article": "9",
+   "why": {
+    "hy": "Համաձայնության տրման, հետկանչման և ապացուցման կարգը",
+    "ru": "Порядок дачи, отзыва и доказывания согласия",
+    "en": "Rules for giving, withdrawing and proving consent"
+   }
+  },
+  {
+   "article": "10",
+   "why": {
+    "hy": "Ծանուցման պարտադիր պարունակությունը",
+    "ru": "Обязательное содержание уведомления",
+    "en": "Mandatory content of the notification"
+   }
+  },
+  {
+   "article": "12",
+   "why": {
+    "hy": "Հատուկ կատեգորիայի տվյալների մշակման առանձնահատկությունները",
+    "ru": "Особенности обработки данных специальных категорий",
+    "en": "Specifics of processing special category data"
+   }
+  },
+  {
+   "article": "15",
+   "why": {
+    "hy": "Տվյալների սուբյեկտի՝ տեղեկություններ ստանալու իրավունքը",
+    "ru": "Право субъекта данных на получение информации",
+    "en": "Data subject's right to obtain information"
+   }
+  },
+  {
+   "article": "19",
+   "why": {
+    "hy": "Տվյալների անվտանգության ապահովման միջոցները",
+    "ru": "Меры обеспечения безопасности данных",
+    "en": "Measures to ensure data security"
+   }
+  },
+  {
+   "article": "27",
+   "why": {
+    "hy": "Տվյալներն այլ պետություններ փոխանցելու կարգը",
+    "ru": "Порядок передачи данных в другие государства",
+    "en": "Rules for cross-border data transfers"
+   }
+  }
+ ]
+}

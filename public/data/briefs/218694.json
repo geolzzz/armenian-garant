@@ -1,0 +1,78 @@
+{
+ "act_id": 218694,
+ "model": "z-ai/glm-5.3-flash",
+ "generated_at": "2026-12-03T22:53:27Z",
+ "source_fetched_at": "2026-12-03T14:36:38Z",
+ "status": "auto_verified",
+ "summary": {
+  "hy": "Օրենքը կարգավորում է էլեկտրոնային փաստաթղթերի և էլեկտրոնային թվային ստորագրությունների կիրառման ընթացքում ծագող հարաբերությունները Հայաստանի Հանրապետությունում։ Այն սահմանում է հիմնական հասկացությունները, էլեկտրոնային փաստաթղթի ներկայացման ձևերը, բնօրինակի և պատճենների կարգավիճակը, ինչպես նաև պահպանման պահանջները։ Օրենքը վերաբերում է ֆիզիկական և իրավաբանական անձանց, պետական և տեղական ինքնակառավարման մարմիններին, ինչպես նաև հավաստագրման կենտրոններին։ Առանձին գլխով կարգավորվում են հավաստագրման կենտրոնների հավատարմագրումը, լիազորությունները, գործունեության դադարեցումը և ոլորտում իրավախախտումների համար պատասխանատվությունը։ Օրենքը չի տարածվում ձեռագիր ստորագրության էլեկտրոնային փոխակերպումների և նմանօրինակների վրա։",
+  "ru": "Закон регулирует отношения, возникающие при применении электронных документов и электронных цифровых подписей в Республике Армения. Он определяет основные понятия, формы представления электронного документа, статус оригинала и копий, а также требования к хранению. Закон касается физических и юридических лиц, органов государственного и местного самоуправления, а также центров сертификации. Отдельная глава посвящена аккредитации центров сертификации, их полномочиям, прекращению деятельности и ответственности за правонарушения в этой сфере. Закон не распространяется на электронные преобразования и аналоги собственноручной подписи.",
+  "en": "The law regulates relations arising from the use of electronic documents and electronic digital signatures in the Republic of Armenia. It defines key concepts, forms of representation of an electronic document, the status of originals and copies, and storage requirements. It applies to individuals and legal entities, state and local self-government bodies, as well as certification centers. A separate chapter covers accreditation of certification centers, their powers, termination of activities, and liability for violations in this field. The law does not extend to electronic transformations and analogues of a handwritten signature."
+ },
+ "key_articles": [
+  {
+   "article": "1",
+   "why": {
+    "hy": "Կարգավորման առարկան և օրենքի չկիրառվելու ոլորտը",
+    "ru": "Предмет регулирования и сфера, не охватываемая законом",
+    "en": "Subject of regulation and scope excluded from the law"
+   }
+  },
+  {
+   "article": "2",
+   "why": {
+    "hy": "Հիմնական հասկացությունների սահմանումները",
+    "ru": "Определения основных понятий",
+    "en": "Definitions of key concepts"
+   }
+  },
+  {
+   "article": "4",
+   "why": {
+    "hy": "Էլեկտրոնային փաստաթղթի իրավական նշանակությունը ձեռագիր ստորագրությամբ փաստաթղթի համեմատ",
+    "ru": "Юридическое значение электронного документа по сравнению с документом с собственноручной подписью",
+    "en": "Legal significance of an electronic document compared to a handwritten-signature document"
+   }
+  },
+  {
+   "article": "5",
+   "why": {
+    "hy": "Բնօրինակի կարգավիճակը և ներկայացման պահանջները",
+    "ru": "Статус оригинала и требования к его представлению",
+    "en": "Status of the original and requirements for its submission"
+   }
+  },
+  {
+   "article": "11.1",
+   "why": {
+    "hy": "Էլեկտրոնային ստորագրության կիրառումը պետական ծառայություններ ստանալիս",
+    "ru": "Применение электронной подписи при получении государственных услуг",
+    "en": "Use of electronic signature when obtaining public services"
+   }
+  },
+  {
+   "article": "12",
+   "why": {
+    "hy": "Հավաստագրման կենտրոնների կարգավիճակը",
+    "ru": "Статус центров сертификации",
+    "en": "Status of certification centers"
+   }
+  },
+  {
+   "article": "15",
+   "why": {
+    "hy": "Հավաստագրման կենտրոնների հավատարմագրման կարգը",
+    "ru": "Порядок аккредитации центров сертификации",
+    "en": "Procedure for accreditation of certification centers"
+   }
+  },
+  {
+   "article": "18",
+   "why": {
+    "hy": "Ոլորտում իրավախախտումների համար պատասխանատվությունը",
+    "ru": "Ответственность за правонарушения в данной сфере",
+    "en": "Liability for violations in this field"
+   }
+  }
+ ]
+}

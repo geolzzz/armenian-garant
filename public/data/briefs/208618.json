@@ -1,0 +1,78 @@
+{
+ "act_id": 208618,
+ "model": "z-ai/glm-5.3-flash",
+ "generated_at": "2026-12-03T22:51:33Z",
+ "source_fetched_at": "2026-12-03T14:36:01Z",
+ "status": "auto_verified",
+ "summary": {
+  "hy": "Օրենքը սահմանում է ՀՀ-ում հաշվապահական հաշվառում կազմակերպելու և վարելու, ինչպես նաև ֆինանսական հաշվետվություններ պատրաստելու և ներկայացնելու միասնական հիմունքները։ Այն տարածվում է ՀՀ-ում պետական գրանցում ունեցող իրավաբանական անձանց, օտարերկրյա կազմակերպությունների մասնաճյուղերի և ներկայացուցչությունների, ինչպես նաև օրենքով սահմանված խմբերի վրա։ Քաղաքականություն իրականացնող մարմինը ֆինանսների նախարարությունն է, իսկ ֆինանսական հատվածի կազմակերպությունների համար կարգավորումն իրականացնում է Կենտրոնական բանկը՝ համատեղ։ Օրենքը կարգավորում է նաև գլխավոր հաշվապահի և ղեկավարության պարտականությունները, փորձագետ հաշվապահի որակավորումը, ֆինանսական հաշվետվությունների կազմումը, ներկայացումը, աուդիտը և հրապարակայնությունը։",
+  "ru": "Закон устанавливает единые основы организации и ведения бухгалтерского учета, а также подготовки и представления финансовой отчетности в РА. Он распространяется на юридических лиц, зарегистрированных в РА (включая созданные ими учреждения), филиалы и представительства иностранных организаций, а также определенные законом группы. Органом, проводящим политику в сфере учета, является Министерство финансов, а для организаций финансового сектора функции регулирования осуществляет Центральный банк совместно с ним. Закон также регулирует обязанности руководства и главного бухгалтера, квалификацию эксперта-бухгалтера, состав, представление, аудит и публичность финансовой отчетности.",
+  "en": "The law establishes unified principles for organizing and maintaining accounting and for preparing and presenting financial statements in the RA. It applies to legal entities registered in the RA (including institutions established by them), branches and representative offices of foreign organizations, and groups defined by the law. The policy-making body is the Ministry of Finance, while for financial sector organizations regulation is carried out by the Central Bank jointly with it. The law also regulates the duties of management and the chief accountant, the qualification of expert accountants, and the preparation, submission, audit and publication of financial statements."
+ },
+ "key_articles": [
+  {
+   "article": "2",
+   "why": {
+    "hy": "Օրենքի գործողության շրջանակը և բացառությունները",
+    "ru": "Сфера действия закона и исключения",
+    "en": "Scope of the law and exclusions"
+   }
+  },
+  {
+   "article": "3",
+   "why": {
+    "hy": "Հիմնական հասկացությունները, այդ թվում՝ կազմակերպության չափի ցուցանիշները",
+    "ru": "Основные понятия, в том числе критерии размера организации",
+    "en": "Key definitions, including organization size criteria"
+   }
+  },
+  {
+   "article": "5",
+   "why": {
+    "hy": "Որ ՖՀՄՍ-ներն են կիրառելի ըստ կազմակերպության չափի",
+    "ru": "Какие МСФО применимы в зависимости от размера организации",
+    "en": "Which IFRS apply depending on organization size"
+   }
+  },
+  {
+   "article": "7",
+   "why": {
+    "hy": "Հաշվառում վարելու պարտականությունը և համակարգչային ծրագրերի պահանջը",
+    "ru": "Обязанность ведения учета и требование к программному обеспечению",
+    "en": "Duty to keep accounting and software requirement"
+   }
+  },
+  {
+   "article": "8",
+   "why": {
+    "hy": "Ղեկավարության պատասխանատվությունը հաշվառման կազմակերպման համար",
+    "ru": "Ответственность руководства за организацию учета",
+    "en": "Management's responsibility for organizing accounting"
+   }
+  },
+  {
+   "article": "9",
+   "why": {
+    "hy": "Գլխավոր հաշվապահի իրավունքներն ու պարտականությունները",
+    "ru": "Права и обязанности главного бухгалтера",
+    "en": "Rights and duties of the chief accountant"
+   }
+  },
+  {
+   "article": "22",
+   "why": {
+    "hy": "Ֆինանսական հաշվետվությունների կազմը",
+    "ru": "Состав финансовой отчетности",
+    "en": "Composition of financial statements"
+   }
+  },
+  {
+   "article": "25",
+   "why": {
+    "hy": "Հաշվետվությունների ներկայացման կարգը",
+    "ru": "Порядок представления отчетности",
+    "en": "Procedure for submitting financial statements"
+   }
+  }
+ ]
+}

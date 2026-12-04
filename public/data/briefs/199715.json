@@ -1,0 +1,78 @@
+{
+ "act_id": 199715,
+ "model": "z-ai/glm-5.3-flash",
+ "generated_at": "2026-12-03T22:51:06Z",
+ "source_fetched_at": "2026-12-03T14:36:31Z",
+ "status": "auto_verified",
+ "summary": {
+  "hy": "Օրենքը կարգավորում է ՀՀ-ում բնակչության զբաղվածության խթանման տնտեսական, կազմակերպական և իրավական հիմքերը։ Այն վերաբերում է ՀՀ քաղաքացիներին, ՀՀ-ում բնակվող օտարերկրյա քաղաքացիներին և քաղաքացիություն չունեցող անձանց։ Սահմանում է զբաղվածություն համարվող գործունեության տեսակները, հարմար աշխատանքի հասկացությունը, աշխատանք փնտրող անձի հաշվառման և գործազուրկի կարգավիճակի տրման, կասեցման, վերականգնման ու դադարեցման կարգը։ Կարգավորում է նաև զբաղվածության պետական քաղաքականության նպատակներն ու սկզբունքները, պետական կարգավորման մարմինների լիազորությունները, պետական ծրագրերի ֆինանսավորումը, անմրցունակ անձանց զբաղվածության ապահովումը և օրենքի խախտման համար պատասխանատվությունը։",
+  "ru": "Закон регулирует экономические, организационные и правовые основы содействия занятости населения в РА. Он распространяется на граждан РА, проживающих в РА иностранных граждан и лиц без гражданства. Закон определяет виды деятельности, считающиеся занятостью, понятие подходящей работы, порядок учета лиц, ищущих работу, а также предоставления, приостановления, восстановления и прекращения статуса безработного. Также регулируются цели и принципы государственной политики занятости, полномочия органов государственного регулирования, финансирование государственных программ, обеспечение занятости неконкурентоспособных на рынке труда лиц и ответственность за нарушение закона.",
+  "en": "The law regulates the economic, organizational and legal bases for promoting employment of the population in the RA. It applies to RA citizens, foreign citizens residing in the RA and stateless persons. It defines the types of activity considered as employment, the concept of suitable work, and the procedure for registering job seekers and granting, suspending, restoring and terminating unemployed status. It also regulates the goals and principles of state employment policy, the powers of state regulation bodies, financing of state programs, ensuring employment of persons uncompetitive in the labor market, and liability for violations of the law."
+ },
+ "key_articles": [
+  {
+   "article": "1",
+   "why": {
+    "hy": "Օրենքի կարգավորման առարկան",
+    "ru": "Предмет регулирования закона",
+    "en": "Subject of the law's regulation"
+   }
+  },
+  {
+   "article": "3",
+   "why": {
+    "hy": "Քաղաքացիների, օտարերկրյա քաղաքացիների և ապաքաղաքացի անձանց զբաղվածության շրջանակը",
+    "ru": "Круг лиц, охватываемых регулированием занятости",
+    "en": "Scope of persons covered by employment regulation"
+   }
+  },
+  {
+   "article": "5",
+   "why": {
+    "hy": "Զբաղվածություն համարվող գործունեության տեսակները",
+    "ru": "Виды деятельности, считающиеся занятостью",
+    "en": "Types of activity considered as employment"
+   }
+  },
+  {
+   "article": "6",
+   "why": {
+    "hy": "Հարմար աշխատանքի չափանիշները",
+    "ru": "Критерии подходящей работы",
+    "en": "Criteria for suitable work"
+   }
+  },
+  {
+   "article": "9",
+   "why": {
+    "hy": "Հաշվառման և գործազուրկի կարգավիճակի տրման, կասեցման, վերականգնման, դադարեցման կարգը",
+    "ru": "Порядок учета и предоставления, приостановления, восстановления, прекращения статуса безработного",
+    "en": "Registration and granting, suspension, restoration, termination of unemployed status"
+   }
+  },
+  {
+   "article": "11",
+   "why": {
+    "hy": "Լիազորված մարմնի իրավասությունները",
+    "ru": "Полномочия уполномоченного органа",
+    "en": "Powers of the authorized body"
+   }
+  },
+  {
+   "article": "15",
+   "why": {
+    "hy": "Զբաղվածության պետական ծրագրերի ֆինանսավորումը",
+    "ru": "Финансирование государственных программ занятости",
+    "en": "Financing of state employment programs"
+   }
+  },
+  {
+   "article": "22",
+   "why": {
+    "hy": "Աշխատաշուկայում անմրցունակության որոշարկումը",
+    "ru": "Определение неконкурентоспособности на рынке труда",
+    "en": "Determining uncompetitiveness in the labor market"
+   }
+  }
+ ]
+}

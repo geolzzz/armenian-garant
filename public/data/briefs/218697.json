@@ -1,0 +1,78 @@
+{
+ "act_id": 218697,
+ "model": "z-ai/glm-5.3-flash",
+ "generated_at": "2026-12-03T22:53:29Z",
+ "source_fetched_at": "2026-12-03T14:35:30Z",
+ "status": "auto_verified",
+ "summary": {
+  "hy": "Օրենքը կարգավորում է նորմատիվ իրավական ակտերի ընդունման և գործողության հետ կապված հարաբերությունները Հայաստանի Հանրապետությունում։ Սահմանում է նախագծերի հանրային քննարկման, կարգավորման ազդեցության գնահատման և պետական-իրավական փորձաքննության կարգը, ինչպես նաև օրենսդրական տեխնիկայի կանոնները։ Կարգավորում է ակտերի հրապարակումը, ուժի մեջ մտնելը, գործողությունը ժամանակի և տարածության մեջ, փոփոխությունների և լրացումների կատարումը, իրավական կոլիզիաների լուծումը, մեկնաբանումն ու պաշտոնական պարզաբանումը։ Վերաբերում է նորմատիվ իրավական ակտեր ընդունող պետական մարմիններին և ակտերի մշակմանը մասնակցող անձանց։",
+  "ru": "Закон регулирует отношения, связанные с принятием и действием нормативных правовых актов в Республике Армения. Он устанавливает порядок публичного обсуждения проектов, оценки регулирующего воздействия и государственно-правовой экспертизы, а также правила законодательной техники. Регулируются официальное опубликование актов, вступление в силу, действие во времени и в пространстве, внесение изменений и дополнений, разрешение правовых коллизий, толкование и официальное разъяснение. Закон касается государственных органов, принимающих нормативные правовые акты, и лиц, участвующих в разработке актов.",
+  "en": "The law regulates relations related to the adoption and operation of normative legal acts in the Republic of Armenia. It establishes the procedure for public discussion of drafts, regulatory impact assessment and state-legal expertise, as well as rules of legislative technique. It covers official publication, entry into force, operation in time and space, amendments and supplements, resolution of legal collisions, interpretation and official clarification. The law concerns state bodies adopting normative legal acts and persons involved in drafting them."
+ },
+ "key_articles": [
+  {
+   "article": "1",
+   "why": {
+    "hy": "Կարգավորման առարկան և գործողության ոլորտը",
+    "ru": "Предмет регулирования и сфера действия",
+    "en": "Subject matter and scope of application"
+   }
+  },
+  {
+   "article": "2",
+   "why": {
+    "hy": "Հիմնական հասկացությունների սահմանումը",
+    "ru": "Определение основных понятий",
+    "en": "Definitions of key concepts"
+   }
+  },
+  {
+   "article": "4",
+   "why": {
+    "hy": "Հանրային քննարկումների կազմակերպման պահանջները",
+    "ru": "Требования к организации публичных обсуждений",
+    "en": "Requirements for organizing public discussions"
+   }
+  },
+  {
+   "article": "6",
+   "why": {
+    "hy": "Փորձաքննության կարգը և ժամկետները",
+    "ru": "Порядок и сроки экспертизы",
+    "en": "Procedure and timeframes for expertise"
+   }
+  },
+  {
+   "article": "9",
+   "why": {
+    "hy": "Ակտին ներկայացվող ընդհանուր պահանջները",
+    "ru": "Общие требования к акту",
+    "en": "General requirements for an act"
+   }
+  },
+  {
+   "article": "23",
+   "why": {
+    "hy": "Ակտերի ուժի մեջ մտնելու կարգը",
+    "ru": "Порядок вступления актов в силу",
+    "en": "Entry into force of acts"
+   }
+  },
+  {
+   "article": "28",
+   "why": {
+    "hy": "Գործողությունը ժամանակի մեջ",
+    "ru": "Действие во времени",
+    "en": "Operation in time"
+   }
+  },
+  {
+   "article": "40",
+   "why": {
+    "hy": "Իրավական կոլիզիաների լուծման կանոնները",
+    "ru": "Правила разрешения правовых коллизий",
+    "en": "Rules for resolving legal collisions"
+   }
+  }
+ ]
+}

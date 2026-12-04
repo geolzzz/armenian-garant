@@ -1,0 +1,78 @@
+{
+ "act_id": 224838,
+ "model": "z-ai/glm-5.3-flash",
+ "generated_at": "2026-12-03T22:55:45Z",
+ "source_fetched_at": "2026-12-03T14:36:09Z",
+ "status": "auto_verified",
+ "summary": {
+  "hy": "Օրենքը կարգավորում է ՀՀ-ում ապահովագրական, վերաապահովագրական և ապահովագրական միջնորդային գործունեության կազմակերպումն ու իրականացումը, ապահովագրական ընկերությունների, վերաապահովագրական ընկերությունների և միջնորդների ստեղծումը, լիցենզավորումը, գործունեությունը և դադարեցումը, ինչպես նաև պետական վերահսկողությունը։ Օրենքի նպատակն է պաշտպանել ապահովադիրների, ապահովագրված անձանց և շահառուների իրավունքները, ապահովել ապահովագրական համակարգի կայունությունն ու հուսալիությունը և ստեղծել ազատ մրցակցության հավասար պայմաններ։ Օրենքը սահմանում է ընկերությունների իրավական կարգավիճակը, կանոնադրական կապիտալի պահանջները, կառավարման մարմինները, տնտեսական նորմատիվները, տեխնիկական պահուստները, վերաապահովագրությունը և ապահովագրական միջնորդությունը (բրոքերներ և գործակալներ)։ Այն չի տարածվում պարտադիր սոցիալական ապահովագրության, ավանդների հատուցումը երաշխավորող հիմնադրամի և բանկերի ու վարկային կազմակերպությունների երաշխիքների վրա։ Կարգավորող և վերահսկող մարմինը ՀՀ Կենտրոնական բանկն է։",
+  "ru": "Закон регулирует организацию и осуществление страховой, перестраховочной и страховой посреднической деятельности в РА, создание, лицензирование, деятельность и прекращение деятельности страховых и перестраховочных компаний и страховых посредников, а также государственный надзор за этой деятельностью. Цель закона — защита прав страхователей, застрахованных лиц и выгодоприобретателей, обеспечение устойчивости, надежности и нормального функционирования страховой системы и создание равных условий для свободной экономической конкуренции. Закон устанавливает правовой статус компаний, требования к уставному капиталу, органы управления, экономические нормативы, технические резервы, перестрахование и страховое посредничество (брокеры и агенты). Закон не распространяется на обязательное социальное страхование, фонд гарантирования возмещения банковских вкладов и гарантии банков и кредитных организаций. Регулирующим и надзорным органом является Центральный банк РА.",
+  "en": "The law regulates the organization and conduct of insurance, reinsurance and insurance intermediary activities in the RA, the establishment, licensing, operation and termination of insurance and reinsurance companies and insurance intermediaries, as well as state supervision over such activities. Its purpose is to protect the rights of policyholders, insured persons and beneficiaries, ensure the stable, reliable and proper functioning of the insurance system, and create equal conditions for free economic competition. The law sets out the legal status of companies, charter capital requirements, governance bodies, economic norms, technical reserves, reinsurance and insurance intermediation (brokers and agents). It does not apply to mandatory social insurance, the deposit guarantee fund, or guarantees issued by banks and credit organizations. The Central Bank of the RA is the regulating and supervisory authority."
+ },
+ "key_articles": [
+  {
+   "article": "1",
+   "why": {
+    "hy": "Օրենքի կարգավորման առարկան և ոլորտից դուրս մնացող հարաբերությունները",
+    "ru": "Предмет регулирования и исключения из сферы действия",
+    "en": "Subject of regulation and exclusions from scope"
+   }
+  },
+  {
+   "article": "3",
+   "why": {
+    "hy": "Օրենքում կիրառվող հիմնական հասկացությունները",
+    "ru": "Основные понятия, применяемые в законе",
+    "en": "Key definitions used in the law"
+   }
+  },
+  {
+   "article": "14",
+   "why": {
+    "hy": "Կանոնադրական կապիտալին ներկայացվող պահանջները",
+    "ru": "Требования к уставному капиталу",
+    "en": "Charter capital requirements"
+   }
+  },
+  {
+   "article": "38",
+   "why": {
+    "hy": "Ապահովագրական գործունեության լիցենզիան",
+    "ru": "Лицензия на страховую деятельность",
+    "en": "Insurance activity license"
+   }
+  },
+  {
+   "article": "58",
+   "why": {
+    "hy": "Ընկերության հիմնական տնտեսական նորմատիվները",
+    "ru": "Основные экономические нормативы компании",
+    "en": "Main economic norms of a company"
+   }
+  },
+  {
+   "article": "69",
+   "why": {
+    "hy": "Տեխնիկական պահուստները",
+    "ru": "Технические резервы",
+    "en": "Technical reserves"
+   }
+  },
+  {
+   "article": "75",
+   "why": {
+    "hy": "Վերաապահովագրման պարտականությունը",
+    "ru": "Обязанность перестрахования",
+    "en": "Reinsurance obligation"
+   }
+  },
+  {
+   "article": "87",
+   "why": {
+    "hy": "Ապահովագրական միջնորդությունը և դրա տեսակները",
+    "ru": "Страховое посредничество и его виды",
+    "en": "Insurance intermediation and its types"
+   }
+  }
+ ]
+}

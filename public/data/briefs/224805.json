@@ -1,0 +1,78 @@
+{
+ "act_id": 224805,
+ "model": "z-ai/glm-5.3-flash",
+ "generated_at": "2026-12-03T22:55:15Z",
+ "source_fetched_at": "2026-12-03T14:36:08Z",
+ "status": "auto_verified",
+ "summary": {
+  "hy": "Օրենքը կարգավորում է ՀՀ արժեթղթերի շուկայում գործունեության կապակցությամբ ծագող հարաբերությունները։ Դրա նպատակներն են ներդրողների իրավունքների պաշտպանությունը, շուկայի թափանցիկությունը, կայուն զարգացումը և համակարգային ռիսկերի նվազեցումը։ Օրենքը սահմանում է արժեթղթերի հրապարակային առաջարկի և ազդագրի կարգը, ներդրումային ծառայություններ մատուցող անձանց լիցենզավորումը, գործունեության պահանջներն ու տնտեսական նորմատիվները, ինչպես նաև կարգավորվող շուկայի օպերատորների կարգավիճակը։ Կարգավորման մեջ կենտրոնական դեր է հատկացված ՀՀ Կենտրոնական բանկին։ Օրենքը վերաբերում է թողարկողներին, ներդրումային ընկերություններին, բանկերին, շուկայի օպերատորներին և ներդրողներին։",
+  "ru": "Закон регулирует отношения, возникающие в связи с деятельностью на рынке ценных бумаг РА. Его цели — защита прав и законных интересов инвесторов, обеспечение прозрачности, устойчивого развития рынка и снижение системных рисков. Закон устанавливает порядок публичного предложения ценных бумаг и проспекта эмиссии, лицензирование лиц, оказывающих инвестиционные услуги, требования к их деятельности и экономические нормативы, а также статус операторов регулируемых рынков. Центральная роль в регулировании отведена Центральному банку РА. Закон касается эмитентов, инвестиционных компаний, банков, операторов рынков и инвесторов.",
+  "en": "The law regulates relations arising from activity in the securities market of the RA. Its aims are protection of investors' rights and legitimate interests, ensuring transparency and sustainable development of the market, and reducing systemic risks. It establishes the procedure for public offers of securities and prospectuses, licensing of persons providing investment services, requirements for their activity and economic norms, as well as the status of regulated market operators. The Central Bank of the RA plays a central regulatory role. The law concerns issuers, investment companies, banks, market operators and investors."
+ },
+ "key_articles": [
+  {
+   "article": "1",
+   "why": {
+    "hy": "Օրենքի նպատակները և կարգավորման առարկան",
+    "ru": "Цели закона и предмет регулирования",
+    "en": "Purpose and subject of the law"
+   }
+  },
+  {
+   "article": "3",
+   "why": {
+    "hy": "Օրենքի հիմնական հասկացությունների սահմանումները",
+    "ru": "Определения основных понятий закона",
+    "en": "Definitions of key concepts"
+   }
+  },
+  {
+   "article": "5",
+   "why": {
+    "hy": "Ազդագրի հրապարակման պարտադիր պահանջը հրապարակային առաջարկի դեպքում",
+    "ru": "Обязательное требование публикации проспекта при публичном предложении",
+    "en": "Mandatory prospectus requirement for public offers"
+   }
+  },
+  {
+   "article": "6",
+   "why": {
+    "hy": "Ազդագրի հրապարակման պահանջից բացառությունները",
+    "ru": "Исключения из требования о публикации проспекта",
+    "en": "Exemptions from the prospectus requirement"
+   }
+  },
+  {
+   "article": "33",
+   "why": {
+    "hy": "Ներդրումային ծառայությունների մատուցման լիցենզիան",
+    "ru": "Лицензия на оказание инвестиционных услуг",
+    "en": "License for providing investment services"
+   }
+  },
+  {
+   "article": "63",
+   "why": {
+    "hy": "Ներդրումային ծառայություններ մատուցող անձանց պարտականությունները",
+    "ru": "Обязанности лиц, оказывающих инвестиционные услуги",
+    "en": "Duties of investment services providers"
+   }
+  },
+  {
+   "article": "71",
+   "why": {
+    "hy": "Ներդրումային ընկերությունների հիմնական տնտեսական նորմատիվները",
+    "ru": "Основные экономические нормативы инвестиционных компаний",
+    "en": "Key economic norms for investment companies"
+   }
+  },
+  {
+   "article": "103",
+   "why": {
+    "hy": "Կարգավորվող շուկայի օպերատորի գործունեության լիցենզիան",
+    "ru": "Лицензия на деятельность оператора регулируемого рынка",
+    "en": "License for regulated market operator activity"
+   }
+  }
+ ]
+}

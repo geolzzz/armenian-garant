@@ -118,12 +118,16 @@ def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--act", type=int, action="append", default=[])
     ap.add_argument("--workers", type=int, default=4)
+    ap.add_argument("--force", action="store_true", help="rewrite briefs that already exist")
     args = ap.parse_args()
     acts = []
     for p in sorted(ACTS.glob("*.json")):
         d = json.loads(p.read_text("utf-8"))
-        if d["lang"] == "hy" and (not args.act or d["arlis_id"] in args.act):
-            acts.append(d)
+        if d["lang"] != "hy" or (args.act and d["arlis_id"] not in args.act):
+            continue
+        if not (args.force or args.act) and (OUT / f"{d['arlis_id']}.json").exists():
+            continue  # a rerun only fills the gaps
+        acts.append(d)
     OUT.mkdir(parents=True, exist_ok=True)
     ok = bad = failed = 0
 
