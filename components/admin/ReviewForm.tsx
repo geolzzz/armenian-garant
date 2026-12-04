@@ -3,6 +3,7 @@
 import { useTranslations } from "next-intl";
 import { useRouter } from "next/navigation";
 import { useEffect, useState } from "react";
+import { isReviewStatus, type ReviewStatus } from "@/components/badges";
 import Button from "@/components/ui/Button";
 import { Field, Input, Select } from "@/components/ui/Field";
 
@@ -30,6 +31,7 @@ export default function ReviewForm({
   full: Texts;
 }) {
   const t = useTranslations("Admin");
+  const ts = useTranslations("Status");
   const router = useRouter();
   const [name, setName] = useState("");
   const [comment, setComment] = useState("");
@@ -82,8 +84,8 @@ export default function ReviewForm({
       setMessage({
         ok: true,
         text: t("saved", {
-          status: t.has(`statusName.${data.status}` as never)
-            ? t(`statusName.${data.status}` as never)
+          status: isReviewStatus(String(data.status))
+            ? ts(data.status as ReviewStatus)
             : String(data.status),
         }),
       });

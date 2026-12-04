@@ -216,12 +216,6 @@
     "outdated": "Translation of an earlier edition",
     "original": "Original"
   },
-  "Review": {
-    "label": "Review status",
-    "draft": "Draft",
-    "ai_checked": "References checked",
-    "lawyer_approved": "Approved by a lawyer"
-  },
   "Act": {
     "title": "Act {id}",
     "notLoaded": "This act has not been loaded yet.",
@@ -332,8 +326,6 @@
     "translationsTitle": "Translations",
     "briefNone": "A brief of this act has not been prepared yet.",
     "briefNote": "Editorial material prepared by AI from the text of the act. It does not replace the text of the law.",
-    "briefStatus_auto_verified": "article references checked automatically",
-    "briefStatus_needs_fix": "awaiting editorial review",
     "briefKey": "Key articles",
     "briefMeta": "Prepared {date} from the text of {source}",
     "editionsFuture": "Coming",
@@ -814,7 +806,8 @@
     "next": "Next",
     "pageOf": "Page {page} of {pages}",
     "privacyNote": "The search covers the case number, topic, legal positions and the official title. There is no search by people's names: decisions contain personal data.",
-    "chamber_civil_admin": "Civil and Administrative Chamber"
+    "chamber_civil_admin": "Civil and Administrative Chamber",
+    "topicAuto": "topic determined automatically"
   },
   "Admin": {
     "title": "Lawyer review",
@@ -869,13 +862,14 @@
       "amount_term": "amount or term",
       "other": "other",
       "review_failed": "reviewer did not answer"
-    },
-    "statusName": {
-      "draft": "draft",
-      "auto_verified": "checked automatically",
-      "lawyer_approved": "approved by a lawyer",
-      "needs_fix": "needs fixing",
-      "rejected": "rejected"
     }
+  },
+  "Status": {
+    "label": "Review status",
+    "draft": "Draft",
+    "auto_verified": "Checked automatically",
+    "needs_fix": "Needs revision",
+    "lawyer_approved": "Approved by a lawyer",
+    "rejected": "Rejected"
   }
 }

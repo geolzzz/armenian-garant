@@ -170,7 +170,7 @@ async function Body({ searchParams }: { searchParams: Props["searchParams"] }) {
 export default async function FaqPage(props: Props) {
   const t = await getTranslations("Faq");
   const legend = [
-    ["ai_checked", t("legendAi")],
+    ["auto_verified", t("legendAi")],
     ["lawyer_approved", t("legendLawyer")],
   ] as const;
 

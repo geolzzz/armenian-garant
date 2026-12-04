@@ -8,6 +8,7 @@ import { Suspense } from "react";
 import ReviewForm from "@/components/admin/ReviewForm";
 import ActListSkeleton from "@/components/ActListSkeleton";
 import PageHeader from "@/components/PageHeader";
+import { isReviewStatus, REVIEW_TONE } from "@/components/badges";
 import Badge, { type BadgeTone } from "@/components/ui/Badge";
 import { Link } from "@/i18n/navigation";
 import { getArticle } from "@/lib/data";
@@ -39,13 +40,7 @@ const SEVERITY_TONE: Record<ReviewIssue["severity"], BadgeTone> = {
   unknown: "neutral",
 };
 
-const STATUS_TONE: Record<string, BadgeTone> = {
-  lawyer_approved: "ok",
-  auto_verified: "info",
-  needs_fix: "warn",
-  rejected: "danger",
-  draft: "neutral",
-};
+const STATUS_TONE: Record<string, BadgeTone> = REVIEW_TONE;
 
 /** Text of the cited unit as the current edition has it: point, part with its points, or article. */
 function unitText(r: ArticleResult): string {
@@ -65,15 +60,16 @@ async function Body({ selected }: { selected?: string }) {
   const host = (await headers()).get("host") ?? "";
   if (!adminReviewEnabled() || !LOCAL.test(host)) notFound();
 
-  const [t, locale, queue] = await Promise.all([
+  const [t, ts, locale, queue] = await Promise.all([
     getTranslations("Admin"),
+    getTranslations("Status"),
     getLocale(),
     getReviewQueue(),
   ]);
   const lang = locale as Lang;
   const tx = (x: Partial<Record<Lang, string>>) => faqText(x, locale);
-  const statusName = (s: string) =>
-    t.has(`statusName.${s}` as never) ? t(`statusName.${s}` as never) : s;
+  // the same names as on the public pages (messages Status.*, B7)
+  const statusName = (s: string) => (isReviewStatus(s) ? ts(s) : s);
   const typeName = (s: string) =>
     t.has(`type.${s}` as never) ? t(`type.${s}` as never) : s;
 

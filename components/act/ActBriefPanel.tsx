@@ -14,6 +14,7 @@ export default async function ActBriefPanel({
   hyId: number;
 }) {
   const t = await getTranslations("Act");
+  const ts = await getTranslations("Status");
   const locale = (await getLocale()) as Lang;
   const format = await getFormatter();
   const brief = await getActBrief(hyId);
@@ -32,7 +33,7 @@ export default async function ActBriefPanel({
                 : "text-[var(--warn)]",
             )}
           >
-            {t(`briefStatus_${brief.status}`)}
+            {ts(brief.status)}
           </span>
           {" · "}
           {t("briefMeta", {

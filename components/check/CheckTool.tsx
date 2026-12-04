@@ -1,6 +1,7 @@
 "use client";
 
 import { useFormatter, useLocale, useTranslations } from "next-intl";
+import { longDate } from "@/components/format";
 import { Fragment, useEffect, useMemo, useRef, useState } from "react";
 import Button from "@/components/ui/Button";
 import { cn } from "@/components/ui/cn";
@@ -70,7 +71,7 @@ export default function CheckTool() {
     setSaved(readSaved());
   }, []);
 
-  const fmt = (d: string) => format.dateTime(new Date(d), { dateStyle: "long" });
+  const fmt = (d: string) => longDate(format, d);
 
   async function run(input?: { text: string; date: string | null }) {
     setBusy(true);

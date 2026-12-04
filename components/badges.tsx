@@ -51,16 +51,26 @@ export function TranslationBadge({
   );
 }
 
-export type ReviewStatus = "draft" | "ai_checked" | "lawyer_approved";
+/**
+ * Review status of editorial material (answers, briefs). One vocabulary, messages "Status.*", for
+ * the public pages and the review queue alike (fix-review-01 B7).
+ */
+export type ReviewStatus = "draft" | "auto_verified" | "needs_fix" | "lawyer_approved" | "rejected";
 
-const REVIEW_TONE: Record<ReviewStatus, BadgeTone> = {
+export const REVIEW_TONE: Record<ReviewStatus, BadgeTone> = {
   draft: "neutral",
-  ai_checked: "info",
+  auto_verified: "info",
+  needs_fix: "warn",
   lawyer_approved: "ok",
+  rejected: "danger",
 };
 
+export function isReviewStatus(s: string): s is ReviewStatus {
+  return s in REVIEW_TONE;
+}
+
 export function ReviewBadge({ status }: { status: ReviewStatus }) {
-  const t = useTranslations("Review");
+  const t = useTranslations("Status");
   return (
     <Badge tone={REVIEW_TONE[status]} dot title={t("label")}>
       {t(status)}

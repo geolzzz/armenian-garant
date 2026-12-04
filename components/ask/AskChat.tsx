@@ -5,6 +5,7 @@ import { record } from "@/lib/client/journal";
 import { Link } from "@/i18n/navigation";
 import VoiceButton from "../VoiceButton";
 import { useFormatter, useLocale, useTranslations } from "next-intl";
+import { longDate } from "@/components/format";
 import { useEffect, useRef, useState } from "react";
 import type { AskAnswer, AskEvent } from "@/lib/ai/schema";
 import Button from "../ui/Button";
@@ -233,9 +234,7 @@ function AnswerView({ answer }: { answer: AskAnswer }) {
   const locale = useLocale();
   const format = useFormatter();
   const prefix = `a${answer.id.slice(0, 8)}`;
-  const date = answer.asOf
-    ? format.dateTime(new Date(answer.asOf), { dateStyle: "long" })
-    : "";
+  const date = longDate(format, answer.asOf);
 
   if (answer.status === "not_found")
     return (

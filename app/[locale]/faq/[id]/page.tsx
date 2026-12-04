@@ -3,7 +3,7 @@ import { notFound } from "next/navigation";
 import { getFormatter, getLocale, getTranslations } from "next-intl/server";
 import { Fragment, Suspense } from "react";
 import ActListSkeleton from "@/components/ActListSkeleton";
-import { ReviewBadge, TranslationBadge } from "@/components/badges";
+import { isReviewStatus, ReviewBadge, TranslationBadge } from "@/components/badges";
 import { formatDate } from "@/components/format";
 import { Link } from "@/i18n/navigation";
 import { citation, type CiteAct } from "@/lib/cite";
@@ -158,9 +158,16 @@ async function Body({ id }: { id: string }) {
             {tx(answer.question)}
           </h1>
           <div className="flex flex-wrap items-center gap-2">
-            {/* "Links checked" only when both checks passed: quotes and statement-norm (A2). */}
+            {/* The stored status, named as in the review queue (B7); "checked automatically"
+                is given only after both checks, quotes and statement-norm (A2). */}
             <ReviewBadge
-              status={approved ? "lawyer_approved" : answer.checks?.footnotes ? "ai_checked" : "draft"}
+              status={
+                answer.status === "auto_verified" && !answer.checks?.footnotes
+                  ? "needs_fix"
+                  : isReviewStatus(answer.status)
+                    ? answer.status
+                    : "draft"
+              }
             />
             {locale !== "hy" && <TranslationBadge official={false} />}
           </div>
