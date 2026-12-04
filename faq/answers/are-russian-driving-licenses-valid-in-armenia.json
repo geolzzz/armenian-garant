@@ -22,9 +22,9 @@
   "en": "Russian driving licences are valid in Armenia provided they meet the requirements of the 1968 Vienna Convention on Road Traffic."
  },
  "full_answer": {
-  "hy": "ՀՀ վարչական իրավախախտումների օրենսգրքի 128-րդ հոդվածի 4-րդ մասով սահմանված է, որ օտարերկրացի վարորդական վկայականով, որը չգործում է Հայաստանում (այսինքն՝ չբավարարում է ՄԱԿ-ի 1968 թվականի «Ճանապարհային երթևեկության մասին» կոնվենցիայի պահանջներին), տրանսպորտային միջոց վարելը վարչական իրավախախտում է և տուգանքի հետ է պատժվում [1]. Դրանից հետևում է, որ օտարերկրացի վարորդական վկայականը համարվում է վավեր Հայաստանում, եթե այն համապատասխանում է 1968 թվականի Վենական կոնվենցիայի պահանջներին։ Ռուսաստանը այդ կոնվենցիայի կողմ է և տրամադրում է վարորդական վկայականներ, որոնք համապատասխանում են նրա ստանդարտներին, այդ պատճառով՛ ռուսական վարորդական վկայականները ընդհանուր դեպքում վավեր են Հայաստանում։",
-  "ru": "Согласно ч. 4 ст. 128 Кодекса об административных правонарушениях РА, вождение транспортного средства иностранным гражданином по водительскому удостоверению, не действующему в РА (то есть не соответствующему требованиям Венской конвенции 1968 г. о дорожном движении), является административным правонарушением и влечет штраф [1]. Следовательно, иностранное водительское удостоверение считается действительным в Армении, если оно соответствует требованиям Венской конвенции 1968 г. Россия является стороной этой конвенции и выдает удостоверения, соответствующие её стандартам, поэтому российские права в общем случае действительны в Армении.",
-  "en": "Under Article 128(4) of the Code of Administrative Offences, driving by a foreign citizen with a licence not valid in Armenia – i.e. one that does not meet the requirements of the 1968 Vienna Convention on Road Traffic – is an offence punishable by a fine [1]. It follows that a foreign driving licence is valid in Armenia if it complies with the 1968 Vienna Convention. Russia is a party to that Convention and issues licences conforming to its standards; therefore Russian driving licences are generally valid in Armenia."
+  "hy": "ՀՀ վարչական իրավախախտումների օրենսգրքի 128-րդ հոդվածի 4-րդ մասով սահմանված է, որ օտարերկրացի վարորդական վկայականով, որը չգործում է Հայաստանում (այսինքն՝ չբավարարում է ՄԱԿ-ի 1968 թվականի «Ճանապարհային երթևեկության մասին» կոնվենցիայի պահանջներին), տրանսպորտային միջոց վարելը վարչական իրավախախտում է և տուգանքի հետ է պատժվում [[232726:art128:p4]]. Դրանից հետևում է, որ օտարերկրացի վարորդական վկայականը համարվում է վավեր Հայաստանում, եթե այն համապատասխանում է 1968 թվականի Վենական կոնվենցիայի պահանջներին։ Ռուսաստանը այդ կոնվենցիայի կողմ է և տրամադրում է վարորդական վկայականներ, որոնք համապատասխանում են նրա ստանդարտներին, այդ պատճառով՛ ռուսական վարորդական վկայականները ընդհանուր դեպքում վավեր են Հայաստանում։",
+  "ru": "Согласно ч. 4 ст. 128 Кодекса об административных правонарушениях РА, вождение транспортного средства иностранным гражданином по водительскому удостоверению, не действующему в РА (то есть не соответствующему требованиям Венской конвенции 1968 г. о дорожном движении), является административным правонарушением и влечет штраф [[232726:art128:p4]]. Следовательно, иностранное водительское удостоверение считается действительным в Армении, если оно соответствует требованиям Венской конвенции 1968 г. Россия является стороной этой конвенции и выдает удостоверения, соответствующие её стандартам, поэтому российские права в общем случае действительны в Армении.",
+  "en": "Under Article 128(4) of the Code of Administrative Offences, driving by a foreign citizen with a licence not valid in Armenia – i.e. one that does not meet the requirements of the 1968 Vienna Convention on Road Traffic – is an offence punishable by a fine [[232726:art128:p4]]. It follows that a foreign driving licence is valid in Armenia if it complies with the 1968 Vienna Convention. Russia is a party to that Convention and issues licences conforming to its standards; therefore Russian driving licences are generally valid in Armenia."
  },
  "steps": [],
  "norms": [
@@ -51,5 +51,10 @@
  "fix_reasons": [],
  "generated_by": "nvidia/nemotron-3-ultra-550b-a55b",
  "reviewed_by": null,
- "translation": "ai_unofficial"
+ "translation": "ai_unofficial",
+ "checks": {
+  "quotes": true,
+  "footnotes": true,
+  "footnotes_partial": 0
+ }
 }

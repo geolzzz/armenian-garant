@@ -21,9 +21,9 @@
   "en": "Under the given norms, a fixed-term employment contract can be concluded in two cases: a temporary employment contract (up to two months) and a seasonal employment contract (for seasonal work defined by the government's list)."
  },
  "full_answer": {
-  "hy": "ՀՀ Աշխատանքային օրենսգիրքի տրված հոդվածներով սահմանված են երկու տեսակի ժամկետային պայմանագրեր։ Առաջին՝ ժամանակավոր աշխատանքային պայմանագիր, որը կնքվում է մինչև երկու ամիս ժամկետով [1]։ Երկրորդ՝ սեզոնային աշխատանքային պայմանագիր, որը կնքվում է սեզոնային աշխատանք կատարելու համար՝ այն աշխատանքը, որը բնակլիմայական պայմանների պատճառով կատարվում է ոչ թե ամբողջ տարին, այլ ութ ամիսը չգերազանցող որոշ ժամանակահատվածում (սեզոնում), և որը սահմանված է կառավարության հաստատած սեզոնային աշխատանքների ցանկով [2], [3]։ Երկու տեսակի պայմանագրերի դեպքում աշխատողը կամ գործատուն կարող են լուծել պայմանագիրը նախքան ժամկետի լրանալը, գրավոր ծանուցելով միմյանց առնվազն երեք օր առաջ [4], [5]։ Ժամանակավոր պայմանագրի լուծման դեպքում արձակման նպաստ վճար չի կատարվում [4]։",
-  "ru": "Данными статьями ТК Армении определены два вида срочных договоров: временный трудовой договор, заключаемый на срок до двух месяцев [1], и сезонный трудовой договор, заключаемый для выполнения сезонной работы — работы, которая из-за климатических условий выполняется не весь год, а в определенный период (сезон) не более восьми месяцев, и которая определена списком сезонных работ, утверждаемым правительством [2], [3]. При обоих видах договоров работодатель или работник могут расторгнуть договор до истечения срока, уведомив другую сторону письменно за три дня [4], [5]. При расторжении временного договора выходное пособие не выплачивается [4].",
-  "en": "The provided articles of the Labor Code define two types of fixed-term contracts: a temporary employment contract concluded for up to two months [1], and a seasonal employment contract concluded for seasonal work — work performed not year-round but in a specific period (season) not exceeding eight months due to climatic conditions, as defined by the government's list of seasonal works [2], [3]. For both types, either party may terminate the contract before expiry by giving at least three days' written notice [4], [5]. Upon termination of a temporary contract, no severance pay is due [4]."
+  "hy": "ՀՀ Աշխատանքային օրենսգիրքի տրված հոդվածներով սահմանված են երկու տեսակի ժամկետային պայմանագրեր։ Առաջին՝ ժամանակավոր աշխատանքային պայմանագիր, որը կնքվում է մինչև երկու ամիս ժամկետով [[227661:art101:p1]]։ Երկրորդ՝ սեզոնային աշխատանքային պայմանագիր, որը կնքվում է սեզոնային աշխատանք կատարելու համար՝ այն աշխատանքը, որը բնակլիմայական պայմանների պատճառով կատարվում է ոչ թե ամբողջ տարին, այլ ութ ամիսը չգերազանցող որոշ ժամանակահատվածում (սեզոնում), և որը սահմանված է կառավարության հաստատած սեզոնային աշխատանքների ցանկով [[227661:art100:p1]],։ Երկու տեսակի պայմանագրերի դեպքում աշխատողը կամ գործատուն կարող են լուծել պայմանագիրը նախքան ժամկետի լրանալը, գրավոր ծանուցելով միմյանց առնվազն երեք օր առաջ [[227661:art101:p4]], [[227661:art100:p4]]։ Ժամանակավոր պայմանագրի լուծման դեպքում արձակման նպաստ վճար չի կատարվում [[227661:art101:p4]]։",
+  "ru": "Данными статьями ТК Армении определены два вида срочных договоров: временный трудовой договор, заключаемый на срок до двух месяцев [[227661:art101:p1]], и сезонный трудовой договор, заключаемый для выполнения сезонной работы — работы, которая из-за климатических условий выполняется не весь год, а в определенный период (сезон) не более восьми месяцев, и которая определена списком сезонных работ, утверждаемым правительством [[227661:art100:p1]],. При обоих видах договоров работодатель или работник могут расторгнуть договор до истечения срока, уведомив другую сторону письменно за три дня [[227661:art101:p4]], [[227661:art100:p4]]. При расторжении временного договора выходное пособие не выплачивается [[227661:art101:p4]].",
+  "en": "The provided articles of the Labor Code define two types of fixed-term contracts: a temporary employment contract concluded for up to two months [[227661:art101:p1]], and a seasonal employment contract concluded for seasonal work — work performed not year-round but in a specific period (season) not exceeding eight months due to climatic conditions, as defined by the government's list of seasonal works [[227661:art100:p1]],. For both types, either party may terminate the contract before expiry by giving at least three days' written notice [[227661:art101:p4]], [[227661:art100:p4]]. Upon termination of a temporary contract, no severance pay is due [[227661:art101:p4]]."
  },
  "steps": [],
  "norms": [
@@ -43,15 +43,6 @@
     "hy": "Սա սահմանում է սեզոնային աշխատանքային պայմանագրի կնքման հիմքը և սեզոնային աշխատանքի չափանիշները:",
     "ru": "Это определяет основание для заключения сезонного трудового договора и критерии сезонной работы.",
     "en": "This defines the basis for concluding a seasonal employment contract and the criteria for seasonal work."
-   }
-  },
-  {
-   "address": "227661:art100:p2",
-   "quote": "Սեզոնային աշխատանքների ցանկը սահմանում է Հայաստանի Հանրապետության կառավարությունը:",
-   "why": {
-    "hy": "Սա նշում է, որ սեզոնային աշխատանքների 구체ական ցանկը հաստատում է կառավարությունը, ինչը անհրաժեշտ է սեզոնային պայմանագիր կնքելու համար:",
-    "ru": "Это указывает, что конкретный список сезонных работ утверждается правительством, что необходимо для заключения сезонного договора.",
-    "en": "This states that the specific list of seasonal works is approved by the government, which is required for concluding a seasonal contract."
    }
   },
   {
@@ -87,9 +78,16 @@
   }
  ],
  "as_of": "2026-12-04",
- "status": "auto_verified",
- "fix_reasons": [],
+ "status": "needs_fix",
+ "fix_reasons": [
+  "footnote not supported by its norm: [[227661:art100:p2]] «Երկրորդ՝ սեզոնային աշխատանքային պայմանագիր, որը կնքվում է սեզոնային աշխատանք կատարելու համար՝ այն աշխատանքը, որը բնակլիմ»"
+ ],
  "generated_by": "nvidia/nemotron-3-ultra-550b-a55b",
  "reviewed_by": null,
- "translation": "ai_unofficial"
+ "translation": "ai_unofficial",
+ "checks": {
+  "quotes": true,
+  "footnotes": true,
+  "footnotes_partial": 3
+ }
 }

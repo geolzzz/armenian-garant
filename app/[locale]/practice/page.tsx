@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { normShort } from "@/lib/cite";
 import { getFormatter, getLocale, getTranslations } from "next-intl/server";
 import { Suspense } from "react";
 import ActListSkeleton from "@/components/ActListSkeleton";
@@ -228,7 +229,7 @@ async function Body({ searchParams }: { searchParams: Props["searchParams"] }) {
           <>
             {" · "}
             {t("normRecognised", {
-              norm: `${actTitle(res.norm.act)}${res.norm.article ? `, ${art} ${res.norm.article}` : ""}`,
+              norm: `${actTitle(res.norm.act)}${res.norm.article ? `, ${normShort({ article: res.norm.article }, locale as Lang)}` : ""}`,
             })}
           </>
         )}

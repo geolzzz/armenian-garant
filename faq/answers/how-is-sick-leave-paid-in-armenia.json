@@ -21,9 +21,9 @@
   "en": "The provided norms do not regulate the payment of sick leave (medical leave) for regular employees."
  },
  "full_answer": {
-  "hy": "ՀՀ Աշխատանքային օրենսգիրքի 169-րդ հոդվածը կարգավորում է միայն ամենամյա արձակուրդի վճարմանը, ոչ թե հիվանդության թերթիկի [1]։ 118-րդ հոդվածը ապահովում է ժամանակավոր անաշխատունակության դեպքում աշխատատեղի և պաշտոնի պահպանվածությունը, բայց չսահմանում է վճարման չափը կամ կարգը։ 52-րդ հոդվածը վերաբերում է միայն պայմանագրային զինծառայողների հիվանդության դեպքում (վերականգնողական) արձակուրդին [2]։ Սովորական աշխատողների համար հիվանդության թերթիկի վճարման կանոնները (չափը, հաշվարկի մեթոդը, վճարողը, ժամկետները) տրված տեքստերում չկան։",
-  "ru": "Статья 169 ТК РФ регулирует только оплату ежегодного отпуска, а не больничного [1]. Статья 118 гарантирует сохранение рабочего места и должности при временной нетрудоспособности, но не устанавливает размер или порядок выплаты. Статья 52 касается только больничного (реабилитационного отпуска) контрактных военнослужащих [2]. Правила оплаты больничного для обычных работников (размер, метод расчета, плательщик, сроки) в данных текстах отсутствуют.",
-  "en": "Article 169 of the Labor Code regulates only annual leave payment, not sick leave [1]. Article 118 guarantees job protection during temporary disability but does not set the amount or procedure for payment. Article 52 concerns only sick (rehabilitation) leave for contract servicemen [2]. The rules for sick leave payment for regular employees (amount, calculation method, payer, deadlines) are not present in the provided texts."
+  "hy": "ՀՀ Աշխատանքային օրենսգիրքի 169-րդ հոդվածը կարգավորում է միայն ամենամյա արձակուրդի վճարմանը, ոչ թե հիվանդության թերթիկի [[227661:art169:p1]]։ 118-րդ հոդվածը ապահովում է ժամանակավոր անաշխատունակության դեպքում աշխատատեղի և պաշտոնի պահպանվածությունը, բայց չսահմանում է վճարման չափը կամ կարգը։ 52-րդ հոդվածը վերաբերում է միայն պայմանագրային զինծառայողների հիվանդության դեպքում (վերականգնողական) արձակուրդին [[225571:art52:p1]]։ Սովորական աշխատողների համար հիվանդության թերթիկի վճարման կանոնները (չափը, հաշվարկի մեթոդը, վճարողը, ժամկետները) տրված տեքստերում չկան։",
+  "ru": "Статья 169 ТК РФ регулирует только оплату ежегодного отпуска, а не больничного [[227661:art169:p1]]. Статья 118 гарантирует сохранение рабочего места и должности при временной нетрудоспособности, но не устанавливает размер или порядок выплаты. Статья 52 касается только больничного (реабилитационного отпуска) контрактных военнослужащих [[225571:art52:p1]]. Правила оплаты больничного для обычных работников (размер, метод расчета, плательщик, сроки) в данных текстах отсутствуют.",
+  "en": "Article 169 of the Labor Code regulates only annual leave payment, not sick leave [[227661:art169:p1]]. Article 118 guarantees job protection during temporary disability but does not set the amount or procedure for payment. Article 52 concerns only sick (rehabilitation) leave for contract servicemen [[225571:art52:p1]]. The rules for sick leave payment for regular employees (amount, calculation method, payer, deadlines) are not present in the provided texts."
  },
  "steps": [],
  "norms": [
@@ -61,5 +61,10 @@
  ],
  "generated_by": "nvidia/nemotron-3-ultra-550b-a55b",
  "reviewed_by": null,
- "translation": "ai_unofficial"
+ "translation": "ai_unofficial",
+ "checks": {
+  "quotes": true,
+  "footnotes": true,
+  "footnotes_partial": 1
+ }
 }

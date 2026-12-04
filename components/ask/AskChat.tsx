@@ -1,5 +1,6 @@
 "use client";
 
+import { addressShort } from "@/lib/cite";
 import { record } from "@/lib/client/journal";
 import { Link } from "@/i18n/navigation";
 import VoiceButton from "../VoiceButton";
@@ -229,6 +230,7 @@ function Feedback({ answer }: { answer: AskAnswer }) {
 
 function AnswerView({ answer }: { answer: AskAnswer }) {
   const t = useTranslations("Ask");
+  const locale = useLocale();
   const format = useFormatter();
   const prefix = `a${answer.id.slice(0, 8)}`;
   const date = answer.asOf
@@ -318,7 +320,10 @@ function AnswerView({ answer }: { answer: AskAnswer }) {
                 >
                   «{c.quote}»
                   <span className="text-muted mt-0.5 block font-sans text-xs">
-                    {t("inOriginal")} · <span className="num">{c.address}</span>
+                    {t("inOriginal")} ·{" "}
+                    <span className="num" title={c.address}>
+                      {addressShort(c.address, locale as "hy" | "ru" | "en")}
+                    </span>
                   </span>
                 </blockquote>
                 {c.translation && (

@@ -22,9 +22,9 @@
   "en": "The provided legal norms do not specify the location or jurisdiction of the Shengavit court."
  },
  "full_answer": {
-  "hy": "ՀՀ Սահմանադրության 163-րդ հոդվածի 1-ին մասով [1] Հայաստանում գործում են Սահմանադրական, Վճռաբեկ, վերաքննիչ, առաջին ատյանի ընդհանուր իրավասության և վարչական դատարանները, իսկ մասնագիտացված դատարանները կարող են ստեղծվել օրենքի համաձայն: Դատական օրենսգիրքի 21-րդ հոդվածի 1-ին մասով [2] Երևան քաղաքի առաջին ատյանի ընդհանուր իրավասության դատարանները բաժանված են քաղաքացիական և քրեական դատարանների՝ համապատասխան մասնագիտացումով դատավորներով: 42-րդ հոդվածի 1-ին մասով [3] սահմանված է գործերի բաշխման ընդհանուր կարգը դատարաններում, բայց այն վերաբերում է Երևան քաղաքի դատարաններին ընդհանուր առումով: Շենգավիթի դատարանի մասին տեղեկություն (հասցե, հատուկ իրավասություն) տրված норմներում չկա:",
-  "ru": "Согласно ч. 1 ст. 163 Конституции РА [1] в Армении функционируют Конституционный, Кассационный, Апелляционные, суды первой инстанции общей юрисдикции и Административный суд, а специализированные суды могут быть созданы по закону. Ч. 1 ст. 21 Судебного кодекса [2] устанавливает, что ереванские суды первой инстанции общей юрисдикции разделены на гражданский и уголовный суды с соответствующей специализацией судей. Ч. 1 ст. 42 [3] регламентирует общий порядок распределения дел в судах, но касается ереванских судов в целом. Информация о суде Шенгавита (адрес, специальная компетенция) в приведенных нормах отсутствует.",
-  "en": "Under Article 163(1) of the Constitution [1], Armenia has the Constitutional Court, Court of Cassation, Appellate Courts, Courts of First Instance of General Jurisdiction, and Administrative Court; specialized courts may be created by law. Article 21(1) of the Judicial Code [2] provides that Yerevan's Courts of First Instance of General Jurisdiction are divided into a Civil Court and a Criminal Court with respective judge specializations. Article 42(1) [3] sets the general case distribution rules in courts, but applies to Yerevan courts in general. The provided norms contain no information on the Shengavit court's address or specific jurisdiction."
+  "hy": "ՀՀ Սահմանադրության 163-րդ հոդվածի 1-ին մասով [[143723:art163:p1]] Հայաստանում գործում են Սահմանադրական, Վճռաբեկ, վերաքննիչ, առաջին ատյանի ընդհանուր իրավասության և վարչական դատարանները, իսկ մասնագիտացված դատարանները կարող են ստեղծվել օրենքի համաձայն: Դատական օրենսգիրքի 21-րդ հոդվածի 1-ին մասով [[227243:art21:p1]] Երևան քաղաքի առաջին ատյանի ընդհանուր իրավասության դատարանները բաժանված են քաղաքացիական և քրեական դատարանների՝ համապատասխան մասնագիտացումով դատավորներով: 42-րդ հոդվածի 1-ին մասով [[227243:art42:p1]] սահմանված է գործերի բաշխման ընդհանուր կարգը դատարաններում, բայց այն վերաբերում է Երևան քաղաքի դատարաններին ընդհանուր առումով: Շենգավիթի դատարանի մասին տեղեկություն (հասցե, հատուկ իրավասություն) տրված норմներում չկա:",
+  "ru": "Согласно ч. 1 ст. 163 Конституции РА [[143723:art163:p1]] в Армении функционируют Конституционный, Кассационный, Апелляционные, суды первой инстанции общей юрисдикции и Административный суд, а специализированные суды могут быть созданы по закону. Ч. 1 ст. 21 Судебного кодекса [[227243:art21:p1]] устанавливает, что ереванские суды первой инстанции общей юрисдикции разделены на гражданский и уголовный суды с соответствующей специализацией судей. Ч. 1 ст. 42 [[227243:art42:p1]] регламентирует общий порядок распределения дел в судах, но касается ереванских судов в целом. Информация о суде Шенгавита (адрес, специальная компетенция) в приведенных нормах отсутствует.",
+  "en": "Under Article 163(1) of the Constitution [[143723:art163:p1]], Armenia has the Constitutional Court, Court of Cassation, Appellate Courts, Courts of First Instance of General Jurisdiction, and Administrative Court; specialized courts may be created by law. Article 21(1) of the Judicial Code [[227243:art21:p1]] provides that Yerevan's Courts of First Instance of General Jurisdiction are divided into a Civil Court and a Criminal Court with respective judge specializations. Article 42(1) [[227243:art42:p1]] sets the general case distribution rules in courts, but applies to Yerevan courts in general. The provided norms contain no information on the Shengavit court's address or specific jurisdiction."
  },
  "steps": [],
  "norms": [
@@ -69,5 +69,10 @@
  "fix_reasons": [],
  "generated_by": "nvidia/nemotron-3-ultra-550b-a55b",
  "reviewed_by": null,
- "translation": "ai_unofficial"
+ "translation": "ai_unofficial",
+ "checks": {
+  "quotes": true,
+  "footnotes": true,
+  "footnotes_partial": 1
+ }
 }

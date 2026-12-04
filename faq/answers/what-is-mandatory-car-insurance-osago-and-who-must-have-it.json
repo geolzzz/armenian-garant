@@ -22,9 +22,9 @@
   "en": "OSAGO is compulsory insurance of liability arising from the use of motor vehicles. It is mandatory as defined in Article 3, point 26."
  },
  "full_answer": {
-  "hy": "ԱՊՊԱ-ն (Ավտոտրանսպորտային միջոցների օգտագործումից բխող պատասխանատվության պարտադիր ապահովագրություն) սահմանված է ՀՀ «Ապահովագրության և ապահովագրական գործունեության մասին» օրենքի հոդված 3-ի 26-րդ կետով [1]։ Կետի տեքստը հստակ նշում է, որ ԱՊՊԱ-ն է «ավտոտրանսպորտային միջոցների օգտագործումից բխող պատասխանատվության պարտադիր ապահովագրություն»։ Բառը «պարտադիր»՝ նշանակում է, որ այս ապահովագրությունը պարտադիր է օրենսդրությամբ սահմանված դեպքերում։",
-  "ru": "ОСАГО (Обязательное страхование ответственности владельцев автотранспортных средств) определено в статье 3 пункте 26 Закона РА «Об страховании и страховой деятельности» [1]. Текст пункта прямо указывает, что ОСАГО — это «обязательное страхование ответственности, возникающей от использования автотранспортных средств». Слово «обязательное» означает, что это страхование обязательно по закону в предусмотренных случаях.",
-  "en": "OSAGO (Compulsory insurance of liability arising from the use of motor vehicles) is defined in Article 3, point 26 of the RA Law \"On Insurance and Insurance Activities\" [1]. The text explicitly states that OSAGO is \"compulsory insurance of liability arising from the use of motor vehicles.\" The word \"compulsory\" means this insurance is mandatory by law in the prescribed cases."
+  "hy": "ԱՊՊԱ-ն (Ավտոտրանսպորտային միջոցների օգտագործումից բխող պատասխանատվության պարտադիր ապահովագրություն) սահմանված է ՀՀ «Ապահովագրության և ապահովագրական գործունեության մասին» օրենքի հոդված 3-ի 26-րդ կետով [[224838:art3:p1:pt26]]։ Կետի տեքստը հստակ նշում է, որ ԱՊՊԱ-ն է «ավտոտրանսպորտային միջոցների օգտագործումից բխող պատասխանատվության պարտադիր ապահովագրություն»։ Բառը «պարտադիր»՝ նշանակում է, որ այս ապահովագրությունը պարտադիր է օրենսդրությամբ սահմանված դեպքերում։",
+  "ru": "ОСАГО (Обязательное страхование ответственности владельцев автотранспортных средств) определено в статье 3 пункте 26 Закона РА «Об страховании и страховой деятельности» [[224838:art3:p1:pt26]]. Текст пункта прямо указывает, что ОСАГО — это «обязательное страхование ответственности, возникающей от использования автотранспортных средств». Слово «обязательное» означает, что это страхование обязательно по закону в предусмотренных случаях.",
+  "en": "OSAGO (Compulsory insurance of liability arising from the use of motor vehicles) is defined in Article 3, point 26 of the RA Law \"On Insurance and Insurance Activities\" [[224838:art3:p1:pt26]]. The text explicitly states that OSAGO is \"compulsory insurance of liability arising from the use of motor vehicles.\" The word \"compulsory\" means this insurance is mandatory by law in the prescribed cases."
  },
  "steps": [],
  "norms": [
@@ -51,5 +51,10 @@
  "fix_reasons": [],
  "generated_by": "nvidia/nemotron-3-ultra-550b-a55b",
  "reviewed_by": null,
- "translation": "ai_unofficial"
+ "translation": "ai_unofficial",
+ "checks": {
+  "quotes": true,
+  "footnotes": true,
+  "footnotes_partial": 0
+ }
 }

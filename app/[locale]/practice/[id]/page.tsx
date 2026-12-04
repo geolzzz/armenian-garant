@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { normShort } from "@/lib/cite";
 import { displayCase, localTitle } from "@/components/titles";
 import { notFound } from "next/navigation";
 import { getFormatter, getLocale, getTranslations } from "next-intl/server";
@@ -268,7 +269,10 @@ async function Body({ id }: { id: string }) {
                   )}
                   <p className="num mt-1 flex flex-wrap gap-x-3 gap-y-1 text-sm">
                     {list.map((n) => {
-                      const label = `${art} ${n.article}${n.part ? `.${n.part}` : ""}${n.point ? `.${n.point}` : ""}`;
+                      const label = normShort(
+                        { article: n.article, part: n.part ?? undefined, point: n.point ?? undefined },
+                        locale as Lang,
+                      );
                       const href = n.address ? normHref(n.address) : null;
                       return (
                         <span

@@ -1,4 +1,5 @@
 import JournalRecorder from "@/components/JournalRecorder";
+import { normShort } from "@/lib/cite";
 import { localTitle } from "@/components/titles";
 import type { Metadata } from "next";
 import { getLocale, getTranslations } from "next-intl/server";
@@ -507,7 +508,7 @@ async function Results({
                                 className="text-primary num text-sm font-semibold hover:underline sm:pt-0.5 sm:text-right"
                               >
                                 {/^\d/.test(h.label)
-                                  ? `${ARTICLE[g.act.lang]} ${h.label}`
+                                  ? normShort({ article: h.label }, locale as Lang)
                                   : h.label}
                               </Link>
                               <div className="min-w-0">

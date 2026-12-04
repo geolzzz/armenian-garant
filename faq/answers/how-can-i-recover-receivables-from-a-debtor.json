@@ -21,74 +21,43 @@
   "en": "To collect a debtor's debt, you can initiate enforcement proceedings (if you have an enforcement document), where the compulsory enforcement officer will discover the debtor's property and income under Article 65 and apply enforcement measures. If the debtor is bankrupt, the bankruptcy administrator sells the debtor's property at public auctions under Article 76. You may also assign your claim to a third party with the debtor's consent (Civil Code Art. 406)."
  },
  "full_answer": {
-  "hy": "Կատարողական վարույթներում հարկադիր կատարողը պարտապանի գույքի և եկամուտների կազմը պարզում է՝ ստանալով տեղեկատվություն գրանցող մարմիններից, կոնտրագենտներից և նոտարներից, իրականացնելով գույքագրում և վերցնելով հայտարարագիր պարտապանից [1, 2, 3, 4]. Կատարողական վարույթի մասնակիցները կարող են տրամադրել տեղեկություններ պարտապանի գույքի մասին, որոնք հարկադիր կատարողը ստուգում է [5]. Եթե պարտապանի գույքի կազմը չի պարզվում, երբ բռնագանձումը կարող է տարածվել միայն որոշակի գույքի վրա [6].\n\nՍնանկության վարույթներում կառավարիչը ներկայացնում է դատարան միջնորդություն պարտապանի գույքը վաճառելու հրապարակային սակարկություններով, նշելով գույքի գտնվելու վայրը, նկարագրությունը և մեկնարկային գինը [7]. Պարտատերերը կարող են յոթնօրյա ժամկետում ներկայացնել առարկություն բարձր‌تر մեկնարկային գնի առաջարկով և վճարել դեպոզիտ [8]. Դատարանը կայացնում է որոշում վաճառքի թույլտվության, վաճառքի կարգի կամ մերժման մասին [9]. Գույքը վաճառվում է էլեկտրոնային կայքի միջոցով, ոչ շուտ քան 15 օր հետո վերջին հայտարարությունից [10]. Եթե աճուրդով գույքը չվաճառվի, պարտատերերը կարող են պահանջել այն բաժնային սեփականության մեջ՝ վճարելով հարկային պարտավորությունները և ծախսերը [11]. Կառավիչը պարտավոր է սկսել դեբիտորական պարտքերի աճուրդները լուծման որոշումից 2 ամիս հետո և կազմակերպել յուրաքանչյուր 15 օրը մեկնարկային գնի 10 տոկոս նվազեցմամբ [12].\n\nՀամապատասխան՝ դուք կարող եք փոխանցել ձեր պարտքը (պահանջի իրավունքը) այլ անձի՝ միայն պարտապանի համաձայնությամբ, բացառությամբ օրենքով նախատեսված դեպքերի [13].",
-  "ru": "В исполнительном производстве пристав-исполнитель устанавливает состав имущества и доходов должника, получая сведения от регистрирующих органов, контрагентов и нотариусов, проводя инвентаризацию и беря декларацию у должника [1, 2, 3, 4]. Участники исполнительного производства могут сообщать сведения об имуществе должника, которые пристав проверяет [5]. Состав имущества не устанавливается, если взыскание может быть обращено только на определенное имущество [6].\n\nВ производстве по делу о банкротстве управляющий представляет в суд ходатайство о продаже имущества должника на публичных торгах с указанием местонахождения, описания и стартовой цены [7]. Кредиторы вправе в течение семидневного срока представить возражение с предложением более высокой стартовой цены и внести депозит [8]. Суд выносит одно из решений: разрешает продажу, устанавливает порядок продажи или отказывает в ходатайстве [9]. Продажа осуществляется через электронный сайт не ранее чем через 15 дней после последнего объявления [10]. Если имущество не продано на торгах, кредиторы могут получить его в долевую собственность, оплатив налоговые обязательства и расходы [11]. Управляющий обязан начать торги по дебиторским долгам не позднее 2 месяцев после решения о ликвидации и проводить их каждые 15 дней со снижением стартовой цены на 10% [12].\n\nКроме того, вы можете уступить свое право требования (долг) другому лицу только с согласия должника, за исключением случаев, предусмотренных законом [13].",
-  "en": "In enforcement proceedings, the compulsory enforcement officer determines the debtor's property and income by obtaining information from registering bodies, counterparties, and notaries, conducting an inventory, and taking a declaration from the debtor [1, 2, 3, 4]. Participants in the enforcement proceedings may provide information on the debtor's property, which the officer verifies [5]. The composition of property is not determined if attachment can only extend to specific property [6].\n\nIn bankruptcy proceedings, the administrator files a motion with the court to sell the debtor's property at public auctions, specifying the location, description, and starting price [7]. Creditors may, within a seven-day period, file an objection proposing a higher starting price and pay a deposit [8]. The court issues a ruling permitting the sale, setting the sale procedure, or rejecting the motion [9]. The sale is conducted via an electronic platform no earlier than 15 days after the last announcement [10]. If the property remains unsold at auction, creditors may obtain it in shared ownership, paying taxes and expenses [11]. The administrator must commence the sale of receivables within 2 months of the liquidation decision and hold auctions every 15 days with a 10% reduction of the starting price [12].\n\nAdditionally, you may assign your claim (debt) to another person only with the debtor's consent, except in cases provided by law [13]."
+  "hy": "Կատարողական վարույթներում հարկադիր կատարողը պարտապանի գույքի և եկամուտների կազմը պարզում է՝ ստանալով տեղեկատվություն գրանցող մարմիններից, կոնտրագենտներից և նոտարներից, իրականացնելով գույքագրում և վերցնելով հայտարարագիր պարտապանից [1, 2, 3, 4]. Կատարողական վարույթի մասնակիցները կարող են տրամադրել տեղեկություններ պարտապանի գույքի մասին, որոնք հարկադիր կատարողը ստուգում է [[227340:art65:p2]]. Եթե պարտապանի գույքի կազմը չի պարզվում, երբ բռնագանձումը կարող է տարածվել միայն որոշակի գույքի վրա [[227340:art65:p3]].\n\nՍնանկության վարույթներում կառավարիչը ներկայացնում է դատարան միջնորդություն պարտապանի գույքը վաճառելու հրապարակային սակարկություններով, նշելով գույքի գտնվելու վայրը, նկարագրությունը և մեկնարկային գինը [[233591:art76:p1]]. Պարտատերերը կարող են յոթնօրյա ժամկետում ներկայացնել առարկություն բարձր‌تر մեկնարկային գնի առաջարկով և վճարել դեպոզիտ [[233591:art76:p2]]. Դատարանը կայացնում է որոշում վաճառքի թույլտվության, վաճառքի կարգի կամ մերժման մասին [[233591:art76:p3]]. Գույքը վաճառվում է էլեկտրոնային կայքի միջոցով, ոչ շուտ քան 15 օր հետո վերջին հայտարարությունից [[233591:art76:p5]]. Եթե աճուրդով գույքը չվաճառվի, պարտատերերը կարող են պահանջել այն բաժնային սեփականության մեջ՝ վճարելով հարկային պարտավորությունները և ծախսերը [[233591:art76:p6]]. Կառավիչը պարտավոր է սկսել դեբիտորական պարտքերի աճուրդները լուծման որոշումից 2 ամիս հետո և կազմակերպել յուրաքանչյուր 15 օրը մեկնարկային գնի 10 տոկոս նվազեցմամբ [[233591:art76:p7]].\n\nՀամապատասխան՝ դուք կարող եք փոխանցել ձեր պարտքը (պահանջի իրավունքը) այլ անձի՝ միայն պարտապանի համաձայնությամբ, բացառությամբ օրենքով նախատեսված դեպքերի [[233594:art406:p1]].",
+  "ru": "В исполнительном производстве пристав-исполнитель устанавливает состав имущества и доходов должника, получая сведения от регистрирующих органов, контрагентов и нотариусов, проводя инвентаризацию и беря декларацию у должника [1, 2, 3, 4]. Участники исполнительного производства могут сообщать сведения об имуществе должника, которые пристав проверяет [[227340:art65:p2]]. Состав имущества не устанавливается, если взыскание может быть обращено только на определенное имущество [[227340:art65:p3]].\n\nВ производстве по делу о банкротстве управляющий представляет в суд ходатайство о продаже имущества должника на публичных торгах с указанием местонахождения, описания и стартовой цены [[233591:art76:p1]]. Кредиторы вправе в течение семидневного срока представить возражение с предложением более высокой стартовой цены и внести депозит [[233591:art76:p2]]. Суд выносит одно из решений: разрешает продажу, устанавливает порядок продажи или отказывает в ходатайстве [[233591:art76:p3]]. Продажа осуществляется через электронный сайт не ранее чем через 15 дней после последнего объявления [[233591:art76:p5]]. Если имущество не продано на торгах, кредиторы могут получить его в долевую собственность, оплатив налоговые обязательства и расходы [[233591:art76:p6]]. Управляющий обязан начать торги по дебиторским долгам не позднее 2 месяцев после решения о ликвидации и проводить их каждые 15 дней со снижением стартовой цены на 10% [[233591:art76:p7]].\n\nКроме того, вы можете уступить свое право требования (долг) другому лицу только с согласия должника, за исключением случаев, предусмотренных законом [[233594:art406:p1]].",
+  "en": "In enforcement proceedings, the compulsory enforcement officer determines the debtor's property and income by obtaining information from registering bodies, counterparties, and notaries, conducting an inventory, and taking a declaration from the debtor [1, 2, 3, 4]. Participants in the enforcement proceedings may provide information on the debtor's property, which the officer verifies [[227340:art65:p2]]. The composition of property is not determined if attachment can only extend to specific property [[227340:art65:p3]].\n\nIn bankruptcy proceedings, the administrator files a motion with the court to sell the debtor's property at public auctions, specifying the location, description, and starting price [[233591:art76:p1]]. Creditors may, within a seven-day period, file an objection proposing a higher starting price and pay a deposit [[233591:art76:p2]]. The court issues a ruling permitting the sale, setting the sale procedure, or rejecting the motion [[233591:art76:p3]]. The sale is conducted via an electronic platform no earlier than 15 days after the last announcement [[233591:art76:p5]]. If the property remains unsold at auction, creditors may obtain it in shared ownership, paying taxes and expenses [[233591:art76:p6]]. The administrator must commence the sale of receivables within 2 months of the liquidation decision and hold auctions every 15 days with a 10% reduction of the starting price [[233591:art76:p7]].\n\nAdditionally, you may assign your claim (debt) to another person only with the debtor's consent, except in cases provided by law [[233594:art406:p1]]."
  },
  "steps": [
   {
-   "hy": "1. Ստանալ կատարողական փաստաթուղթ (դատավճիռ, нотариալ акт և այլն) և դիմել հարկադիր կատարողի՝ սկսելու կատարողական վարույթ։",
-   "ru": "1. Получить исполнительный документ (судебное решение, нотариальный акт и др.) и обратиться к приставу-исполнителю для возбуждения исполнительного производства.",
-   "en": "1. Obtain an enforcement document (court judgment, notarial act, etc.) and apply to the compulsory enforcement officer to initiate enforcement proceedings."
+   "hy": "Ստանալ կատարողական փաստաթուղթ (դատավճիռ, нотариալ акт և այլն) և դիմել հարկադիր կատարողի՝ սկսելու կատարողական վարույթ։",
+   "ru": "Получить исполнительный документ (судебное решение, нотариальный акт и др.) и обратиться к приставу-исполнителю для возбуждения исполнительного производства.",
+   "en": "Obtain an enforcement document (court judgment, notarial act, etc.) and apply to the compulsory enforcement officer to initiate enforcement proceedings."
   },
   {
-   "hy": "2. Հարկադիր կատարողը կհայտնի պարտապանի գույքը և եկամուտները՝ օգտագործելով հոդված 65-ում նշված միջոցները (տեղեկատվություն ստանալու, գույքագրում, հայտարարագիր)։",
-   "ru": "2. Пристав-исполнитель обнаружит имущество и доходы должника, используя средства, указанные в статье 65 (получение сведений, инвентаризация, декларация).",
-   "en": "2. The compulsory enforcement officer will discover the debtor's property and income using the means listed in Article 65 (obtaining information, inventory, declaration)."
+   "hy": "Հարկադիր կատարողը կհայտնի պարտապանի գույքը և եկամուտները՝ օգտագործելով հոդված 65-ում նշված միջոցները (տեղեկատվություն ստանալու, գույքագրում, հայտարարագիր)։",
+   "ru": "Пристав-исполнитель обнаружит имущество и доходы должника, используя средства, указанные в статье 65 (получение сведений, инвентаризация, декларация).",
+   "en": "The compulsory enforcement officer will discover the debtor's property and income using the means listed in Article 65 (obtaining information, inventory, declaration)."
   },
   {
-   "hy": "3. Եթե պարտապանը սնանկ է, ապա սնանկության վարույթներում կառավարիչը կվաճառի պարտապանի գույքը հրապարակային սակարկություններով՝ հոդված 76-ի կարգով։",
-   "ru": "3. Если должник банкрот, то в производстве по делу о банкротстве управляющий продаст имущество должника на публичных торгах по порядку статьи 76.",
-   "en": "3. If the debtor is bankrupt, the bankruptcy administrator will sell the debtor's property at public auctions under the procedure of Article 76."
+   "hy": "Եթե պարտապանը սնանկ է, ապա սնանկության վարույթներում կառավարիչը կվաճառի պարտապանի գույքը հրապարակային սակարկություններով՝ հոդված 76-ի կարգով։",
+   "ru": "Если должник банкрот, то в производстве по делу о банкротстве управляющий продаст имущество должника на публичных торгах по порядку статьи 76.",
+   "en": "If the debtor is bankrupt, the bankruptcy administrator will sell the debtor's property at public auctions under the procedure of Article 76."
   },
   {
-   "hy": "4. Դուք կարող եք տրամադրել տեղեկություններ պարտապանի գույքի մասին հարկադիր կատարողին (հոդված 65, մաս 2) կամ սնանկության վարույթներում՝ կառավարիչին։",
-   "ru": "4. Вы можете предоставить сведения об имуществе должника приставу-исполнителю (ст. 65, ч. 2) или в производстве по делу о банкротстве — управляющему.",
-   "en": "4. You may provide information on the debtor's property to the compulsory enforcement officer (Art. 65, para. 2) or to the administrator in bankruptcy proceedings."
+   "hy": "Դուք կարող եք տրամադրել տեղեկություններ պարտապանի գույքի մասին հարկադիր կատարողին (հոդված 65, մաս",
+   "ru": "Вы можете предоставить сведения об имуществе должника приставу-исполнителю (ст. 65, ч.",
+   "en": "You may provide information on the debtor's property to the compulsory enforcement officer (Art. 65, para."
   },
   {
-   "hy": "5. Եթե ցանկանում եք փոխանցել ձեր պահանջի իրավունքը երրորդ անձի, կնքեք պայմանագիր պարտապանի համաձայնությամբ (ՔԱ 406. հոդված)։",
-   "ru": "5. Если вы хотите уступить свое право требования третьему лицу, заключите договор с согласия должника (ст. 406 ГК).",
-   "en": "5. If you wish to assign your claim to a third party, conclude an agreement with the debtor's consent (Civil Code Art. 406)."
+   "hy": "կամ սնանկության վարույթներում՝ կառավարիչին։",
+   "ru": "или в производстве по делу о банкротстве — управляющему.",
+   "en": "or to the administrator in bankruptcy proceedings."
+  },
+  {
+   "hy": "Եթե ցանկանում եք փոխանցել ձեր պահանջի իրավունքը երրորդ անձի, կնքեք պայմանագիր պարտապանի համաձայնությամբ (ՔԱ 406. հոդված)։",
+   "ru": "Если вы хотите уступить свое право требования третьему лицу, заключите договор с согласия должника (ст. 406 ГК).",
+   "en": "If you wish to assign your claim to a third party, conclude an agreement with the debtor's consent (Civil Code Art. 406)."
   }
  ],
  "norms": [
-  {
-   "address": "227340:art65:p1:pt1",
-   "quote": "գրանցող մարմիններից և պարտապանի կոնտրագենտներից պարտապանի, պարտապանի ամուսնու (ներառյալ նախկին) գույքի, պարտապանի եկամուտների և դրանց ձեռքբերման (վճարման) հիմքերի մասին տեղեկատվություն ստանալով.",
-   "why": {
-    "hy": "Հարկադիր կատարողը ստանում է պարտապանի գույքի և եկամուտների մասին տեղեկատվություն պաշտոնական աղբյուրներից՝ կատարողական վարույթի շրջանակներում։",
-    "ru": "Пристав-исполнитель получает сведения об имуществе и доходах должника от официальных источников в рамках исполнительного производства.",
-    "en": "The compulsory enforcement officer obtains information on the debtor's property and income from official sources within enforcement proceedings."
-   }
-  },
-  {
-   "address": "227340:art65:p1:pt2",
-   "quote": "նոտարներից պարտապանին տրված ժառանգության իրավունքի վկայագրերի մասին տեղեկատվություն ստանալով.",
-   "why": {
-    "hy": "Հարկադիր կատարողը ստանում է տվյալներ ժառանգության իրավունքի վկայագրերի մասին, որոնք կարող են վկայել պարտապանի գույքի մասին։",
-    "ru": "Пристав-исполнитель получает данные о свидетельствах на право наследства, которые могут свидетельствовать об имуществе должника.",
-    "en": "The compulsory enforcement officer obtains data on certificates of inheritance rights, which may evidence the debtor's property."
-   }
-  },
-  {
-   "address": "227340:art65:p1:pt3",
-   "quote": "պարտապանի բնակության (գտնվելու) կամ գործունեության վայրում, պարտապանին պատկանող կամ նրա տիրապետության տակ գտնվող անշարժ գույքի տարածքում գույքագրում իրականացնելով.",
-   "why": {
-    "hy": "Գույքագրումը թույլ է տալիս հարկադիր կատարողին հայտնաբերել պարտապանի անշարժ գույքը և դրա მდավիճակը։",
-    "ru": "Инвентаризация позволяет приставу-исполнителю обнаружить недвижимое имущество должника и его состояние.",
-    "en": "Inventory allows the compulsory enforcement officer to discover the debtor's immovable property and its condition."
-   }
-  },
-  {
-   "address": "227340:art65:p1:pt4",
-   "quote": "պարտապանից իրեն պատկանող գույքի, եկամուտների և գույքային իրավունքների կազմի, քանակի և գտնվելու վայրի մասին հայտարարագիր վերցնելով։",
-   "why": {
-    "hy": "Հարկադիր կատարողը ստանում է պարտապանից գրավոր տեղեկատվություն իր գույքի և եկամուտների մասին։",
-    "ru": "Пристав-исполнитель получает от должника письменные сведения об его имуществе и доходах.",
-    "en": "The compulsory enforcement officer obtains written information from the debtor about his property and income."
-   }
-  },
   {
    "address": "227340:art65:p2",
    "quote": "Կատարողական վարույթի մասնակիցները կարող են հարկադիր կատարողին հայտնել պարտապանի գույքի և եկամուտների վերաբերյալ տեղեկություններ, որոնք հարկադիր կատարողը ստուգում է սույն օրենքով սահմանված կարգով։",
@@ -194,5 +163,10 @@
  "fix_reasons": [],
  "generated_by": "nvidia/nemotron-3-ultra-550b-a55b",
  "reviewed_by": null,
- "translation": "ai_unofficial"
+ "translation": "ai_unofficial",
+ "checks": {
+  "quotes": true,
+  "footnotes": false,
+  "footnotes_partial": 0
+ }
 }

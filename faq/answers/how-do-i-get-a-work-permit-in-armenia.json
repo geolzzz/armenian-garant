@@ -24,9 +24,9 @@
   "en": "The provided norms do not regulate the procedure for obtaining a work permit."
  },
  "full_answer": {
-  "hy": "Տրված նորմները (Աշխատանքային օրենսգիրքի հոդվածներ 178, 179, 192, 195, 213) [1][2][3][4][5] կարգավորում են աշխատավարձի սահմանումը, նվազագույն աշխատավարձը, աշխատավարձի վճարման ժամկետները, միջին աշխատավարձի հաշվարկման կարգը և աշխատավարձից պահումների հիմքերը:\n\nՆրանք չունեն որևէ դրույթ աշխատանքային թույլտվություն տրամադրման, դրանց տեսակների, ստացման կարգի կամ անհրաժեշտ փաստաթղթերի մասին:\n\nԱշխատանքային թույլտվությունները կարգավորվում են այլ օրենսգրքերով և ենթաօրենսգրական ակտերով, որոնք տրված տեքստում չկան:",
-  "ru": "Приведенные нормы (статьи 178, 179, 192, 195, 213 Трудового кодекса) [1][2][3][4][5] регулируют определение заработной платы, минимальную заработную плату, сроки выплаты заработной платы, порядок расчета средней заработной платы и основания удержаний из заработной платы:\n\nОни не содержат никаких положений о предоставлении разрешений на работу, их видах, порядке получения или необходимых документах:\n\nРазрешения на работу регулируются другими законами и подзаконными актами, которых нет в данном тексте:",
-  "en": "The provided norms (Labor Code Articles 178, 179, 192, 195, 213) [1][2][3][4][5] regulate the definition of wages, minimum wage, wage payment deadlines, average wage calculation procedure, and grounds for deductions from wages.\n\nThey contain no provisions on the granting of work permits, their types, the procedure for obtaining them, or required documents.\n\nWork permits are regulated by other laws and subordinate acts not present in the given text."
+  "hy": "Տրված նորմները (Աշխատանքային օրենսգիրքի հոդվածներ 178, 179, 192, 195, 213) [[227661:art178:p1]][[227661:art179:p1]][[227661:art192:p1]][[227661:art195:p1]][[227661:art213:p1]] կարգավորում են աշխատավարձի սահմանումը, նվազագույն աշխատավարձը, աշխատավարձի վճարման ժամկետները, միջին աշխատավարձի հաշվարկման կարգը և աշխատավարձից պահումների հիմքերը:\n\nՆրանք չունեն որևէ դրույթ աշխատանքային թույլտվություն տրամադրման, դրանց տեսակների, ստացման կարգի կամ անհրաժեշտ փաստաթղթերի մասին:\n\nԱշխատանքային թույլտվությունները կարգավորվում են այլ օրենսգրքերով և ենթաօրենսգրական ակտերով, որոնք տրված տեքստում չկան:",
+  "ru": "Приведенные нормы (статьи 178, 179, 192, 195, 213 Трудового кодекса) [[227661:art178:p1]][[227661:art179:p1]][[227661:art192:p1]][[227661:art195:p1]][[227661:art213:p1]] регулируют определение заработной платы, минимальную заработную плату, сроки выплаты заработной платы, порядок расчета средней заработной платы и основания удержаний из заработной платы:\n\nОни не содержат никаких положений о предоставлении разрешений на работу, их видах, порядке получения или необходимых документах:\n\nРазрешения на работу регулируются другими законами и подзаконными актами, которых нет в данном тексте:",
+  "en": "The provided norms (Labor Code Articles 178, 179, 192, 195, 213) [[227661:art178:p1]][[227661:art179:p1]][[227661:art192:p1]][[227661:art195:p1]][[227661:art213:p1]] regulate the definition of wages, minimum wage, wage payment deadlines, average wage calculation procedure, and grounds for deductions from wages.\n\nThey contain no provisions on the granting of work permits, their types, the procedure for obtaining them, or required documents.\n\nWork permits are regulated by other laws and subordinate acts not present in the given text."
  },
  "steps": [],
  "norms": [
@@ -89,5 +89,10 @@
  "fix_reasons": [],
  "generated_by": "nvidia/nemotron-3-ultra-550b-a55b",
  "reviewed_by": null,
- "translation": "ai_unofficial"
+ "translation": "ai_unofficial",
+ "checks": {
+  "quotes": true,
+  "footnotes": true,
+  "footnotes_partial": 5
+ }
 }

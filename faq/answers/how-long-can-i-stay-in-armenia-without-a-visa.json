@@ -22,9 +22,9 @@
   "en": "Foreigners enjoying a visa-free regime for entry to Armenia may stay for a maximum of 180 days within a year, unless international treaties provide a different period: A special entry note is made in the passport upon arrival."
  },
  "full_answer": {
-  "hy": "ՀՀ Օրենքի «Օտարերկրացիների մասին» 7-րդ հոդվածի 1-ին մասի համաձայն, այն պետությունների քաղաքացիները, որոնց համար սահմանված է Հայաստան ժամանելու առանց մուտքի վիզայի ռեժիմ, ՀՀ տարածքում կարող են մնալ առավելագույնը 180 օր ժամկետով՝ մեկ տարվա ընթացքում [1]: Եթե ՀՀ միջազգային պայմանագրերով այլ ժամկետ սահմանված է, ապա այն վարվում է [1]: Մուտքի ժամանակ օտարերկրացու անձնագրում հատուկ նշում է կատարվում՝ Հայաստան ժամանման ամսաթվի վերաբերյալ, ՀՀ կառավարության սահմանած կարգով [2]:",
-  "ru": "Согласно ч. 1 ст. 7 Закона РА «Об иностранных гражданах», граждане стран, для которых установлен режим безвизового въезда в Армению, могут пребывать на территории РА не более 180 дней в течение года [1]: Если международными договорами РА установлен иной срок, действует он [1]: При въезде в паспорт иностранного гражданина ставится специальная отметка о дате въезда в установленном Правительством РА порядке [2]:",
-  "en": "Under Article 7(1) of the Law on Foreigners, citizens of countries that have a visa-free entry regime with Armenia may stay in Armenia for a maximum of 180 days within a year [1]: If an international treaty of Armenia provides a different period, that period applies [1]: Upon entry, a special note regarding the date of entry is made in the foreigner's passport in the manner established by the Government of Armenia [2]."
+  "hy": "ՀՀ Օրենքի «Օտարերկրացիների մասին» 7-րդ հոդվածի 1-ին մասի համաձայն, այն պետությունների քաղաքացիները, որոնց համար սահմանված է Հայաստան ժամանելու առանց մուտքի վիզայի ռեժիմ, ՀՀ տարածքում կարող են մնալ առավելագույնը 180 օր ժամկետով՝ մեկ տարվա ընթացքում [[232965:art7:p1]]: Եթե ՀՀ միջազգային պայմանագրերով այլ ժամկետ սահմանված է, ապա այն վարվում է [[232965:art7:p1]]: Մուտքի ժամանակ օտարերկրացու անձնագրում հատուկ նշում է կատարվում՝ Հայաստան ժամանման ամսաթվի վերաբերյալ, ՀՀ կառավարության սահմանած կարգով [[232965:art7:p2]]:",
+  "ru": "Согласно ч. 1 ст. 7 Закона РА «Об иностранных гражданах», граждане стран, для которых установлен режим безвизового въезда в Армению, могут пребывать на территории РА не более 180 дней в течение года [[232965:art7:p1]]: Если международными договорами РА установлен иной срок, действует он [[232965:art7:p1]]: При въезде в паспорт иностранного гражданина ставится специальная отметка о дате въезда в установленном Правительством РА порядке [[232965:art7:p2]]:",
+  "en": "Under Article 7(1) of the Law on Foreigners, citizens of countries that have a visa-free entry regime with Armenia may stay in Armenia for a maximum of 180 days within a year [[232965:art7:p1]]: If an international treaty of Armenia provides a different period, that period applies [[232965:art7:p1]]: Upon entry, a special note regarding the date of entry is made in the foreigner's passport in the manner established by the Government of Armenia [[232965:art7:p2]]."
  },
  "steps": [],
  "norms": [
@@ -60,5 +60,10 @@
  "fix_reasons": [],
  "generated_by": "nvidia/nemotron-3-ultra-550b-a55b",
  "reviewed_by": null,
- "translation": "ai_unofficial"
+ "translation": "ai_unofficial",
+ "checks": {
+  "quotes": true,
+  "footnotes": true,
+  "footnotes_partial": 0
+ }
 }

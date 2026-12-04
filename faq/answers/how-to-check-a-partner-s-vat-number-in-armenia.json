@@ -21,9 +21,9 @@
   "en": "You can check a counterparty's VAT number on the tax service's official website by searching the list of registered VAT payers with search functionality. The VAT number equals the counterparty's TIN with a hyphen and digit '1' appended at the end."
  },
  "full_answer": {
-  "hy": "Հարկային մարմինը հարկային ծառայության պաշտոնական ինտերնետային կայքում տեղադրում է ԱԱՀ վճարող հաշվառված անձանց ցանկը՝ փնտրման հնարավորությամբ [1]։ Այս ցանկում կարող եք փնտրել գործընկերոջը անունով, ՀՎՀՀ-ով կամ այլ տվյալներով։ ԱԱՀ վճարողի հաշվառման համարը կառուցված է ՀՎՀՀ-ից, որի վերջում ավելացված է թեք գիծ և «1» թվային նիշը [2]։ Օրինակ, եթե ՀՎՀՀ-ն է 02541234, ապա ԱԱՀ համարը կլինի 02541234-1։ Ստուգման համար բավարար է մտնել կայք, ընտրել փնտրման բաժինը և մուտքագրել գործընկերոջ տվյալները։",
-  "ru": "Налоговый орган размещает на официальном сайте налоговой службы список учтенных плательщиков НДС с возможностью поиска [1]. В этом списке можно найти контрагента по названию, ИНН или другим данным. Номер учета плательщика НДС формируется из ИНН, в конец которого добавлены дефис и цифра «1» [2]. Например, если ИНН 02541234, то НДС-номер будет 02541234-1. Для проверки достаточно зайти на сайт, выбрать раздел поиска и ввести данные контрагента.",
-  "en": "The tax authority places on the tax service's official website a list of registered VAT payers with search capability [1]. You can search this list by the counterparty's name, TIN, or other details. The VAT payer registration number is formed from the TIN with a hyphen and digit '1' appended at the end [2]. For example, if the TIN is 02541234, the VAT number will be 02541234-1. To verify, simply visit the website, select the search section, and enter the counterparty's details."
+  "hy": "Հարկային մարմինը հարկային ծառայության պաշտոնական ինտերնետային կայքում տեղադրում է ԱԱՀ վճարող հաշվառված անձանց ցանկը՝ փնտրման հնարավորությամբ [[230455:art292:p3]]։ Այս ցանկում կարող եք փնտրել գործընկերոջը անունով, ՀՎՀՀ-ով կամ այլ տվյալներով։ ԱԱՀ վճարողի հաշվառման համարը կառուցված է ՀՎՀՀ-ից, որի վերջում ավելացված է թեք գիծ և «1» թվային նիշը [[230455:art292:p2]]։ Օրինակ, եթե ՀՎՀՀ-ն է 02541234, ապա ԱԱՀ համարը կլինի 02541234-1։ Ստուգման համար բավարար է մտնել կայք, ընտրել փնտրման բաժինը և մուտքագրել գործընկերոջ տվյալները։",
+  "ru": "Налоговый орган размещает на официальном сайте налоговой службы список учтенных плательщиков НДС с возможностью поиска [[230455:art292:p3]]. В этом списке можно найти контрагента по названию, ИНН или другим данным. Номер учета плательщика НДС формируется из ИНН, в конец которого добавлены дефис и цифра «1» [[230455:art292:p2]]. Например, если ИНН 02541234, то НДС-номер будет 02541234-1. Для проверки достаточно зайти на сайт, выбрать раздел поиска и ввести данные контрагента.",
+  "en": "The tax authority places on the tax service's official website a list of registered VAT payers with search capability [[230455:art292:p3]]. You can search this list by the counterparty's name, TIN, or other details. The VAT payer registration number is formed from the TIN with a hyphen and digit '1' appended at the end [[230455:art292:p2]]. For example, if the TIN is 02541234, the VAT number will be 02541234-1. To verify, simply visit the website, select the search section, and enter the counterparty's details."
  },
  "steps": [
   {
@@ -80,5 +80,10 @@
  "fix_reasons": [],
  "generated_by": "nvidia/nemotron-3-ultra-550b-a55b",
  "reviewed_by": null,
- "translation": "ai_unofficial"
+ "translation": "ai_unofficial",
+ "checks": {
+  "quotes": true,
+  "footnotes": true,
+  "footnotes_partial": 0
+ }
 }

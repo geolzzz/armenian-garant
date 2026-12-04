@@ -27,9 +27,29 @@
  },
  "steps": [
   {
-   "hy": "1. Նշեք վարչական ակտի ուժի մեջ մտնելու օրերը։ 2. Ստուգեք, արդյո՜ք գրավոր ակտում նշված է բողոքարկման ժամկետը։ 3. Եթե ժամկետը նշված չէ, հաշվարկեք 1 տարվա ժամկետը։ 4. Պատրաստեք վարչական բողոքը և ներկայացրեք այն համապատասխան վարչական մարմին։ 5. Եթե ժամկետը բաց թողնված է, 15 օրվա ընթացքում ներկայացրեք բողոք՝ նշելով հարգելի պատճառները և դրանց վկայագրությունները։",
-   "ru": "1. Определите день вступления административного акта в силу. 2. Проверьте, указан ли в письменном акте срок обжалования. 3. Если срок не указан, исчисляйте 1-летний срок. 4. Подготовьте административную жалобу и подайте ее в соответствующий административный орган. 5. Если срок упущен, в течение 15 дней подайте жалобу с указанием уважительных причин и доказательств.",
-   "en": "1. Determine the date the administrative act entered into force. 2. Check whether the written act specifies an appeal deadline. 3. If no deadline is specified, calculate the 1-year period. 4. Prepare the administrative complaint and submit it to the relevant administrative body. 5. If the deadline was missed, file a complaint within 15 days stating the valid reasons and providing evidence."
+   "hy": "Նշեք վարչական ակտի ուժի մեջ մտնելու օրերը։",
+   "ru": "Определите день вступления административного акта в силу.",
+   "en": "Determine the date the administrative act entered into force."
+  },
+  {
+   "hy": "Ստուգեք, արդյո՜ք գրավոր ակտում նշված է բողոքարկման ժամկետը։",
+   "ru": "Проверьте, указан ли в письменном акте срок обжалования.",
+   "en": "Check whether the written act specifies an appeal deadline."
+  },
+  {
+   "hy": "Եթե ժամկետը նշված չէ, հաշվարկեք 1 տարվա ժամկետը։",
+   "ru": "Если срок не указан, исчисляйте 1-летний срок.",
+   "en": "If no deadline is specified, calculate the 1-year period."
+  },
+  {
+   "hy": "Պատրաստեք վարչական բողոքը և ներկայացրեք այն համապատասխան վարչական մարմին։",
+   "ru": "Подготовьте административную жалобу и подайте ее в соответствующий административный орган.",
+   "en": "Prepare the administrative complaint and submit it to the relevant administrative body."
+  },
+  {
+   "hy": "Եթե ժամկետը բաց թողնված է, 15 օրվա ընթացքում ներկայացրեք բողոք՝ նշելով հարգելի պատճառները և դրանց վկայագրությունները։",
+   "ru": "Если срок упущен, в течение 15 дней подайте жалобу с указанием уважительных причин и доказательств.",
+   "en": "If the deadline was missed, file a complaint within 15 days stating the valid reasons and providing evidence."
   }
  ],
  "norms": [],

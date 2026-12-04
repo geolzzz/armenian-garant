@@ -1,5 +1,6 @@
 "use client";
 
+import { normShort } from "@/lib/cite";
 import { localTitle } from "../titles";
 import { useLocale, useTranslations } from "next-intl";
 import { useEffect, useState } from "react";
@@ -109,7 +110,7 @@ export default function AiSearch({ q }: { q: string }) {
                       className="text-primary num text-sm font-semibold hover:underline sm:pt-0.5 sm:text-right"
                     >
                       {/^\d/.test(h.label)
-                        ? `${ARTICLE[h.act.lang]} ${h.label}`
+                        ? normShort({ article: h.label }, locale as "hy" | "ru" | "en")
                         : h.label}
                     </Link>
                     <div className="min-w-0">

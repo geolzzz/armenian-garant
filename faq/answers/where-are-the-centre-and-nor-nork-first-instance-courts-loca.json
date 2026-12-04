@@ -22,9 +22,9 @@
   "en": "The given norms do not specify the exact address and contact details of the first instance court of general jurisdiction for the Kentron and Nor Nork districts. The court's locations are determined by the Supreme Judicial Council based on the court president's proposal."
  },
  "full_answer": {
-  "hy": "ՀՀ Դատական օրենսգիրքի 22-րդ հոդվածի 1-ին մասով՝ առաջին ատյանի ընդհանուր իրավասության դատարանի դատական տարածքը համապատասխանում է Երևան քաղաքի, մարզի կամ մարզերի տարածքին [1]: 2-րդ մասով՝ դատարանը ունի կենտրոնական և այլ նստավայրեր, որոնք սահմանում է Բարձրագույն դատական խորհուրդը դատարանի նախագահի առաջարկությունը ուսումնասիրելով [2]: Իսկ Կենտրոն և Նոր Նորք շրջանների դատարանի ճիշտ հասցեն, հեռախոսահամարը կամ էլ. փոստը տրված կանոնադրություններում չկան: Այդ տվյալները կائվում են Բարձրագույն դատական խորհուրդի համապատասխան որոշումով կամ դատարանի պաշտոնական կայքում:",
-  "ru": "Согласно ч. 1 ст. 22 Судебного кодекса РА, судебная территория суда первой инстанции общей юрисдикции соответствует территории города Ереван, области или областей [1]. По ч. 2 той же статьи суд имеет центральное и иные места нахождения, которые определяет Высший судебный совет, изучая предложение председателя суда [2]. При этом точный адрес, телефон или электронная почта суда для районов Центр и Нор-Норк в данных нормах не приведены. Эти сведения устанавливаются соответствующим решением Высшего судебного совета или на официальном сайте суда.",
-  "en": "Under Article 22(1) of the Judicial Code, the judicial territory of a first instance court of general jurisdiction corresponds to the territory of Yerevan city, a province, or provinces [1]. Article 22(2) provides that the court has a central and other locations, which are determined by the Supreme Judicial Council after studying the proposal of the court president [2]. However, the specific address, phone number, or email for the court serving the Kentron and Nor Nork districts are not contained in these norms. That information is established by a separate decision of the Supreme Judicial Council or on the court's official website."
+  "hy": "ՀՀ Դատական օրենսգիրքի 22-րդ հոդվածի 1-ին մասով՝ առաջին ատյանի ընդհանուր իրավասության դատարանի դատական տարածքը համապատասխանում է Երևան քաղաքի, մարզի կամ մարզերի տարածքին [[227243:art22:p1]]: 2-րդ մասով՝ դատարանը ունի կենտրոնական և այլ նստավայրեր, որոնք սահմանում է Բարձրագույն դատական խորհուրդը դատարանի նախագահի առաջարկությունը ուսումնասիրելով [[227243:art22:p2]]: Իսկ Կենտրոն և Նոր Նորք շրջանների դատարանի ճիշտ հասցեն, հեռախոսահամարը կամ էլ. փոստը տրված կանոնադրություններում չկան: Այդ տվյալները կائվում են Բարձրագույն դատական խորհուրդի համապատասխան որոշումով կամ դատարանի պաշտոնական կայքում:",
+  "ru": "Согласно ч. 1 ст. 22 Судебного кодекса РА, судебная территория суда первой инстанции общей юрисдикции соответствует территории города Ереван, области или областей [[227243:art22:p1]]. По ч. 2 той же статьи суд имеет центральное и иные места нахождения, которые определяет Высший судебный совет, изучая предложение председателя суда [[227243:art22:p2]]. При этом точный адрес, телефон или электронная почта суда для районов Центр и Нор-Норк в данных нормах не приведены. Эти сведения устанавливаются соответствующим решением Высшего судебного совета или на официальном сайте суда.",
+  "en": "Under Article 22(1) of the Judicial Code, the judicial territory of a first instance court of general jurisdiction corresponds to the territory of Yerevan city, a province, or provinces [[227243:art22:p1]]. Article 22(2) provides that the court has a central and other locations, which are determined by the Supreme Judicial Council after studying the proposal of the court president [[227243:art22:p2]]. However, the specific address, phone number, or email for the court serving the Kentron and Nor Nork districts are not contained in these norms. That information is established by a separate decision of the Supreme Judicial Council or on the court's official website."
  },
  "steps": [],
  "norms": [
@@ -60,5 +60,10 @@
  "fix_reasons": [],
  "generated_by": "nvidia/nemotron-3-ultra-550b-a55b",
  "reviewed_by": null,
- "translation": "ai_unofficial"
+ "translation": "ai_unofficial",
+ "checks": {
+  "quotes": true,
+  "footnotes": true,
+  "footnotes_partial": 0
+ }
 }

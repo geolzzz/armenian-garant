@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { addressShort } from "@/lib/cite";
 import { headers } from "next/headers";
 import { notFound } from "next/navigation";
 import { connection } from "next/server";
@@ -264,8 +265,9 @@ async function Body({ selected }: { selected?: string }) {
                             <Link
                               href={`/acts/${a.arlisId}#${normAnchor(a.article, a.part, a.point)}`}
                               className="text-primary num underline-offset-4 hover:underline"
+                              title={n.address}
                             >
-                              {n.address}
+                              {addressShort(n.address, locale as Lang)}
                             </Link>
                           ) : (
                             <code className="num">{n.address}</code>

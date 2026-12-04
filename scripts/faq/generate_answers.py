@@ -214,7 +214,7 @@ def trilingual(x) -> bool:
     return isinstance(x, dict) and all(isinstance(x.get(k), str) and x[k].strip() for k in ("hy", "ru", "en"))
 
 
-STEP_NUM = re.compile(r"(?:^|\s)(\d{1,2})[.)]\s+(?=\S)")
+STEP_NUM = re.compile(r"(?:^|(?<=\s))(\d{1,2})[.)](?=\s+\S)")
 
 
 def split_steps(steps: list[dict]) -> list[dict]:
@@ -225,10 +225,18 @@ def split_steps(steps: list[dict]) -> list[dict]:
         parts = {}
         for lang in ("hy", "ru", "en"):
             text = (s.get(lang) or "").strip()
-            nums = [m for m in STEP_NUM.finditer(text)]
+            # the numbers that continue the count 1, 2, 3 (or 2, 3 after an unnumbered first item);
+            # "ст. 14." in between is not a step number
+            nums = []
+            for m in STEP_NUM.finditer(text):
+                n = int(m.group(1))
+                if (not nums and n in (1, 2)) or (nums and n == int(nums[-1].group(1)) + 1):
+                    nums.append(m)
             seq = [int(m.group(1)) for m in nums]
-            if len(nums) >= 2 and seq == list(range(seq[0], seq[0] + len(seq))):
-                cuts = [m.start(1) for m in nums] + [len(text)]
+            # "Do A. 2. Do B. 3. Do C": the first item may carry no number
+            implicit = bool(nums) and seq[0] == 2 and text[: nums[0].start(1)].strip() != ""
+            if len(nums) >= 2 and seq == list(range(seq[0], seq[0] + len(seq))) and seq[0] in (1, 2):
+                cuts = ([0] if implicit else []) + [m.start(1) for m in nums] + [len(text)]
                 parts[lang] = [text[a:b].strip() for a, b in zip(cuts, cuts[1:])]
             else:
                 parts[lang] = [text]

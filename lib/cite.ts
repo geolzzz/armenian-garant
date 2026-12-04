@@ -3,7 +3,7 @@
 //   hy  "ՀՀ քաղաքացիական օրենսգրքի 15-րդ հոդվածի 2-րդ մաս (ՀՕ-239, 05.05.1998)"
 //   en  "part 2 of Article 15 of the Civil Code of the Republic of Armenia (ՀՕ-239, 05.05.1998)"
 // Pure, used in the browser when a norm is copied.
-import type { Lang } from "./data/types";
+import type { Lang } from "./data/types.ts";
 
 export interface CiteAct {
   lang: Lang;
@@ -157,4 +157,30 @@ export function normFromAnchor(anchor: string): CiteNorm | null {
   if (a) return { article: a[1], part: a[2], point: a[3] };
   const b = anchor.match(/^body-p([\d.]+)$/);
   return b ? { paragraph: b[1] } : null;
+}
+
+/**
+ * Short label of a norm in the interface language (fix-review-01, B4):
+ *   ru "ст. 180, ч. 1, п. 3"   en "Article 180(1)(3)"   hy "հոդված 180, մաս 1, կետ 3".
+ * The article number keeps its dots (109.1 is an article inserted after 109); part and point are
+ * separate fields, never joined into "180.1.3".
+ */
+export function normShort(n: CiteNorm, lang: Lang): string {
+  if (!n.article) return n.paragraph ? (lang === "ru" ? `п. ${n.paragraph}` : lang === "hy" ? `կետ ${n.paragraph}` : `paragraph ${n.paragraph}`) : "";
+  if (lang === "en")
+    return `Article ${n.article}${n.part ? `(${n.part})` : ""}${n.point ? `(${n.point})` : ""}`;
+  const w = lang === "ru" ? ["ст.", "ч.", "п."] : ["հոդված", "մաս", "կետ"];
+  return [
+    `${w[0]} ${n.article}`,
+    n.part && `${w[1]} ${n.part}`,
+    n.point && `${w[2]} ${n.point}`,
+  ]
+    .filter(Boolean)
+    .join(", ");
+}
+
+/** The same from a norm address "233594:art180:p1:pt3" (or its part "art180:p1:pt3"). */
+export function addressShort(address: string, lang: Lang): string {
+  const m = address.match(/art([^:]+)(?::p([^:]+))?(?::pt([^:]+))?/);
+  return m ? normShort({ article: m[1], part: m[2], point: m[3] }, lang) : address;
 }
