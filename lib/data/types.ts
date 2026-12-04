@@ -334,7 +334,7 @@ export interface NormPracticeEntry {
 export type Tri = Record<Lang, string>;
 
 /** Status of an editorial answer (step 11). Only verified or approved answers are published. */
-export type FaqStatus = "draft" | "auto_verified" | "lawyer_approved" | "needs_fix";
+export type FaqStatus = "draft" | "auto_verified" | "lawyer_approved" | "needs_fix" | "rejected";
 
 /** A frequent question (step 10); status is null while no published answer exists. */
 export interface FaqQuestion {

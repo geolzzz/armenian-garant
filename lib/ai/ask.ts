@@ -20,6 +20,7 @@ import {
 } from "./practice";
 import { partialString } from "./partial-json";
 import { ASK_SYSTEM } from "./prompts/ask";
+import { KNOWN_ERRORS } from "./prompts/known-errors.gen";
 import { rewriteQuestion } from "./rewrite";
 import {
   AnswerSchema,
@@ -83,7 +84,8 @@ async function* answer(
   // The sources are Armenian; without this a model tends to answer a Russian question in Armenian.
   const write = `Write "short", "explanation", "caveats" and "missing" in ${ANSWER_LANG[lang]}. Quotes stay in Armenian.`;
   const gen = llm(t).stream({
-    system: ASK_SYSTEM,
+    // Typical errors found by the reviewing lawyer (step 12.3, scripts/verify/known_errors.py).
+    system: KNOWN_ERRORS ? `${ASK_SYSTEM}\n\n${KNOWN_ERRORS}` : ASK_SYSTEM,
     user: `${sourcesForModel(sources)}${courts ? `\n\n${courts}` : ""}\n\n<question>\n${question}\n</question>\n\n${write}`,
     schema: AnswerSchema,
     effort: "medium",

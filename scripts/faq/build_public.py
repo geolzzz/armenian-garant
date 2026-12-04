@@ -21,6 +21,8 @@ REPO = Path(__file__).resolve().parents[2]
 FAQ = REPO / "faq"
 PUB = REPO / "public" / "data" / "faq"
 PUBLISHED = {"auto_verified", "lawyer_approved"}
+# Internal working fields: why an answer was sent back, the AI reviewer's remarks, the lawyer's comment.
+INTERNAL = {"fix_reasons", "review", "lawyer_comment"}
 
 
 def main() -> int:
@@ -35,7 +37,7 @@ def main() -> int:
     (PUB / "answers").mkdir(parents=True)
     by_article: dict[str, list[str]] = {}
     for qid, d in answers.items():
-        d = {k: v for k, v in d.items() if k != "fix_reasons"}
+        d = {k: v for k, v in d.items() if k not in INTERNAL}
         (PUB / "answers" / f"{qid}.json").write_text(json.dumps(d, ensure_ascii=False), "utf-8")
         for n in d["norms"]:
             art = ":".join(n["address"].split(":")[:2])

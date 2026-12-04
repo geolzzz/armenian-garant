@@ -36,6 +36,18 @@ REPO = Path(__file__).resolve().parents[2]
 FAQ = REPO / "faq"
 OUT = FAQ / "answers"
 MAX_ARTICLES = 7
+KNOWN_ERRORS = REPO / "lib" / "ai" / "prompts" / "known_errors.md"
+
+
+def known_errors() -> str:
+    """Prompt text of lib/ai/prompts/known_errors.md (scripts/verify/known_errors.py), empty if none."""
+    try:
+        md = KNOWN_ERRORS.read_text("utf-8")
+    except OSError:
+        return ""
+    m = re.search(r"## Текст для промпта\s*```\n(.*?)\n```", md, re.S)
+    text = m.group(1).strip() if m else ""
+    return "" if text == "(пусто)" else "\n\n" + text
 
 SYSTEM = """You write editorial answers for a legal reference service on the law of the Republic of Armenia, in the style of a practical handbook for lawyers, accountants and ordinary people. You answer ONE question using only the norms given in <norms> (texts of the edition in force) and, when given, the court positions in <practice>.
 
@@ -256,7 +268,7 @@ def generate(q: dict, tree_path: list[str], server: str, glossary_ru: Glossary, 
     if remarks:
         user += "\n\nA reviewing lawyer found these problems in an earlier answer to this question; avoid them:\n- " + \
             "\n- ".join(remarks)
-    ans = llm.chat_json(SYSTEM + glossary, user, max_tokens=16000, effort="low")
+    ans = llm.chat_json(SYSTEM + known_errors() + glossary, user, max_tokens=16000, effort="low")
     if not isinstance(ans, dict):
         ans = {}
     kept, issues = problems(ans, norms, articles)
@@ -266,7 +278,7 @@ def generate(q: dict, tree_path: list[str], server: str, glossary_ru: Glossary, 
         fix = (user + "\n\nYour previous answer:\n" + json.dumps(ans, ensure_ascii=False) +
                "\n\nThe automatic check found these problems; return the corrected full JSON:\n- " + "\n- ".join(issues) +
                "\nQuotes must be copied exactly from the text after the address; amounts and terms only as written in a cited norm.")
-        ans2 = llm.chat_json(SYSTEM + glossary, fix, max_tokens=16000, effort="low", temperature=0.3 + 0.2 * _attempt)
+        ans2 = llm.chat_json(SYSTEM + known_errors() + glossary, fix, max_tokens=16000, effort="low", temperature=0.3 + 0.2 * _attempt)
         if isinstance(ans2, dict):
             kept2, issues2 = problems(ans2, norms, articles)
             if len(issues2) <= len(issues):
