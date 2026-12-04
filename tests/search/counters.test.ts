@@ -19,6 +19,9 @@ const QUERIES = [
   "ՀՕ-239",
 ];
 
+// Queries answered by requisites: the act or article found counts in "Laws and codes".
+const BY_REQUISITES = new Set(["ГК 15", "ТК 159", "ՔՕ 332", "Civil Code art. 8", "ՀՕ-239"]);
+
 async function page(q: string, group?: string) {
   const u = new URL(`${SERVER}/ru/search`);
   u.searchParams.set("q", q);
@@ -37,6 +40,7 @@ describe("search counters", { skip: SERVER ? false : "SEARCH_SERVER is not set" 
       const kinds = ["laws", "sub", "practice", "faq", "clarifications", "drafts"];
       const sum = kinds.reduce((s, k) => s + (counts[k] ?? 0), 0);
       assert.equal(counts.all, sum, `"All" ${counts.all} != sum of kinds ${sum}`);
+      if (BY_REQUISITES.has(q)) assert.ok(counts.laws >= 1, `hit by requisites not counted: laws ${counts.laws}`);
       for (const g of ["laws", "sub"]) {
         const filtered = await page(q, g);
         assert.equal(filtered.total, counts[g], `${g}: ${filtered.total} results, counter ${counts[g]}`);
