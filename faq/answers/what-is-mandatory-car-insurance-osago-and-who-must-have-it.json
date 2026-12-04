@@ -1,0 +1,51 @@
+{
+ "id": "what-is-mandatory-car-insurance-osago-and-who-must-have-it",
+ "tree_path": [
+  "traffic",
+  "osago-accidents"
+ ],
+ "related": [],
+ "question": {
+  "hy": "Ի՞նչ է ԱՊՊԱ-ն և ո՞ւմ է պարտադիր",
+  "ru": "Что такое ОСАГО и обязательно ли оно",
+  "en": "What is mandatory car insurance (OSAGO) and who must have it?"
+ },
+ "topic": "traffic",
+ "score": 63,
+ "short_answer": {
+  "hy": "ԱՊՊԱ-ն է ավտոտրանսպորտային միջոցների օգտագործումից բխող պատասխանատվության պարտադիր ապահովագրությունը։ Այն պարտադիր է՝ այնպես է սահմանված հոդված 3-ի 26-րդ կետով։",
+  "ru": "ОСАГО — это обязательное страхование гражданской ответственности владельцев автотранспортных средств. Оно обязательно, так определено в пункте 26 статьи 3.",
+  "en": "OSAGO is compulsory insurance of liability arising from the use of motor vehicles. It is mandatory as defined in Article 3, point 26."
+ },
+ "full_answer": {
+  "hy": "ԱՊՊԱ-ն (Ավտոտրանսպորտային միջոցների օգտագործումից բխող պատասխանատվության պարտադիր ապահովագրություն) սահմանված է ՀՀ «Ապահովագրության և ապահովագրական գործունեության մասին» օրենքի հոդված 3-ի 26-րդ կետով [1]։ Կետի տեքստը հստակ նշում է, որ ԱՊՊԱ-ն է «ավտոտրանսպորտային միջոցների օգտագործումից բխող պատասխանատվության պարտադիր ապահովագրություն»։ Բառը «պարտադիր»՝ նշանակում է, որ այս ապահովագրությունը պարտադիր է օրենսդրությամբ սահմանված դեպքերում։",
+  "ru": "ОСАГО (Обязательное страхование ответственности владельцев автотранспортных средств) определено в статье 3 пункте 26 Закона РА «Об страховании и страховой деятельности» [1]. Текст пункта прямо указывает, что ОСАГО — это «обязательное страхование ответственности, возникающей от использования автотранспортных средств». Слово «обязательное» означает, что это страхование обязательно по закону в предусмотренных случаях.",
+  "en": "OSAGO (Compulsory insurance of liability arising from the use of motor vehicles) is defined in Article 3, point 26 of the RA Law \"On Insurance and Insurance Activities\" [1]. The text explicitly states that OSAGO is \"compulsory insurance of liability arising from the use of motor vehicles.\" The word \"compulsory\" means this insurance is mandatory by law in the prescribed cases."
+ },
+ "steps": [],
+ "norms": [
+  {
+   "address": "224838:art3:p1:pt26",
+   "quote": "ԱՊՊԱ՝ ավտոտրանսպորտային միջոցների օգտագործումից բխող պատասխանատվության պարտադիր ապահովագրություն։",
+   "why": {
+    "hy": "Այս կետը հստակ սահմանում է ԱՊՊԱ-ն որպես պարտադիր ապահովագրություն, ինչը պատասխանում է հարցին, թե ինչ է այն և արդյո՞ք պարտադիր է։",
+    "ru": "Этот пункт четко определяет ОСАГО как обязательное страхование, что отвечает на вопрос, что это такое и является ли оно обязательным.",
+    "en": "This point explicitly defines OSAGO as compulsory insurance, answering both what it is and whether it is mandatory."
+   }
+  }
+ ],
+ "practice": [],
+ "caveats": [
+  {
+   "hy": "Տրված նորմերը միայն սահմանում են ԱՊՊԱ-ն որպես հասկացություն, բայց չնշում են, ով է պարտադիր ապահովագրվի ենթակա, які ավտոտրանսպորտային միջոցներ են ներառված, կամ ապահովագրության պայմանները և չափերը։ Այդ հարցերի համար անհրաժեշտ է հղում կատարել «Ավտոտրանսպորտային միջոցների օգտագործումից բխող պատասխանատվության պարտադիր ապահովագրության մասին» հատուկ օրենքի։",
+   "ru": "Данные нормы только определяют ОСАГО как понятие, но не указывают, кто подлежит обязательному страхованию, какие автотранспортные средства включены, или условия и лимиты страхования. Для этих вопросов необходимо обратиться к специальному закону «Об обязательном страховании ответственности владельцев автотранспортных средств».",
+   "en": "The given norms only define OSAGO as a concept but do not specify who is subject to compulsory insurance, which motor vehicles are covered, or the terms and limits of insurance. For these questions, reference must be made to the special law \"On Compulsory Insurance of Liability of Motor Vehicle Owners\"."
+  }
+ ],
+ "as_of": "2026-12-04",
+ "status": "auto_verified",
+ "fix_reasons": [],
+ "generated_by": "nvidia/nemotron-3-ultra-550b-a55b",
+ "reviewed_by": null,
+ "translation": "ai_unofficial"
+}

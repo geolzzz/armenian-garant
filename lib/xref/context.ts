@@ -12,7 +12,7 @@ import type {
 import { normAnchor } from "../search/citation";
 import type { XrefContext } from "./resolve";
 
-function collectAnchors(nodes: StructureNode[], out: Set<string>) {
+export function collectAnchors(nodes: StructureNode[], out: Set<string>) {
   for (const n of nodes) {
     if (n.kind === "article") {
       out.add(normAnchor(n.number));
@@ -136,9 +136,14 @@ export async function xrefContext(act: Act): Promise<XrefContext> {
     !act.editions.length
       ? await getAct(act.original_id)
       : null;
-  return buildXrefContext(act, {
-    lists: lists.map((l) => l.items),
-    refIndex,
-    original,
-  });
+  // backlinks.ts builds contexts itself: imported here at call time, not at module load.
+  const { getBacklinks } = await import("./backlinks");
+  return {
+    ...buildXrefContext(act, {
+      lists: lists.map((l) => l.items),
+      refIndex,
+      original,
+    }),
+    targetAnchors: (await getBacklinks()).anchorsOf,
+  };
 }

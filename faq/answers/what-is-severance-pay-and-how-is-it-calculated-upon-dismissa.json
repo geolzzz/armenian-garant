@@ -1,0 +1,51 @@
+{
+ "id": "what-is-severance-pay-and-how-is-it-calculated-upon-dismissa",
+ "tree_path": [
+  "labour",
+  "termination"
+ ],
+ "related": [],
+ "question": {
+  "hy": "Ի՞նչ է արձակման նպաստը և ինչպե՞ս է հաշվարկվում ազատման ժամանակ",
+  "ru": "Что такое выходное пособие и как оно рассчитывается при увольнении",
+  "en": "What is severance pay and how is it calculated upon dismissal?"
+ },
+ "topic": "labour",
+ "score": 60,
+ "short_answer": {
+  "hy": "Տրված կանոններում արտադրման կապակցությամբ ֆինանսական վճարներ (արտադրման նպաստ) չկան։",
+  "ru": "В данных нормах нет финансовых выплат, связанных с освобождением (выходного пособия).",
+  "en": "The provided norms do not contain any financial payments related to release (exit allowance)."
+ },
+ "full_answer": {
+  "hy": "ՀՀ Քրեակատարողական օրենսգիրքի 131-րդ հոդվածի 5-րդ մասը սահմանում է, որ պատժից ազատվելիս դատապարտյալին հանձնվում են նրա պատկանող գույքը և անձնական փաստաթղթերը [1]. Օրենսգիրքի 131-րդ և 133-րդ հոդվածները կարգավորում են պատժի ավարտի կարգը, պայմանական վաղաժամկետ ազատման գործընթացը և փաստաթղթերի վերադարձը, բայց ոչ մի կանոն չկա «արտադրման նպաստ» կամ այլ վճարների մասին։ Դัง образом, տրված կանոններով ազատման ժամանակ ֆինանսական վճարների հաշվարկման մեթոդոլոգիա չկա։",
+  "ru": "Часть 5 статьи 131 УИК РА устанавливает, что при освобождении от наказания осужденному выдаются принадлежащие ему имущество и личные документы [1]. Статьи 131 и 133 УИК регулируют порядок окончания наказания, процедуру условно-досрочного освобождения и возврата документов, но ни одна норма не предусматривает «выходное пособие» или иные выплаты. Таким образом, по данным нормам методика расчета финансовых выплат при освобождении отсутствует.",
+  "en": "Part 5 of Article 131 of the Penal Code provides that upon release from punishment the convicted person is handed over his property and personal documents [1]. Articles 131 and 133 regulate the procedure for completion of punishment, conditional early release proceedings and return of documents, but no provision mentions an 'exit allowance' or any other payment. Therefore, the given norms contain no methodology for calculating financial payments upon release."
+ },
+ "steps": [],
+ "norms": [
+  {
+   "address": "232943:art131:p5",
+   "quote": "Պատժից ազատվելիս դատապարտյալին հանձնվում են նրան պատկանող գույքը, անձնական փաստաթղթերը, այդ թվում՝ պատժից ազատելու վերաբերյալ փաստաթղթերը։",
+   "why": {
+    "hy": "Այս կանոնը ցուցադրում է, թե ինչ է տրվում դատապարտյալին ազատման պահին՝ գույք և փաստաթղթեր, և ոչ մի ֆինանսական վճար չի նշված։",
+    "ru": "Эта норма показывает, что при освобождении осужденному выдаются имущество и документы, и никакая финансовая выплата не предусмотрена.",
+    "en": "This provision shows what is given to the convicted person upon release — property and documents — and no financial payment is mentioned."
+   }
+  }
+ ],
+ "practice": [],
+ "caveats": [
+  {
+   "hy": "Տրված կանոններում արտադրման կապակցությամբ ֆինանսական վճարների մասին որևէ կանոն չկա։ Հայաստանի Հանրապետության այլ օրենսգրքեր (օրինակ՝ Աշխատավոր օրենսգիրք) կարող են սահմանել աշխատավարձի վճարումներ կամ վճարներ աշխատանքի կապակցության կրճատման ժամանակ, բայց դրանք տրված տեքստերում չեն ներկայացված։",
+   "ru": "В данных нормах нет никаких положений о финансовых выплатах, связанных с освобождением. Другие законы РА (например, Трудовой кодекс) могут устанавливать выплаты при прекращении трудовых отношений, но они не представлены в данных текстах.",
+   "en": "The provided norms contain no provisions on financial payments related to release. Other laws of the Republic of Armenia (e.g., the Labor Code) may establish payments upon termination of employment relations, but they are not included in the given texts."
+  }
+ ],
+ "as_of": "2026-12-04",
+ "status": "auto_verified",
+ "fix_reasons": [],
+ "generated_by": "nvidia/nemotron-3-ultra-550b-a55b",
+ "reviewed_by": null,
+ "translation": "ai_unofficial"
+}

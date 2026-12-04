@@ -6,7 +6,7 @@ import "server-only";
 // Built once per process (a few seconds for the prototype's ~140 acts), warmed up at start.
 import { dataSource, getRefIndex } from "../data";
 import type { Act, Lang, Part, StructureNode } from "../data/types";
-import { buildXrefContext, workingSetOf } from "./context";
+import { buildXrefContext, collectAnchors, workingSetOf } from "./context";
 import { linkRefs } from "./resolve";
 
 export interface Mention {
@@ -25,6 +25,8 @@ export interface BacklinkIndex {
   byArticle: Map<string, Mention[]>;
   /** Acts of the working set -> their base act id. */
   baseOf: Map<number, number>;
+  /** Acts of the working set -> anchors of their articles, parts and points. */
+  anchorsOf: Map<number, Set<string>>;
 }
 
 const g = globalThis as { __backlinks?: Promise<BacklinkIndex> };
@@ -65,11 +67,15 @@ async function build(): Promise<BacklinkIndex> {
     for (const id of Object.values(byLang)) baseOf.set(id!, base);
 
   const byArticle = new Map<string, Mention[]>();
+  const anchorsOf = new Map<number, Set<string>>();
   const seen = new Set<string>();
   let links = 0;
   for (const item of lists.flat()) {
     const act: Act | null = await dataSource.getAct(item.arlis_id);
     if (!act) continue;
+    const anchors = new Set<string>();
+    collectAnchors(act.structure, anchors);
+    anchorsOf.set(act.arlis_id, anchors);
     const original =
       act.lang !== "hy" && !act.editions.length
         ? await dataSource.getAct(act.original_id)
@@ -115,7 +121,7 @@ async function build(): Promise<BacklinkIndex> {
   console.log(
     `[backlinks] ready: ${links} references to ${byArticle.size} articles, ${Date.now() - t0} ms`,
   );
-  return { byArticle, baseOf };
+  return { byArticle, baseOf, anchorsOf };
 }
 
 export function getBacklinks(): Promise<BacklinkIndex> {

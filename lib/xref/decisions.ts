@@ -24,9 +24,9 @@ export interface DecisionLink {
 
 const CC_RE =
   /(?<![\p{L}\p{N}])(?:ՍԴՈ|СДО|SDO)\s?[-‐‑–]\s?(\d{1,5})(?!\p{N})/gu;
-// Court code (Armenian capitals, an optional digit), case number, register, year.
+// Court code (starts with a capital, may hold small letters like ՍնԴ, an optional digit), case number, register, year.
 const CASE_RE =
-  /(?<![\p{L}\p{N}/])([Ա-Ֆ]{1,5}\d?)\s?\/\s?(\d{3,6})\s?\/\s?(\d{2})\s?\/\s?(\d{2})(?![\p{N}/])/gu;
+  /(?<![\p{L}\p{N}/])([Ա-Ֆ][Ա-Ֆա-ֆ]{0,4}\d?)\s?\/\s?(\d{3,6})\s?\/\s?(\d{2})\s?\/\s?(\d{2})(?![\p{N}/])/gu;
 
 const caseKey = (court: string, n: string, reg: string, year: string) =>
   `${court}/${n.replace(/^0+/, "").padStart(4, "0")}/${reg}/${year}`;

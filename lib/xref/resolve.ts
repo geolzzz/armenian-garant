@@ -17,6 +17,8 @@ export interface XrefContext {
   refIndex: RefIndex;
   /** Changing acts listed in this act's editions: number -> [id, date]. */
   editionActs: Map<string, [number, string | null][]>;
+  /** Anchors of the other acts of the working set (lib/xref/backlinks.ts), when known. */
+  targetAnchors?: Map<number, Set<string>>;
 }
 
 export interface XrefLink {
@@ -50,12 +52,29 @@ function inWorkingSet(ctx: XrefContext, base: number): number | undefined {
   return v?.[ctx.lang] ?? v?.hy;
 }
 
+/**
+ * An anchor of another act that exists there: a reference to a part the current edition does not
+ * have (repealed, renumbered) opens the article, a missing article opens the act itself.
+ */
+function checkedAnchor(
+  ctx: XrefContext,
+  id: number,
+  anchor?: string,
+): string | undefined {
+  const known = ctx.targetAnchors?.get(id);
+  if (!anchor || !known || known.has(anchor)) return anchor;
+  const article = anchor.replace(/-p.*$/, "");
+  return known.has(article) ? article : undefined;
+}
+
 function actHref(
   ctx: XrefContext,
   base: number,
-  anchor?: string,
+  wanted?: string,
 ): Pick<XrefLink, "href" | "kind"> {
   const id = inWorkingSet(ctx, base);
+  const anchor =
+    id && id !== ctx.actId ? checkedAnchor(ctx, id, wanted) : wanted;
   if (id === ctx.actId)
     return { href: anchor ? `#${anchor}` : "#", kind: "here" };
   if (id)
@@ -90,10 +109,11 @@ function resolveNorm(
   if (r.target.kind === "number") {
     const found = resolveActNumber(r.target.ref, ctx);
     if (!found || found.kind === "external") return found;
-    return {
-      ...found,
-      href: anchor ? `${found.href.split("#")[0]}#${anchor}` : found.href,
-    };
+    const path = found.href.split("#")[0];
+    const id = Number(path.match(/\/acts\/(\d+)/)?.[1]);
+    const checked =
+      found.kind === "internal" ? checkedAnchor(ctx, id, anchor) : anchor;
+    return { ...found, href: checked ? `${path}#${checked}` : path };
   }
   if (r.target.kind === "law") {
     const base = ctx.refIndex.lawTitles[titleKey(r.target.title)];
