@@ -1,0 +1,72 @@
+{
+ "id": "how-is-a-marriage-registered-and-what-application-is-needed",
+ "tree_path": [
+  "family",
+  "marriage-registration"
+ ],
+ "related": [
+  "can-marriage-registration-be-done-online",
+  "what-is-the-fee-for-marriage-registration"
+ ],
+ "question": {
+  "hy": "Ինչպե՞ս է գրանցվում ամուսնությունը և ի՞նչ դիմում է պետք",
+  "ru": "Как регистрируется брак и какое заявление нужно подать?",
+  "en": "How is a marriage registered and what application is needed?"
+ },
+ "topic": "family",
+ "score": 54,
+ "short_answer": {
+  "hy": "Ավելիությունը գրանցվում է քաղաքացիական կացության ակտերի գրանցման մարմինների կողմից՝ գրառում կատարելով ակտերի գրքում և տալով վկայական: Դիմումն ու կարգը սահմանված է քաղաքացիական կացության ակտերի մասին օրենքի, որը տրված նորմებში չէ:",
+  "ru": "Брак регистрируется органами регистрации актов гражданского состояния путем внесения записи в книгу актов и выдачи свидетельства: Заявление и порядок определены законом об актах гражданского состояния, который не приведен в данных нормах:",
+  "en": "Marriage is registered by civil status acts registration bodies by making an entry in the act book and issuing a certificate. The application form and procedure are prescribed by the law on civil status acts, which is not included in the given norms."
+ },
+ "full_answer": {
+  "hy": "ՀՀ ՔԱՕ հոդված 49-ի 1-ին մասի 2-րդ կետը սահմանում է, որ ամուսնությունը ենթակա է պետական գրանցման [1]. Գրանցումը կատարում են քաղաքացիական կացության ակտերի գրանցման մարմինները՝ համապատասխան գրառում կատարելով քաղաքացիական կացության ակտերի գրանցման մատյաններում (ակտերի գրքեր) և տալով վկայականներ [2]. Նորմներում նշված է, որ ակտերը գրանցելու, գրառումները փոփոխելու, վերականգնելու և չեղյալ հայտարարելու կարգը, ակտերի գրքերի ու վկայականների ձևերը, ինչպես նաև պահպանումի կարգը և ժամկետները որոշվում են քաղաքացիական կացության ակտերի մասին օրենքի [3]. Դատարկ նորմներում չկա տվյալ՝ ի՞նչ ακնկալված ձևով դիմում է պետք ներկայացնել, які փաստաթղթեր կցել, կամ якіք են ճիշտ քայլերը:",
+  "ru": "Статья 49 ГК Армении пункт 2 части 1 устанавливает, что брак подлежит государственной регистрации [1]. Регистрацию осуществляют органы регистрации актов гражданского состояния путем внесения соответствующей записи в книги регистрации актов гражданского состояния (книги актов) и выдачи свидетельств [2. В нормах указано, что порядок регистрации актов, изменения, восстановления и объявления недействительными записей, формы книг актов и свидетельств, а также порядок и сроки их хранения определяются законом об актах гражданского состояния [3]. В данных нормах нет сведений о том, в какой именно форме нужно подать заявление, какие документы приложить или какие именно шаги предпринять.",
+  "en": "Article 49 of the Civil Code of Armenia, part 1, point 2 provides that marriage is subject to state registration [1]. Registration is carried out by civil status acts registration bodies by making the appropriate entry in the civil status acts registration books (act books) and issuing certificates [2]. The norms state that the procedure for registering acts, amending, restoring and declaring entries void, the forms of act books and certificates, as well as the procedure and terms for their preservation are determined by the law on civil status acts [3]. The given norms do not specify the exact form of application, required documents, or procedural steps."
+ },
+ "steps": [],
+ "norms": [
+  {
+   "address": "233594:art49:p1:pt2",
+   "quote": "ամուսնությունը.",
+   "why": {
+    "hy": "Այս կետը հաստատում է, որ ամուսնությունը उन է համարվում քաղաքացիական կացության ակտերից մեկը, որը ենթակա է պետական գրանցման:",
+    "ru": "Этот пункт устанавливает, что брак является одним из актов гражданского состояния, подлежащих государственной регистрации.",
+    "en": "This point establishes that marriage is one of the civil status acts subject to state registration."
+   }
+  },
+  {
+   "address": "233594:art49:p2",
+   "quote": "Քաղաքացիական կացության ակտերը գրանցում են քաղաքացիական կացության ակտերի գրանցման մարմինները` քաղաքացիական կացության ակտերի գրանցման մատյաններում (ակտերի գրքեր) համապատասխան գրառումներ կատարելու և այդ գրառումների հիման վրա քաղաքացիներին վկայականներ տալու միջոցով:",
+   "why": {
+    "hy": "Այս մասը սահմանում է գրանցման մեխանիզմը՝ գրառում կատարել ակտերի գրքում և տալ վկայական:",
+    "ru": "Эта часть определяет механизм регистрации: внесение записи в книгу актов и выдачу свидетельства.",
+    "en": "This part defines the registration mechanism: making an entry in the act book and issuing a certificate."
+   }
+  },
+  {
+   "address": "233594:art49:p4",
+   "quote": "Քաղաքացիական կացության ակտեր գրանցող մարմինները, այդ ակտերը գրանցելու, քաղաքացիական կացության ակտերի գրառումները փոփոխելու, վերականգնելու և չեղյալ հայտարարելու կարգը, ակտերի գրքերի ու վկայականների ձևերը, ինչպես նաև ակտերի գրքերի պահպանման կարգը և ժամկետները որոշվում են քաղաքացիական կացության ակտերի մասին օրենքով:",
+   "why": {
+    "hy": "Այս մասը հղում է կատարում քաղաքացիական կացության ակտերի մասին հատուկ օրենքի, որտեղ սահմանված են դիմման ձևը, қажет փաստաթղթերը և կարգը:",
+    "ru": "Эта часть ссылается на специальный закон об актах гражданского состояния, где установлены форма заявления, необходимые документы и порядок.",
+    "en": "This part refers to the special law on civil status acts, which prescribes the application form, required documents, and procedure."
+   }
+  }
+ ],
+ "practice": [],
+ "caveats": [
+  {
+   "hy": "Տրված նորմներում չկա տվյալ՝ ի՞նչ ακնկալված ձևով դիմում է պետք ներկայացնել, які փաստաթղթեր կցել, կամ якіք են ճիշտ քայլերը: Դրանք սահմանված են «Քաղաքացիական կացության ակտերի մասին» ՀՀ օրենքի, որը չկա տրված տեքստում:",
+   "ru": "В данных нормах нет сведений о том, в какой именно форме нужно подать заявление, какие документы приложить или какие именно шаги предпринять. Они определены Законом Армении «Об актах гражданского состояния», который отсутствует в приведенном тексте.",
+   "en": "The given norms do not specify the exact application form, required documents, or procedural steps. These are prescribed by the Law on Civil Status Acts of Armenia, which is not included in the provided text."
+  }
+ ],
+ "as_of": "2026-12-04",
+ "status": "auto_verified",
+ "fix_reasons": [],
+ "generated_by": "nvidia/nemotron-3-ultra-550b-a55b",
+ "reviewed_by": null,
+ "translation": "ai_unofficial"
+}

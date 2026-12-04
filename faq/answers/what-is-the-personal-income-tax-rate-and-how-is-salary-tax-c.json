@@ -4,7 +4,11 @@
   "tax",
   "personal-income-tax"
  ],
- "related": [],
+ "related": [
+  "how-can-i-get-an-income-tax-refund-and-what-application-is-n",
+  "how-to-reclaim-income-tax-when-buying-an-apartment-or-paying",
+  "who-must-file-an-income-declaration-and-in-which-cases"
+ ],
  "question": {
   "hy": "Ո՞րն է եկամտային հարկի դրույքաչափը և ինչպե՞ս հաշվարկել աշխատավարձի հարկը",
   "ru": "Какая ставка подоходного налога и как рассчитать налог с зарплаты?",

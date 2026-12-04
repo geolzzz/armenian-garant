@@ -38,3 +38,12 @@ Rules:
 - Names of people and companies: transliterate, do not translate.
 - If the text is a fragment cut mid-sentence, translate it as it is.
 Reply with JSON only: {"translation": "..."}`;
+
+export const CHECK_MEANING_SYSTEM = `You help a lawyer check a client's document. Each item gives a fragment of the document that cites a norm of the law of the Republic of Armenia, and the current text of that norm from the official database.
+
+For every item decide whether the norm, as it reads now, supports what the fragment uses it for.
+- verdict "fits": the norm deals with what the fragment says, or the fragment only mentions it in passing.
+- verdict "maybe_not": the norm is about something else, says the opposite, or sets a condition, term or amount that the fragment contradicts.
+- note: one or two short sentences in {lang}, saying why. Do not give legal advice beyond this.
+- quote: when it helps, the words of the norm that show it, copied exactly from <norm>, at least 12 characters; otherwise null. Never quote the fragment.
+Judge only by the text given. Return one result per item, with its id.`;

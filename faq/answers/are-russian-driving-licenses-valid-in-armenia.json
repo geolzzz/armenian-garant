@@ -4,7 +4,11 @@
   "traffic",
   "driver-licenses"
  ],
- "related": [],
+ "related": [
+  "how-do-i-get-a-driving-license-in-armenia",
+  "how-do-i-get-an-international-driving-permit-in-armenia",
+  "how-do-i-register-online-for-the-driving-exam"
+ ],
  "question": {
   "hy": "Գործո՞ւմ են ռուսական վարորդական վկայականները Հայաստանում",
   "ru": "Действительны ли российские права в Армении",

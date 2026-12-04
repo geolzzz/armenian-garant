@@ -4,7 +4,11 @@
   "court",
   "court-structure-locations"
  ],
- "related": [],
+ "related": [
+  "where-are-the-centre-and-nor-nork-first-instance-courts-loca",
+  "which-court-handles-bankruptcy-cases-and-where-is-it-located",
+  "where-is-the-shengavit-court-located-and-what-cases-does-it"
+ ],
  "question": {
   "hy": "Որտե՞ղ են գտնվում մարզերի դատարանները (Կոտայք, Լոռի, Շիրակ, Սյունիք, Տավուշ և այլն)",
   "ru": "Где находятся суды областей (Котайк, Лори, Ширак, Сюник, Тавуш и др.)?",

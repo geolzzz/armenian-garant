@@ -4,7 +4,10 @@
   "tax",
   "property-tax-real-estate-acquisition"
  ],
- "related": [],
+ "related": [
+  "what-taxes-and-fees-apply-when-buying-real-estate",
+  "what-property-tax-applies-to-electric-cars"
+ ],
  "question": {
   "hy": "Ինչպե՞ս է հաշվարկվում գույքահարկը և ե՞րբ է վճարման ժամկետը",
   "ru": "Как рассчитывается налог на имущество и когда срок уплаты?",

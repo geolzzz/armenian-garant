@@ -4,7 +4,10 @@
   "tax",
   "individual-entrepreneur-tax-regimes"
  ],
- "related": [],
+ "related": [
+  "how-is-turnover-tax-calculated",
+  "what-taxes-does-an-llc-pay-profit-tax-vat-turnover-tax"
+ ],
  "question": {
   "hy": "Ի՞նչ հարկեր է վճարում անհատ ձեռնարկատերը և ո՞ր հարկային ռեժիմն է ավելի շահավետ",
   "ru": "Какие налоги платит ИП в Армении и какой режим выбрать",

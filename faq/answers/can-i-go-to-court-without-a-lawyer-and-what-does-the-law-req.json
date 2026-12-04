@@ -4,7 +4,10 @@
   "court",
   "filing-lawsuit"
  ],
- "related": [],
+ "related": [
+  "what-is-the-state-duty-for-filing-a-claim-in-court",
+  "how-do-i-file-a-lawsuit-in-court-and-what-are-the-requiremen"
+ ],
  "question": {
   "hy": "Կարո՞ղ եմ դատարան դիմել առանց փաստաբանի, ի՞նչ է պահանջում օրենքը",
   "ru": "Можно ли обратиться в суд без адвоката и что требует закон?",

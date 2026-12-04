@@ -4,7 +4,10 @@
   "data",
   "legal-framework-supervision"
  ],
- "related": [],
+ "related": [
+  "what-liability-exists-for-violating-personal-data-legislatio",
+  "what-counts-as-personal-data-under-armenian-law"
+ ],
  "question": {
   "hy": "Ո՞ր մարմինն է վերահսկում անձնական տվյալների պաշտպանությունը և ի՞նչ է կարող անել",
   "ru": "Какой орган контролирует защиту персональных данных и каковы его полномочия?",

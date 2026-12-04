@@ -4,7 +4,10 @@
   "company",
   "registry-modifications-liquidation"
  ],
- "related": [],
+ "related": [
+  "how-to-check-company-or-sole-proprietor-data-in-the-state-re",
+  "how-do-i-suspend-a-sole-proprietorship-and-what-does-it-mean"
+ ],
  "question": {
   "hy": "Ինչպե՞ս դադարեցնել անհատ ձեռնարկատիրոջ գործունեությունը, և հնարավո՞ր է դա անել հեռակա",
   "ru": "Как закрыть ИП в Армении и можно ли это сделать удалённо?",

@@ -4,7 +4,10 @@
   "tax",
   "tax-administration-compliance-residency"
  ],
- "related": [],
+ "related": [
+  "what-penalty-applies-to-unpaid-or-late-paid-taxes",
+  "who-is-a-tax-resident-of-armenia-and-how-to-get-a-residency"
+ ],
  "question": {
   "hy": "Ի՞նչ հարկային հայտարարագիր պետք է ներկայացնեմ և ե՞րբ է վերջնաժամկետը",
   "ru": "Какую налоговую декларацию подавать и когда срок?",

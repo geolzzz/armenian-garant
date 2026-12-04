@@ -139,7 +139,9 @@ function unitOf(act: Act, article: StructureNode, levels: DocRef["levels"]): Uni
   const readings = [style, style === "old" ? "modern" : "old"] as const;
   let first: (Unit & { missing?: "part" | "point" }) | null = null;
   for (const s of readings) {
-    let { part, point } = partPoint(levels, s);
+    const pp = partPoint(levels, s);
+    const point = pp.point;
+    let part = pp.part;
     // A point of an article without numbered parts, or of the only part that has it.
     if (!part && point) {
       const parts = article.parts ?? [];

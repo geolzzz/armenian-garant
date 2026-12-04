@@ -191,3 +191,15 @@ export type TranslateEvent =
       t: "error";
       code: "not_configured" | "rate_limited" | "bad_request" | "failed";
     };
+
+export const CheckMeaningSchema = z.object({
+  items: z.array(
+    z.object({
+      id: z.string(),
+      verdict: z.enum(["fits", "maybe_not"]),
+      note: z.string(),
+      quote: z.string().nullable(),
+    }),
+  ),
+});
+export type CheckMeaning = z.infer<typeof CheckMeaningSchema>;

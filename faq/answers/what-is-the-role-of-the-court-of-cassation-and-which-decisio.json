@@ -4,7 +4,11 @@
   "court",
   "jurisdiction-specialized-courts"
  ],
- "related": [],
+ "related": [
+  "which-court-handles-my-case-how-do-i-determine-jurisdiction",
+  "what-cases-do-administrative-courts-hear-and-when-can-i-appl",
+  "on-what-grounds-does-the-court-of-cassation-accept-a-cassati"
+ ],
  "question": {
   "hy": "Ի՞նչ դեր ունի Վճռաբեկ դատարանը և ո՞ր որոշումներն են այնտեղ վիճարկվում",
   "ru": "Какова роль Кассационного суда и какие решения там обжалуются?",

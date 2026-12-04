@@ -4,7 +4,10 @@
   "labour",
   "sick-leave"
  ],
- "related": [],
+ "related": [
+  "how-is-annual-leave-pay-calculated",
+  "how-do-i-get-a-sick-leave-certificate"
+ ],
  "question": {
   "hy": "Ինչպե՞ս է վճարվում հիվանդության թերթիկը (բուժական արձակուրդը) Հայաստանում",
   "ru": "Как оплачивается больничный в Армении",

@@ -4,7 +4,10 @@
   "property",
   "lease-housing"
  ],
- "related": [],
+ "related": [
+  "what-is-a-rental-deposit-and-can-the-landlord-keep-it",
+  "is-it-mandatory-to-register-a-lease-agreement-with-the-cadas"
+ ],
  "question": {
   "hy": "Ինչպե՞ս կազմել բնակարանի վարձակալության պայմանագիր և ի՞նչ պետք է նշվի դրանում",
   "ru": "Как составить договор аренды квартиры и что в нём должно быть указано?",

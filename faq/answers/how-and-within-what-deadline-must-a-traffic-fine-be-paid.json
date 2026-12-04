@@ -4,7 +4,10 @@
   "traffic",
   "vehicle-registration-fines"
  ],
- "related": [],
+ "related": [
+  "how-is-vehicle-registration-done-in-armenia",
+  "what-is-the-fine-for-driving-without-a-license"
+ ],
  "question": {
   "hy": "Ինչպե՞ս և ե՞րբ վճարել ճանապարհային տուգանքը",
   "ru": "Как и в какой срок оплатить дорожный штраф",
