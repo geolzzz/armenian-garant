@@ -1,0 +1,78 @@
+{
+ "act_id": 233598,
+ "model": "z-ai/glm-5.3-flash",
+ "generated_at": "2026-12-04T01:37:06Z",
+ "source_fetched_at": "2026-12-03T14:36:17Z",
+ "status": "auto_verified",
+ "summary": {
+  "hy": "Օրենքը կարգավորում է տնտեսական մրցակցության և սպառողների շահերի պաշտպանության հարաբերությունները ՀՀ-ում։ Այն տարածվում է տնտեսավարող սուբյեկտների, պետական մարմինների և պաշտոնատար անձանց այն գործողությունների վրա, որոնք կարող են կանխել, սահմանափակել կամ արգելել մրցակցությունը կամ վնասել սպառողների շահերը, ներառյալ ՀՀ-ում ազդեցություն ունեցող օտարերկրյա սուբյեկտների գործողությունները։ Օրենքը սահմանում է հակամրցակցային համաձայնությունների, գործունեության համակարգման, մենաշնորհային կամ գերիշխող դիրքի, բանակցային ուժեղ դիրքի, համակենտրոնացումների, անբարեխիղճ մրցակցության և պետական օժանդակության արգելքներն ու կանոնները։ Կարգավորման և վերահսկողության լիազորություններն իրականացնում է Հանձնաժողովը, որի կարգավիճակը, կազմը, լիազորությունները, ստուգումների և վարչական վարույթի կարգը նույնպես սահմանված են օրենքով։ Որոշ հարաբերություններ բացառվում են՝ ԵԱՏՄ միասնական կանոններով կարգավորվող անդրսահմանային շուկաները, ինչպես նաև Կենտրոնական բանկի և Հանրային ծառայությունները կարգավորող հանձնաժողովի իրավասությանը վերապահված ոլորտները։",
+  "ru": "Закон регулирует отношения в сфере экономической конкуренции и защиты интересов потребителей в РА. Он распространяется на действия, поведение или акты хозяйствующих субъектов, государственных органов и их должностных лиц, которые могут препятствовать, ограничивать или запрещать конкуренцию либо наносить вред интересам потребителей, включая действия иностранных субъектов, влияющие на рынок РА. Закон устанавливает запреты и правила в отношении антиконкурентных соглашений, координации экономической деятельности, монопольного или доминирующего положения, переговорной сильной позиции, концентраций, недобросовестной конкуренции и государственной помощи. Функции регулирования и контроля осуществляет Комиссия, статус, состав, полномочия, порядок проверок и административного производства которой также определены законом. Из сферы действия исключены трансграничные рынки, регулируемые едиными правилами ЕАЭС, а также сферы, отнесенные к компетенции Центрального банка и Комиссии по регулированию общественных услуг.",
+  "en": "The law regulates economic competition and consumer interest protection relations in the RA. It applies to actions, conduct or acts of economic entities, state bodies and their officials that may prevent, restrict or prohibit competition or harm consumer interests, including actions of foreign entities affecting the RA market. The law establishes prohibitions and rules on anticompetitive agreements, coordination of economic activity, monopoly or dominant position, strong negotiating position, concentrations, unfair competition and state aid. Regulation and control functions are performed by the Commission, whose status, composition, powers, inspection and administrative proceedings procedures are also defined by the law. Certain relations are excluded: transboundary markets governed by unified EAEU rules and areas within the competence of the Central Bank and the Public Services Regulatory Commission."
+ },
+ "key_articles": [
+  {
+   "article": "5",
+   "why": {
+    "hy": "Հակամրցակցային համաձայնությունների սահմանում և արգելում",
+    "ru": "Определение и запрет антиконкурентных соглашений",
+    "en": "Definition and prohibition of anticompetitive agreements"
+   }
+  },
+  {
+   "article": "7",
+   "why": {
+    "hy": "Մենաշնորհ կամ գերիշխող դիրքի չափանիշները",
+    "ru": "Критерии монопольного или доминирующего положения",
+    "en": "Criteria for monopoly or dominant position"
+   }
+  },
+  {
+   "article": "15",
+   "why": {
+    "hy": "Հայտարարագրման ենթակա համակենտրոնացումը",
+    "ru": "Концентрации, подлежащие уведомлению",
+    "en": "Concentrations subject to notification"
+   }
+  },
+  {
+   "article": "16",
+   "why": {
+    "hy": "Անբարեխիղճ մրցակցության ընդհանուր սահմանումը",
+    "ru": "Общее определение недобросовестной конкуренции",
+    "en": "General definition of unfair competition"
+   }
+  },
+  {
+   "article": "37",
+   "why": {
+    "hy": "Հանձնաժողովի լիազորությունները",
+    "ru": "Полномочия Комиссии",
+    "en": "Powers of the Commission"
+   }
+  },
+  {
+   "article": "69",
+   "why": {
+    "hy": "Հայտարարագրված համակենտրոնացման գնահատումը",
+    "ru": "Оценка уведомленной концентрации",
+    "en": "Assessment of notified concentration"
+   }
+  },
+  {
+   "article": "92",
+   "why": {
+    "hy": "Իրավախախտումների համար կիրառվող պատասխանատվության միջոցները",
+    "ru": "Меры ответственности за нарушения",
+    "en": "Liability measures for violations"
+   }
+  },
+  {
+   "article": "93",
+   "why": {
+    "hy": "Տուգանքների չափերը",
+    "ru": "Размеры штрафов",
+    "en": "Amounts of fines"
+   }
+  }
+ ]
+}
