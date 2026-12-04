@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T14:30:02+00:00",
+ "generated_at": "2026-12-04T23:52:10+00:00",
  "generated_by": "nvidia/nemotron-3-ultra-550b-a55b",
  "questions": 309,
  "spheres": [
@@ -14,9 +14,9 @@
     {
      "id": "employment-contract",
      "title": {
-      "hy": "Աշխատավարձային պայմանագիր՝ կնքում և տեսակներ",
+      "hy": "Աշխատանքային պայմանագիր՝ կնքում և տեսակներ",
       "ru": "Трудовой договор: заключение и виды",
-      "en": "Employment Contract: Conclusion and Types"
+      "en": "Employment contract: conclusion and types"
      },
      "questions": [
       "what-must-an-employment-contract-contain-and-how-is-it-concl",
@@ -33,7 +33,7 @@
     {
      "id": "termination",
      "title": {
-      "hy": "Աշխատավարձային պայմանագրի դադարեցում",
+      "hy": "Աշխատանքային պայմանագրի լուծում",
       "ru": "Прекращение трудового договора",
       "en": "Termination of Employment Contract"
      },
@@ -49,7 +49,7 @@
     {
      "id": "working-time-leave",
      "title": {
-      "hy": "Աշխատանքային ժամանակ և հանգստի իրավունք",
+      "hy": "Աշխատաժամանակ և հանգստի ժամանակ",
       "ru": "Рабочее время и право на отдых",
       "en": "Working Time and Leave Entitlements"
      },
@@ -65,7 +65,7 @@
     {
      "id": "sick-leave",
      "title": {
-      "hy": "Թվական անհաջողություն և հիվանդական թերթ",
+      "hy": "Ժամանակավոր անաշխատունակություն",
       "ru": "Временная нетрудоспособность и больничный лист",
       "en": "Temporary Disability and Sick Leave"
      },
@@ -77,7 +77,7 @@
     {
      "id": "remote-work",
      "title": {
-      "hy": "Տարածված աշխատանք",
+      "hy": "Հեռավար աշխատանք",
       "ru": "Удаленная работа",
       "en": "Remote Work"
      },
@@ -89,7 +89,7 @@
     {
      "id": "employee-documentation",
      "title": {
-      "hy": "Աշխատավարձային փաստաթղթեր և գրանցում",
+      "hy": "Աշխատանքային փաստաթղթեր և հաշվառում",
       "ru": "Трудовые документы и регистрация",
       "en": "Employee Documentation and Registration"
      },
@@ -102,7 +102,7 @@
     {
      "id": "wages-guarantees",
      "title": {
-      "hy": "Աշխատավարձ և սոցիալական երաշխիքներ",
+      "hy": "Աշխատավարձ և երաշխիքներ",
       "ru": "Заработная плата и социальные гарантии",
       "en": "Wages and Social Guarantees"
      },
@@ -115,7 +115,7 @@
     {
      "id": "disputes-liability",
      "title": {
-      "hy": "Աշխատավարձային վեճեր, պատասխանատվություն և դիսցիպլին",
+      "hy": "Աշխատանքային վեճեր, պատասխանատվություն և կարգապահություն",
       "ru": "Трудовые споры, ответственность и дисциплина",
       "en": "Labor Disputes, Liability and Discipline"
      },
@@ -129,9 +129,9 @@
     {
      "id": "collective-pension",
      "title": {
-      "hy": "Կոլեկտիվ պայմանագրեր և пенսիոնный տարիքի",
+      "hy": "Կոլեկտիվ պայմանագրեր և կենսաթոշակային տարիք",
       "ru": "Коллективные договоры и пенсионный возраст",
-      "en": "Collective Agreements and Retirement Age"
+      "en": "Collective agreements and retirement age"
      },
      "questions": [
       "what-is-a-collective-labour-agreement-and-who-concludes-it",
@@ -141,7 +141,7 @@
     {
      "id": "general-provisions",
      "title": {
-      "hy": "Ընդհանուր դրույթներ և Աշխատավարձային կոդեքս",
+      "hy": "Ընդհանուր դրույթներ և Աշխատանքային օրենսգիրք",
       "ru": "Общие положения и Трудовой кодекс",
       "en": "General Provisions and Labor Code"
      },
@@ -161,48 +161,118 @@
    },
    "children": [
     {
-     "id": "foreigners-other",
+     "id": "temporary-residence-permit",
      "title": {
-      "hy": "Այլ հարցեր",
-      "ru": "Другие вопросы",
-      "en": "Other questions"
+      "hy": "Ժամանակավոր կացության կարգավիճակ",
+      "ru": "Временный вид на жительство",
+      "en": "Temporary Residence Permit"
      },
      "questions": [
       "how-can-i-get-a-temporary-residence-permit-in-armenia-and-wh",
-      "how-to-get-armenian-citizenship-by-naturalization-and-how-ma",
       "what-documents-are-needed-to-obtain-a-residence-permit-in-ar",
-      "how-do-i-get-a-work-permit-in-armenia",
-      "how-do-i-register-my-residence-at-an-apartment-address-in-th",
-      "can-a-foreigner-buy-an-apartment-in-armenia-without-citizens",
-      "how-long-can-i-stay-in-armenia-without-a-visa",
-      "how-do-i-get-a-social-card-in-armenia-and-what-is-it-for",
-      "what-documents-are-needed-to-apply-for-armenian-citizenship",
-      "what-is-a-permanent-residence-permit-in-armenia-and-how-to-g",
       "how-much-does-a-residence-permit-in-armenia-cost",
       "how-long-is-a-residence-permit-valid-in-armenia-and-how-long",
-      "what-is-the-difference-between-temporary-permanent-and-speci",
       "can-i-apply-for-residence-status-online-and-track-the-applic",
-      "do-russian-citizens-need-a-work-permit-in-armenia",
       "how-to-book-an-appointment-to-submit-a-residence-permit-appl",
-      "how-can-foreigners-marry-in-armenia",
       "how-do-i-renew-a-residence-permit-in-armenia",
-      "can-i-get-residence-status-in-armenia-through-investment",
-      "can-i-get-armenian-citizenship-by-origin-or-by-birth",
-      "can-i-get-armenian-citizenship-through-marriage",
-      "what-rights-do-armenian-citizenship-and-residence-status-giv",
-      "how-can-i-apply-for-armenian-citizenship-online",
-      "how-do-i-get-a-visa-to-visit-armenia",
       "can-i-get-a-residence-permit-in-armenia-without-a-foreign-pa",
-      "can-i-get-a-residence-permit-in-armenia-by-registering-as-a",
       "what-rights-does-a-residence-permit-in-armenia-give",
       "what-can-i-do-if-my-residence-status-application-is-rejected",
-      "what-is-the-fee-and-processing-time-for-an-armenian-citizens",
-      "what-changes-were-made-to-the-law-on-foreigners-and-how-do-t",
-      "how-does-a-foreigner-register-at-their-place-of-residence-in",
-      "can-i-get-a-residence-permit-in-armenia-by-buying-real-estat",
       "can-i-get-a-residence-permit-in-armenia-based-on-registered",
-      "can-i-get-a-residence-permit-in-armenia-based-on-work",
+      "can-i-get-a-residence-permit-in-armenia-based-on-work"
+     ]
+    },
+    {
+     "id": "permanent-special-residence-permit",
+     "title": {
+      "hy": "Մշտական և հատուկ կացության կարգավիճակ",
+      "ru": "Постоянный и специальный виды на жительство",
+      "en": "Permanent and Special Residence Permits"
+     },
+     "questions": [
+      "what-is-a-permanent-residence-permit-in-armenia-and-how-to-g",
+      "what-is-the-difference-between-temporary-permanent-and-speci",
+      "can-i-get-residence-status-in-armenia-through-investment",
+      "can-i-get-a-residence-permit-in-armenia-by-buying-real-estat"
+     ]
+    },
+    {
+     "id": "work-permit-business-immigration",
+     "title": {
+      "hy": "Աշխատանքի թույլտվություն և բիզնես-իմմիգրացիա",
+      "ru": "Разрешение на работу и бизнес-иммиграция",
+      "en": "Work Permit and Business Immigration"
+     },
+     "questions": [
+      "how-do-i-get-a-work-permit-in-armenia",
+      "do-russian-citizens-need-a-work-permit-in-armenia",
+      "can-i-get-a-residence-permit-in-armenia-by-registering-as-a"
+     ]
+    },
+    {
+     "id": "citizenship-acquisition",
+     "title": {
+      "hy": "Քաղաքացիության ձեռքբերում",
+      "ru": "Приобретение гражданства",
+      "en": "Citizenship Acquisition"
+     },
+     "questions": [
+      "how-to-get-armenian-citizenship-by-naturalization-and-how-ma",
+      "what-documents-are-needed-to-apply-for-armenian-citizenship",
+      "can-i-get-armenian-citizenship-by-origin-or-by-birth",
+      "can-i-get-armenian-citizenship-through-marriage",
+      "how-can-i-apply-for-armenian-citizenship-online",
+      "what-is-the-fee-and-processing-time-for-an-armenian-citizens",
       "is-armenian-citizenship-available-through-investment"
+     ]
+    },
+    {
+     "id": "visa-entry-registration",
+     "title": {
+      "hy": "Վիզա, մուտք և գրանցում",
+      "ru": "Виза, въезд и регистрация",
+      "en": "Visa, Entry and Registration"
+     },
+     "questions": [
+      "how-do-i-register-my-residence-at-an-apartment-address-in-th",
+      "how-long-can-i-stay-in-armenia-without-a-visa",
+      "how-do-i-get-a-visa-to-visit-armenia",
+      "how-does-a-foreigner-register-at-their-place-of-residence-in"
+     ]
+    },
+    {
+     "id": "property-investment-immigration",
+     "title": {
+      "hy": "Անշարժ գույք և ներդրումային իմմիգրացիա",
+      "ru": "Недвижимость и инвестиционная иммиграция",
+      "en": "Property and Investment Immigration"
+     },
+     "questions": [
+      "can-a-foreigner-buy-an-apartment-in-armenia-without-citizens"
+     ]
+    },
+    {
+     "id": "rights-status-social",
+     "title": {
+      "hy": "Իրավունքներ, կարգավիճակ և սոցիալական հարցեր",
+      "ru": "Права, статус и социальные вопросы",
+      "en": "Rights, Status and Social Matters"
+     },
+     "questions": [
+      "how-do-i-get-a-social-card-in-armenia-and-what-is-it-for",
+      "how-can-foreigners-marry-in-armenia",
+      "what-rights-do-armenian-citizenship-and-residence-status-giv"
+     ]
+    },
+    {
+     "id": "digital-procedures-legislative-changes",
+     "title": {
+      "hy": "Թվային ընթացակարգեր և օրենսդրական փոփոխություններ",
+      "ru": "Цифровые процедуры и законодательные изменения",
+      "en": "Digital Procedures and Legislative Changes"
+     },
+     "questions": [
+      "what-changes-were-made-to-the-law-on-foreigners-and-how-do-t"
      ]
     }
    ]
@@ -218,7 +288,7 @@
     {
      "id": "registration-companies-ip",
      "title": {
-      "hy": "Ընկերությունների և ԻՓ-ի գրանցում",
+      "hy": "Ընկերությունների և անհատ ձեռնարկատերերի գրանցում",
       "ru": "Регистрация компаний и ИП",
       "en": "Registration of Companies and Individual Entrepreneurs"
      },
@@ -236,7 +306,7 @@
     {
      "id": "legal-forms-capital",
      "title": {
-      "hy": "Հրավիրական ձևեր և կապիտալ",
+      "hy": "Կազմակերպաիրավական ձևեր և կապիտալ",
       "ru": "Правовые формы и капитал",
       "en": "Legal Forms and Capital"
      },
@@ -267,7 +337,7 @@
     {
      "id": "operations-compliance",
      "title": {
-      "hy": "Գործունեություն, համապատասխանություն և բանկային ծառայություն",
+      "hy": "Գործունեություն, համապատասխանություն և բանկային սպասարկում",
       "ru": "Деятельность, соответствие и банковское обслуживание",
       "en": "Operations, Compliance and Banking"
      },
@@ -282,7 +352,7 @@
     {
      "id": "registry-modifications-liquidation",
      "title": {
-      "hy": "Րեեստր, փոփոխություններ և լիկվիդացում",
+      "hy": "Ռեգիստր, փոփոխություններ և լուծարում",
       "ru": "Реестр, изменения и ликвидация",
       "en": "Registry, Modifications and Liquidation"
      },
@@ -306,7 +376,7 @@
     {
      "id": "individual-entrepreneur-tax-regimes",
      "title": {
-      "hy": "ԻՓ-ի հարկային ռեժիմներ",
+      "hy": "Անհատ ձեռնարկատերերի հարկման համակարգեր",
       "ru": "Налоговые режимы ИП",
       "en": "Individual Entrepreneur Tax Regimes"
      },
@@ -321,7 +391,7 @@
     {
      "id": "corporate-profit-tax-dividends",
      "title": {
-      "hy": "Կորպորատիվ եկամուտի հարկ և դիվիդենդներ",
+      "hy": "Շահութահարկ և շահաբաժիններ",
       "ru": "Налог на прибыль организаций и дивиденды",
       "en": "Corporate Profit Tax & Dividends"
      },
@@ -335,8 +405,8 @@
     {
      "id": "value-added-tax",
      "title": {
-      "hy": "Արժեքի ավելացումի հարկ (ԱԱՀ)",
-      "ru": "НДС (Налог на добавленную стоимость)",
+      "hy": "Ավելացված արժեքի հարկ (ԱԱՀ)",
+      "ru": "Налог на добавленную стоимость (НДС)",
       "en": "Value Added Tax (VAT)"
      },
      "questions": [
@@ -355,8 +425,8 @@
     {
      "id": "personal-income-tax",
      "title": {
-      "hy": "Ֆիզիկական անձանց եկամուտի հարկ",
-      "ru": "НДФЛ (Подоходный налог физлиц)",
+      "hy": "Եկամտային հարկ",
+      "ru": "Подоходный налог",
       "en": "Personal Income Tax"
      },
      "questions": [
@@ -372,7 +442,7 @@
     {
      "id": "property-tax-real-estate-acquisition",
      "title": {
-      "hy": "Իրավունքի հարկ և բնականակիրի ձեռքբերում",
+      "hy": "Գույքահարկ և անշարժ գույքի ձեռքբերում",
       "ru": "Налог на имущество и приобретение недвижимости",
       "en": "Property Tax & Real Estate Acquisition"
      },
@@ -386,7 +456,7 @@
     {
      "id": "tax-administration-compliance-residency",
      "title": {
-      "hy": "Հարկային կառավարում, համապատասխանություն և ռեզիդենտություն",
+      "hy": "Հարկային վարչարարություն և ռեզիդենտություն",
       "ru": "Налоговое администрирование, соблюдение и резидентность",
       "en": "Tax Administration, Compliance & Residency"
      },
@@ -401,9 +471,9 @@
     {
      "id": "customs-state-duties",
      "title": {
-      "hy": "Գումրքային հարկեր և պետական пошлины",
-      "ru": "Таможенные пошлины и государственные пошлины",
-      "en": "Customs & State Duties"
+      "hy": "Մաքսատուրքեր և պետական տուրքեր",
+      "ru": "Таможенные и государственные пошлины",
+      "en": "Customs and state duties"
      },
      "questions": [
       "how-do-i-clear-customs-when-importing-a-car-into-armenia",
@@ -424,7 +494,7 @@
     {
      "id": "lease-housing",
      "title": {
-      "hy": "Բնավարձում բնակարան",
+      "hy": "Բնակարանի վարձակալություն",
       "ru": "Аренда жилья",
       "en": "Lease of Housing"
      },
@@ -437,7 +507,7 @@
     {
      "id": "purchase-sale",
      "title": {
-      "hy": "Անշարժ գույքի վաճառք-գնում",
+      "hy": "Անշարժ գույքի առուվաճառք",
       "ru": "Купля-продажа недвижимости",
       "en": "Purchase and Sale of Real Estate"
      },
@@ -450,7 +520,7 @@
     {
      "id": "other-acquisition",
      "title": {
-      "hy": "Այլ ձեռք բերման հիմքեր",
+      "hy": "Ձեռքբերման այլ հիմքեր",
       "ru": "Другие основания приобретения",
       "en": "Other Modes of Acquisition"
      },
@@ -480,7 +550,7 @@
     {
      "id": "multi-apartment-regulation",
      "title": {
-      "hy": "Բազմաբնակավան տան կարգավորման և կապված ծառայությունների",
+      "hy": "Բազմաբնակարան շենքերի կառավարում և հարակից ծառայություններ",
       "ru": "Регулирование многоквартирных домов и смежных услуг",
       "en": "Regulation of Multi-Apartment Buildings and Related Services"
      },
@@ -504,7 +574,7 @@
     {
      "id": "marriage-registration",
      "title": {
-      "hy": "Ամուսնականության գրանցում",
+      "hy": "Ամուսնության գրանցում",
       "ru": "Регистрация брака",
       "en": "Marriage Registration"
      },
@@ -518,7 +588,7 @@
     {
      "id": "divorce-alimony",
      "title": {
-      "hy": "Ավհերություն և ալիմենտներ",
+      "hy": "Ամուսնալուծություն և ալիմենտ",
       "ru": "Развод и алименты",
       "en": "Divorce and Alimony"
      },
@@ -537,7 +607,7 @@
     {
      "id": "children-guardianship",
      "title": {
-      "hy": "Երեխաներ և օպեկա",
+      "hy": "Երեխաներ և խնամակալություն",
       "ru": "Дети и опека",
       "en": "Children and Guardianship"
      },
@@ -550,7 +620,7 @@
     {
      "id": "inheritance-by-will",
      "title": {
-      "hy": "Արձանագրություն վասիով",
+      "hy": "Ժառանգություն ըստ կտակի",
       "ru": "Наследование по завещанию",
       "en": "Inheritance by Will"
      },
@@ -565,7 +635,7 @@
     {
      "id": "inheritance-by-law",
      "title": {
-      "hy": "Արձանագրություն օրենքի համաձայն",
+      "hy": "Ժառանգություն ըստ օրենքի",
       "ru": "Наследование по закону",
       "en": "Inheritance by Law"
      },
@@ -593,7 +663,7 @@
     {
      "id": "return-of-goods",
      "title": {
-      "hy": "Ապրանքի վերադարձ և վճարման վերադարձ",
+      "hy": "Ապրանքի և գումարի վերադարձ",
       "ru": "Возврат товара и возврат средств",
       "en": "Return of goods and refund"
      },
@@ -605,7 +675,7 @@
     {
      "id": "shared-construction-and-trade-rules",
      "title": {
-      "hy": "Կիսածաշինական կառուցում և վաճառքի կանոնների փոփոխություններ",
+      "hy": "Բաժնային շինարարություն և առևտրի կանոնների փոփոխություններ",
       "ru": "Долевое строительство и изменения в правилах торговли",
       "en": "Shared construction and changes in trade rules"
      },
@@ -628,7 +698,7 @@
     {
      "id": "bankruptcy",
      "title": {
-      "hy": "Բանկրոտություն",
+      "hy": "Սնանկություն",
       "ru": "Банкротство",
       "en": "Bankruptcy"
      },
@@ -643,7 +713,7 @@
     {
      "id": "enforcement-proceedings",
      "title": {
-      "hy": "Պարտադիր կատարում",
+      "hy": "Հարկադիր կատարում",
       "ru": "Принудительное исполнение",
       "en": "Enforcement Proceedings"
      },
@@ -658,7 +728,7 @@
     {
      "id": "specific-debts",
      "title": {
-      "hy": "Կոնկրետ պարտքի տեսակներ",
+      "hy": "Պարտքերի առանձին տեսակներ",
       "ru": "Конкретные виды долгов",
       "en": "Specific Debt Types"
      },
@@ -675,7 +745,7 @@
     {
      "id": "credit-relations",
      "title": {
-      "hy": "Կրեդիտային հարաբերություններ",
+      "hy": "Վարկային հարաբերություններ",
       "ru": "Кредитные отношения",
       "en": "Credit Relations"
      },
@@ -700,7 +770,7 @@
     {
      "id": "driver-licenses",
      "title": {
-      "hy": "Վարելու թույլտվություններ",
+      "hy": "Վարորդական վկայականներ",
       "ru": "Водительские права",
       "en": "Driver's Licenses"
      },
@@ -718,7 +788,7 @@
     {
      "id": "osago-accidents",
      "title": {
-      "hy": "ՕՍԱԳՕ և ճանապարհային վթարներ",
+      "hy": "ԱՊՊԱ և ճանապարհատրանսպորտային պատահարներ",
       "ru": "ОСАГО и ДТП",
       "en": "OSAGO and Traffic Accidents"
      },
@@ -733,7 +803,7 @@
     {
      "id": "vehicle-registration-fines",
      "title": {
-      "hy": "Տրանսպորտի գրանցում և ճանապարհային տրամադրանքներ",
+      "hy": "Տրանսպորտային միջոցների հաշվառում և տուգանքներ",
       "ru": "Регистрация транспортных средств и дорожные штрафы",
       "en": "Vehicle Registration and Road Fines"
      },
@@ -756,7 +826,7 @@
     {
      "id": "legal-framework-supervision",
      "title": {
-      "hy": "Օրենսդրական հիմք և εποպτεία",
+      "hy": "Իրավական հիմքեր և վերահսկողություն",
       "ru": "Правовая основа и надзор",
       "en": "Legal framework and supervision"
      },
@@ -770,7 +840,7 @@
     {
      "id": "data-subject-rights-sensitive-data",
      "title": {
-      "hy": "Տվյալների սուբյեկտի իրավունքները և տրամադրական տվյալները",
+      "hy": "Տվյալների սուբյեկտի իրավունքներ և հատուկ կատեգորիայի տվյալներ",
       "ru": "Права субъекта данных и чувствительные данные",
       "en": "Data subject rights and sensitive data"
      },
@@ -783,7 +853,7 @@
     {
      "id": "controller-obligations",
      "title": {
-      "hy": "Տվյալների օպերատորի պարտավորությունները",
+      "hy": "Տվյալներ մշակողի պարտականությունները",
       "ru": "Обязанности оператора персональных данных",
       "en": "Data controller obligations"
      },
@@ -806,7 +876,7 @@
     {
      "id": "court-structure-locations",
      "title": {
-      "hy": "Դատարանների դիրքերը և կապերը",
+      "hy": "Դատարանների հասցեներ և կոնտակտներ",
       "ru": "Расположение судов и контакты",
       "en": "Court Locations & Contacts"
      },
@@ -822,9 +892,9 @@
     {
      "id": "jurisdiction-specialized-courts",
      "title": {
-      "hy": "Դատավարության առարկաներ և специализирован դատարաններ",
+      "hy": "Ընդդատություն և մասնագիտացված դատարաններ",
       "ru": "Подсудность и специализированные суды",
-      "en": "Jurisdiction & Specialized Courts"
+      "en": "Jurisdiction and specialised courts"
      },
      "questions": [
       "which-court-handles-my-case-how-do-i-determine-jurisdiction",
@@ -839,7 +909,7 @@
     {
      "id": "constitutional-court",
      "title": {
-      "hy": "Հիմնադրամային դատարան",
+      "hy": "Սահմանադրական դատարան",
       "ru": "Конституционный суд",
       "en": "Constitutional Court"
      },
@@ -852,7 +922,7 @@
     {
      "id": "court-administration",
      "title": {
-      "hy": "Դատարանների վարչավորումը",
+      "hy": "Դատարանների աշխատանքի կազմակերպում",
       "ru": "Организация работы суда",
       "en": "Court Administration"
      },
@@ -865,7 +935,7 @@
     {
      "id": "filing-lawsuit",
      "title": {
-      "hy": "Իսկի ներկայացում և гражданական գործընթաց",
+      "hy": "Հայցի ներկայացում և քաղաքացիական դատավարություն",
       "ru": "Подача иска и гражданский процесс",
       "en": "Filing a Lawsuit"
      },
@@ -882,7 +952,7 @@
     {
      "id": "appeal-cassation",
      "title": {
-      "hy": "Ապելյացիոն և կասացիոն գործընթաց",
+      "hy": "Վերաքննություն և վճռաբեկություն",
       "ru": "Апелляция и кассация",
       "en": "Appeal & Cassation"
      },
@@ -900,8 +970,8 @@
     {
      "id": "administrative-court",
      "title": {
-      "hy": "Ադմինիստրատիվ դատարանություն",
-      "ru": "Административный судопроизводство",
+      "hy": "Վարչական դատավարություն",
+      "ru": "Административное судопроизводство",
       "en": "Administrative Court Procedure"
      },
      "questions": [
@@ -916,9 +986,9 @@
     {
      "id": "state-duties",
      "title": {
-      "hy": "Դржаվային пошлиններ և դատարանային ծախսեր",
+      "hy": "Պետական տուրք և դատական ծախսեր",
       "ru": "Госпошлины и судебные издержки",
-      "en": "State Duties & Fees"
+      "en": "State duties and court costs"
      },
      "questions": [
       "how-and-where-do-i-pay-the-state-duty-and-what-receipt-is-ne",
@@ -930,7 +1000,7 @@
     {
      "id": "legislative-changes",
      "title": {
-      "hy": "Վերջին օրենսդրական փոփոխությունները",
+      "hy": "Վերջին օրենսդրական փոփոխություններ",
       "ru": "Недавние законодательные изменения",
       "en": "Recent Legislative Changes"
      },
@@ -955,7 +1025,7 @@
     {
      "id": "licensing-permits-state-duties",
      "title": {
-      "hy": "Լիցենզირում, թույլտվություններ և պետական пошлиներ",
+      "hy": "Լիցենզավորում, թույլտվություններ և պետական տուրքեր",
       "ru": "Лицензирование, разрешения и госпошлины",
       "en": "Licensing, permits and state duties"
      },
@@ -981,7 +1051,7 @@
     {
      "id": "public-administration-local-government",
      "title": {
-      "hy": "Հանրային կառավարում և տեղական ինքնավարում",
+      "hy": "Պետական կառավարում և տեղական ինքնակառավարում",
       "ru": "Государственное управление и местное самоуправление",
       "en": "Public administration and local self-government"
      },
@@ -995,7 +1065,7 @@
     {
      "id": "sectoral-legislation-amendments",
      "title": {
-      "hy": "Շահակային օրենսդրական փոփոխություններ",
+      "hy": "Ոլորտային օրենսդրական փոփոխություններ",
       "ru": "Отраслевые законодательные изменения",
       "en": "Sectoral legislation amendments"
      },
@@ -1009,7 +1079,7 @@
     {
      "id": "civil-transactions-social-security",
      "title": {
-      "hy": "Քաղաքացիական գործարքներ և սոցիալ ապահովության գործնական հարցեր",
+      "hy": "Քաղաքացիաիրավական գործարքներ և սոցիալական ապահովություն",
       "ru": "Гражданско-правовые сделки и практические вопросы соцобеспечения",
       "en": "Civil transactions and social security practical issues"
      },
@@ -1022,5 +1092,6 @@
     }
    ]
   }
- ]
+ ],
+ "titles_edited": "hy titles corrected by the editors (fix-review-01, B6): the model mixed scripts and words"
 }
