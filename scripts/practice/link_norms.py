@@ -57,10 +57,18 @@ CONSTITUTION = 102510
 OLD_CONSTITUTION = 75780  # 1995 Constitution as amended in 2005; renumbered by the 2015 reform
 
 
-def constitution(date: str | None, near: str = "") -> int:
+# The original 1995 text (before the amendments of 27.11.2005) is not in the ARLIS dump: references
+# of earlier decisions to it stay unlinked rather than pointing to an edition they did not cite.
+CONSTITUTION_2005_FROM = "2005-12-06"
+
+
+def constitution(date: str | None, near: str = "") -> int | None:
+    d = date or "9999"
+    if d < CONSTITUTION_2005_FROM:
+        return OLD_CONSTITUTION if re.search(r"2005\s+թվականի", near) else None
     if re.search(r"2005\s+թվականի|1995\s+թվականի|նախկին\s+խմբագրությամբ", near):
         return OLD_CONSTITUTION
-    return OLD_CONSTITUTION if (date or "9999") < "2015-12-22" else CONSTITUTION
+    return OLD_CONSTITUTION if d < "2015-12-22" else CONSTITUTION
 
 FOREIGN = re.compile(
     r"(?<!\w)(?:ռդ|ռֆ|ռուսաստանի|դաշնության|վրաստանի|ֆրանսիայի|գերմանիայի|բելառուսի|ղազախստանի|ուկրաինայի|լատվիայի|լիտվայի|էստոնիայի|մոլդովայի|ադրբեջանի)(?!\w)"
@@ -247,7 +255,8 @@ def find_refs(paragraphs: list[str], date: str | None, r: Resolver) -> list[dict
                     base = r.law(lm[-1].group(1), date)
                     gap_ok = True
             if base is None and re.search(r"սահմանադրությ\w*\s*(?:\([^)]*\)\s*)?$", lb):
-                base, gap_ok = constitution(date, lb), True
+                base = constitution(date, lb)
+                gap_ok = base is not None
             if base is None:
                 for alias, b in aliases.items():
                     if re.search(rf"(?<!\w){re.escape(alias)}\w*\s*$", lb):

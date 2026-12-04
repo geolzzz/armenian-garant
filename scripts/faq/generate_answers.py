@@ -113,12 +113,26 @@ def material(answer: dict) -> tuple[str, list[str], str, list[dict]]:
     return "\n\n".join(blocks), arts, prac, practice
 
 
+def repair_quote(address: str, quote: str) -> str | None:
+    """The exact span of the norm for a quote with a few one-letter slips (verify.repair_quote)."""
+    a = verify.parse_address(address)
+    act = verify.load_act(a[0]) if a else None
+    text = verify.norm_text(act, a[1], a[2], a[3]) if act and a[1] else None
+    return verify.repair_quote(quote, text) if text else None
+
+
 def problems(ans: dict, norm_texts: str, articles: list[str]) -> tuple[list[dict], list[str]]:
     """Kept norms and the list of problems found by the automatic check."""
     issues, kept = [], []
     for i, n in enumerate(ans.get("norms") or [], 1):
-        addr, quote = (n.get("address") or "").strip(), (n.get("quote") or "").strip()
+        # some models copy the address with its brackets from <norms>: "[233594:art15:p2]"
+        addr = re.sub(r"[\[\]\s]", "", n.get("address") or "")
+        quote = (n.get("quote") or "").strip()
         why = verify.check(addr, quote)
+        if why == "quote":
+            fixed = repair_quote(addr, quote)
+            if fixed and not verify.check(addr, fixed):
+                quote, why = fixed, None
         if not why and not any(verify.addressWithin(addr, a) for a in articles):
             why = "not_in_material"
         if why:
@@ -222,11 +236,13 @@ def generate(q: dict, tree_path: list[str], server: str, glossary_ru: Glossary, 
     if not isinstance(ans, dict):
         ans = {}
     kept, issues = problems(ans, norms, articles)
-    if issues:
+    for _attempt in range(2):
+        if not issues:
+            break
         fix = (user + "\n\nYour previous answer:\n" + json.dumps(ans, ensure_ascii=False) +
                "\n\nThe automatic check found these problems; return the corrected full JSON:\n- " + "\n- ".join(issues) +
                "\nQuotes must be copied exactly from the text after the address; amounts and terms only as written in a cited norm.")
-        ans2 = llm.chat_json(SYSTEM + glossary, fix, max_tokens=16000, effort="low")
+        ans2 = llm.chat_json(SYSTEM + glossary, fix, max_tokens=16000, effort="low", temperature=0.3 + 0.2 * _attempt)
         if isinstance(ans2, dict):
             kept2, issues2 = problems(ans2, norms, articles)
             if len(issues2) <= len(issues):
@@ -261,6 +277,8 @@ def fill_related() -> None:
         by_node.setdefault(tuple(path), []).append(qid)
     arts = {qid: {":".join(n["address"].split(":")[:2]) for n in d.get("norms", [])} for qid, d in docs.items()}
     for qid, d in docs.items():
+        if qid in paths:
+            d["tree_path"] = paths[qid]  # the tree may have been rebuilt after the answer
         rel = [x for x in by_node.get(tuple(paths.get(qid, [])), []) if x != qid and x in docs][:3]
         shared = sorted((x for x in docs if x != qid and x not in rel and arts[qid] & arts[x]),
                         key=lambda x: -len(arts[qid] & arts[x]))

@@ -1,6 +1,6 @@
 import "server-only";
 
-import { readdir, readFile } from "node:fs/promises";
+import { readRuntimeDir, readRuntimeFile } from "./runtime-fs";
 import path from "node:path";
 import { addressWithin, formatAddress, parseAddress } from "./address";
 import type {
@@ -48,7 +48,7 @@ function loadEditions(actId: number): Promise<EditionStoreFile | null> {
 
 async function readJson<T>(...segments: string[]): Promise<T | null> {
   try {
-    const raw = await readFile(path.join(DATA_DIR, ...segments), "utf8");
+    const raw = await readRuntimeFile(path.join(DATA_DIR, ...segments));
     return JSON.parse(raw) as T;
   } catch (err) {
     if ((err as NodeJS.ErrnoException).code === "ENOENT") return null;
@@ -58,7 +58,12 @@ async function readJson<T>(...segments: string[]): Promise<T | null> {
 
 const SAFE_ID = /^[\w-]+$/;
 const DECISION_ID = /^(cass|cc)-(\d{1,6})$/;
-const PROCESSED_PRACTICE = path.join(process.cwd(), "data", "processed", "practice");
+const PROCESSED_PRACTICE = path.join(
+  process.cwd(),
+  "data",
+  "processed",
+  "practice",
+);
 
 // The practice index and the positions are read once per process.
 let practiceIndexP: Promise<Map<string, DecisionListItem>> | null = null;
@@ -288,7 +293,7 @@ export const fileSource: DataSource = {
     if (!item) return null;
     try {
       const raw = JSON.parse(
-        await readFile(path.join(PROCESSED_PRACTICE, dir, `${n}.json`), "utf8"),
+        await readRuntimeFile(path.join(PROCESSED_PRACTICE, dir, `${n}.json`)),
       ) as Decision & { parties?: unknown; api_url?: unknown };
       delete raw.parties;
       delete raw.api_url;
@@ -450,7 +455,7 @@ export const fileSource: DataSource = {
   async getAiTranslationIndex(): Promise<Record<number, Lang[]>> {
     let names: string[] = [];
     try {
-      names = await readdir(path.join(DATA_DIR, "translations"));
+      names = await readRuntimeDir(path.join(DATA_DIR, "translations"));
     } catch (err) {
       if ((err as NodeJS.ErrnoException).code !== "ENOENT") throw err;
     }

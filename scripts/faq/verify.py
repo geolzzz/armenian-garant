@@ -101,6 +101,54 @@ def quote_matches(quote: str, text: str) -> bool:
     return True
 
 
+def _edit_distance(a: str, b: str, limit: int) -> int:
+    if abs(len(a) - len(b)) > limit:
+        return limit + 1
+    prev = list(range(len(b) + 1))
+    for i in range(1, len(a) + 1):
+        cur = [i]
+        for j in range(1, len(b) + 1):
+            cur.append(min(prev[j] + 1, cur[j - 1] + 1, prev[j - 1] + (a[i - 1] != b[j - 1])))
+        if min(cur) > limit:
+            return limit + 1
+        prev = cur
+    return prev[-1]
+
+
+def repair_quote(quote: str, text: str) -> str | None:
+    """Same as repairQuote in verify.ts: the exact span of the norm for a whole quote with a few
+    one-letter slips (at most one word in ten, digits and the negation չ- never differ)."""
+    q = re.sub(r'^[\s"]+|[\s"]+$', "", normalize(quote))
+    if len(q) < MIN_QUOTE or re.search(r"\.\.\.|…", q):
+        return None
+    qw = q.split(" ")
+    tw = re.sub(r"\s+", " ", text).strip().split(" ")
+    tn = [normalize(w) for w in tw]
+    if len(qw) < 3 or len(qw) > len(tw):
+        return None
+    allowed = max(1, len(qw) // 10)
+    strip = lambda w: re.sub(r'[":;,.)`]+$', "", re.sub(r'^["(]+', "", w))  # noqa: E731
+    for s in range(len(tw) - len(qw) + 1):
+        diff = 0
+        for k, a in enumerate(qw):
+            b = tn[s + k]
+            if a == b or ((k == 0 or k == len(qw) - 1) and strip(a) == strip(b)):
+                continue
+            if re.search(r"\d", a + b) or re.sub(r"^չ", "", a) == re.sub(r"^չ", "", b):
+                diff = allowed + 1
+                break
+            limit = 2 if max(len(a), len(b)) > 6 else 1
+            if _edit_distance(a, b, limit) > limit:
+                diff = allowed + 1
+                break
+            diff += 1
+            if diff > allowed:
+                break
+        if diff <= allowed:
+            return " ".join(tw[s : s + len(qw)])
+    return None
+
+
 def in_force(act, today: str) -> bool:
     if act.get("status") != "active":
         return False

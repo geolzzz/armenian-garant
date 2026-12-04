@@ -1,5 +1,13 @@
 @import "tailwindcss";
 
+/* Class names come from the code only: public/data holds tens of megabytes of law texts. */
+@source not "../public/data";
+@source not "../faq";
+@source not "../glossary";
+@source not "../prompts";
+@source not "../reports";
+@source not "../scripts";
+
 /* Dark mode follows data-theme on <html>, set before paint by ThemeScript. */
 @custom-variant dark (&:where([data-theme="dark"], [data-theme="dark"] *));
 

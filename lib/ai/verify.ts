@@ -2,6 +2,7 @@
 //   1. the address exists in the base;
 //   2. the quote is, after normalising spaces, quotes and dashes, a verbatim part of that norm's
 //      text (a quote cut with "…" must match fragment by fragment, in order);
+//      (a whole quote with a few one-letter slips is replaced by the exact span, see repairQuote);
 //   3. the act and this edition of it are in force, and the address is the original (Armenian)
 //      text, not a translation.
 // Citations that fail are dropped, and their markers are taken out of the explanation.
@@ -47,6 +48,72 @@ export function quoteMatches(quote: string, text: string): boolean {
     at = i + f.length;
   }
   return true;
+}
+
+/** Levenshtein distance, stopping early once it exceeds `max`. */
+function editDistance(a: string, b: string, max: number): number {
+  if (Math.abs(a.length - b.length) > max) return max + 1;
+  let prev = Array.from({ length: b.length + 1 }, (_, j) => j);
+  for (let i = 1; i <= a.length; i++) {
+    const cur = [i];
+    let best = i;
+    for (let j = 1; j <= b.length; j++) {
+      cur[j] = Math.min(
+        prev[j] + 1,
+        cur[j - 1] + 1,
+        prev[j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1),
+      );
+      best = Math.min(best, cur[j]);
+    }
+    if (best > max) return max + 1;
+    prev = cur;
+  }
+  return prev[b.length];
+}
+
+/**
+ * A model sometimes "corrects" the spelling of a source while copying it (հնգօրյա → հինգօրյա).
+ * When a whole (not cut) quote differs from a span of the norm only by such slips — same number
+ * of words, at most one word in ten differs, by one letter (two in words longer than six letters),
+ * every word with a digit is identical and no word differs only by the negation չ- — the quote is replaced by that span of the norm.
+ * What the user sees is still the verbatim text of the base; anything looser is rejected.
+ */
+export function repairQuote(quote: string, text: string): string | null {
+  const q = normalizeForQuote(quote).replace(/^[\s"]+|[\s"]+$/g, "");
+  if (q.length < MIN_QUOTE || /\.\.\.|…/.test(q)) return null;
+  const qw = q.split(" ");
+  const tw = text.replace(/\s+/g, " ").trim().split(" ");
+  const tn = tw.map(normalizeForQuote);
+  if (qw.length < 3 || qw.length > tw.length) return null;
+  const allowed = Math.max(1, Math.floor(qw.length / 10));
+  for (let s = 0; s + qw.length <= tw.length; s++) {
+    let diff = 0;
+    for (let k = 0; k < qw.length && diff <= allowed; k++) {
+      const a = qw[k];
+      const b = tn[s + k];
+      if (a === b) continue;
+      // The first and last word of the span may carry punctuation the quote dropped.
+      const strip = (w: string) => w.replace(/^["(]+|[":;,.)`]+$/g, "");
+      if ((k === 0 || k === qw.length - 1) && strip(a) === strip(b)) continue;
+      // Digits and the negation prefix չ- change the meaning, never a slip.
+      if (
+        /\d/.test(a) ||
+        /\d/.test(b) ||
+        a.replace(/^չ/, "") === b.replace(/^չ/, "")
+      ) {
+        diff = allowed + 1;
+        break;
+      }
+      const max = Math.max(a.length, b.length) > 6 ? 2 : 1;
+      if (editDistance(a, b, max) > max) {
+        diff = allowed + 1;
+        break;
+      }
+      diff++;
+    }
+    if (diff <= allowed) return tw.slice(s, s + qw.length).join(" ");
+  }
+  return null;
 }
 
 export type RejectReason = "address" | "quote" | "not_in_force" | "translation";
@@ -95,17 +162,22 @@ export async function verifyCitations(
       rejected.push({ n, address, reason: "not_in_force" });
       continue;
     }
-    if (!quoteMatches(c.quote, text)) {
-      rejected.push({ n, address, reason: "quote" });
-      continue;
+    let quote = c.quote;
+    if (!quoteMatches(quote, text)) {
+      const fixed = repairQuote(quote, text);
+      if (!fixed) {
+        rejected.push({ n, address, reason: "quote" });
+        continue;
+      }
+      quote = fixed;
     }
-    const key = `${address}|${normalizeForQuote(c.quote)}`;
+    const key = `${address}|${normalizeForQuote(quote)}`;
     if (seen.has(key)) continue;
     seen.add(key);
     kept.push({
       n,
       address,
-      quote: c.quote.replace(/\s+/g, " ").trim(),
+      quote: quote.replace(/\s+/g, " ").trim(),
       act,
       article: a.article,
       part: a.part,

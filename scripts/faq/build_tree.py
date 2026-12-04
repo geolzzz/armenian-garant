@@ -2,7 +2,8 @@
 
     NVIDIA_API_KEY=... python3 -m scripts.faq.build_tree [--top 400]
 
-The model groups the questions into spheres and topics, names every node in hy/ru/en; a topic with
+Spheres are the topics of step 10 (titles in hy/ru/en below); the model groups the questions of each
+sphere into topics and names them in hy/ru/en (one request per sphere); a topic with
 more than 15 questions is split into subtopics by a second request. Situations are the questions
 themselves (their ids). Output: faq/tree.json
   {"spheres": [{"id", "title": {hy,ru,en}, "children": [{"id", "title", "children"?: [...],
@@ -23,14 +24,30 @@ from scripts import llm
 REPO = Path(__file__).resolve().parents[2]
 FAQ = REPO / "faq"
 
-TREE_SYSTEM = """You organise frequent legal questions about the law of the Republic of Armenia into a tree of situations for a legal reference service, like the table of contents of a practical handbook: Sphere -> Topic -> Situation. A situation is one question.
+# Spheres are the topics of step 10; the model groups the questions of each sphere into topics.
+SPHERES = {
+    "labour": {"hy": "Աշխատանքային հարաբերություններ", "ru": "Трудовые отношения", "en": "Employment"},
+    "foreigners": {"hy": "Օտարերկրացիներ. կացություն, աշխատանք, քաղաքացիություն", "ru": "Иностранцы: ВНЖ, работа, гражданство", "en": "Foreigners: residence, work, citizenship"},
+    "company": {"hy": "Ընկերություններ և անհատ ձեռնարկատերեր", "ru": "Компании и ИП", "en": "Companies and sole entrepreneurs"},
+    "tax": {"hy": "Հարկեր", "ru": "Налоги", "en": "Taxes"},
+    "property": {"hy": "Անշարժ գույք և վարձակալություն", "ru": "Недвижимость и аренда", "en": "Real estate and lease"},
+    "family": {"hy": "Ընտանիք և ժառանգություն", "ru": "Семья и наследство", "en": "Family and inheritance"},
+    "consumer": {"hy": "Սպառողների իրավունքներ", "ru": "Права потребителей", "en": "Consumer rights"},
+    "debt": {"hy": "Պարտքեր և հարկադիր կատարում", "ru": "Долги и взыскание", "en": "Debts and enforcement"},
+    "traffic": {"hy": "Ճանապարհային երթևեկություն և ապահովագրություն", "ru": "Дороги, ДТП и страхование", "en": "Road traffic and insurance"},
+    "data": {"hy": "Անձնական տվյալներ", "ru": "Персональные данные", "en": "Personal data"},
+    "court": {"hy": "Դատարան և դատավարություն", "ru": "Суд и процесс", "en": "Courts and procedure"},
+    "other": {"hy": "Օրենսդրության վերջին փոփոխություններ և այլ հարցեր", "ru": "Новое в законодательстве и другие вопросы", "en": "Recent changes in legislation and other questions"},
+}
 
-You get numbered questions (Russian wording, with a rough topic label). Build the tree:
-- 6-14 spheres (for example: labour relations; foreigners: residence and work; companies and entrepreneurs; taxes; real estate and lease; family and inheritance; consumers; debts and enforcement; road traffic and insurance; personal data; courts and procedure).
-- In each sphere 3-15 topics; in each topic 3-15 questions where possible. Name the topics by the legal institution or life situation (for example "Dismissal", "Lease", "Turnover tax"), not by the type of question.
+TOPICS_SYSTEM = """You organise frequent legal questions about the law of the Republic of Armenia into the table of contents of a practical handbook: Sphere -> Topic -> Situation, where a situation is one question.
+
+You get the sphere and its numbered questions (Russian wording). Group them into topics:
+- 3-15 questions in a topic where possible; with fewer than 6 questions make one or two topics.
+- Name a topic by the legal institution or life situation (for example "Dismissal", "Lease of housing", "Turnover tax"), not by the type of question.
 - Every question goes to exactly one topic. Do not drop any.
-- Give each sphere and topic a short id of latin letters and hyphens (for example "labour", "dismissal") and a title in Armenian ("hy"), Russian ("ru") and English ("en").
-Reply with JSON only: {"spheres": [{"id": "...", "title": {"hy": "...", "ru": "...", "en": "..."}, "topics": [{"id": "...", "title": {"hy": "...", "ru": "...", "en": "..."}, "questions": [1, 2, 3]}]}]}"""
+- Give each topic a short id of latin letters and hyphens and a title in Armenian ("hy"), Russian ("ru") and English ("en").
+Reply with JSON only: {"topics": [{"id": "...", "title": {"hy": "...", "ru": "...", "en": "..."}, "questions": [1, 2, 3]}]}"""
 
 SPLIT_SYSTEM = """A topic of a legal handbook on Armenian law has too many questions. Split it into 2-6 subtopics of 3-15 questions each, by legal institution or life situation. Every question goes to exactly one subtopic. Give each subtopic an id (latin letters and hyphens) and a title in Armenian ("hy"), Russian ("ru") and English ("en").
 Reply with JSON only: {"subtopics": [{"id": "...", "title": {"hy": "...", "ru": "...", "en": "..."}, "questions": [1, 2]}]}"""
@@ -49,14 +66,11 @@ def main() -> int:
     ap.add_argument("--top", type=int, default=400)
     args = ap.parse_args()
     qs = json.loads((FAQ / "questions.json").read_text("utf-8"))["questions"][: args.top]
-    lines = [f"{i + 1}. [{q['topic']}] {q['question']['ru']}" for i, q in enumerate(qs)]
-    data = llm.chat_json(TREE_SYSTEM, "\n".join(lines), max_tokens=24000, effort="medium")
-    if not data or not data.get("spheres"):
-        print("the model returned no tree", file=sys.stderr)
-        return 1
+    by_sphere: dict[str, list[int]] = {}
+    for i, q in enumerate(qs):
+        by_sphere.setdefault(q["topic"] if q["topic"] in SPHERES else "other", []).append(i)
 
     placed: set[int] = set()
-    spheres = []
     used_ids: set[str] = set()
 
     def uniq(s: str) -> str:
@@ -66,38 +80,55 @@ def main() -> int:
         used_ids.add(out)
         return out
 
-    for sp in data["spheres"]:
-        if not title_ok(sp.get("title")):
-            continue
-        node = {"id": uniq(sp.get("id") or sp["title"]["en"]), "title": sp["title"], "children": []}
-        for tp in sp.get("topics", []):
-            nums = [int(x) - 1 for x in tp.get("questions", []) if str(x).isdigit() and 0 < int(x) <= len(qs)]
-            nums = [n for n in nums if n not in placed]
-            if not nums or not title_ok(tp.get("title")):
+    def ask(sphere: str):
+        nums = by_sphere[sphere]
+        lines = [f"{j + 1}. {qs[n]['question']['ru']}" for j, n in enumerate(nums)]
+        return llm.chat_json(TOPICS_SYSTEM, f"Sphere: {SPHERES[sphere]['ru']}\n\n" + "\n".join(lines), max_tokens=8000)
+
+    from concurrent.futures import ThreadPoolExecutor
+    order = [s for s in SPHERES if s in by_sphere]
+    with ThreadPoolExecutor(4) as ex:
+        replies = dict(zip(order, ex.map(ask, order)))
+
+    spheres = []
+    for sphere in order:
+        nums = by_sphere[sphere]
+        used_ids.add(sphere)
+        node = {"id": sphere, "title": SPHERES[sphere], "children": []}
+        got: set[int] = set()
+        for tp in (replies[sphere] or {}).get("topics", []):
+            ids = [nums[int(x) - 1] for x in tp.get("questions", []) if str(x).isdigit() and 0 < int(x) <= len(nums)]
+            ids = [n for n in ids if n not in got]
+            if not ids or not title_ok(tp.get("title")):
                 continue
-            placed.update(nums)
-            topic = {"id": uniq(tp.get("id") or tp["title"]["en"]), "title": tp["title"], "questions": [qs[n]["id"] for n in nums]}
-            if len(nums) > 15:
+            got.update(ids)
+            topic = {"id": uniq(tp.get("id") or tp["title"]["en"]), "title": tp["title"], "questions": [qs[n]["id"] for n in ids]}
+            if len(ids) > 15:
                 sub = llm.chat_json(SPLIT_SYSTEM, f"Topic: {tp['title']['ru']}\n\n" + "\n".join(
-                    f"{j + 1}. {qs[n]['question']['ru']}" for j, n in enumerate(nums)), max_tokens=8000)
-                children, got = [], set()
+                    f"{j + 1}. {qs[n]['question']['ru']}" for j, n in enumerate(ids)), max_tokens=8000)
+                children, sgot = [], set()
                 for st in (sub or {}).get("subtopics", []):
-                    ids = [nums[int(x) - 1] for x in st.get("questions", []) if str(x).isdigit() and 0 < int(x) <= len(nums)]
-                    ids = [n for n in ids if n not in got]
-                    if ids and title_ok(st.get("title")):
-                        got.update(ids)
+                    sids = [ids[int(x) - 1] for x in st.get("questions", []) if str(x).isdigit() and 0 < int(x) <= len(ids)]
+                    sids = [n for n in sids if n not in sgot]
+                    if sids and title_ok(st.get("title")):
+                        sgot.update(sids)
                         children.append({"id": uniq(st.get("id") or st["title"]["en"]), "title": st["title"],
-                                         "questions": [qs[n]["id"] for n in ids]})
-                rest = [n for n in nums if n not in got]
+                                         "questions": [qs[n]["id"] for n in sids]})
                 if children:
-                    if rest:  # the model left some out: they stay directly in the topic
+                    rest = [n for n in ids if n not in sgot]
+                    topic["children"] = children
+                    if rest:
                         topic["questions"] = [qs[n]["id"] for n in rest]
                     else:
                         topic.pop("questions")
-                    topic["children"] = children
             node["children"].append(topic)
-        if node["children"]:
-            spheres.append(node)
+        rest = [n for n in nums if n not in got]
+        if rest:  # questions the model left out stay in the sphere under "Other questions"
+            node["children"].append({"id": uniq(f"{sphere}-other"), "title": {"hy": "Այլ հարցեր", "ru": "Другие вопросы", "en": "Other questions"},
+                                     "questions": [qs[n]["id"] for n in rest]})
+            got.update(rest)
+        placed.update(got)
+        spheres.append(node)
 
     missing = [i for i in range(len(qs)) if i not in placed]
     if missing:
