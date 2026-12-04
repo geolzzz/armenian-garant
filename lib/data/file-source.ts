@@ -18,9 +18,26 @@ import type {
   PracticeItem,
   RefIndex,
   RelatedAct,
-  StructureNode, ActBrief, ChangesFeed } from "./types";
+  StructureNode, ActBrief, ChangesFeed, EditionHistory, Part, StoredEdition } from "./types";
 
 const DATA_DIR = path.join(process.cwd(), "public", "data");
+
+interface EditionStoreFile {
+  act_id: number;
+  editions: (StoredEdition & { tree?: number[]; preamble?: number; parts?: number })[];
+  nodes: unknown[];
+}
+
+// A store is several megabytes: kept per process once read.
+const editionStores = new Map<number, Promise<EditionStoreFile | null>>();
+function loadEditions(actId: number): Promise<EditionStoreFile | null> {
+  let p = editionStores.get(actId);
+  if (!p) {
+    p = readJson<EditionStoreFile>("editions", `${actId}.json`);
+    editionStores.set(actId, p);
+  }
+  return p;
+}
 
 async function readJson<T>(...segments: string[]): Promise<T | null> {
   try {
@@ -215,6 +232,88 @@ export const fileSource: DataSource = {
   async getActBrief(originalId: number): Promise<ActBrief | null> {
     if (!Number.isInteger(originalId) || originalId <= 0) return null;
     return readJson<ActBrief>("briefs", `${originalId}.json`);
+  },
+
+  async getEditionHistory(actId: number): Promise<EditionHistory | null> {
+    const store = await loadEditions(actId);
+    if (!store) return null;
+    return {
+      act_id: store.act_id,
+      // Only the list: the texts stay in the store.
+      editions: store.editions.map((e) => ({
+        id: e.id,
+        date: e.date,
+        changing_act: e.changing_act,
+        changing_act_id: e.changing_act_id,
+        current: e.current,
+        available: e.available,
+        valid: e.valid,
+        source_url: e.source_url,
+        fetched_at: e.fetched_at,
+        data_source: e.data_source,
+      })),
+    };
+  },
+
+  async getEdition(editionId: number): Promise<Act | null> {
+    const index =
+      (await readJson<Record<string, number>>("editions", "index.json")) ?? {};
+    const actId = index[String(editionId)];
+    if (!actId) return null;
+    const [store, current] = await Promise.all([
+      loadEditions(actId),
+      readJson<Act>("acts", `${actId}.json`),
+    ]);
+    const row = store?.editions.find((e) => e.id === editionId);
+    if (!store || !current || !row?.tree) return null;
+    const node = (i: number) => store.nodes[i] as Record<string, unknown>;
+    const structure: StructureNode[] = [];
+    const stack: { depth: number; node: StructureNode }[] = [];
+    for (let i = 0; i < row.tree.length; i += 2) {
+      const depth = row.tree[i];
+      const raw = { ...node(row.tree[i + 1]) };
+      if (typeof raw.parts === "number")
+        raw.parts = (node(raw.parts) as { parts: (Part | number)[] }).parts.map(
+          // Parts are stored as separate nodes (ids); the "kind" tag is dropped.
+          (p) => {
+            if (typeof p !== "number") return p;
+            const { kind: _kind, ...part } = node(p);
+            void _kind;
+            if (Array.isArray(part.points))
+              part.points = part.points.map((x: unknown) => {
+                if (typeof x !== "number") return x;
+                const { kind: _k, ...pt } = node(x);
+                void _k;
+                return pt;
+              });
+            return part as unknown as Part;
+          },
+        );
+      const n = { ...raw, children: [] } as unknown as StructureNode;
+      while (stack.length && stack[stack.length - 1].depth >= depth) stack.pop();
+      if (stack.length) stack[stack.length - 1].node.children!.push(n);
+      else structure.push(n);
+      stack.push({ depth, node: n });
+    }
+    return {
+      ...current,
+      arlis_id: editionId,
+      original_id: editionId,
+      translations: {},
+      translation_outdated: false,
+      edition_valid: row.valid ?? undefined,
+      source_url: row.source_url ?? `https://www.arlis.am/hy/acts/${editionId}`,
+      fetched_at: row.fetched_at ?? current.fetched_at,
+      data_source: row.data_source ?? current.data_source,
+      preamble: (node(row.preamble!) as { text: string[] }).text,
+      parts: (node(row.parts!) as { parts: Part[] }).parts,
+      structure,
+      historic: {
+        current_id: actId,
+        date: row.date,
+        changing_act: row.changing_act,
+      },
+    };
   },
 
   async getChanges(): Promise<ChangesFeed> {

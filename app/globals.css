@@ -286,3 +286,15 @@ html[data-law-scale="3"] {
 html[data-law-scale="4"] {
   --law-scale: 1.25;
 }
+
+/* Comparison of editions (step 08): deletions red and struck through, insertions green. */
+.diff-del {
+  background: var(--danger-soft);
+  color: var(--danger);
+  text-decoration: line-through;
+}
+.diff-ins {
+  background: var(--ok-soft);
+  color: var(--ok);
+  text-decoration: none;
+}

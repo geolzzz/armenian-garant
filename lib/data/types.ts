@@ -102,6 +102,37 @@ export interface Act {
   relations: ActRelations;
   /** Set on an AI translation (scripts/translate_acts.py): never official. */
   ai_translation?: AiTranslationInfo;
+  /** Set on an earlier edition rebuilt from the editions store (step 08). */
+  historic?: HistoricInfo;
+}
+
+export interface HistoricInfo {
+  /** The current edition of the same act. */
+  current_id: number;
+  /** Date of the changing act that produced this edition. */
+  date: string | null;
+  changing_act: string | null;
+}
+
+/** One edition in the editions store (scripts/arlis/fetch_editions.py). */
+export interface StoredEdition {
+  id: number;
+  date: string | null;
+  changing_act: string | null;
+  changing_act_id: number | null;
+  current: boolean;
+  /** false: the text of this edition is not in the store (only on ARLIS). */
+  available: boolean;
+  valid?: { from: string | null; to: string | null } | null;
+  source_url?: string;
+  fetched_at?: string;
+  data_source?: string;
+}
+
+/** The editions of one act, newest first (the current one on top). */
+export interface EditionHistory {
+  act_id: number;
+  editions: StoredEdition[];
 }
 
 export interface AiTranslationInfo {
@@ -254,6 +285,10 @@ export interface DataSource {
   getActBrief(originalId: number): Promise<ActBrief | null>;
   /** Feed of coming and recent changes (public/data/changes.json, scripts/build_changes.py). */
   getChanges(): Promise<ChangesFeed>;
+  /** Editions with texts in the store for an act (by its current id), null if none are stored. */
+  getEditionHistory(actId: number): Promise<EditionHistory | null>;
+  /** An earlier edition rebuilt as an act (historic set), null if it is not in the store. */
+  getEdition(editionId: number): Promise<Act | null>;
 }
 
 export type ChangeKind = "in_force" | "lost_force" | "amended";

@@ -18,20 +18,47 @@ import TocPanel from "@/components/act/TocPanel";
 import EmptyState from "@/components/EmptyState";
 import { BookIcon } from "@/components/ui/icons";
 import { tocHtml } from "@/lib/act-html";
-import { getAct, getActList, getAiTranslationIndex } from "@/lib/data";
+import {
+  getAct,
+  getActOrEdition,
+  getEditionHistory,
+  getActList,
+  getAiTranslationIndex,
+} from "@/lib/data";
 import { xrefContext } from "@/lib/xref/context";
-import type { ActListItem, Lang } from "@/lib/data/types";
+import type { Act, ActListItem, Lang } from "@/lib/data/types";
 import ActSkeleton from "./skeleton";
 
 type Props = PageProps<"/[locale]/acts/[id]">;
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { id } = await params;
-  const act = await getAct(Number(id));
+  const act = await getActOrEdition(Number(id));
   return { title: act ? act.title : id };
 }
 
 /** The Armenian act and its translations in the working set. */
+/** Comparison with the neighbouring editions whose texts are in the editions store. */
+async function compareLinks(act: Act) {
+  if (act.lang !== "hy") return undefined;
+  const storeId = act.historic?.current_id ?? act.arlis_id;
+  const history = await getEditionHistory(storeId);
+  if (!history) return undefined;
+  const usable = history.editions.filter((e) => e.available);
+  const i = usable.findIndex((e) => e.id === act.arlis_id);
+  if (i < 0) return undefined;
+  const prev = usable[i + 1];
+  const next = usable[i - 1];
+  return {
+    prev: prev
+      ? `/acts/${storeId}/compare?from=${prev.id}&to=${act.arlis_id}`
+      : undefined,
+    next: next
+      ? `/acts/${storeId}/compare?from=${act.arlis_id}&to=${next.id}`
+      : undefined,
+  };
+}
+
 async function versionsOf(
   hyId: number,
 ): Promise<Partial<Record<Lang, ActListItem>>> {
@@ -54,7 +81,7 @@ async function ActDetails({ params, searchParams }: Props) {
   const tab: ActTab =
     sp.tab === "about" || sp.tab === "brief" ? sp.tab : "document";
   const t = await getTranslations("Act");
-  const act = await getAct(Number(id));
+  const act = await getActOrEdition(Number(id));
   if (!act)
     return (
       <EmptyState icon={<BookIcon />} title={t("title", { id })}>
@@ -93,7 +120,13 @@ async function ActDetails({ params, searchParams }: Props) {
         number={act.number || null}
         lang={act.lang}
       />
-      <ActHeader act={act} versions={versions} aiLangs={aiLangs} tab={tab} />
+      <ActHeader
+        act={act}
+        versions={versions}
+        aiLangs={aiLangs}
+        tab={tab}
+        compare={await compareLinks(act)}
+      />
       <div
         className={
           tab === "document"

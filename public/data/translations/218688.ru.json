@@ -604,7 +604,7 @@
  "translation_outdated": false,
  "ai_translation": {
   "model": "z-ai/glm-5.3-flash",
-  "translated_at": "2026-12-04T01:28:54Z",
+  "translated_at": "2026-12-04T12:01:32Z",
   "source_fetched_at": "2026-12-03T14:36:36Z",
   "glossary_terms": 3,
   "units": 16,

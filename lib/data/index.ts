@@ -76,6 +76,22 @@ export async function getActBrief(originalId: number) {
   return source.getActBrief(originalId);
 }
 
+export async function getEditionHistory(actId: number) {
+  "use cache";
+  cacheLife("hours");
+  return source.getEditionHistory(actId);
+}
+
+/** Not put through "use cache": an edition of a code is megabytes, rebuilt from the store. */
+export function getEdition(editionId: number) {
+  return source.getEdition(editionId);
+}
+
+/** A working-set act, or else an earlier edition from the editions store. */
+export async function getActOrEdition(id: number) {
+  return (await getAct(id)) ?? (await source.getEdition(id));
+}
+
 export async function getChanges() {
   "use cache";
   cacheLife("hours");

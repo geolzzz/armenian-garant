@@ -105,6 +105,7 @@ export default function ActHeader({
   versions,
   aiLangs = [],
   tab,
+  compare,
 }: {
   act: Act;
   /** The Armenian act and its translations present in the working set, by language. */
@@ -112,6 +113,8 @@ export default function ActHeader({
   /** Languages with an AI translation (shown where there is no official one). */
   aiLangs?: Lang[];
   tab: ActTab;
+  /** Links to the comparison with the previous and the next stored edition. */
+  compare?: { prev?: string; next?: string };
 }) {
   const t = useTranslations();
   const format = useFormatter();
@@ -154,13 +157,39 @@ export default function ActHeader({
         >
           {act.title}
         </h1>
+        {act.historic && (
+          <p
+            role="note"
+            className="plaque border-warn bg-warn-soft flex flex-wrap items-baseline gap-x-3 gap-y-1 border-l-4 px-3 py-2 text-sm"
+          >
+            <span className="font-semibold">{t("Act.historicTitle")}</span>
+            {act.historic.changing_act && (
+              <span className="num">
+                {t("Act.historicBy", {
+                  act: act.historic.changing_act.replace(/,$/, ""),
+                })}
+              </span>
+            )}
+            <Link
+              href={`/acts/${act.historic.current_id}`}
+              className="text-primary font-medium hover:underline"
+            >
+              {t("Act.historicGoCurrent")}
+            </Link>
+          </p>
+        )}
         <p className="num text-sm">
           <span className="font-medium">
-            {ev?.from
-              ? ev.to
-                ? t("Act.editionLineRange", { from: d(ev.from), to: d(ev.to) })
-                : t("Act.editionLine", { from: d(ev.from) })
-              : t("Act.editionLine", { from: d(act.dates.in_force) })}
+            {act.historic && !ev?.from && act.historic.date
+              ? t("Act.editionByDate", { date: d(act.historic.date) })
+              : ev?.from
+                ? ev.to
+                  ? t("Act.editionLineRange", {
+                      from: d(ev.from),
+                      to: d(ev.to),
+                    })
+                  : t("Act.editionLine", { from: d(ev.from) })
+                : t("Act.editionLine", { from: d(act.dates.in_force) })}
           </span>
           {act.editions.length > 1 && (
             <>
@@ -170,6 +199,28 @@ export default function ActHeader({
                 className="text-primary hover:underline"
               >
                 {t("Act.editionsAll", { count: act.editions.length })}
+              </Link>
+            </>
+          )}
+          {compare?.prev && (
+            <>
+              <span className="text-muted mx-2">·</span>
+              <Link
+                href={compare.prev}
+                className="text-primary hover:underline"
+              >
+                {t("Act.comparePrev")}
+              </Link>
+            </>
+          )}
+          {compare?.next && (
+            <>
+              <span className="text-muted mx-2">·</span>
+              <Link
+                href={compare.next}
+                className="text-primary hover:underline"
+              >
+                {t("Act.compareNext")}
               </Link>
             </>
           )}

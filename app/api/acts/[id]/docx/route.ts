@@ -1,7 +1,7 @@
 import type { NextRequest } from "next/server";
 import { routing } from "@/i18n/routing";
 import { actDocx } from "@/lib/act-docx";
-import { getAct } from "@/lib/data";
+import { getActOrEdition } from "@/lib/data";
 import en from "@/messages/en.json";
 import hy from "@/messages/hy.json";
 import ru from "@/messages/ru.json";
@@ -20,7 +20,7 @@ export async function GET(
   const asked = request.nextUrl.searchParams.get("locale");
   const locale =
     routing.locales.find((l) => l === asked) ?? routing.defaultLocale;
-  const act = await getAct(Number(id));
+  const act = await getActOrEdition(Number(id));
   if (!act) return new Response("Not found", { status: 404 });
 
   // next-intl's request config reads root params, which route handlers cannot use yet.

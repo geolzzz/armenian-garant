@@ -5,7 +5,7 @@ import hy from "@/messages/hy.json";
 import ru from "@/messages/ru.json";
 import { actHtmlChunks, actHtmlLabels } from "@/lib/act-html";
 import { citationCounts } from "@/lib/xref/backlinks";
-import { getAct } from "@/lib/data";
+import { getActOrEdition } from "@/lib/data";
 import { xrefContext } from "@/lib/xref/context";
 
 /** One chunk of an act's text as HTML (the page shows chunk 0 itself). */
@@ -19,7 +19,7 @@ export async function GET(
   const asked = sp.get("locale");
   const locale =
     routing.locales.find((l) => l === asked) ?? routing.defaultLocale;
-  const act = await getAct(Number(id));
+  const act = await getActOrEdition(Number(id));
   if (!act || !Number.isInteger(chunk) || chunk < 0)
     return new Response("Not found", { status: 404 });
   // next-intl's request config reads root params, which route handlers cannot use yet.
