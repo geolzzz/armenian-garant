@@ -49,10 +49,11 @@ const NUM_RE = /\d{1,4}(?:\.\d{1,3})*/g;
 
 const RU_LIST = `${N}(?:\\s*(?:-|–|,|и|или)\\s*${N})*`;
 const RU_ART = String.raw`(?:стат(?:ья|ьи|ье|ью|ьей|ьёй|ьям|ьях|ьями|ей)|ст\.)`;
-const RU_PART = String.raw`част(?:ь|и|ью|ям|ях|ями|ей)`;
-const RU_PT = String.raw`(?:под)?пункт(?:а|у|ом|е|ы|ов|ам|ах|ами)?`;
+// Client documents abbreviate: "ч. 2 ст. 15", "п. 3", "пп. 1".
+const RU_PART = String.raw`(?:част(?:ь|и|ью|ям|ях|ями|ей)|ч\.)`;
+const RU_PT = String.raw`(?:(?:под)?пункт(?:а|у|ом|е|ы|ов|ам|ах|ами)?|подп\.|пп\.|п\.)`;
 const RU_MAIN = new RegExp(
-  `(?<![\\p{L}\\d])(?:(?<pt>${RU_PT})\\s+(?<ptn>${RU_LIST})\\s+)?(?:(?<pa>${RU_PART})\\s+(?<pan>${RU_LIST})\\s+)?(?<ar>${RU_ART})\\s*(?<arn>${RU_LIST})(?![\\d])`,
+  `(?<![\\p{L}\\d])(?:(?<pt>${RU_PT})\\s*(?<ptn>${RU_LIST})\\s+)?(?:(?<pa>${RU_PART})\\s*(?<pan>${RU_LIST})\\s+)?(?<ar>${RU_ART})\\s*(?<arn>${RU_LIST})(?![\\d])`,
   "giud",
 );
 const RU_SELF = new RegExp(
@@ -105,9 +106,9 @@ function levelWord(lang: Lang, word: string): LevelWord {
         ? "sub"
         : "punkt";
   if (lang === "ru")
-    return w.startsWith("част")
+    return w.startsWith("част") || w === "ч."
       ? "part"
-      : w.startsWith("под")
+      : w.startsWith("под") || w === "пп."
         ? "sub"
         : "punkt";
   return w.startsWith("part")
@@ -241,6 +242,12 @@ function targetAfterRu(after: string): Target | null {
     const c = findCode(code[1].toLowerCase());
     return c ? { kind: "code", base: c.base } : { kind: "external" };
   }
+  // "ст. 15 ГК РА", "статьи 8 ТК"
+  const abbr = after.match(/^\s*(?:,\s*)?([А-ЯЁ][А-ЯЁа-яё]{1,5})(?![\p{L}])/u);
+  if (abbr) {
+    const c = findCode(abbr[1].toLowerCase());
+    if (c) return { kind: "code", base: c.base };
+  }
   if (
     /^\s*(?:Закона|закона|Кодекса|Конвенции|Постановлени|постановлени|Указа|указа|Решени|решени|Договора|Положени|Регламента|приложени)/.test(
       after,
@@ -267,6 +274,12 @@ function targetAfterEn(after: string): Target | null {
   if (code) {
     const c = findCode(code[1].toLowerCase());
     return c ? { kind: "code", base: c.base } : { kind: "external" };
+  }
+  // "Art. 15 CC RA", "Article 8 LC"
+  const abbr = after.match(/^\s*(?:of\s+(?:the\s+)?)?(?:RA\s+)?([A-Z][A-Za-z]{1,4})(?![\p{L}])/u);
+  if (abbr) {
+    const c = findCode(abbr[1].toLowerCase());
+    if (c) return { kind: "code", base: c.base };
   }
   if (/^\s+of\s+(?:the\s+)?[A-Z]/.test(after)) return { kind: "external" };
   return null;
@@ -297,6 +310,12 @@ function targetBeforeHy(before: string): Target | null {
   if (code) {
     const c = findCode(code[1].toLowerCase());
     return c ? { kind: "code", base: c.base } : { kind: "external" };
+  }
+  // "ՀՀ ՔՕ 15-րդ հոդված", "ԱՕ-ի 8-րդ հոդվածի"
+  const abbr = before.match(/(?<![\p{L}])([Ա-Ֆ]{2,5})(?:-ի)?\s*$/u);
+  if (abbr) {
+    const c = findCode(abbr[1].toLowerCase());
+    if (c) return { kind: "code", base: c.base };
   }
   if (
     /(?:օրենքի|որոշման|հրամանի|կոնվենցիայի|պայմանագրի|որոշմամբ|հավելվածի|կանոնակարգի)\s*$/.test(
@@ -346,7 +365,11 @@ function actNumbers(text: string): ActNumberRef[] {
     let date: string | undefined;
     let year: number | undefined;
     const dmy = before.match(
-      /(\d{1,2})\.(\d{1,2})\.(\d{2}|\d{4})\s*(?:թ\.?)?\s*(?:,\s*)?$/u,
+      /(\d{1,2})\.(\d{1,2})\.(\d{2}|\d{4})\s*(?:թ\.?|года|г\.)?\s*(?:,\s*)?(?:№|N)?\s*$/u,
+    );
+    // "от 3 апреля 2002 года ЗР-320", "от 26 декабря 2002 г. № ЗР-515-Н"
+    const ruBefore = before.match(
+      /(\d{1,2})\s+(\p{L}+)\s+((?:19|20)\d{2})\s*(?:года|г\.)?\s*(?:№|N)?\s*$/u,
     );
     const ruDate = after.match(
       /^\s*(?:от|of)\s*(\d{1,2})\s+(\p{L}+)\s+((?:19|20)\d{2})/u,
@@ -361,6 +384,9 @@ function actNumbers(text: string): ActNumberRef[] {
           : Number(dmy[3]);
       year = y;
       date = `${y}-${dmy[2].padStart(2, "0")}-${dmy[1].padStart(2, "0")}`;
+    } else if (ruBefore && MONTHS[ruBefore[2].toLowerCase()]) {
+      year = Number(ruBefore[3]);
+      date = `${year}-${String(MONTHS[ruBefore[2].toLowerCase()]).padStart(2, "0")}-${ruBefore[1].padStart(2, "0")}`;
     } else if (ruDate && MONTHS[ruDate[2].toLowerCase()]) {
       year = Number(ruDate[3]);
       date = `${year}-${String(MONTHS[ruDate[2].toLowerCase()]).padStart(2, "0")}-${ruDate[1].padStart(2, "0")}`;

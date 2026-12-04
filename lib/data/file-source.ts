@@ -351,7 +351,7 @@ export const fileSource: DataSource = {
 
   async getRefIndex(): Promise<RefIndex> {
     const refs = await loadRefs();
-    return { numbers: refs.numbers, lawTitles: refs.law_titles };
+    return { numbers: refs.numbers, lawTitles: refs.law_titles, bases: refs.bases ?? {} };
   },
 
   async getAiTranslation(originalId: number, lang: Lang): Promise<Act | null> {
@@ -472,6 +472,7 @@ interface RefsFile {
   acts: Record<string, Omit<RelatedAct, "id">>;
   numbers: RefIndex["numbers"];
   law_titles: RefIndex["lawTitles"];
+  bases?: RefIndex["bases"];
 }
 
 // refs.json (scripts/build_refs.py) is read once per server process.

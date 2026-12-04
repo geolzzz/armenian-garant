@@ -11,6 +11,9 @@ writes public/data/refs.json:
   numbers — number of every law, code and the Constitution (Armenian) -> [base act id, date] pairs,
             so that "ՀՕ-239-Ն" inside a text can link to the act even outside the working set.
   law_titles — normalised title of every law and code (hy, ru, en) -> base act id.
+  bases   — every base act named in numbers or law_titles -> Armenian title, number, status and
+            date of loss of force (newest record of the act in the dump), so that a reference
+            to a law outside the working set can still say that the law lost force (step 13).
 """
 
 from __future__ import annotations
@@ -111,14 +114,37 @@ def main() -> None:
         if len(ranked) == 1 or consolidated.get(ranked[0], 0) > consolidated.get(ranked[1], 0):
             law_titles[k] = ranked[0]
 
+    # Status of every act a reference can resolve to, from its newest record in the dump.
+    latest: dict[int, dict] = {}
+    for x in index:
+        if x.get("type") not in ("law", "code", "constitution"):
+            continue
+        base = x.get("base_id") or x["id"]
+        cur = latest.get(base)
+        if cur is None or (x["lang"] == "hy", x["id"]) > (cur["lang"] == "hy", cur["id"]):
+            latest[base] = x
+    named = {b for pairs in numbers.values() for b, _ in pairs} | set(law_titles.values())
+    bases = {}
+    for b in sorted(named):
+        x = latest.get(b)
+        if not x:
+            continue
+        bases[str(b)] = {
+            "t": (x.get("titles") or {}).get("hy") or x["title"],
+            "n": x.get("number") or None,
+            "s": x.get("status"),
+            "l": (x.get("dates") or {}).get("lost_force"),
+        }
+
     out = {
         "_comment": "Built by scripts/build_refs.py from the ARLIS dump; see that script.",
         "acts": acts,
         "numbers": numbers,
         "law_titles": law_titles,
+        "bases": bases,
     }
     (PUBLIC / "refs.json").write_text(json.dumps(out, ensure_ascii=False, separators=(",", ":")), "utf-8")
-    print(f"refs.json: {len(acts)} of {len(wanted)} related acts found in the dump, {len(numbers)} act numbers, {len(law_titles)} law titles")
+    print(f"refs.json: {len(acts)} of {len(wanted)} related acts found in the dump, {len(numbers)} act numbers, {len(law_titles)} law titles, {len(bases)} base acts")
 
 
 if __name__ == "__main__":

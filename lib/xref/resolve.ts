@@ -31,7 +31,7 @@ export interface XrefLink {
 
 const ARLIS = "https://www.arlis.am/hy/acts/";
 
-function partPoint(
+export function partPoint(
   levels: { n: string; w: LevelWord }[],
   style: XrefContext["style"],
 ) {

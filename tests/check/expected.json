@@ -1,0 +1,441 @@
+{
+ "_comment": "Expected references of the step 13 test set: [text as written (first occurrence after the previous one), status]. Statuses were set by hand from the article notes and statuses in public/data/acts (see reports/check_test.md).",
+ "docs": {
+  "01-supply-contract-ru.txt": [
+   {
+    "q": "статьей 8",
+    "status": "ok"
+   },
+   {
+    "q": "ст. 443",
+    "status": "changed"
+   },
+   {
+    "q": "статье 450",
+    "status": "changed"
+   },
+   {
+    "q": "статьи 501",
+    "status": "ok"
+   },
+   {
+    "q": "Законом РА «О государственной пошлине»",
+    "status": "ok"
+   },
+   {
+    "q": "статьи 9",
+    "status": "ok"
+   },
+   {
+    "q": "п. 4 ст. 422",
+    "status": "not_found"
+   },
+   {
+    "q": "пункту 2 статьи 467",
+    "status": "ok"
+   },
+   {
+    "q": "статьей 565",
+    "status": "lost"
+   },
+   {
+    "q": "статьи 1500",
+    "status": "not_found"
+   },
+   {
+    "q": "ЗР-515-Н",
+    "status": "lost"
+   }
+  ],
+  "02-employment-contract-hy.txt": [
+   {
+    "q": "84-րդ հոդվածի",
+    "status": "changed"
+   },
+   {
+    "q": "95-րդ հոդվածով",
+    "status": "changed"
+   },
+   {
+    "q": "113-րդ հոդվածի 1-ին մասի 3-րդ կետով",
+    "status": "pending"
+   },
+   {
+    "q": "139-րդ հոդվածին",
+    "status": "changed"
+   },
+   {
+    "q": "159-րդ հոդվածի",
+    "status": "ok"
+   },
+   {
+    "q": "169-րդ հոդվածով",
+    "status": "ok"
+   },
+   {
+    "q": "34-րդ հոդվածի",
+    "status": "lost"
+   },
+   {
+    "q": "«Նվազագույն ամսական աշխատավարձի մասին» ՀՀ օրենքով",
+    "status": "ok"
+   },
+   {
+    "q": "300-րդ հոդվածով",
+    "status": "not_found"
+   },
+   {
+    "q": "1-ին հոդվածի 2-րդ մասը",
+    "status": "ok"
+   }
+  ],
+  "03-lease-contract-ru.txt": [
+   {
+    "q": "статья 606",
+    "status": "ok"
+   },
+   {
+    "q": "ст. 609",
+    "status": "ok"
+   },
+   {
+    "q": "ч. 2 ст. 610",
+    "status": "ok"
+   },
+   {
+    "q": "пунктом 1 статьи 612",
+    "status": "ok"
+   },
+   {
+    "q": "статьи 614",
+    "status": "ok"
+   },
+   {
+    "q": "ст. 619",
+    "status": "ok"
+   },
+   {
+    "q": "статьей 622",
+    "status": "ok"
+   },
+   {
+    "q": "ст. 6190",
+    "status": "not_found"
+   },
+   {
+    "q": "ст. 565",
+    "status": "lost"
+   },
+   {
+    "q": "статьи 443",
+    "status": "changed"
+   },
+   {
+    "q": "ст. 9",
+    "status": "changed"
+   },
+   {
+    "q": "Закону РА «О государственной пошлине»",
+    "status": "ok"
+   }
+  ],
+  "04-service-contract-hy.txt": [
+   {
+    "q": "443-րդ հոդվածի",
+    "status": "changed"
+   },
+   {
+    "q": "501-րդ հոդվածի 2-րդ մասով",
+    "status": "ok"
+   },
+   {
+    "q": "79-րդ հոդվածով",
+    "status": "lost"
+   },
+   {
+    "q": "289-րդ հոդվածի 3-րդ մասով",
+    "status": "ok"
+   },
+   {
+    "q": "1-ին հոդվածով",
+    "status": "ok"
+   },
+   {
+    "q": "8-րդ հոդվածի",
+    "status": "ok"
+   },
+   {
+    "q": "5-րդ հոդվածի 3-րդ մասին",
+    "status": "ok"
+   },
+   {
+    "q": "3-րդ հոդվածով",
+    "status": "changed"
+   },
+   {
+    "q": "1450-րդ հոդվածով",
+    "status": "not_found"
+   }
+  ],
+  "05-loan-contract-ru.txt": [
+   {
+    "q": "статья 877",
+    "status": "ok"
+   },
+   {
+    "q": "ч. 1 ст. 878",
+    "status": "ok"
+   },
+   {
+    "q": "п. 1 ст. 879",
+    "status": "ok"
+   },
+   {
+    "q": "статьи 880",
+    "status": "ok"
+   },
+   {
+    "q": "ст. 881",
+    "status": "ok"
+   },
+   {
+    "q": "статья 98",
+    "status": "pending"
+   },
+   {
+    "q": "Законом РА «Об обществах с ограниченной ответственностью»",
+    "status": "ok"
+   },
+   {
+    "q": "ЗР-320",
+    "status": "lost"
+   },
+   {
+    "q": "статьей 1300",
+    "status": "not_found"
+   },
+   {
+    "q": "статьей 990.1",
+    "status": "lost"
+   },
+   {
+    "q": "п. 1 ст. 622",
+    "status": "ok"
+   }
+  ],
+  "06-claim-ru.txt": [
+   {
+    "q": "ст. 121",
+    "status": "ok"
+   },
+   {
+    "q": "статьей 100",
+    "status": "lost"
+   },
+   {
+    "q": "ст. 17",
+    "status": "changed"
+   },
+   {
+    "q": "ст. 234",
+    "status": "pending"
+   },
+   {
+    "q": "ст. 2",
+    "status": "ok"
+   },
+   {
+    "q": "статьи 417",
+    "status": "ok"
+   },
+   {
+    "q": "ч. 1 ст. 420",
+    "status": "ok"
+   },
+   {
+    "q": "статьей 61",
+    "status": "ok"
+   },
+   {
+    "q": "ст. 9",
+    "status": "changed"
+   },
+   {
+    "q": "ст. 600",
+    "status": "not_found"
+   }
+  ],
+  "07-claim-hy.txt": [
+   {
+    "q": "17-րդ հոդվածի 2-րդ մասի",
+    "status": "changed"
+   },
+   {
+    "q": "3-րդ հոդվածով",
+    "status": "ok"
+   },
+   {
+    "q": "122-րդ հոդվածով",
+    "status": "lost"
+   },
+   {
+    "q": "200-րդ հոդվածի",
+    "status": "not_found"
+   },
+   {
+    "q": "121-րդ հոդվածի 2-րդ մասի 3-րդ կետի",
+    "status": "ok"
+   },
+   {
+    "q": "124-րդ հոդվածով",
+    "status": "ok"
+   },
+   {
+    "q": "17-րդ հոդվածի հիման",
+    "status": "ok"
+   },
+   {
+    "q": "63-րդ հոդվածի 1-ին մասով",
+    "status": "ok"
+   },
+   {
+    "q": "22-րդ հոդվածով",
+    "status": "changed"
+   }
+  ],
+  "08-appeal-ru.txt": [
+   {
+    "q": "ст. 360",
+    "status": "ok"
+   },
+   {
+    "q": "ч. 1 ст. 362",
+    "status": "ok"
+   },
+   {
+    "q": "п. 1 ч. 1 ст. 364",
+    "status": "ok"
+   },
+   {
+    "q": "статьей 365",
+    "status": "ok"
+   },
+   {
+    "q": "ст. 367",
+    "status": "ok"
+   },
+   {
+    "q": "ч. 12 ст. 121",
+    "status": "not_found"
+   },
+   {
+    "q": "статьи 3790",
+    "status": "not_found"
+   },
+   {
+    "q": "статьей 379",
+    "status": "ok"
+   },
+   {
+    "q": "ст. 100",
+    "status": "lost"
+   },
+   {
+    "q": "ст. 17",
+    "status": "ok"
+   },
+   {
+    "q": "ст. 234",
+    "status": "pending"
+   },
+   {
+    "q": "ст. 9",
+    "status": "changed"
+   }
+  ],
+  "09-admin-claim-hy.txt": [
+   {
+    "q": "3-րդ հոդվածի 1-ին մասի",
+    "status": "changed"
+   },
+   {
+    "q": "28-րդ հոդվածով",
+    "status": "ok"
+   },
+   {
+    "q": "5-րդ հոդվածի",
+    "status": "ok"
+   },
+   {
+    "q": "53-րդ հոդվածի",
+    "status": "ok"
+   },
+   {
+    "q": "69-րդ հոդվածով",
+    "status": "ok"
+   },
+   {
+    "q": "61-րդ հոդվածով",
+    "status": "ok"
+   },
+   {
+    "q": "37-րդ հոդվածին",
+    "status": "lost"
+   },
+   {
+    "q": "64.1-րդ հոդվածի",
+    "status": "lost"
+   },
+   {
+    "q": "450-րդ հոդվածով",
+    "status": "not_found"
+   },
+   {
+    "q": "222.2-րդ հոդվածով",
+    "status": "pending"
+   }
+  ],
+  "10-pretension-ru.txt": [
+   {
+    "q": "ст. 113",
+    "status": "pending"
+   },
+   {
+    "q": "статьей 95",
+    "status": "pending"
+   },
+   {
+    "q": "ст. 169",
+    "status": "ok"
+   },
+   {
+    "q": "ст. 34",
+    "status": "lost"
+   },
+   {
+    "q": "статье 290",
+    "status": "not_found"
+   },
+   {
+    "q": "ст. 4",
+    "status": "pending"
+   },
+   {
+    "q": "ст. 1",
+    "status": "ok"
+   },
+   {
+    "q": "Article 8",
+    "status": "ok"
+   },
+   {
+    "q": "Article 1500",
+    "status": "not_found"
+   },
+   {
+    "q": "Art. 417",
+    "status": "ok"
+   }
+  ]
+ }
+}

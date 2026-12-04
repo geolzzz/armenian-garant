@@ -413,6 +413,8 @@ export interface RefIndex {
   numbers: Record<string, [number, string | null][]>;
   /** Normalised law title (see lib/xref/titles.ts) -> base act id. */
   lawTitles: Record<string, number>;
+  /** Base act id -> Armenian title, number, status, date of loss of force (whole dump). */
+  bases: Record<string, { t: string; n: string | null; s: string | null; l: string | null }>;
 }
 
 /**
