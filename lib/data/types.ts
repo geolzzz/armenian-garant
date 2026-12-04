@@ -172,7 +172,15 @@ export type ActSummary = Pick<
 };
 
 /** A list row: the Armenian act plus titles of its translations in the working set. */
-export type ActListItem = ActSummary & { titles: Partial<Record<Lang, string>> };
+export type ActListItem = ActSummary & {
+  titles: Partial<Record<Lang, string>> & { ai?: Lang[] };
+};
+
+/** Titles of acts in three languages by Armenian act id; `alias` maps translation ids to it. */
+export interface TitleIndex {
+  titles: Record<string, Partial<Record<Lang, string>> & { ai?: Lang[] }>;
+  alias: Record<string, number>;
+}
 
 export type ActSort = "adopted_desc" | "adopted_asc" | "changed_desc" | "title";
 
@@ -458,6 +466,8 @@ export interface DataSource {
   getAiTranslation(originalId: number, lang: Lang): Promise<Act | null>;
   /** Languages that have an AI translation, by Armenian act id. */
   getAiTranslationIndex(): Promise<Record<number, Lang[]>>;
+  /** Titles of the acts in three languages (public/data/titles.json). */
+  getTitleIndex(): Promise<TitleIndex>;
   /** Short AI annotation of an Armenian act (public/data/briefs), null if there is none. */
   getActBrief(originalId: number): Promise<ActBrief | null>;
   /** Feed of coming and recent changes (public/data/changes.json, scripts/build_changes.py). */

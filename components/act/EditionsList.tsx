@@ -1,4 +1,5 @@
 import { getFormatter, getTranslations } from "next-intl/server";
+import { connection } from "next/server";
 import { Link } from "@/i18n/navigation";
 import { getEditionHistory } from "@/lib/data";
 import type { Act } from "@/lib/data/types";
@@ -25,6 +26,7 @@ export default async function EditionsList({
   const stored = new Map(
     (history?.editions ?? []).filter((e) => e.available).map((e) => [e.id, e]),
   );
+  await connection(); // "today" decides which editions are still ahead
   const today = new Date().toISOString().slice(0, 10);
   const list = [...act.editions]
     .filter((e) => e.date)

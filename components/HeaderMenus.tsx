@@ -1,10 +1,11 @@
 "use client";
 
-import { useTranslations } from "next-intl";
+import { useLocale, useTranslations } from "next-intl";
 import { useEffect, useRef, useState, type ReactNode } from "react";
 import { Link } from "@/i18n/navigation";
 import { useBookmarks } from "@/lib/client/bookmarks";
 import { useJournal } from "@/lib/client/journal";
+import { entryTitle } from "./titles";
 import { cn } from "./ui/cn";
 
 const ICONS = {
@@ -78,6 +79,17 @@ const row =
   "hover:bg-surface-2 flex flex-col rounded-[3px] px-2 py-1.5 text-[13px] leading-snug";
 
 /** Work journal and bookmarks, as small menus in the header (the profile is chosen on the home page). */
+/** A document's title in the interface language (B1). */
+function EntryTitle({ e }: { e: Parameters<typeof entryTitle>[0] }) {
+  const locale = useLocale() as Parameters<typeof entryTitle>[1];
+  const tt = entryTitle(e, locale);
+  return (
+    <span className="line-clamp-2 font-medium" lang={tt.lang}>
+      {tt.text}
+    </span>
+  );
+}
+
 export default function HeaderMenus() {
   const t = useTranslations("Header");
   const journal = useJournal();
@@ -101,9 +113,7 @@ export default function HeaderMenus() {
                   onClick={close}
                   className={row}
                 >
-                  <span className="line-clamp-2 font-medium" lang={e.lang}>
-                    {e.title}
-                  </span>
+                  <EntryTitle e={e} />
                   <span className="text-muted num text-xs">{e.number}</span>
                 </Link>
               ) : (
@@ -149,9 +159,7 @@ export default function HeaderMenus() {
                 onClick={close}
                 className={row}
               >
-                <span className="line-clamp-2 font-medium" lang={b.lang}>
-                  {b.title}
-                </span>
+                <EntryTitle e={b} />
                 <span className="text-muted num text-xs">{b.number}</span>
               </Link>
             ))}

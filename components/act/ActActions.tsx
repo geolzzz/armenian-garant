@@ -1,5 +1,6 @@
 "use client";
 
+import type { TitleSet } from "../titles";
 import { useLocale, useTranslations } from "next-intl";
 import { useState } from "react";
 import { toggleBookmark, useBookmarks } from "@/lib/client/bookmarks";
@@ -29,9 +30,11 @@ export default function ActActions({
   title,
   number,
   lang,
+  titles,
 }: {
   actId: number;
   title: string;
+  titles?: TitleSet;
   number: string | null;
   lang: string;
 }) {
@@ -78,7 +81,7 @@ export default function ActActions({
       <button
         type="button"
         aria-pressed={saved}
-        onClick={() => toggleBookmark({ id: actId, title, number, lang })}
+        onClick={() => toggleBookmark({ id: actId, title, titles, number, lang })}
         className={cn(btn, saved && "border-primary text-primary")}
       >
         <svg

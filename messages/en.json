@@ -350,7 +350,9 @@
     "editionByDate": "Edition with the changes of {date}",
     "comparePrev": "Compare with previous",
     "compareNext": "Compare with next",
-    "hubPractice": "Case law: {n}"
+    "hubPractice": "Case law: {n}",
+    "titleNoTranslation": "no translation",
+    "titleAi": "unofficial translation of the title"
   },
   "Search": {
     "aiTitle": "AI picks by the meaning of the question",

@@ -2,12 +2,15 @@
 
 // "Work journal": documents opened and queries asked, newest first, kept in the browser until
 // accounts arrive (step 15). The header menu and /journal read it.
+import type { TitleSet } from "@/components/titles";
 import { readStore, useStore, writeStore } from "./local-store";
 
 export interface JournalDoc {
   kind: "doc";
   id: number;
   title: string;
+  /** Titles in three languages, so the journal follows the interface language (B1). */
+  titles?: TitleSet;
   number: string | null;
   lang: string;
   at: string;

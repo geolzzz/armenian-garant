@@ -1,6 +1,6 @@
 "use client";
 
-import { useTranslations } from "next-intl";
+import { useLocale, useTranslations } from "next-intl";
 import { Link } from "@/i18n/navigation";
 import { useBookmarks } from "@/lib/client/bookmarks";
 import { useJournal, type JournalDoc } from "@/lib/client/journal";
@@ -11,6 +11,7 @@ import {
   type Profile,
 } from "@/lib/client/profile";
 import type { ChangeKind } from "@/lib/data/types";
+import { entryTitle } from "../titles";
 import { cn } from "../ui/cn";
 
 export interface FeedRow {
@@ -104,6 +105,7 @@ export default function ProfileHome({
   const choose = useChooseProfile();
   const profile = stored ?? "lawyer";
   const v = variants[profile];
+  const loc = useLocale() as "hy" | "ru" | "en";
   const bookmarks = useBookmarks();
   const opened = useJournal()
     .filter((e): e is JournalDoc => e.kind === "doc")
@@ -158,9 +160,9 @@ export default function ProfileHome({
                   key={b.id}
                   href={`/acts/${b.id}`}
                   className={quick}
-                  lang={b.lang}
+                  lang={entryTitle(b, loc).lang}
                 >
-                  <span className="line-clamp-2">{b.title}</span>
+                  <span className="line-clamp-2">{entryTitle(b, loc).text}</span>
                   <span className="text-muted num shrink-0 text-xs">
                     {b.number}
                   </span>
@@ -255,8 +257,8 @@ export default function ProfileHome({
           <ul className="grid grid-cols-1 sm:grid-cols-2 sm:gap-x-10">
             {opened.map((d) => (
               <li key={d.id}>
-                <Link href={`/acts/${d.id}`} className={quick} lang={d.lang}>
-                  <span className="line-clamp-2">{d.title}</span>
+                <Link href={`/acts/${d.id}`} className={quick} lang={entryTitle(d, loc).lang}>
+                  <span className="line-clamp-2">{entryTitle(d, loc).text}</span>
                   <span className="text-muted num shrink-0 text-xs">
                     {d.number}
                   </span>

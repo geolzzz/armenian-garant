@@ -1,7 +1,8 @@
 // One act as a row of the register: the edition date hangs on the left, as in a gazette index.
 import { useFormatter, useLocale, useTranslations } from "next-intl";
 import { Link } from "@/i18n/navigation";
-import type { ActListItem } from "@/lib/data/types";
+import type { ActListItem, Lang } from "@/lib/data/types";
+import { localTitle } from "./titles";
 import { ActStatusBadge } from "./badges";
 import { formatDate } from "./format";
 
@@ -9,7 +10,7 @@ export default function ActRow({ act }: { act: ActListItem }) {
   const t = useTranslations();
   const format = useFormatter();
   const locale = useLocale();
-  const translated = locale !== act.lang ? act.titles[locale] : undefined;
+  const tt = localTitle({ ...act.titles, [act.lang]: act.title }, locale as Lang, act.title);
   const changed = act.edition_valid?.from ?? act.last_change?.date;
   const typeLabel = t.has(`ActType.${act.type}` as never)
     ? t(`ActType.${act.type}` as never)
@@ -35,14 +36,15 @@ export default function ActRow({ act }: { act: ActListItem }) {
         </div>
         <div className="flex min-w-0 flex-col gap-1">
           <h3
-            lang={act.lang}
+            lang={tt.lang}
             className="group-hover:text-primary text-[15px] leading-snug font-semibold group-hover:underline sm:text-base"
           >
-            {act.title}
+            {tt.text}
           </h3>
-          {translated && (
-            <p lang={locale} className="text-muted text-sm">
-              {translated}
+          {(tt.original || tt.untranslated) && (
+            <p className="text-muted text-sm">
+              {tt.original && <span lang="hy">{tt.original}</span>}
+              {tt.untranslated && <span className="text-xs">{t("Act.titleNoTranslation")}</span>}
             </p>
           )}
           <p className="text-muted num flex flex-wrap gap-x-4 gap-y-0.5 text-[13px]">

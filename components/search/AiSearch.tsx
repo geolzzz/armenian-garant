@@ -1,5 +1,6 @@
 "use client";
 
+import { localTitle } from "../titles";
 import { useLocale, useTranslations } from "next-intl";
 import { useEffect, useState } from "react";
 import { ARTICLE } from "@/components/act/labels";
@@ -97,7 +98,7 @@ export default function AiSearch({ q }: { q: string }) {
             <ol className="flex flex-col gap-3">
               {state.res.hits.map((h) => {
                 const href = `/acts/${h.actId}#${h.anchor}`;
-                const actTitle = h.act.titles[locale] ?? h.act.title;
+                const actTitle = localTitle({ ...h.act.titles, [h.act.lang]: h.act.title }, locale as "hy" | "ru" | "en", h.act.title).text;
                 return (
                   <li
                     key={h.id}

@@ -350,7 +350,9 @@
     "editionByDate": "Редакция с изменениями от {date}",
     "comparePrev": "Сравнить с предыдущей",
     "compareNext": "Сравнить с будущей",
-    "hubPractice": "Практика: {n}"
+    "hubPractice": "Практика: {n}",
+    "titleNoTranslation": "перевода нет",
+    "titleAi": "неофициальный перевод названия"
   },
   "Search": {
     "aiTitle": "Подбор ИИ по смыслу вопроса",

@@ -1,4 +1,5 @@
 import JournalRecorder from "@/components/JournalRecorder";
+import { localTitle } from "@/components/titles";
 import type { Metadata } from "next";
 import { getLocale, getTranslations } from "next-intl/server";
 import { Suspense } from "react";
@@ -18,7 +19,7 @@ import { SearchIcon } from "@/components/ui/icons";
 import { ARTICLE } from "@/components/act/labels";
 import { Link } from "@/i18n/navigation";
 import { aiConfigured } from "@/lib/ai/client";
-import { getActFacets } from "@/lib/data";
+import { getTitleIndex, getActFacets } from "@/lib/data";
 import type { ActListItem, ActSummary, Lang } from "@/lib/data/types";
 import { getSearchEngine, type SearchParams } from "@/lib/search";
 import { queryStringOf, searchParamsFrom } from "@/lib/search/params";
@@ -67,8 +68,15 @@ async function Results({
         searchFaq(params.q, 3),
       ])
     : [null, null];
-  const titles = (a: ActSummary) => engine.titlesOf(a);
-  const titleIn = (a: ActSummary) => titles(a)[locale] ?? a.title;
+  // Official titles from the working set, then AI translations of titles (B1).
+  const tix = await getTitleIndex();
+  const titles = (a: ActSummary) => ({
+    ...tix.titles[String(a.lang === "hy" ? a.arlis_id : a.original_id)],
+    ...engine.titlesOf(a),
+  });
+  const local = (a: ActSummary) =>
+    localTitle({ ...titles(a), [a.lang]: a.title }, locale as Lang, a.title);
+  const titleIn = (a: ActSummary) => local(a).text;
   const asRow = (a: ActSummary): ActListItem => ({ ...a, titles: titles(a) });
 
   // Active filters as removable chips: each chip links to the same search without it.
@@ -474,10 +482,10 @@ async function Results({
                         <div className="mb-2 flex flex-wrap items-baseline gap-x-3 gap-y-0.5">
                           <Link
                             href={`/acts/${g.act.arlis_id}`}
-                            lang={g.act.lang}
+                            lang={local(g.act).lang}
                             className="hover:text-primary font-semibold hover:underline"
                           >
-                            {g.act.title}
+                            {titleIn(g.act)}
                           </Link>
                           {g.act.number && (
                             <span className="text-muted num text-sm">

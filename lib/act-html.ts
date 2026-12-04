@@ -7,6 +7,7 @@ import "server-only";
 // Anchors follow the norm address: art-15, art-15-p2, art-15-p2-pt3, body-p4, annex-1.
 import type { Act, Part, StructureNode } from "./data/types";
 import { nodeId, nodeLabel } from "../components/act/labels";
+import { displayCase } from "../components/titles";
 import { findDecisionLinks, type DecisionIndex } from "./xref/decisions";
 import { linkRefs, type XrefContext } from "./xref/resolve";
 import { readNotes, type NoteFacts } from "./act-notes";
@@ -293,7 +294,7 @@ function blocks(nodes: StructureNode[], path: string, env: Env, out: string[]) {
       n.kind === "section"
         ? "border-fg mt-10 mb-2 border-y-2 py-3 font-sans md:ml-[7.5rem]"
         : "border-border mt-8 mb-1 border-b pb-2 font-sans md:ml-[7.5rem]";
-    let h = `<${tag} id="${id}" class="${cls}"><span class="text-muted block text-sm font-medium">${esc(nodeLabel(n, env.act.lang))}</span><span class="display block text-xl">${esc(n.title ?? "")}</span></${tag}>`;
+    let h = `<${tag} id="${id}" class="${cls}"><span class="text-muted block text-sm font-medium">${esc(nodeLabel(n, env.act.lang))}</span><span class="display block text-xl">${esc(displayCase(n.title ?? "", env.act.lang))}</span></${tag}>`;
     for (const x of n.intro ?? [])
       h += `<p class="text-muted my-2 text-sm whitespace-pre-line md:ml-[7.5rem]">${linked(x, env)}</p>`;
     out.push(h);
@@ -375,25 +376,50 @@ export function actHtmlChunks(
  * Table of contents as HTML: sections and chapters fold (<details>), articles are links.
  * Data attributes feed the filter (TocPanel) without sending the structure twice.
  */
-export function tocHtml(act: Act): string {
+/** Titles of a translation's structure by node path ("chapter:1/article:5"), for the contents. */
+function translatedTitles(tr: Act): Map<string, string> {
+  const out = new Map<string, string>();
+  const walk = (nodes: StructureNode[], path: string) => {
+    for (const n of nodes) {
+      const key = n.kind === "article" ? `article:${n.number}` : `${path}${n.kind}:${n.number}/`;
+      if (n.title) out.set(key, n.title);
+      if (n.children?.length) walk(n.children, n.kind === "article" ? path : key);
+    }
+  };
+  walk(tr.structure ?? [], "");
+  return out;
+}
+
+/**
+ * Contents of the act. With `tr` (a translation into the interface language, fix-review-01 B1)
+ * the labels and titles are the translation's where it has them; titles are shown in normal case.
+ */
+export function tocHtml(act: Act, tr?: Act | null): string {
+  const lang = tr?.lang ?? act.lang;
+  const titles = tr ? translatedTitles(tr) : null;
   const walk = (
     nodes: StructureNode[],
     path: string,
     depth: number,
+    keyPath = "",
   ): string => {
     let h = `<ul class="flex flex-col${depth ? " border-border ml-2 border-l pl-2" : ""}">`;
     nodes.forEach((n, i) => {
       const p = path ? `${path}.${i}` : String(i);
       const id = nodeId(n, p);
-      const label = esc(nodeLabel(n, act.lang));
-      const title = esc(n.title ?? "");
+      const key = n.kind === "article" ? `article:${n.number}` : `${keyPath}${n.kind}:${n.number}/`;
+      const own = titles?.get(key);
+      const label = esc(nodeLabel(n, own || !titles ? lang : act.lang));
+      const title = own
+        ? `<span lang="${lang}">${esc(displayCase(own, lang))}</span>`
+        : esc(displayCase(n.title ?? "", act.lang));
       const repealed =
         n.status === "repealed" ? " line-through opacity-60" : "";
       if (n.kind === "article") {
         h += `<li><a href="#${id}" data-toc data-kind="article" data-num="${esc(n.number)}" class="toc-link text-muted block rounded-[3px] px-2 py-1 text-[13px] leading-snug${repealed}"><span class="text-primary font-medium">${label}</span> <span data-title>${title}</span></a></li>`;
         return;
       }
-      const kids = n.children?.length ? walk(n.children, p, depth + 1) : "";
+      const kids = n.children?.length ? walk(n.children, p, depth + 1, key) : "";
       h += `<li><details data-toc-group><summary class="toc-link flex cursor-pointer list-none items-start gap-1 rounded-[3px] px-1 py-1 text-[13px] leading-snug"><span aria-hidden="true" class="toc-caret text-muted mt-px w-3 shrink-0 text-[10px]">▸</span><a href="#${id}" data-toc data-kind="${n.kind}" data-num="${esc(n.number)}" class="min-w-0 font-medium${repealed}"><span>${label}</span><span data-title class="block text-xs font-normal opacity-80">${title}</span></a></summary>${kids}</details></li>`;
     });
     return h + `</ul>`;

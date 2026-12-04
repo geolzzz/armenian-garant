@@ -1,6 +1,6 @@
 "use client";
 
-import { useFormatter, useTranslations } from "next-intl";
+import { useFormatter, useLocale, useTranslations } from "next-intl";
 import { useState } from "react";
 import { Link } from "@/i18n/navigation";
 import { removeBookmark, useBookmarks } from "@/lib/client/bookmarks";
@@ -9,6 +9,7 @@ import {
   useJournal,
   type JournalEntry,
 } from "@/lib/client/journal";
+import { entryTitle } from "../titles";
 import { cn } from "../ui/cn";
 
 type Tab = "all" | "doc" | "search" | "ask" | "bookmarks";
@@ -22,6 +23,7 @@ const hrefOf = (e: JournalEntry) =>
 /** The work journal (documents and queries, newest first) and the bookmarks, kept in this browser. */
 export default function JournalView({ initial }: { initial: Tab }) {
   const t = useTranslations("Journal");
+  const locale = useLocale() as "hy" | "ru" | "en";
   const format = useFormatter();
   const [tab, setTab] = useState<Tab>(TABS.includes(initial) ? initial : "all");
   const journal = useJournal();
@@ -72,9 +74,9 @@ export default function JournalView({ initial }: { initial: Tab }) {
                 <Link
                   href={`/acts/${b.id}`}
                   className="hover:text-primary min-w-0 flex-1 hover:underline"
-                  lang={b.lang}
+                  lang={entryTitle(b, locale).lang}
                 >
-                  <span className="font-medium">{b.title}</span>
+                  <span className="font-medium">{entryTitle(b, locale).text}</span>
                   <span className="text-muted num ml-2 text-xs">
                     {b.number}
                   </span>
@@ -109,11 +111,11 @@ export default function JournalView({ initial }: { initial: Tab }) {
                 <Link
                   href={hrefOf(e)}
                   className="hover:text-primary min-w-0 flex-1 hover:underline"
-                  lang={e.kind === "doc" ? e.lang : undefined}
+                  lang={e.kind === "doc" ? entryTitle(e, locale).lang : undefined}
                 >
                   {e.kind === "doc" ? (
                     <>
-                      <span className="font-medium">{e.title}</span>
+                      <span className="font-medium">{entryTitle(e, locale).text}</span>
                       <span className="text-muted num ml-2 text-xs">
                         {e.number}
                       </span>

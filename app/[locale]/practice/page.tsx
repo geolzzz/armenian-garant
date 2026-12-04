@@ -10,10 +10,10 @@ import {
   positionText,
   topicOf,
 } from "@/components/practice/labels";
-import { shortTitle } from "@/components/titles";
+import { localTitle, shortTitle } from "@/components/titles";
 import { cn } from "@/components/ui/cn";
 import { Link } from "@/i18n/navigation";
-import { getPracticeActs } from "@/lib/data";
+import { getTitleIndex, getPracticeActs } from "@/lib/data";
 import type { Chamber, Court, Lang } from "@/lib/data/types";
 import { searchPractice } from "@/lib/practice-search";
 
@@ -62,12 +62,16 @@ async function Body({ searchParams }: { searchParams: Props["searchParams"] }) {
     }),
     getPracticeActs(),
   ]);
+  const tix = await getTitleIndex();
+  // In the interface language where a translation of the act exists (B1).
+  const nameOf = (id: number | null | undefined, hy: string) =>
+    localTitle({ ...(id ? tix.titles[String(id)] : {}), hy }, locale as Lang, hy);
   const actOptions = Object.values(acts)
     .filter((a) => a.act_id)
     .sort((a, b) => (a.title ?? "").localeCompare(b.title ?? ""));
   const actTitle = (id: number) =>
     shortTitle(
-      Object.values(acts).find((a) => a.act_id === id)?.title ?? String(id),
+      nameOf(id, Object.values(acts).find((a) => a.act_id === id)?.title ?? String(id)).text,
     );
   const art = ARTICLE[locale as Lang];
 
@@ -116,8 +120,8 @@ async function Body({ searchParams }: { searchParams: Props["searchParams"] }) {
           >
             <option value="">{t("anyAct")}</option>
             {actOptions.map((a) => (
-              <option key={a.act_id} value={a.act_id!} lang="hy">
-                {shortTitle(a.title ?? "")}
+              <option key={a.act_id} value={a.act_id!} lang={nameOf(a.act_id, a.title ?? "").lang}>
+                {shortTitle(nameOf(a.act_id, a.title ?? "").text)}
               </option>
             ))}
           </select>

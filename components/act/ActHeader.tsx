@@ -1,7 +1,8 @@
-import { useFormatter, useTranslations } from "next-intl";
+import { useFormatter, useLocale, useTranslations } from "next-intl";
 import { Link } from "@/i18n/navigation";
 import type { Act, ActListItem, Lang } from "@/lib/data/types";
 import { ActStatusBadge, TranslationBadge } from "../badges";
+import { displayCase, localTitle, type TitleSet } from "../titles";
 import { formatDate } from "../format";
 import { cn } from "../ui/cn";
 import { ExternalIcon } from "../ui/icons";
@@ -106,8 +107,11 @@ export default function ActHeader({
   aiLangs = [],
   tab,
   compare,
+  titles,
 }: {
   act: Act;
+  /** The act's titles in three languages (fix-review-01, B1). */
+  titles?: TitleSet | null;
   /** The Armenian act and its translations present in the working set, by language. */
   versions: Partial<Record<Lang, ActListItem>>;
   /** Languages with an AI translation (shown where there is no official one). */
@@ -117,6 +121,13 @@ export default function ActHeader({
   compare?: { prev?: string; next?: string };
 }) {
   const t = useTranslations();
+  const locale = useLocale() as Lang;
+  // An Armenian act is titled in the interface language when a translation exists, with the
+  // Armenian title as a subtitle; a translation document keeps its own title.
+  const heading =
+    act.lang === "hy"
+      ? localTitle({ ...titles, hy: act.title }, locale)
+      : { text: displayCase(act.title, act.lang), lang: act.lang, untranslated: false, ai: false, original: undefined };
   const format = useFormatter();
   const d = (iso?: string | null) => formatDate(format, iso);
   const ev = act.edition_valid;
@@ -152,11 +163,22 @@ export default function ActHeader({
           )}
         </div>
         <h1
-          lang={act.lang}
+          lang={heading.lang}
           className="display max-w-[30ch] text-[28px] text-balance sm:text-[40px]"
         >
-          {act.title}
+          {heading.text}
         </h1>
+        {(heading.original || heading.untranslated || heading.ai) && (
+          <p className="text-muted -mt-1 flex flex-wrap items-baseline gap-x-3 text-sm">
+            {heading.original && <span lang="hy">{heading.original}</span>}
+            {heading.ai && <span className="text-xs">{t("Act.titleAi")}</span>}
+            {heading.untranslated && (
+              <span className="text-xs" data-untranslated>
+                {t("Act.titleNoTranslation")}
+              </span>
+            )}
+          </p>
+        )}
         {act.historic && (
           <p
             role="note"
@@ -229,6 +251,7 @@ export default function ActHeader({
           <ActActions
             actId={act.arlis_id}
             title={act.title}
+            titles={titles ?? undefined}
             number={act.number || null}
             lang={act.lang}
           />

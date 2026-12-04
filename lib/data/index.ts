@@ -124,6 +124,19 @@ export async function getAiTranslation(originalId: number, lang: Lang) {
   return source.getAiTranslation(originalId, lang);
 }
 
+export async function getTitleIndex() {
+  "use cache";
+  cacheLife("hours");
+  return source.getTitleIndex();
+}
+
+/** Titles of an act (any id: the Armenian one, a translation's, an edition's base) in 3 languages. */
+export async function getTitles(id: number) {
+  const ix = await getTitleIndex();
+  const key = String(ix.alias[String(id)] ?? id);
+  return ix.titles[key] ?? null;
+}
+
 export async function getAiTranslationIndex() {
   "use cache";
   cacheLife("hours");

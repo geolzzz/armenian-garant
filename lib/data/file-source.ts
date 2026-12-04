@@ -5,6 +5,7 @@ import path from "node:path";
 import { addressWithin, formatAddress, parseAddress } from "./address";
 import { decodeEdition, sortEditions, type EditionStoreFile } from "./edition-decode";
 import type {
+  TitleIndex,
   Act,
   ActFacets,
   ActListFilters,
@@ -129,12 +130,20 @@ const year = (a: ActSummary) => {
   return d ? Number(d.slice(0, 4)) : null;
 };
 
+let titlesP: Promise<TitleIndex | null> | null = null;
+/** Titles in three languages, official translations first, then AI ones (scripts/build_titles.py). */
+function titleIndex() {
+  titlesP ??= readJson<TitleIndex>("titles.json");
+  return titlesP;
+}
+
 /** Rows of one language, each with the titles of its translations attached. */
 async function listRows(lang: Lang): Promise<ActListItem[]> {
   const all = (await readJson<ActSummary[]>("index.json")) ?? [];
-  const titles = new Map<number, Partial<Record<Lang, string>>>();
+  const index = await titleIndex();
+  const titles = new Map<number, ActListItem["titles"]>();
   for (const a of all) {
-    const t = titles.get(a.original_id) ?? {};
+    const t = titles.get(a.original_id) ?? { ...index?.titles[String(a.original_id)] };
     t[a.lang] ??= a.title;
     titles.set(a.original_id, t);
   }
@@ -177,7 +186,7 @@ export const fileSource: DataSource = {
         (!filters.yearTo || (y !== null && y <= filters.yearTo)) &&
         (!q ||
           a.number.toLowerCase().includes(q) ||
-          Object.values(a.titles).some((t) => t?.toLowerCase().includes(q)))
+          (["hy", "ru", "en"] as const).some((l) => a.titles[l]?.toLowerCase().includes(q)))
       );
     });
     matched.sort(SORTERS[filters.sort ?? "changed_desc"]);
@@ -399,6 +408,10 @@ export const fileSource: DataSource = {
     return (
       (await readJson<ChangesFeed>("changes.json")) ?? { data_date: null, window_days: 0, items: [] }
     );
+  },
+
+  async getTitleIndex(): Promise<TitleIndex> {
+    return (await titleIndex()) ?? { titles: {}, alias: {} };
   },
 
   async getAiTranslationIndex(): Promise<Record<number, Lang[]>> {

@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { displayCase, localTitle } from "@/components/titles";
 import { notFound } from "next/navigation";
 import { getFormatter, getLocale, getTranslations } from "next-intl/server";
 import { Suspense } from "react";
@@ -12,7 +13,7 @@ import {
 } from "@/components/practice/labels";
 import { ExternalIcon } from "@/components/ui/icons";
 import { Link } from "@/i18n/navigation";
-import {
+import { getTitleIndex,
   getDecision,
   getDecisionPositions,
   getPracticeActs,
@@ -105,6 +106,9 @@ async function Body({ id }: { id: string }) {
     getDecisionPositions(id),
     getPracticeActs(),
   ]);
+  const tix = await getTitleIndex();
+  const nameOf = (id: number | null | undefined, hy: string | null | undefined) =>
+    localTitle({ ...(id ? tix.titles[String(id)] : {}), hy: hy ?? "" }, locale as Lang, hy ?? "");
   const d = (iso?: string | null) => formatDate(format, iso);
   const topic = topicOf(item, locale);
   const art = ARTICLE[locale as Lang];
@@ -239,10 +243,10 @@ async function Body({ id }: { id: string }) {
                   {inSet ? (
                     <Link
                       href={`/acts/${a.act_id}`}
-                      lang="hy"
+                      lang={nameOf(a.act_id, a.title).lang}
                       className="hover:text-primary font-medium"
                     >
-                      {a.title}
+                      {nameOf(a.act_id, a.title).text}
                     </Link>
                   ) : a?.arlis_id ? (
                     <a
@@ -252,10 +256,10 @@ async function Body({ id }: { id: string }) {
                       lang="hy"
                       className="hover:text-primary inline-flex items-center gap-1 font-medium"
                     >
-                      {a.title} <ExternalIcon className="size-3.5" />
+                      {displayCase(a.title ?? "", "hy")} <ExternalIcon className="size-3.5" />
                     </a>
                   ) : (
-                    <span className="font-medium">{a?.title ?? base}</span>
+                    <span className="font-medium">{a?.title ? displayCase(a.title, "hy") : base}</span>
                   )}
                   {!inSet && (
                     <span className="text-muted ml-2 text-xs">
