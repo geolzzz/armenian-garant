@@ -65,6 +65,8 @@ const NOTE_TEXT = 400;
 const fmtDate = (locale: string, d: string) =>
   new Intl.DateTimeFormat(locale, { dateStyle: "medium", timeZone: "UTC" }).format(new Date(d));
 
+const upper = (s: string) => s.charAt(0).toLocaleUpperCase() + s.slice(1);
+
 const cut = (s: string, n: number) => (s.length > n ? `${s.slice(0, n).trimEnd()}…` : s);
 
 const isProblem = (r: CheckRef, m?: MeaningNote) => r.status !== "ok" || m?.verdict === "maybe_not";
@@ -80,7 +82,7 @@ function problemsOf(input: ExportInput): CheckRef[] {
 /** The note on one reference, as lines of plain text. */
 function noteLines(r: CheckRef, input: ExportInput): string[] {
   const { labels: L, locale, origin } = input;
-  const out = [`${L.one[r.status]}: ${L.reason(r.reason)}`];
+  const out = [`${upper(L.one[r.status])}. ${L.reason(r.reason)}`];
   if (r.act?.title) out.push(`${r.act.title}${r.act.number ? ` (${r.act.number})` : ""}`);
   if (r.lost && (r.lost.date || r.lost.act)) {
     out.push(
@@ -101,6 +103,20 @@ function noteLines(r: CheckRef, input: ExportInput): string[] {
     out.push(`${L.meaningMaybe}: ${m.note}${m.quote ? ` «${m.quote}»` : ""} (${L.meaningHint})`);
   const href = r.href ?? r.act?.href;
   if (href) out.push(/^https?:/.test(href) ? href : `${origin}/${locale}${href}`);
+  return out;
+}
+
+/** The short note on the margin; the full one is in the problems list. */
+function marginLines(r: CheckRef, input: ExportInput): string[] {
+  const { labels: L, locale } = input;
+  const out = [`${upper(L.one[r.status])}. ${L.reason(r.reason)}`];
+  if (r.lost?.date) out.push(L.lostOn(fmtDate(locale, r.lost.date)));
+  if (r.changes?.length)
+    out.push(`${L.changes}: ${[...new Set(r.changes.map((c) => fmtDate(locale, c.date)))].join(", ")}`);
+  if (r.future?.length) out.push(`${L.future}: ${r.future.map((f) => fmtDate(locale, f.date)).join(", ")}`);
+  if (r.suggestions?.length) out.push(`${L.suggestions}: ${r.suggestions.slice(0, 2).map((x) => x.label.split(".")[0]).join(", ")}`);
+  const m = input.meaning[r.id];
+  if (m?.verdict === "maybe_not") out.push(L.meaningMaybe);
   return out;
 }
 
@@ -384,7 +400,7 @@ class Pdf {
     const flushNotes = () => {
       for (const r of pending.splice(0)) {
         const n = numberOf.get(r.id);
-        if (n) this.note(lineTop, n, noteLines(r, input), r.status);
+        if (n) this.note(lineTop, n, marginLines(r, input), r.status);
       }
     };
     for (const [i, w] of words.entries()) {
@@ -408,17 +424,23 @@ class Pdf {
           color: COLOR[r.status],
         });
       }
-      // The first word of a numbered reference: its number in superscript, its note on the margin.
+      // The first word of a numbered reference: its note goes on the margin next to this line.
       const first = refs.find(
         (x) => numberOf.has(x.id) && w.start <= x.start && x.start < w.start + w.text.length,
       );
       if (first) pending.push(first);
       this.page.drawText(s, { x, y: this.y - size, size, font: this.font, color: INK });
-      if (first) {
-        const n = String(numberOf.get(first.id));
-        this.page.drawText(n, { x: x + ww + 0.5, y: this.y - size + 5, size: 5, font: this.bold, color: MUTED });
+      x += ww;
+      // After the last word of a numbered reference: its number, raised, taking its own room.
+      const last = refs.find(
+        (x) => numberOf.has(x.id) && w.start < x.end && x.end <= w.start + w.text.length,
+      );
+      if (last) {
+        const n = String(numberOf.get(last.id));
+        this.page.drawText(n, { x: x + 1, y: this.y - size + 4.5, size: 5.5, font: this.bold, color: MUTED });
+        x += this.width(n, 5.5, this.bold) + 1.5;
       }
-      x += ww + space;
+      x += space;
     }
     flushNotes();
     this.y -= lh + 4;

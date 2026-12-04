@@ -98,6 +98,37 @@ export function docxParagraphs(file: Buffer): string[] {
 
 // ------------------------------------------------------------------ PDF and images
 
+/** A line that ends with an abbreviation ("ст.", "ч.", "հոդ.") goes on in the next line. */
+const ABBR_END =
+  /(?<![\p{L}])(?:ст|ст-и|ч|п|пп|подп|абз|гл|разд|г|гг|см|т|art|para|p|no|հոդ|մաս|կետ|ենթակետ|N|№)\.$/iu;
+
+/**
+ * Typical OCR slips in Russian text, where the Armenian model wins on a short token: "ч." read
+ * as Վ or Կ before a number, «О» read as zero before a word. Only in lines that are mostly Cyrillic (an English line is left alone).
+ */
+const HOMOGLYPH: Record<string, string> = {
+  A: "А", B: "В", C: "С", E: "Е", H: "Н", K: "К", M: "М", O: "О", P: "Р", T: "Т", X: "Х",
+  a: "а", c: "с", e: "е", o: "о", p: "р", x: "х", y: "у",
+};
+
+export function fixOcr(text: string): string {
+  return text
+    .split("\n")
+    .map((line) => {
+      const cyr = (line.match(/[А-Яа-яЁё]/g) ?? []).length;
+      const arm = (line.match(/[\u0531-\u0587]/g) ?? []).length;
+      if (cyr < 10 || arm * 5 > cyr) return line;
+      return line
+        .replace(/(?<![\p{L}])[ՎԿ]\.(?=\s*\d)/gu, "ч.")
+        .replace(/([«"„(]\s?)0(?=\s+[а-яё])/g, "$1О")
+        // A word made only of Latin letters that look Cyrillic ("PA" for "РА").
+        .replace(/(?<![\p{L}])[ABCEHKMOPTXaceopxy]{1,4}(?![\p{L}])/gu, (w) =>
+          [...w].map((c) => HOMOGLYPH[c] ?? c).join(""),
+        );
+    })
+    .join("\n");
+}
+
 function pdfLines(text: string): string[] {
   // A line break inside a sentence joins; an empty line, or a line ending a sentence, splits.
   const out: string[] = [];
@@ -111,7 +142,7 @@ function pdfLines(text: string): string[] {
     }
     if (cur && /[-‐]$/.test(cur) && /^\p{Ll}/u.test(line)) cur = cur.slice(0, -1) + line;
     else cur = cur ? `${cur} ${line}` : line;
-    if (/[.:;։!?]$/.test(line) && line.length < 200) {
+    if (/[.:;։!?]$/.test(line) && !ABBR_END.test(line) && line.length < 200) {
       out.push(cur);
       cur = "";
     }
@@ -123,7 +154,7 @@ function pdfLines(text: string): string[] {
 const letters = (s: string) => (s.match(/\p{L}/gu) ?? []).length;
 
 async function ocrImage(image: Buffer): Promise<string> {
-  return (await run("tesseract", ["stdin", "stdout", "-l", OCR_LANGS], image, 120_000)).toString("utf8");
+  return fixOcr((await run("tesseract", ["stdin", "stdout", "-l", OCR_LANGS], image, 120_000)).toString("utf8"));
 }
 
 async function pdfText(file: Buffer): Promise<{ paragraphs: string[]; source: CheckReport["source"] }> {

@@ -1,5 +1,5 @@
 import type { NextRequest } from "next/server";
-import { getTranslations } from "next-intl/server";
+import { createTranslator } from "next-intl";
 import { routing } from "@/i18n/routing";
 import { exportDocx, exportPdf, type ExportLabels, type MeaningNote } from "@/lib/check/export";
 import { STATUS_ORDER, type CheckReport, type RefStatus } from "@/lib/check/types";
@@ -60,7 +60,9 @@ export async function POST(request: NextRequest) {
     }
   }
 
-  const t = await getTranslations({ locale, namespace: "Check" });
+  // getTranslations needs the request locale, which Route Handlers do not have yet.
+  const messages = (await import(`@/messages/${locale}.json`)).default;
+  const t = createTranslator({ locale, messages, namespace: "Check" });
   const per = (prefix: "status" | "one") =>
     Object.fromEntries(STATUS_ORDER.map((s) => [s, t(`${prefix}_${s}`)])) as Record<RefStatus, string>;
   const labels: ExportLabels = {
