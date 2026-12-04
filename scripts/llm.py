@@ -110,6 +110,11 @@ def chat(system: str, user: str, *, max_tokens: int = 8000, effort: str = "low",
             with urllib.request.urlopen(req, timeout=300) as r:
                 data = json.load(r)
             content = (data["choices"][0]["message"].get("content") or "")
+            if not content.strip():  # reasoning used up the budget, or a hiccup: retry, never cache
+                if attempt == retries:
+                    return ""
+                time.sleep(3)
+                continue
             path.parent.mkdir(parents=True, exist_ok=True)
             path.write_text(json.dumps({"model": MODEL, "content": content}, ensure_ascii=False), "utf-8")
             return content

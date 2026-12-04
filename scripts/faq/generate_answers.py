@@ -248,6 +248,14 @@ def generate(q: dict, tree_path: list[str], server: str, glossary_ru: Glossary, 
                "\n\nGlossary (hy = en):\n" + "\n".join(f"{h} = {t}" for h, t in gl_en)
     user = (f"Question (hy): {q['question']['hy']}\nQuestion (ru): {q['question']['ru']}\n\n"
             f"<norms>\n{norms}\n</norms>" + (f"\n\n<practice>\n{prac}\n</practice>" if prac else ""))
+    prev = OUT / f"{q['id']}.json"
+    remarks = []
+    if prev.exists():  # remarks of the reviewer (scripts/verify/ai_content.py) on the earlier answer
+        rv = json.loads(prev.read_text("utf-8")).get("review") or {}
+        remarks = [i["text"] for i in rv.get("issues", []) if i.get("severity") in ("critical", "major")]
+    if remarks:
+        user += "\n\nA reviewing lawyer found these problems in an earlier answer to this question; avoid them:\n- " + \
+            "\n- ".join(remarks)
     ans = llm.chat_json(SYSTEM + glossary, user, max_tokens=16000, effort="low")
     if not isinstance(ans, dict):
         ans = {}
