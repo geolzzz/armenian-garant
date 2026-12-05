@@ -279,7 +279,10 @@ const openaiCompatible = (t: Target): Llm => ({
       console.error(
         `[ai] ${t.label}: output not parsed, finish:`,
         res.value.finish,
-        JSON.stringify(res.value.text.slice(0, 600)),
+        `${res.value.text.length} chars`,
+        JSON.stringify(res.value.text.slice(0, 300)),
+        "…",
+        JSON.stringify(res.value.text.slice(-300)),
       );
     return parsed;
   },

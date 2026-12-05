@@ -159,6 +159,10 @@ export async function compareRf(
           (r) => r.text,
         );
         if (texts.length && texts.every((x) => isInLang(x, lang))) parsed = res;
+        else
+          console.error(
+            `[compare-rf] ${t.label}: ${texts.length ? "rows not in " + lang : "no rows"} (attempt ${attempt + 1})`,
+          );
       }
       if (parsed) break;
     } catch (err) {
@@ -251,8 +255,12 @@ export async function compareRf(
       .map((r) => keep(r, false))
       .filter((r): r is RfRow => !!r);
   }
-  if (!same.length && !differences.length && !practical.length)
+  if (!same.length && !differences.length && !practical.length) {
+    console.error(
+      `[compare-rf] ${raBase}: every row dropped (${dropped}; model rows ${parsed.same.length}/${parsed.differences.length}/${parsed.practical.length}, judged ${judged ? "yes" : "no"})`,
+    );
     return { status: "failed" };
+  }
 
   const value: CompareRfResult = {
     status: "ok",
