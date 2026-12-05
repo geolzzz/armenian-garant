@@ -29,9 +29,16 @@ class Index(unittest.TestCase):
 
     def test_topics(self):
         no_topic = [d for d in self.items if not (d.get("topic_ru") or d.get("title"))]
-        # decisions the court site publishes without a file and without tagged norms: nothing to
-        # take a topic from (see reports/fix-review-01.md)
-        self.assertLessEqual(len(no_topic), 200, f"{len(no_topic)} decisions without a topic")
+        # only decisions that have nothing to take a topic from: no readable text (the court site
+        # has no file, or a file nobody can read) and no norms (see reports/fix-review-01.md)
+        self.assertLessEqual(len(no_topic), 160, f"{len(no_topic)} decisions without a topic")
+        processed = INDEX.parents[3] / "data" / "processed" / "practice"
+        if processed.exists():  # the full data is not in git; checked where it is
+            for d in no_topic:
+                court = "cassation" if d["id"].startswith("cass-") else "concourt"
+                src = json.loads((processed / court / f"{d['id'].split('-', 1)[1]}.json").read_text("utf-8"))
+                letters = sum(1 for p in src.get("paragraphs") or [] for c in p if c.isalpha())
+                self.assertTrue(letters < 200 and not src.get("norms"), f"{d['id']} has text or norms")
         for d in self.items:
             for k in ("topic_hy", "topic_ru", "topic_en"):
                 if d.get(k):

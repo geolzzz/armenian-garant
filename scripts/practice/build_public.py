@@ -48,6 +48,16 @@ def load_topics() -> dict:
 topics = load_topics()
 
 
+def topic_fields(t: dict, pos: dict | None) -> dict:
+    from scripts.practice.topics import clean
+    if t.get("ru"):
+        return {"topic_hy": t.get("hy"), "topic_ru": t["ru"], "topic_en": t.get("en"), "topic_auto": t.get("source")}
+    if pos and pos.get("topic_ru"):
+        return {"topic_hy": clean(pos.get("topic_hy") or "") or None, "topic_ru": clean(pos["topic_ru"]),
+                "topic_en": None, "topic_auto": "ai"}
+    return {"topic_hy": None, "topic_ru": None, "topic_en": None, "topic_auto": None}
+
+
 def main() -> int:
     names = act_names()
     current = {
@@ -93,10 +103,9 @@ def main() -> int:
                 "title": title,
                 # B5: a one-line topic for every decision (scripts/practice/topics.py); the topic of
                 # the positions run first. Both are machine-made: "topic_auto" marks the source.
-                "topic_hy": (pos and pos.get("topic_hy")) or topics.get(d["id"], {}).get("hy"),
-                "topic_ru": (pos and pos.get("topic_ru")) or topics.get(d["id"], {}).get("ru"),
-                "topic_en": topics.get(d["id"], {}).get("en"),
-                "topic_auto": "ai" if pos and pos.get("topic_ru") else topics.get(d["id"], {}).get("source"),
+                # B5: the one-line topic (up to 100 characters) first; the topic of the legal
+                # positions (step 09, longer) only where there is none, cut at a word
+                **topic_fields(topics.get(d["id"]) or {}, pos),
                 "outcome": pos and pos.get("outcome"),
                 "positions": len(pos["positions"]) if pos else 0,
                 "addresses": [n["address"] for n in d.get("norms") or [] if n.get("address")][:40],
