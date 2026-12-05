@@ -48,6 +48,12 @@ test("description markers become norm pieces", () => {
 });
 
 test("the word or the number already written is not repeated", () => {
+  assert.deepEqual(summaryPieces("статьи [[9:art205]] и [[9:art207]]"), [
+    "статьи ",
+    { actId: 9, article: "205", label: "number" },
+    " и ",
+    { actId: 9, article: "207", label: "number" },
+  ]);
   // "Статья [[…:art106]]" -> "Статья 106"
   assert.deepEqual(summaryPieces("Статья [[9:art106]] дополнена"), [
     "Статья ",

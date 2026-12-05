@@ -31,6 +31,13 @@ export function summaryPieces(text: string): SummaryPiece[] {
       before = before.slice(0, same.index);
       label = "number";
     } else if (WORD.test(before)) label = "number";
+    // "статьи [[205]] и [[207]]": the second of a list goes without the word too
+    else if (
+      /^\s*(?:,|и|and|or|или|և|ու|կամ)\s*$/i.test(before) &&
+      typeof out[out.length - 1] === "object" &&
+      (out[out.length - 1] as { label: string }).label === "number"
+    )
+      label = "number";
     if (before) out.push(before);
     out.push({ actId: Number(m[1]), article, label });
     last = m.index! + m[0].length;

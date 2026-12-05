@@ -119,5 +119,6 @@ class SummaryText(unittest.TestCase):
         self.assertEqual(render("Статьи 21 [[9:art21]] и 23 [[9:art23]] вводят", "ru"), "Статьи 21 и 23 вводят")
         self.assertEqual(render("Article 5 ([[9:art5]]) now", "en"), "Article 5 now")
         self.assertEqual(render("Изменена [[9:art7]].", "ru"), "Изменена ст. 7.")
+        self.assertEqual(render("статьи [[9:art205]] и [[9:art207]] утратили", "ru"), "статьи 205 и 207 утратили")
         self.assertEqual(render("Изменена [[9:art7]].", "ru", lambda a, n, s: f"[{s}](/acts/{a}#art-{n})"),
                          "Изменена [ст. 7](/acts/9#art-7).")

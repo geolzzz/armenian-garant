@@ -13,6 +13,7 @@ from typing import Callable
 
 MARKER = re.compile(r"\[\[(\d+):art([\w.\-]+)\]\]")
 WORD = re.compile(r"(?:стать[а-яё]*|ст\.|articles?|art\.|հոդված[ա-ֆ]*)\s*$", re.I)
+LIST = re.compile(r"^\s*(?:,|и|and|or|или|և|ու|կամ)\s*$", re.I)
 LABEL = {"hy": "հոդված", "ru": "ст.", "en": "Art."}
 
 
@@ -27,6 +28,8 @@ def pieces(text: str) -> list:
             before, label = before[:same.start()], "number"
         elif WORD.search(before):
             label = "number"
+        elif LIST.match(before) and out and isinstance(out[-1], tuple) and out[-1][2] == "number":
+            label = "number"  # "статьи [[205]] и [[207]]": the second of a list goes without the word too
         if before:
             out.append(before)
         out.append((int(m[1]), art, label))
