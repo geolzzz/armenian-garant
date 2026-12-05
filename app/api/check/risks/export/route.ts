@@ -1,5 +1,5 @@
 import type { NextRequest } from "next/server";
-import { getTranslations } from "next-intl/server";
+import { createTranslator } from "next-intl";
 import { longDate } from "@/components/format";
 import {
   exportRiskDocx,
@@ -25,7 +25,9 @@ export async function POST(request: NextRequest) {
     return Response.json({ error: "bad_request" }, { status: 400 });
   const locale =
     body.locale === "hy" || body.locale === "en" ? body.locale : "ru";
-  const t = await getTranslations({ locale, namespace: "Risks" });
+  // getTranslations needs the request locale, which Route Handlers do not have yet.
+  const messages = (await import(`@/messages/${locale}.json`)).default;
+  const t = createTranslator({ locale, messages, namespace: "Risks" });
   const L: RiskLabels = {
     title: t("exportTitle"),
     counts: t("counts", r.counts),
