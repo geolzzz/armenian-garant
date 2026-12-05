@@ -2,13 +2,9 @@
  "id": "how-do-i-get-a-social-card-in-armenia-and-what-is-it-for",
  "tree_path": [
   "foreigners",
-  "foreigners-other"
+  "rights-status-social"
  ],
- "related": [
-  "how-can-i-get-a-temporary-residence-permit-in-armenia-and-wh",
-  "how-to-get-armenian-citizenship-by-naturalization-and-how-ma",
-  "what-documents-are-needed-to-obtain-a-residence-permit-in-ar"
- ],
+ "related": [],
  "question": {
   "hy": "Ինչպե՞ս ստանալ սոցիալական քարտ Հայաստանում և ինչո՞ւ է այն պետք",
   "ru": "Как получить социальную карту в Армении и зачем она нужна",
@@ -17,39 +13,44 @@
  "topic": "foreigners",
  "score": 67,
  "short_answer": {
-  "hy": "Արդյունավետ կանոնադրությունները չգտնում են ֆիզիկական անձանց սոցիալական քարտ ստանալու կարգը։ Նորմներում նշված է՝ իրավաբանական անձի պետական գրանցման ժամանակ անհրաժեշտ է ներկայացնել գործադիր մարմնի ղեկավարի սոցիալական քարտի համարը (կամ հրաժարման նշումը), իսկ հարկային մարմինները բացել անձնական հաշվի քարտեր սոցիալական վճարների հաշվառման համար։",
-  "ru": "Данные нормы не устанавливают процедуру получения социальной карты физическими лицами. В нормах указано: при государственной регистрации юрлица необходимо представить номер социальной карты руководителя исполнительного органа (или отметку об отказе), а налоговые органы открывают лицевые счетные карточки для учета обязательств по социальным взносам.",
-  "en": "The provided norms do not establish a procedure for individuals to obtain a social card. They mention: when registering a legal entity, the social card number of the executive body head must be provided (or a refusal note), and tax authorities open personal account cards for recording social contribution obligations."
+  "hy": "Տրված կանոնադրությունները չսահմանում են սոցիալական քարտ ստանալու կարգը կամ դրա նշանակությունը՝ այն միայն նշում է սոցիալական քարտի համարը որպես որոնման չափանիշ պետական միասնական գրանցամատյանում:",
+  "ru": "Данные нормы не устанавливают порядок получения социальной карты или её назначение — они лишь упоминают номер социальной карты как критерий поиска в едином государственном реестре.",
+  "en": "The provided norms do not regulate the procedure for obtaining a social card or its purpose — they only mention the social card number as a search criterion in the state unified register."
  },
  "full_answer": {
-  "hy": "Արդյունավետ կանոնադրությունները չպատմում են ֆիզիկական անձանց սոցիալական քարտ ստանալու մասին։ Նրանք նշում են երկու դեպքեր՝\n\n1. Իրավաբանական անձի պետական գրանցման ժամանակ (ՀՀ Օրենք՝ Իրավաբանական անձանց պետական գրանցման մասին, հոդված 34, մաս 1, կետ 5)՝ գործակալությունը պետք է ներկայացնի գործադիր մարմնի ղեկավարի (կամ ժամանակավոր պաշտոնակատարի) անձնագրային տվյալները և սոցիալական քարտի համարը, կամ նշում, որ անձը հրաժարվում է սոցիալական քարտից, և համապատասխան տեղեկության համարը։ \n\n2. Սոցիալական վճարների պարտավորությունների հաշվառման համար (ՀՀ Օրենք՝ Կուտակային կենսաթոշակների մասին, հոդված 8, մաս 1)՝ հարկային մարմնում բացվում են անձնական հաշվի քարտեր հարկային գործակալների (գործատուների) կամ ինքնուրույն վճարող անձանց համար։ Անձնական հաշվի քարտի ձևը և վարման կարգը սահմանում է հարկային մարմինը։ \n\nՀՀ Սահմանադրության հոդված 83-ը կայացնում է սոցիալական ապահովության ընդհանուր իրավունքը, բայց չսահմանում է «սոցիալական քարտ» փաստաթղթի ստացման կարգը։ ",
-  "ru": "Приведённые нормы не описывают процедуру получения социальной карты физическими лицами. Они упоминают два случая:\n\n1. При государственной регистрации юрлица (Закон РА о госрегистрации юрлиц, ст. 34, ч. 1, п. 5) агентство должно представить паспортные данные и номер социальной карты руководителя исполнительного органа (или временного исполнителя), либо отметку об отказе от социальной карты с номером соответствующей информации.\n\n2. Для учёта обязательств по социальным взносам (Закон РА о накопительных пенсиях, ст. 8, ч. 1) налоговым органом открываются лицевые счётные карточки для налоговых агентов (работодателей) или лиц, самостоятельно уплачивающих взносы. Форму и порядок ведения карточки устанавливает налоговый орган.\n\nСт. 83 Конституции РА закрепляет общее право на социальное обеспечение, но не устанавливает порядок получения документа «социальная карта».",
-  "en": "The provided norms do not describe a procedure for individuals to obtain a social card. They refer to two situations:\n\n1. When registering a legal entity (Law on State Registration of Legal Entities, Art. 34, Part 1, Point 5), the agency must submit the executive body head's personal data and social card number (or a note of refusal with the relevant information number).\n\n2. For recording social contribution obligations (Law on Funded Pensions, Art. 8, Part 1), tax authorities open personal account cards for tax agents (employers) or persons independently paying contributions. The form and maintenance procedure are set by the tax authority.\n\nConstitution Article 83 establishes the general right to social security but does not regulate the issuance of a 'social card' document."
+  "hy": "ՀՀ ՕՐԵՆՔԸ ԻՐԱՎԱԲԱՆԱԿԱՆ ԱՆՁԱՆՑ ՊԵՏԱԿԱՆ ԳՐԱՆՑՄԱՆ, ԻՐԱՎԱԲԱՆԱԿԱՆ ԱՆՁԱՆՑ ԱՌԱՆՁՆԱՑՎԱԾ ՍՏՈՐԱԲԱԺԱՆՈՒՄՆԵՐԻ, ՀԻՄՆԱՐԿՆԵՐԻ ԵՎ ԱՆՀԱՏ ՁԵՌՆԱՐԿԱՏԵՐԵՐԻ ՊԵՏԱԿԱՆ ՀԱՇՎԱՌՄԱՆ ՄԱՍԻՆ, հոդված 61-ի 4-րդ մասով նախատեսված է, որ գործակալության կայքից տեղեկատվական համակարգի միջոցով յուրաքանչյուր անձ կարող է իրականացնել իրավաբանական անձանց մասին տեղեկությունների փնտրում՝ մուտքագրելով, այլ բաների հետ միասին, սոցիալական քարտի համարը [[218933:art61:p4]]։ Սա նշանակում է, որ սոցիալական քարտի համարը օգտագործվում է որպես մեկնաբանելի տվյալ իրավաբանական անձի տվյալները գտնելու համար պետական միասնական գրանցամատյանում։ Կանոնադրությունները չպարունակում են տեղեկություն սոցիալական քարտի մասին՝ ինչ է այն, ով է տրամադրում, ինչպես ստանալ, կամ ինչպե՞ս օգտագործվում է ֆիզիկական անձի համար։",
+  "ru": "Согласно ч. 4 ст. 61 Закона РА О ГОСУДАРСТВЕННОЙ РЕГИСТРАЦИИ ЮРИДИЧЕСКИХ ЛИЦ, ОБОСОБЛЕННЫХ ПОДРАЗДЕЛЕНИЙ, ИНДИВИДУАЛЬНЫХ ПРЕДПРИНИМАТЕЛЕЙ И НЕКОММЕРЧЕСКИХ ОРГАНИЗАЦИЙ, через информационную систему на сайте агентства каждый может осуществлять поиск сведений о юридических лицах, вводя, среди прочего, номер социальной карты [[218933:art61:p4]]. Это означает, что номер социальной карты используется как один из критериев поиска данных юридического лица в едином государственном реестре. Нормы не содержат сведений о социальной карте: что это, кто выдаёт, как получить или как используется для физического лица.",
+  "en": "Under Article 61, Part 4 of the Law on State Registration of Legal Entities, Separate Subdivisions, Individual Entrepreneurs and Non‑Commercial Organisations, any person may search for information on legal entities via the agency’s website by entering, among other data, the social card number [[218933:art61:p4]]. This means the social card number serves as a search criterion for finding a legal entity’s data in the state unified register. The norms do not contain any information about what a social card is, who issues it, how to obtain it, or how it is used by a natural person."
  },
  "steps": [],
- "norms": [],
+ "norms": [
+  {
+   "address": "218933:art61:p4",
+   "quote": "Գործակալության կայքից տեղեկատվական համակարգի միջոցով յուրաքանչյուր անձ կարող է իրականացնել իրավաբանական անձանց մասին տեղեկությունների փնտրում՝ մուտքագրելով իրավաբանական անձի անվանումը, իրավաբանական անձի հիմնադրի կամ մասնակցի անունը և ազգանունը, սոցիալական քարտի համարը, հարկ վճարողի հաշվառման համարը, գրանցման համարը:",
+   "why": {
+    "hy": "Այս հատվածը միակ է, որտեղ նշված է սոցիալական քարտի համարը, և այն սահմանում է դրա օգտագործումը որպես որոնման չափանիշ պետական միասնական գրանցամատյանում:",
+    "ru": "Этот фрагмент единственный, где упоминается номер социальной карты, и он определяет его использование как критерий поиска в едином государственном реестре.",
+    "en": "This excerpt is the only place where the social card number is mentioned, and it defines its use as a search criterion in the state unified register."
+   }
+  }
+ ],
  "practice": [],
  "caveats": [
   {
-   "hy": "Արդյունավետ նորմներում չկա ֆիզիկական անձանց սոցիալական քարտ ստանալու կարգը, ժամկետները, անհրաժեշտ փաստաթղթերը կամ պետական տուրքի չափը։ Նորմները նշում են միայն իրավաբանական անձի գրանցման ժամանակ руководителяի սոցիալական քարտի համարը և հարկային մարմինների կողմից բացվող անձնական հաշվի քարտերը։ Սոցիալական քարտի ստացման կոնկրետ կարգը կարող է սահմանվել այլ օրենսգրքի ակտերով, որոնք այստեղ չեն տրված։",
-   "ru": "В данных нормах нет процедуры получения социальной карты физическими лицами, сроков, необходимых документов или размера госпошлины. Нормы упоминают только номер социальной карты руководителя при регистрации юрлица и лицевые счётные карточки, открываемые налоговыми органами. Конкретный порядок получения социальной карты может быть установлен другими нормативными актами, не приведёнными здесь.",
-   "en": "The provided norms do not contain the procedure for individuals to obtain a social card, deadlines, required documents, or state duty amounts. They only mention the executive head's social card number during legal entity registration and personal account cards opened by tax authorities. The specific procedure for obtaining a social card may be established by other legislative acts not included here."
+   "hy": "Տրված կանոնադրությունները չսահմանում են սոցիալական քարտ ստանալու կարգը, տրամադրող մարմինը, անհրաժեշտ փաստաթղթերը, ժամկետները կամ դրա նպատակները ֆիզիկական անձի համար։ Այս հարցերի համար պետք է հղվել այլ օրենսգրական ակտերի վրա, որոնք տրված տեքստում չկան:",
+   "ru": "Данные нормы не устанавливают порядок получения социальной карты, выдающий орган, необходимые документы, сроки или её цели для физического лица. Для этих вопросов необходимо обратиться к другим нормативным актам, которых нет в предоставленном тексте.",
+   "en": "The provided norms do not regulate the procedure for obtaining a social card, the issuing authority, required documents, deadlines, or its purposes for a natural person. Other legislative acts, not included in the given text, would be needed for those questions."
   }
  ],
- "as_of": "2026-12-04",
- "status": "needs_fix",
- "fix_reasons": [
-  "norm [1] 218933:art34:p1:pt5: quote",
-  "footnote not supported by its norm: [[224823:art8:p1]] «»",
-  "footnote not supported by its norm: [[143723:art83:p1]] «»",
-  "no footnote left after the statement-norm check"
- ],
- "generated_by": "nvidia/nemotron-3-ultra-550b-a55b",
- "reviewed_by": null,
- "translation": "ai_unofficial",
  "checks": {
   "quotes": true,
   "footnotes": true,
   "footnotes_partial": 0
- }
+ },
+ "as_of": "2026-12-05",
+ "status": "auto_verified",
+ "fix_reasons": [],
+ "generated_by": "nvidia/nemotron-3-ultra-550b-a55b",
+ "reviewed_by": null,
+ "translation": "ai_unofficial"
 }
