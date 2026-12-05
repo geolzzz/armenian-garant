@@ -179,8 +179,12 @@ def main() -> int:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--top", type=int, default=100)
     ap.add_argument("--workers", type=int, default=3)
+    ap.add_argument("--also", default=str(REPO / "scripts" / "compare" / "test_articles.json"),
+                    help="JSON list of base:artN to map besides the most cited (the test comparisons)")
     args = ap.parse_args()
     all_rows, used = [], set()
+    also_path = Path(args.also)
+    also = [x["ra"] for x in json.loads(also_path.read_text("utf-8"))] if also_path.exists() else []
     for base, conf in CODES.items():
         hy = next(json.load(open(p)) for p in glob.glob(str(ACTS / "*.json"))
                   if json.load(open(p))["lang"] == "hy" and (json.load(open(p)).get("base_id") or 0) == base)
@@ -189,8 +193,9 @@ def main() -> int:
         hy_arts, ru_arts = ra_articles(hy), ra_articles(ru) if ru else {}
         index = Index(conf["rf"])
         jobs = []
-        picked = [hy_arts[n] for n in top_articles(base, args.top)
-                  if n in hy_arts and hy_arts[n].get("status") != "repealed"]
+        extra = [a.split(":art", 1)[1] for a in also if a.startswith(f"{base}:art")]
+        numbers = list(dict.fromkeys(top_articles(base, args.top) + extra))
+        picked = [hy_arts[n] for n in numbers if n in hy_arts and hy_arts[n].get("status") != "repealed"]
         titles = ru_titles([a for a in picked if a["number"] not in ru_arts])
         for a in picked:
             r = ru_arts.get(a["number"])
