@@ -33,28 +33,36 @@ GK, TK = 233594, 227661  # current editions (checked at start)
 
 # General rules for any civil contract: form of transactions, conclusion, penalty
 GENERAL = [(GK, "296", "305"), (GK, "448", "450"), (GK, "369", "372")]
+# Key norms: each must give an item (the drafting model reads the whole range in parts and may
+# leave out the very rules a reviewer looks for first: the subject, the penalty cap, ...)
+GENERAL_KEY = [f"{GK}:art372:p1", f"{GK}:art372:p2"]
 
 TYPES: dict[str, dict] = {
     "sale": {"title": {"hy": "Առուվաճառք", "ru": "Купля-продажа", "en": "Sale"},
              "roles": ["seller", "buyer"], "ranges": [(GK, "470", "504"), (GK, "561", "570.3")]},
     "supply": {"title": {"hy": "Մատակարարում", "ru": "Поставка", "en": "Supply"},
-               "roles": ["supplier", "buyer"], "ranges": [(GK, "521", "541")]},
+               "roles": ["supplier", "buyer"], "ranges": [(GK, "521", "541")],
+               "key": [f"{GK}:art521:p1"]},
     "lease_realty": {"title": {"hy": "Անշարժ գույքի վարձակալություն (վարձույթ)", "ru": "Аренда (наём) недвижимости",
                                "en": "Lease of real estate"},
-                     "roles": ["landlord", "tenant"], "ranges": [(GK, "606", "630"), (GK, "653", "676")]},
+                     "roles": ["landlord", "tenant"], "ranges": [(GK, "606", "630"), (GK, "653", "676")],
+                     "key": [f"{GK}:art606:p1", f"{GK}:art675:p2", f"{GK}:art675:p3"]},
     "work": {"title": {"hy": "Կապալ", "ru": "Подряд", "en": "Work contract"},
-             "roles": ["contractor", "customer"], "ranges": [(GK, "700", "735")]},
+             "roles": ["contractor", "customer"], "ranges": [(GK, "700", "735")],
+             "key": [f"{GK}:art700:p1", f"{GK}:art706:p1"]},
     "services": {"title": {"hy": "Ծառայությունների վճարովի մատուցում", "ru": "Возмездное оказание услуг",
                            "en": "Services"},
-                 "roles": ["provider", "client"], "ranges": [(GK, "777", "781")]},
+                 "roles": ["provider", "client"], "ranges": [(GK, "777", "781")],
+                 "key": [f"{GK}:art777:p1"]},
     "loan": {"title": {"hy": "Փոխառություն", "ru": "Заём", "en": "Loan"},
-             "roles": ["lender", "borrower"], "ranges": [(GK, "877", "886.1")]},
+             "roles": ["lender", "borrower"], "ranges": [(GK, "877", "886.1")],
+             "key": [f"{GK}:art877:p1", f"{GK}:art879:p1", f"{GK}:art881:p1"]},
     "agency": {"title": {"hy": "Գործակալություն", "ru": "Агентский договор", "en": "Agency"},
                "roles": ["principal", "agent"], "ranges": [(GK, "806", "812"), (GK, "782", "790")]},
     "employment": {"title": {"hy": "Աշխատանքային պայմանագիր", "ru": "Трудовой договор", "en": "Employment contract"},
                    "roles": ["employer", "employee"],
                    "ranges": [(TK, "83", "108.2"), (TK, "109", "114"), (TK, "139", "146"), (TK, "158", "162")],
-                   "general": False},
+                   "general": False, "key": [f"{TK}:art146:p1"]},
 }
 
 ROLE_TITLES = {
@@ -167,8 +175,47 @@ def check_item(it: dict, roles: list[str]) -> tuple[dict | None, str | None]:
     return out, None
 
 
+KEY_SYSTEM = SYSTEM.split("\n- The material comes in parts")[0] + """
+- The material is a list of key norms: give exactly one item for each, grounded in that norm (its address and a quote from it), in the order given."""
+
+
+def key_items(conf: dict) -> tuple[list[dict], list[dict]]:
+    keys = conf.get("key", []) + (GENERAL_KEY if conf.get("general", True) else [])
+    lines = []
+    for address in keys:
+        a = verify.parse_address(address)
+        act = verify.load_act(a[0]) if a else None
+        text = verify.norm_text(act, a[1], a[2], a[3]) if act and a[1] else None
+        if text:
+            lines.append(f"[{address}] {text}")
+    if not lines:
+        return [], []
+    user = (f"Contract type: {conf['title']['en']} ({conf['title']['ru']}). Role ids: {', '.join(conf['roles'])}.\n"
+            "Key norms:\n\n" + "\n\n".join(lines))
+    kept, dropped = [], []
+    for attempt in range(2):
+        res = llm.chat_json(KEY_SYSTEM, user, max_tokens=8000) or {}
+        dropped = []
+        for it in res.get("items") or []:
+            k, why = check_item(it, conf["roles"])
+            if k:
+                k["key"] = True
+                kept.append(k)
+            else:
+                dropped.append({"reason": why, "item": it})
+        failed = [str(d["item"].get("address") or "").strip("[] ") for d in dropped if str(d["reason"]).startswith("citation")]
+        retry = [l for l in lines if any(l.startswith(f"[{a}]") for a in failed)]
+        if attempt or not retry:
+            break
+        # the quote was not word for word: once more, for those norms only
+        user = (f"Contract type: {conf['title']['en']} ({conf['title']['ru']}). Role ids: {', '.join(conf['roles'])}.\n"
+                "Your quotes from these norms were not copied word for word. Copy the quote character for character "
+                "from the norm's text, without shortening or retyping it.\nKey norms:\n\n" + "\n\n".join(retry))
+    return kept, dropped
+
+
 def build(key: str, conf: dict) -> dict:
-    items, dropped = [], []
+    items, dropped = key_items(conf)
     roles = conf["roles"]
     for i, batch in enumerate(material(conf)):
         user = (f"Contract type: {conf['title']['en']} ({conf['title']['ru']}). Role ids: {', '.join(roles)}.\n"
@@ -189,7 +236,12 @@ def build(key: str, conf: dict) -> dict:
             unique.append(it)
     order = {k: i for i, k in enumerate(KINDS)}
     unique.sort(key=lambda x: (order[x["kind"]], x["practice"]))
+    # key items are kept within the limit
+    unique = [x for x in unique if x.get("key")] + [x for x in unique if not x.get("key")]
     unique = unique[:MAX_ITEMS]
+    unique.sort(key=lambda x: (order[x["kind"]], x["practice"]))
+    for it in unique:
+        it.pop("key", None)
     for n, it in enumerate(unique, 1):
         it["id"] = f"{key}-{n}"
     return {
