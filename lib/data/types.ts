@@ -1,5 +1,7 @@
 // Data shapes from CLAUDE.md ("Формат данных акта").
 
+import type { CompareRfResult } from "../ai/compare-rf";
+
 export type Lang = "hy" | "ru" | "en";
 
 export type ActType = string; // "code", "law", "decision", ... (fixed in step 01)
@@ -416,6 +418,12 @@ export interface FaqAnswer {
    * footnote supports its sentence. Missing in answers made before these checks.
    */
   checks?: { quotes: boolean; footnotes: boolean; footnotes_partial?: number };
+  /** Step 16, relocant topics: the cited article compared with Russian law, per language. */
+  rf_compare?: {
+    address: string;
+    by_lang: Partial<Record<Lang, Extract<CompareRfResult, { status: "ok" }>>>;
+    generated_at: string;
+  };
 }
 
 /** An act referred to by a working-set act (relations, changing acts), from the ARLIS dump. */

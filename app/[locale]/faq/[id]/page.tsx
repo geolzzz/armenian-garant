@@ -3,14 +3,25 @@ import { notFound } from "next/navigation";
 import { getLocale, getTranslations } from "next-intl/server";
 import { Fragment, Suspense } from "react";
 import ActListSkeleton from "@/components/ActListSkeleton";
-import { isReviewStatus, ReviewBadge, TranslationBadge } from "@/components/badges";
+import {
+  isReviewStatus,
+  ReviewBadge,
+  TranslationBadge,
+} from "@/components/badges";
 import { formatDate } from "@/components/format";
 import { Link } from "@/i18n/navigation";
-import { citation, type CiteAct } from "@/lib/cite";
+import { addressShort, citation, type CiteAct } from "@/lib/cite";
+import { RfComparison, RfNotice } from "@/components/act/RfComparison";
 import { getAct, getFaqAnswer, getFaqQuestions } from "@/lib/data";
 import { parseAddress } from "@/lib/data/address";
 import type { Lang } from "@/lib/data/types";
-import { faqText, faqTrail, isPublished, numberFaq, type NumberedFaq } from "@/lib/faq";
+import {
+  faqText,
+  faqTrail,
+  isPublished,
+  numberFaq,
+  type NumberedFaq,
+} from "@/lib/faq";
 import { normAnchor } from "@/lib/search/citation";
 import { styleOf } from "@/lib/xref/context";
 
@@ -36,7 +47,10 @@ interface NormView {
 }
 
 /** Requisites of a cited norm in the interface language when a translation of the act exists. */
-async function normViews(shown: NumberedFaq, locale: Lang): Promise<NormView[]> {
+async function normViews(
+  shown: NumberedFaq,
+  locale: Lang,
+): Promise<NormView[]> {
   return Promise.all(
     shown.norms.map(async (n, i) => {
       const a = parseAddress(n.address);
@@ -116,6 +130,7 @@ async function Body({ id }: { id: string }) {
   const lang = locale as Lang;
   // Footnotes are numbered here, by first appearance in this language (fix-review-01, A2).
   const shown = numberFaq(answer, locale);
+  const rf = answer.rf_compare?.by_lang[locale as Lang] ?? null;
   const [trail, norms] = await Promise.all([
     faqTrail(answer.tree_path),
     normViews(shown, lang),
@@ -303,6 +318,24 @@ async function Body({ id }: { id: string }) {
                 </li>
               ))}
             </ul>
+          </section>
+        )}
+
+        {rf && (
+          <section aria-labelledby="rf-diff" className="flex flex-col gap-3">
+            <h2
+              id="rf-diff"
+              className="border-fg border-b-2 pb-2 font-semibold"
+            >
+              {t("rfDiff")}
+            </h2>
+            <p className="text-muted max-w-[68ch] text-sm">
+              {t("rfDiffLead", {
+                article: addressShort(rf.ra.address, locale as Lang),
+              })}
+            </p>
+            <RfComparison data={rf} locale={locale as Lang} idPrefix="faq-rf" />
+            <RfNotice data={rf} locale={locale as Lang} />
           </section>
         )}
 

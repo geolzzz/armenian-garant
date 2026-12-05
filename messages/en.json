@@ -517,7 +517,9 @@
     "seeAlso": "See also",
     "panelTitle": "Editorial answers",
     "panelEmpty": "No editorial answers cite this article yet.",
-    "searchKind": "Editorial answers"
+    "searchKind": "Editorial answers",
+    "rfDiff": "How Russia differs",
+    "rfDiffLead": "How {article} compares with Russian law, for readers who know the Russian rules. The law of the Republic of Armenia applies."
   },
   "DocSearch": {
     "semantic": "Find by meaning (AI)",

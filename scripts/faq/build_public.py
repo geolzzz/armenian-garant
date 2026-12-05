@@ -8,6 +8,9 @@
   answers/{id}.json  only answers that passed the automatic check or were approved by a lawyer
                    (CLAUDE.md rule 1: an answer without a verified citation is not shown)
   by_article.json  "{arlis_id}:art{N}" -> ids of published answers citing that article
+
+An answer on a relocant topic carries "rf_compare" (step 16, scripts/compare/faq_rf.py): the cited
+article compared with Russian law, only while that Armenian edition is still in force.
 """
 
 from __future__ import annotations
@@ -25,6 +28,20 @@ PUB = REPO / "public" / "data" / "faq"
 PUBLISHED = {"auto_verified", "lawyer_approved"}
 # Internal working fields: why an answer was sent back, the AI reviewer's remarks, the lawyer's comment.
 INTERNAL = {"fix_reasons", "review", "lawyer_comment"}
+
+
+def rf_compare(qid: str) -> dict | None:
+    p = FAQ / "rf" / f"{qid}.json"
+    if not p.exists():
+        return None
+    rf = json.loads(p.read_text("utf-8"))
+    act = REPO / "public" / "data" / "acts" / f"{rf['address'].split(':')[0]}.json"
+    if not act.exists():
+        return None
+    a = json.loads(act.read_text("utf-8"))
+    if a.get("status") != "active" or (a.get("edition_valid") or {}).get("to"):
+        return None  # a new edition: the comparison is redone, not shown against old text
+    return {"address": rf["address"], "by_lang": rf["by_lang"], "generated_at": rf["generated_at"]}
 
 
 def main() -> int:
@@ -56,6 +73,9 @@ def main() -> int:
     by_article: dict[str, list[str]] = {}
     for qid, d in answers.items():
         d = {k: v for k, v in d.items() if k not in INTERNAL}
+        rf = rf_compare(qid)
+        if rf:
+            d["rf_compare"] = rf
         (PUB / "answers" / f"{qid}.json").write_text(json.dumps(d, ensure_ascii=False), "utf-8")
         for n in d["norms"]:
             art = ":".join(n["address"].split(":")[:2])
