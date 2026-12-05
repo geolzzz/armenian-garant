@@ -201,7 +201,7 @@ def main() -> int:
                 f'<decision id="{i}">\nNorms: {", ".join(n.get("address") or n.get("article") for n in (d.get("norms") or [])[:6])}\n{x}\n</decision>'
                 for i, d, x in ask)
             for _ in range(2):
-                res = llm.chat_json(SYSTEM, user, max_tokens=3000, effort="low")
+                res = llm.chat_json(SYSTEM, user, max_tokens=8000, effort="low")  # 3000 ran out in reasoning: empty replies
                 rows = res.get("items") if isinstance(res, dict) else None
                 if isinstance(rows, list):
                     got = {str(r.get("id")): r for r in rows if isinstance(r, dict)}
