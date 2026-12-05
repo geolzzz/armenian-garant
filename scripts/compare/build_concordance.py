@@ -43,6 +43,7 @@ CODES = {
     863: {"name": "Law on State Registration of Legal Entities", "rf": ["reg"]},
 }
 CANDIDATES = 12
+CANDIDATES_WIDE = 24  # second pass over rows without a match
 REVIEW_BELOW = 0.7
 
 SYSTEM = """You compare an article of an Armenian code with Russian federal law for lawyers who know Russian law and work in Armenia. Russian law is for comparison only.
@@ -143,7 +144,7 @@ def ru_titles(arts: list[dict]) -> dict[str, str]:
     return out
 
 
-def judge(base: int, hy: dict, hy_art: dict, ru_art: dict | None, cands: list[dict]) -> dict:
+def judge(base: int, hy: dict, hy_art: dict, ru_art: dict | None, cands: list[dict], max_tokens: int = 6000) -> dict:
     lines = [f"Armenian {CODES[base]['name']}, article {hy_art['number']} «{hy_art.get('title') or ''}»",
              "Armenian text: " + article_text(hy_art, 3000)]
     if ru_art:
@@ -151,7 +152,8 @@ def judge(base: int, hy: dict, hy_art: dict, ru_art: dict | None, cands: list[di
     lines.append("\nCandidates:")
     for c in cands:
         lines.append(f"- {c['rf']} — {c['act']}, статья {c['number']} «{c['title']}»: {c['text']}")
-    res = llm.chat_json(SYSTEM, "\n".join(lines), max_tokens=6000) or {}
+    res = llm.chat_json(SYSTEM, "\n".join(lines), max_tokens=max_tokens) or {}
+    answered = "matches" in res or "none" in res
     allowed = {c["rf"] for c in cands}
     matches = []
     for m in res.get("matches") or []:
@@ -169,8 +171,10 @@ def judge(base: int, hy: dict, hy_art: dict, ru_art: dict | None, cands: list[di
         "rf_addresses": [x["rf"] for x in matches],
         "match": match,
         "matches": matches,
-        "note": (matches[0]["note"] if matches else str(res.get("none") or ""))[:400],
-        "review": match == "partial" and max(x["confidence"] for x in matches) < REVIEW_BELOW,
+        "note": (matches[0]["note"] if matches else str(res.get("none") or "")
+                 or ("" if answered else "the model gave no usable answer"))[:400],
+        # an unanswered row is not a finding of "no match": the lawyer looks at it
+        "review": (match == "partial" and max(x["confidence"] for x in matches) < REVIEW_BELOW) or not answered,
         "model": llm.MODEL,
     }
 
@@ -179,6 +183,8 @@ def main() -> int:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--top", type=int, default=100)
     ap.add_argument("--workers", type=int, default=3)
+    ap.add_argument("--redo-none", action="store_true",
+                    help="only the rows without a match: search wider and ask the model again, keep the rest")
     ap.add_argument("--also", default=str(REPO / "scripts" / "compare" / "test_articles.json"),
                     help="JSON list of base:artN to map besides the most cited (the test comparisons)")
     args = ap.parse_args()
@@ -196,6 +202,11 @@ def main() -> int:
         extra = [a.split(":art", 1)[1] for a in also if a.startswith(f"{base}:art")]
         numbers = list(dict.fromkeys(top_articles(base, args.top) + extra))
         picked = [hy_arts[n] for n in numbers if n in hy_arts and hy_arts[n].get("status") != "repealed"]
+        old_path = OUT / f"{hy['arlis_id']}.json"
+        old = {r["ra_base"]: r for r in json.loads(old_path.read_text("utf-8"))} if args.redo_none and old_path.exists() else {}
+        keep = {k: r for k, r in old.items() if r["match"] != "none"}
+        if args.redo_none:
+            picked = [a for a in picked if f"{base}:art{a['number']}" not in keep]
         titles = ru_titles([a for a in picked if a["number"] not in ru_arts])
         for a in picked:
             r = ru_arts.get(a["number"])
@@ -203,13 +214,17 @@ def main() -> int:
                 query = f"{r.get('title') or ''} {r.get('title') or ''} {article_text(r, 500)}"
             else:
                 query = " ".join([titles.get(a["number"], "")] * 3)
-            cands = index.search(query, CANDIDATES) if query.strip() else []
+            cands = index.search(query, CANDIDATES_WIDE if args.redo_none else CANDIDATES) if query.strip() else []
             jobs.append((a, r, cands))
         with ThreadPoolExecutor(args.workers) as ex:
-            rows = list(ex.map(lambda j: judge(base, hy, j[0], j[1], j[2]) if j[2] else {
+            tokens = 9000 if args.redo_none else 6000
+            rows = list(ex.map(lambda j: judge(base, hy, j[0], j[1], j[2], tokens) if j[2] else {
                 "ra_address": f"{hy['arlis_id']}:art{j[0]['number']}", "ra_base": f"{base}:art{j[0]['number']}", "ra_title": j[0].get("title") or "",
                 "rf_addresses": [], "match": "none", "matches": [], "note": "no search query: the article is not in the translation and its title was not translated",
                 "review": True, "model": None}, jobs))
+        if args.redo_none:
+            redone = {r["ra_base"]: r for r in rows}
+            rows = [keep.get(k) or redone.get(k) or old[k] for k in old] + [r for k, r in redone.items() if k not in old]
         OUT.mkdir(parents=True, exist_ok=True)
         (OUT / f"{hy['arlis_id']}.json").write_text(json.dumps(rows, ensure_ascii=False, indent=1), "utf-8")
         c = collections.Counter(r["match"] for r in rows)

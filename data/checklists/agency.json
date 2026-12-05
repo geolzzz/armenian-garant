@@ -1,0 +1,132 @@
+{
+ "type": "agency",
+ "title": {
+  "hy": "Գործակալություն",
+  "ru": "Агентский договор",
+  "en": "Agency"
+ },
+ "roles": [
+  {
+   "id": "principal",
+   "title": {
+    "hy": "Պրինցիպալ",
+    "ru": "Принципал",
+    "en": "Principal"
+   }
+  },
+  {
+   "id": "agent",
+   "title": {
+    "hy": "Գործակալ",
+    "ru": "Агент",
+    "en": "Agent"
+   }
+  }
+ ],
+ "acts": [
+  233594
+ ],
+ "items": [
+  {
+   "kind": "protective",
+   "side": "agent",
+   "text": {
+    "hy": "Նշել, որ պրինցիպալը պարտավոր է վարձատրությունը վճարել մեկ շաբաթվա ընթացքում գործակալի հաշվետվության ներկայացման հետո, եթե այլ բան պայմանավորված չէ։",
+    "ru": "Предусмотреть, что принципал обязан выплатить вознаграждение в течение недели после представления агентом отчета, если иное не согласовано.",
+    "en": "Provide that the principal must pay remuneration within one week after the agent submits accounts, unless otherwise agreed."
+   },
+   "address": null,
+   "quote": null,
+   "practice": true,
+   "id": "agency-1"
+  },
+  {
+   "kind": "protective",
+   "side": "agent",
+   "text": {
+    "hy": "Նշել, որ հաշվետվությունը համարվում է ընդունված, եթե պրինցիպալը երեք օրվա ընթացքում չի ներկայացրած Einwände, եթե այլ բան պայմանավորված չէ։",
+    "ru": "Предусмотреть, что отчет считается принятым, если принципал не выразил возражений в течение трех дней, если иное не согласовано.",
+    "en": "Provide that accounts are deemed accepted if the principal does not object within three days, unless otherwise agreed."
+   },
+   "address": null,
+   "quote": null,
+   "practice": true,
+   "id": "agency-2"
+  },
+  {
+   "kind": "protective",
+   "side": "principal",
+   "text": {
+    "hy": "Տալ, որ գործակալը պարտավոր է հաշվետվությանը կցել պրինցիպալի հաշվին կատարված ծախսերի ապացույցները։",
+    "ru": "Требовать, чтобы агент прилагал к отчету подтверждения расходов, совершенных за счет принципала.",
+    "en": "Require the agent to attach evidence of expenses incurred on the principal's account to the accounts."
+   },
+   "address": null,
+   "quote": null,
+   "practice": true,
+   "id": "agency-3"
+  },
+  {
+   "kind": "protective",
+   "side": "principal",
+   "text": {
+    "hy": "Համոզվել, որ պայմանագրում նշված է գործակալի պատասխանատվությունը ենթագործակալի գործողությունների համար։",
+    "ru": "Убедиться, что договор предусматривает ответственность агента за действия субагента.",
+    "en": "Confirm the contract stipulates the agent's liability for the sub-agent's actions."
+   },
+   "address": null,
+   "quote": null,
+   "practice": true,
+   "id": "agency-4"
+  },
+  {
+   "kind": "protective",
+   "side": "principal",
+   "text": {
+    "hy": "Ստուգել, որ պայմանագրում նախատեսված է տուժանք գործակալի չկատարման կամ անպատշաճ կատարման համար, կամ կիրառվում է օրինական տուժանքը:",
+    "ru": "Проверить, что договор предусматривает неустойку за неисполнение или ненадлежащее исполнение агентом, или применяется законная неустойка:",
+    "en": "Check that the contract provides a penalty for the agent's non-performance or improper performance, or that statutory penalty applies:"
+   },
+   "address": null,
+   "quote": null,
+   "practice": true,
+   "id": "agency-5"
+  },
+  {
+   "kind": "protective",
+   "side": null,
+   "text": {
+    "hy": "Ստուգել, որ պայմանագրում չբացառվի դատարանի կամ հաշտարարի իրավունքը պակասեցնել տուժանքը, եթե այն ակնհայտորեն անհամաչափ է և պարտապանը պատկանում է պաշտպանված կատեգորիաներին (Զինծառայողի վնասի շահառու, սոցիալապես անապահով ընտանիքի ժառանգ, անհաղթահարելի ուժի դեպք)։",
+    "ru": "Проверить, что договор не исключает право суда или арбитража уменьшить неустойку, если она явно несоразмерна и должник относится к защищенным категориям (выгодоприобретатель по закону о компенсации ущерба военнослужащим, наследники социально незащищенных семей, случай непреодолимой силы).",
+    "en": "Check that the contract does not exclude the court's or arbitrator's power to reduce the penalty if it is clearly disproportionate and the debtor belongs to a protected category (beneficiary under law for servicemen damages, heirs of socially vulnerable families, or force majeure case)."
+   },
+   "address": null,
+   "quote": null,
+   "practice": true,
+   "id": "agency-6"
+  },
+  {
+   "kind": "protective",
+   "side": null,
+   "text": {
+    "hy": "Հաստատել, որ պայմանագրում նախատեսված է տուժանքի վերահաշվարկի և վերադարձի կարգը դատարանի կամ հաշտարարի որոշմամբ այն պակասեցնելու դեպքում։",
+    "ru": "Убедиться, что договор предусматривает порядок пересчета и возврата неустойки по решению суда или арбитража в случае ее уменьшения.",
+    "en": "Ensure the contract provides for recalculation and refund of the penalty upon a court or arbitrator decision reducing it."
+   },
+   "address": null,
+   "quote": null,
+   "practice": true,
+   "id": "agency-7"
+  }
+ ],
+ "dropped": 20,
+ "dropped_reasons": [
+  "citation: address"
+ ],
+ "status": "draft",
+ "reviewed_by": null,
+ "reviewed_at": null,
+ "review_comment": null,
+ "generated_by": "nvidia/nemotron-3-ultra-550b-a55b",
+ "generated_at": "2026-12-05T20:08:57Z"
+}

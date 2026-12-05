@@ -1,0 +1,223 @@
+{
+ "type": "work",
+ "title": {
+  "hy": "Կապալ",
+  "ru": "Подряд",
+  "en": "Work contract"
+ },
+ "roles": [
+  {
+   "id": "contractor",
+   "title": {
+    "hy": "Կապալառու",
+    "ru": "Подрядчик",
+    "en": "Contractor"
+   }
+  },
+  {
+   "id": "customer",
+   "title": {
+    "hy": "Պատվիրատու",
+    "ru": "Заказчик",
+    "en": "Customer"
+   }
+  }
+ ],
+ "acts": [
+  233594
+ ],
+ "items": [
+  {
+   "kind": "protective",
+   "side": "customer",
+   "text": {
+    "hy": "Ստուգել, որ պայմանագրում ապահովված է պատվիրատուի իրավունքը ստուգել աշխատանքի ընթացքը և որակը ցանկացած ժամանակ։",
+    "ru": "Проверить, что договор обеспечивает право заказчика проверять ход и качество работ в любое время.",
+    "en": "Check that the contract secures the customer's right to inspect the progress and quality of work at any time."
+   },
+   "address": null,
+   "quote": null,
+   "practice": true,
+   "id": "work-1"
+  },
+  {
+   "kind": "protective",
+   "side": "customer",
+   "text": {
+    "hy": "Ստուգել, որ պայմանագրում նախատեսված է պատվիրատուի իրավունքը հրաժարվել պայմանագրից կապալառուի վաղադրմամբ կամ դանդաղ կատարումով։",
+    "ru": "Проверить, что договор предусматривает право заказчика отказаться от договора при задержке начала или медленном выполнении подрядчиком.",
+    "en": "Check that the contract provides the customer's right to terminate the contract if the contractor delays start or performs too slowly."
+   },
+   "address": null,
+   "quote": null,
+   "practice": true,
+   "id": "work-2"
+  },
+  {
+   "kind": "protective",
+   "side": "customer",
+   "text": {
+    "hy": "Ստուգել, որ պայմանագրում նախատեսված է պատվիրատուի իրավունքը սահմանել վաղադրմային ժամկետ թերությունների վերացման համար և հրաժարվել պայմանագրից դրանց չվերացվելու դեպքում։",
+    "ru": "Проверить, что договор предусматривает право заказчика установить разумный срок для устранения дефектов и отказаться от договора при их неустранении.",
+    "en": "Check that the contract provides the customer's right to set a reasonable cure period for defects and terminate if they are not remedied."
+   },
+   "address": null,
+   "quote": null,
+   "practice": true,
+   "id": "work-3"
+  },
+  {
+   "kind": "protective",
+   "side": "contractor",
+   "text": {
+    "hy": "Ստուգել, որ պայմանագրում չսահմանված դեպքում կապալառուն ինքնուրույն որոշում է աշխատանքը կատարելու եղանակները։",
+    "ru": "Проверить, что если договором не предусмотрено иное, подрядчик самостоятельно определяет способы выполнения работы.",
+    "en": "Check that, unless the contract provides otherwise, the contractor independently determines the methods of performing the work."
+   },
+   "address": null,
+   "quote": null,
+   "practice": true,
+   "id": "work-4"
+  },
+  {
+   "kind": "protective",
+   "side": "contractor",
+   "text": {
+    "hy": "Ստուգել, որ պայմանագրում ապահովված է կապալառուի իրավունքը պահել աշխատանքի արդյունքը և պատվիրատուի գույքը վճարումը ստանալու వరքյան։",
+    "ru": "Проверить, что договор обеспечивает право подрядчика удерживать результат работы и имущество заказчика до получения оплаты.",
+    "en": "Check that the contract secures the contractor's right to retain the work result and the customer's property until payment is received."
+   },
+   "address": null,
+   "quote": null,
+   "practice": true,
+   "id": "work-5"
+  },
+  {
+   "kind": "protective",
+   "side": "contractor",
+   "text": {
+    "hy": "Ստուգել, որ պայմանագրում նախատեսված է կապալառուի պարտավորությունը անհապաղ նախազգուշացնել պատվիրատուին բացահայտված խնդիրների մասին և դադարեցնել աշխատանքը։",
+    "ru": "Проверить, что договор предусматривает обязанность подрядчика незамедлительно уведомить заказчика об обнаруженных проблемах и прекратить работы.",
+    "en": "Check that the contract provides for the contractor's duty to promptly notify the customer of discovered issues and stop work."
+   },
+   "address": null,
+   "quote": null,
+   "practice": true,
+   "id": "work-6"
+  },
+  {
+   "kind": "protective",
+   "side": "contractor",
+   "text": {
+    "hy": "Ստուգել, որ պայմանագրում նախատեսված է կապալառուի իրավունքը պահանջել գնի ավելացում անհասկանելի ծախսերի բարձրացման դեպքում և լուծել պայմանագիրը պատվիրատուի հրաժարվելուն դեպքում։",
+    "ru": "Проверить, что договор предусматривает право подрядчика требовать повышения цены при непредвиденном росте затрат и расторгнуть договор при отказе заказчика.",
+    "en": "Check that the contract provides the contractor's right to demand a price increase for unforeseen cost rises and terminate the contract if the customer refuses."
+   },
+   "address": null,
+   "quote": null,
+   "practice": true,
+   "id": "work-7"
+  },
+  {
+   "kind": "protective",
+   "side": "contractor",
+   "text": {
+    "hy": "Պայմանագրում պետք է նախատեսվի կապալառուի իրավունքը դադարեցնել կամ չսկսել աշխատանքը, եթե պատվիրատուն խախտում է իր պարտավորությունները (չտրամադրում նյութեր, փաստաթղթեր ևս):",
+    "ru": "В договоре должно быть предусмотрено право подрядчика приостановить или не начинать работы, если заказчик нарушает свои обязательства (не предоставляет материалы, документы и т.д.):",
+    "en": "The contract should provide the contractor's right to suspend or not start work if the customer breaches its obligations (fails to provide materials, documents, etc.)."
+   },
+   "address": null,
+   "quote": null,
+   "practice": true,
+   "id": "work-8"
+  },
+  {
+   "kind": "protective",
+   "side": "customer",
+   "text": {
+    "hy": "Պայմանագրում պետք է նախատեսվի պատվիրատուի իրավունքը ընտրել՝ թերությունները վերացնել, գինը նվազեցնել, ծախսերը հարկավորել կամ նորից կատարել աշխատանքը:",
+    "ru": "В договоре должно быть предусмотрено право заказчика выбрать: устранение дефектов, снижение цены, возмещение расходов или повторное выполнение работы:",
+    "en": "The contract should provide the customer's right to choose: remedy defects, reduce price, reimburse costs, or redo the work."
+   },
+   "address": null,
+   "quote": null,
+   "practice": true,
+   "id": "work-9"
+  },
+  {
+   "kind": "protective",
+   "side": "customer",
+   "text": {
+    "hy": "Պայմանագրում պետք է նախատեսվի կապալառուի պարտավորությունը վերադարձնել պատվիրատուի նյութերը, սարքավորումները կամ գույքը պայմանագիր դադարեցնելու դեպքում:",
+    "ru": "В договоре должно быть предусмотрено обязательство подрядчика вернуть заказчику материалы, оборудование или имущество при расторжении договора:",
+    "en": "The contract should provide the contractor's obligation to return the customer's materials, equipment, or property upon termination of the contract."
+   },
+   "address": null,
+   "quote": null,
+   "practice": true,
+   "id": "work-10"
+  },
+  {
+   "kind": "protective",
+   "side": "customer",
+   "text": {
+    "hy": "Ստուգել, որ պատվիրատուի իրավունքը պահանջել կրկին կատարում կամ վնասակարողի վճարումը թերությունների դեպքում պահպանված է։",
+    "ru": "Проверить, что право заказчика требовать повторное исполнение или компенсацию за дефекты сохранено.",
+    "en": "Confirm the customer's right to demand re-performance or compensation for defects is preserved."
+   },
+   "address": null,
+   "quote": null,
+   "practice": true,
+   "id": "work-11"
+  },
+  {
+   "kind": "protective",
+   "side": "customer",
+   "text": {
+    "hy": "Ստուգել, որ պատվիրատուն կարող է պահանջել գնի նվազեցում կամ վնասների հատուցում, եթե կապալառուն չկատարեց թերությունները վերացնելու պարտավորությունը։",
+    "ru": "Проверить, что заказчик может требовать снижения цены или возмещения убытков, если подрядчик не устранил дефекты.",
+    "en": "Ensure the customer can claim price reduction or damages if the contractor fails to remedy defects."
+   },
+   "address": null,
+   "quote": null,
+   "practice": true,
+   "id": "work-12"
+  },
+  {
+   "kind": "protective",
+   "side": "contractor",
+   "text": {
+    "hy": "Ստուգել, որ դատարանը կարող է պակասեցնել անհամաչափ տուժանքը պարտապանի՝ ենթрядորդի՝ պահանջով։",
+    "ru": "Проверить, что суд может уменьшить несоразмерную неустойку по требованию дебитора — подрядчика.",
+    "en": "Verify that the court may reduce a disproportionate penalty at the request of the debtor — contractor."
+   },
+   "address": null,
+   "quote": null,
+   "practice": true,
+   "id": "work-13"
+  },
+  {
+   "kind": "protective",
+   "side": "customer",
+   "text": {
+    "hy": "Համոզվել, որ տուժանքի վճարման պահանջը չպահանջում է վնասի ապացուցում։",
+    "ru": "Убедиться, что требование выплаты неустойки не требует доказательства ущерба.",
+    "en": "Ensure the penalty claim does not require proof of damages."
+   },
+   "address": null,
+   "quote": null,
+   "practice": true,
+   "id": "work-14"
+  }
+ ],
+ "dropped": 34,
+ "dropped_reasons": [
+  "citation: address"
+ ],
+ "status": "draft",
+ "reviewed_by": null,
+ "reviewed_at": null,
+ "review_comment": null,
+ "generated_by": "nvidia/nemotron-3-ultra-550b-a55b",
+ "generated_at": "2026-12-05T19:56:20Z"
+}

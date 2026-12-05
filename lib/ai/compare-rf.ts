@@ -175,6 +175,7 @@ export async function compareRf(
   const today = new Date().toISOString().slice(0, 10);
   const raLive = inForce(act, today);
   let dropped = 0;
+  const misses: string[] = [];
   const check = (c: RfCite, side: "ra" | "rf"): RfCite | null => {
     const text =
       side === "rf"
@@ -192,9 +193,13 @@ export async function compareRf(
                 : null;
             })()
           : null;
-    if (!text) return null;
+    if (!text) {
+      misses.push(`${c.address}: no text`);
+      return null;
+    }
     if (quoteMatches(c.quote, text)) return c;
     const fixed = repairQuote(c.quote, text);
+    if (!fixed) misses.push(`${c.address}: quote «${c.quote.slice(0, 80)}»`);
     return fixed ? { ...c, quote: fixed } : null;
   };
   const clean = (rows: CompareRfModel["same"], needRf: boolean): RfRow[] =>
@@ -257,7 +262,7 @@ export async function compareRf(
   }
   if (!same.length && !differences.length && !practical.length) {
     console.error(
-      `[compare-rf] ${raBase}: every row dropped (${dropped}; model rows ${parsed.same.length}/${parsed.differences.length}/${parsed.practical.length}, judged ${judged ? "yes" : "no"})`,
+      `[compare-rf] ${raBase}: every row dropped (${dropped}; model rows ${parsed.same.length}/${parsed.differences.length}/${parsed.practical.length}, judged ${judged ? "yes" : "no"}); first misses: ${misses.slice(0, 6).join(" | ")}`,
     );
     return { status: "failed" };
   }

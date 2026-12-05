@@ -88,6 +88,8 @@ def is_repealed_text(s: str) -> bool:
 
 def rule_class(old: str | None, new: str | None) -> str | None:
     """'technical', 'new', 'repealed', or None (the model decides)."""
+    if fmt_key(NOTE.sub(" ", old or "")) == fmt_key(NOTE.sub(" ", new or "")):
+        return "technical"  # no text on either side but editorial notes (or nothing at all)
     if old is None or (not old.strip() and new):
         return "new"
     if new is None or is_repealed_text(new) and not is_repealed_text(old):
@@ -268,15 +270,39 @@ def material(change: dict, trans: list[dict]) -> str:
     return "\n".join(lines)
 
 
+GROUPED = re.compile(r"\d{1,3}(?:[ \u00a0,]\d{3})+(?![\d])|\d+(?:[.,]\d+)?")
+DMY = re.compile(r"\b(\d{1,2})\.(\d{1,2})\.(\d{2}|\d{4})\b")
+
+
+def _nums(s: str) -> set[str]:
+    """Numbers with thousands separators joined ("1 000 000", "1,000,000" -> "1000000") and
+    decimal commas as points."""
+    out = set()
+    for m in GROUPED.findall(s):
+        if re.fullmatch(r"\d{1,3}(?:[ \u00a0,]\d{3})+", m):
+            out.add(re.sub(r"[ \u00a0,]", "", m))
+        else:
+            out.add(m.replace(",", "."))
+    return out
+
+
 def numbers_ok(card: dict, text: str) -> list[str]:
-    have = set(NUM.findall(text))
+    """Numbers of the explanation that are not in the texts. A date written as 28.02.2024 counts
+    when its day and year are in the texts (Armenian texts write months as words)."""
+    have = _nums(text)
+    have |= {str(int(x)) for x in have if re.fullmatch(r"\d+", x)}
     bad = []
     for lang in ("hy", "ru", "en"):
         s = " ".join([(card.get("what_changed") or {}).get(lang) or ""]
                      + [(v or {}).get(lang) or "" for v in (card.get("by_profile") or {}).values()]
                      + [(a or {}).get(lang) or "" for a in card.get("actions") or []])
-        for n in NUM.findall(s):
-            if n not in have and n.replace(",", ".") not in have and n.replace(".", ",") not in have:
+        for d, _m, y in DMY.findall(s):
+            year = y if len(y) == 4 else f"20{y}"
+            if str(int(d)) not in have or (year not in have and y not in have):
+                bad.append(f"{d}.{_m}.{y}")
+        s = DMY.sub(" ", s)
+        for n in _nums(s):
+            if n not in have and (not re.fullmatch(r"\d+", n) or str(int(n)) not in have):
                 bad.append(n)
     return sorted(set(bad))
 
@@ -386,7 +412,7 @@ def explain(change: dict, client=None, use_ai: bool = True) -> dict:
         user = material(change, trans)
         if problems:
             user += "\n\nYour previous answer was rejected: " + "; ".join(problems) + ". " + rule(strict=True)
-        raw = chat_json(system, user, max_tokens=5000)
+        raw = chat_json(system, user, max_tokens=8000)
         if not raw:
             problems = ["no JSON"]
             continue
@@ -476,6 +502,7 @@ def main() -> None:
     ap.add_argument("--workers", type=int, default=2)
     ap.add_argument("--publish-only", action="store_true")
     ap.add_argument("--redo", action="store_true", help="explain again changes already done")
+    ap.add_argument("--redo-failed", action="store_true", help="explain again changes whose card needs a fix")
     args = ap.parse_args()
     if args.publish_only:
         publish()
@@ -498,7 +525,12 @@ def main() -> None:
             print(f"  changing act {cid}: {'ok' if act else 'not found'}", flush=True)
         client = None  # all fetched (or not available): the workers only read the cache
     OUT.mkdir(parents=True, exist_ok=True)
-    todo = [c for c in changes if args.redo or not (OUT / f"{c['id']}.json").exists()]
+    def failed(c):
+        p = OUT / f"{c['id']}.json"
+        return p.exists() and json.loads(p.read_text("utf-8")).get("status") == "needs_fix"
+
+    todo = [c for c in changes if args.redo or not (OUT / f"{c['id']}.json").exists()
+            or (args.redo_failed and failed(c))]
 
     def run(c):
         try:

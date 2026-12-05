@@ -1,0 +1,132 @@
+{
+ "type": "loan",
+ "title": {
+  "hy": "Փոխառություն",
+  "ru": "Заём",
+  "en": "Loan"
+ },
+ "roles": [
+  {
+   "id": "lender",
+   "title": {
+    "hy": "Փոխատու",
+    "ru": "Займодавец",
+    "en": "Lender"
+   }
+  },
+  {
+   "id": "borrower",
+   "title": {
+    "hy": "Փոխառու",
+    "ru": "Заёмщик",
+    "en": "Borrower"
+   }
+  }
+ ],
+ "acts": [
+  233594
+ ],
+ "items": [
+  {
+   "kind": "protective",
+   "side": "lender",
+   "text": {
+    "hy": "Տարաժամկետ վերադարձի դեպքում մեկ վճարման խախտումը տալիս է փոխատու իրավունք պահանջել մնացած ամբողջ գումարը տոկոսներով։",
+    "ru": "При рассроченном возврате нарушение одного платежа дает кредитору право потребовать весь остаток долга с процентами.",
+    "en": "In case of installment repayment, breach of one payment entitles the lender to demand the entire remaining amount with accrued interest."
+   },
+   "address": null,
+   "quote": null,
+   "practice": true,
+   "id": "loan-1"
+  },
+  {
+   "kind": "protective",
+   "side": "lender",
+   "text": {
+    "hy": "Եթե փոխառուի ապահովման պարտավորությունները չկատարվեն կամ ապահովումը կորցվի/վատթարի՝ փոխատուի վինա չհաշվելով, կարող է պահանջել վաղաժամկետ վերադարձ և տոկոսներ։",
+    "ru": "Если заемщик не исполнит обязательства по обеспечению или обеспечение погибло/ухудшилось не по вине кредитора, последний может потребовать досрочного возврата и процентов.",
+    "en": "If the borrower fails to perform security obligations or security is lost/deteriorated not due to lender's fault, the lender may demand early repayment and interest."
+   },
+   "address": null,
+   "quote": null,
+   "practice": true,
+   "id": "loan-2"
+  },
+  {
+   "kind": "protective",
+   "side": "lender",
+   "text": {
+    "hy": "Նպատակային փոխառության դեպքում փոխառուն պարտավոր է ապահովել փոխատուի վերահսկողությունը, խախտումն дає իրավունք պահանջել վաղաժամկետ վերադարձ։",
+    "ru": "При целевом займе заемщик должен обеспечить контроль кредитора за целевым использованием, нарушение дает право требовать досрочного возврата.",
+    "en": "In a purpose loan, the borrower must ensure the lender's control over the use of funds; breach entitles the lender to demand early repayment."
+   },
+   "address": null,
+   "quote": null,
+   "practice": true,
+   "id": "loan-3"
+  },
+  {
+   "kind": "protective",
+   "side": "borrower",
+   "text": {
+    "hy": "Փոխառուն կարող է վիճարկել պայմանագիրը, ապացուցելով, որ դրամը կամ գույքը չի ստացել կամ ստացել է ավելի քիչ՝ ապա պայմանագիրը համարվում է չկնքված կամ կնքված ստացված քանակով։",
+    "ru": "Заемщик может оспорить договор, доказав, что не получил деньги или получил меньше — тогда договор считается незаключенным или заключенным за полученную сумму.",
+    "en": "The borrower may contest the contract by proving non-receipt or receipt of a lesser amount; the contract is then deemed not concluded or concluded for the received amount."
+   },
+   "address": null,
+   "quote": null,
+   "practice": true,
+   "id": "loan-4"
+  },
+  {
+   "kind": "protective",
+   "side": "lender",
+   "text": {
+    "hy": "Եթե վարկատուերը հրաժարվում է գրանցել վարկից ծագող իրավունքները, վարկատիրոջը դատարան կարող է վճռով պարտադրել գրանցումը:",
+    "ru": "Если заемщик отказывается регистрировать права, возникающие из займа, кредитор может добиться судебного приказа о регистрации:",
+    "en": "If the borrower refuses to register rights arising from the loan, the lender can seek a court order for registration:"
+   },
+   "address": null,
+   "quote": null,
+   "practice": true,
+   "id": "loan-5"
+  },
+  {
+   "kind": "protective",
+   "side": "lender",
+   "text": {
+    "hy": "Վարկատիրոջը տուժանքը վճարելու պահանջով պարտավոր չէ ապացուցել, որ իրեն վնաս է պատճառվել:",
+    "ru": "Кредитор при требовании неустойки не обязан доказывать, что ему причинен ущерб:",
+    "en": "The lender can claim penalty without proving actual damages:"
+   },
+   "address": null,
+   "quote": null,
+   "practice": true,
+   "id": "loan-6"
+  },
+  {
+   "kind": "protective",
+   "side": "borrower",
+   "text": {
+    "hy": "Վարկատուերը կարող է դատարան դիմել տուժանքը նվազեցնելու, եթե այն ակնհայտորեն անհամաչափ է խախտման հետևանքներին:",
+    "ru": "Заемщик может обратиться в суд с просьбой уменьшить неустойку, если она явно несоразмерна последствиям нарушения:",
+    "en": "The borrower may request court reduction of penalty if it is clearly disproportionate to the breach consequences:"
+   },
+   "address": null,
+   "quote": null,
+   "practice": true,
+   "id": "loan-7"
+  }
+ ],
+ "dropped": 17,
+ "dropped_reasons": [
+  "citation: address"
+ ],
+ "status": "draft",
+ "reviewed_by": null,
+ "reviewed_at": null,
+ "review_comment": null,
+ "generated_by": "nvidia/nemotron-3-ultra-550b-a55b",
+ "generated_at": "2026-12-05T19:54:04Z"
+}

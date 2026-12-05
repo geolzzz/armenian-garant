@@ -1,0 +1,158 @@
+{
+ "type": "services",
+ "title": {
+  "hy": "Ծառայությունների վճարովի մատուցում",
+  "ru": "Возмездное оказание услуг",
+  "en": "Services"
+ },
+ "roles": [
+  {
+   "id": "provider",
+   "title": {
+    "hy": "Կատարող",
+    "ru": "Исполнитель",
+    "en": "Service provider"
+   }
+  },
+  {
+   "id": "client",
+   "title": {
+    "hy": "Պատվիրատու",
+    "ru": "Заказчик",
+    "en": "Client"
+   }
+  }
+ ],
+ "acts": [
+  233594
+ ],
+ "items": [
+  {
+   "kind": "protective",
+   "side": "provider",
+   "text": {
+    "hy": "Ստուգել, որ պատվիրատուի մեղքով անհնար해진 կատարման դեպքում ծառայությունները վճարվում են լրիվ:",
+    "ru": "Проверить, что при невозможности исполнения по вине заказчика услуги оплачиваются в полном объеме:",
+    "en": "Verify that services are paid in full if performance becomes impossible due to the client's fault:"
+   },
+   "address": null,
+   "quote": null,
+   "practice": true,
+   "id": "services-1"
+  },
+  {
+   "kind": "protective",
+   "side": "provider",
+   "text": {
+    "hy": "Ստուգել, որ անհնար해진 կատարման դեպքում՝ անհիմնադատ հանգամանքներով, պատվիրատուն հատուցում է կատարողի իրական ծախսերը:",
+    "ru": "Проверить, что при невозможности исполнения по обстоятельствам, за которые никто не отвечает, заказчик возмещает реальные расходы исполнителя:",
+    "en": "Check that the client reimburses the provider's actual expenses if performance is impossible due to circumstances beyond control:"
+   },
+   "address": null,
+   "quote": null,
+   "practice": true,
+   "id": "services-2"
+  },
+  {
+   "kind": "protective",
+   "side": "provider",
+   "text": {
+    "hy": "Ստուգել, որ պատվիրատուի միակողմանի հրաժարման դեպքում կատարողի իրական ծախսերը վճարվում են:",
+    "ru": "Проверить, что при одностороннем отказе заказчика оплачиваются реальные расходы исполнителя:",
+    "en": "Ensure the provider's actual expenses are paid if the client unilaterally terminates:"
+   },
+   "address": null,
+   "quote": null,
+   "practice": true,
+   "id": "services-3"
+  },
+  {
+   "kind": "protective",
+   "side": "client",
+   "text": {
+    "hy": "Ստուգել, որ կատարողի միակողմանի հրաժարման դեպքում պատվիրատուի վնասները լրիվ հատուցվում են:",
+    "ru": "Проверить, что при одностороннем отказе исполнителя убытки заказчика возмещаются в полном объеме:",
+    "en": "Ensure the client's damages are fully compensated if the provider unilaterally terminates:"
+   },
+   "address": null,
+   "quote": null,
+   "practice": true,
+   "id": "services-4"
+  },
+  {
+   "kind": "protective",
+   "side": "provider",
+   "text": {
+    "hy": "Ստուգել, որ պայմանագրում կան վաղադիր վճարման համար տրամադրված տուգանքներ:",
+    "ru": "Проверить, что в договоре предусмотрены штрафы за просрочку платежа:",
+    "en": "Check that the contract includes penalties for late payment:"
+   },
+   "address": null,
+   "quote": null,
+   "practice": true,
+   "id": "services-5"
+  },
+  {
+   "kind": "protective",
+   "side": "client",
+   "text": {
+    "hy": "Ստուգել, որ պայմանագրում սահմանված է ծառայությունների ընդունման և ստուգման կարգը:",
+    "ru": "Проверить, что в договоре установлен порядок приемки и проверки услуг:",
+    "en": "Verify that the contract defines the acceptance and inspection procedure for services:"
+   },
+   "address": null,
+   "quote": null,
+   "practice": true,
+   "id": "services-6"
+  },
+  {
+   "kind": "protective",
+   "side": null,
+   "text": {
+    "hy": "Ստուգել, որ պայմանագրում նշված են վարչական իրավասություն և կիրառելի իրավունքը:",
+    "ru": "Проверить, что в договоре указаны юрисдикция и применимое право:",
+    "en": "Confirm that the contract specifies jurisdiction and governing law:"
+   },
+   "address": null,
+   "quote": null,
+   "practice": true,
+   "id": "services-7"
+  },
+  {
+   "kind": "protective",
+   "side": "provider",
+   "text": {
+    "hy": "Ստուգել, որ պայմանագրում կան անհիմնադատ հանգամանքների (force majeure) կլաուզուլաներ:",
+    "ru": "Проверить, что в договоре есть положения о форс-мажоре:",
+    "en": "Check that the contract includes force majeure provisions:"
+   },
+   "address": null,
+   "quote": null,
+   "practice": true,
+   "id": "services-8"
+  },
+  {
+   "kind": "protective",
+   "side": "client",
+   "text": {
+    "hy": "Ստուգել, որ պայմանագրում կան պատասխանատվության սահմանափակումներ:",
+    "ru": "Проверить, что в договоре предусмотрены ограничения ответственности:",
+    "en": "Verify that the contract contains liability limitations:"
+   },
+   "address": null,
+   "quote": null,
+   "practice": true,
+   "id": "services-9"
+  }
+ ],
+ "dropped": 11,
+ "dropped_reasons": [
+  "citation: address"
+ ],
+ "status": "draft",
+ "reviewed_by": null,
+ "reviewed_at": null,
+ "review_comment": null,
+ "generated_by": "nvidia/nemotron-3-ultra-550b-a55b",
+ "generated_at": "2026-12-05T19:49:02Z"
+}
