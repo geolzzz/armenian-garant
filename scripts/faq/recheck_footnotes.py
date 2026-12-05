@@ -106,7 +106,7 @@ def main() -> int:
         for r in rows:
             for x in r["removed"]:
                 L.append(f"- {r['id']}: [[{x['address']}]] «{x['sentence']}» — {x['why']}")
-    if not args.dry_run:
+    if not args.dry_run and not args.only:  # a partial run does not replace the full report
         REPORT.parent.mkdir(exist_ok=True)
         REPORT.write_text("\n".join(L) + "\n", "utf-8")
     print("\n".join(L[2:9]))

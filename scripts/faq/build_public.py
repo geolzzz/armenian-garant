@@ -17,6 +17,8 @@ import shutil
 import sys
 from pathlib import Path
 
+from scripts.common.lang import wrong_fields
+
 REPO = Path(__file__).resolve().parents[2]
 FAQ = REPO / "faq"
 PUB = REPO / "public" / "data" / "faq"
@@ -31,6 +33,22 @@ def main() -> int:
     for p in sorted((FAQ / "answers").glob("*.json")):
         d = json.loads(p.read_text("utf-8"))
         if d.get("status") in PUBLISHED and d.get("norms"):
+            # A1: a field in the wrong language (answers written before the language check:
+            # Armenian steps in Russian) sends the answer back instead of publishing it
+            wrong = wrong_fields(d, ["short_answer", "full_answer", "steps", "caveats"]) + [
+                f"norms.{x}" for x in wrong_fields({"why": [n.get("why") for n in d["norms"]]}, ["why"])]
+            if wrong and d.get("status") == "auto_verified":
+                d["status"] = "needs_fix"
+                d["fix_reasons"] = [r for r in d.get("fix_reasons") or [] if not r.startswith("language:")] + \
+                    [f"language: fields not in their language: {', '.join(wrong)}"]
+                p.write_text(json.dumps(d, ensure_ascii=False, indent=1), "utf-8")
+                print(f"not published (language): {d['id']}: {', '.join(wrong[:4])}", file=sys.stderr)
+                continue
+            # A2: "checked automatically" needs both checks, quotes and statement-norm; an answer
+            # the reviewer did not judge waits for the recheck
+            if d["status"] == "auto_verified" and not (d.get("checks") or {}).get("footnotes"):
+                print(f"not published (footnotes not checked): {d['id']}", file=sys.stderr)
+                continue
             answers[d["id"]] = d
     if (PUB / "answers").exists():
         shutil.rmtree(PUB / "answers")
