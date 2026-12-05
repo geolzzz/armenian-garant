@@ -179,6 +179,8 @@ def judge(base: int, hy: dict, hy_art: dict, ru_art: dict | None, cands: list[di
     allowed = {c["rf"] for c in cands}
     matches = []
     for m in res.get("matches") or []:
+        if isinstance(m, dict) and isinstance(m.get("rf"), str) and not m["rf"].startswith("rf:"):
+            m["rf"] = "rf:" + m["rf"].strip()  # the model often drops the prefix of the address
         if isinstance(m, dict) and m.get("rf") in allowed and m.get("match") in ("full", "partial") and m["rf"] not in [x["rf"] for x in matches]:
             conf = m.get("confidence")
             conf = float(conf) if isinstance(conf, (int, float)) else 0.5
