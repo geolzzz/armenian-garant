@@ -176,7 +176,9 @@ export async function compareRf(
   const raLive = inForce(act, today);
   let dropped = 0;
   const misses: string[] = [];
-  const check = (c: RfCite, side: "ra" | "rf"): RfCite | null => {
+  const check = (cite: RfCite, side: "ra" | "rf"): RfCite | null => {
+    // the material marks units as "[233594:art113:p1]": the model may copy the brackets
+    const c = { ...cite, address: cite.address.trim().replace(/^\[|\]$/g, "").trim() };
     const text =
       side === "rf"
         ? rf.some(

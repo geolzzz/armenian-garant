@@ -19,7 +19,7 @@ import json
 import random
 from pathlib import Path
 
-from scripts.changes.classify import OUT, load_changing_act
+from scripts.changes.classify import OUT, changing_article_texts, load_changing_act
 from scripts.changes.editions import decode, units
 from scripts.faq.verify import quote_matches
 
@@ -44,7 +44,7 @@ def verbatim(card: dict) -> list[str]:
     for t in card.get("transitional") or []:
         cid, key = t["address"].split(":", 1)
         act = load_changing_act(int(cid))
-        text = (units((act or {}).get("structure") or []).get(key) or {}).get("text", "")
+        text = changing_article_texts(act or {}).get(key, "")
         if not quote_matches(t["quote"], text):
             bad.append(f"transitional {t['address']}")
     return bad

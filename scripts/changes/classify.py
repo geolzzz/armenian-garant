@@ -39,7 +39,7 @@ from concurrent.futures import ThreadPoolExecutor
 from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 
-from scripts.changes.editions import ACTS, decode, edition_rows, units, valid_from
+from scripts.changes.editions import ACTS, articles, decode, edition_rows, units, valid_from
 from scripts.common.lang import rule, wrong_fields
 from scripts.faq.verify import normalize, quote_matches, repair_quote
 
@@ -175,7 +175,8 @@ def sort_key(k: str):
 
 # --- transitional provisions -----------------------------------------------------------------
 
-TRANS_TITLE = re.compile(r"անցումային|եզրափակիչ|ուժի\s+մեջ\s+մտնել", re.I)
+TRANS = re.compile(r"անցումային|եզրափակիչ|ուժի\s+մեջ\s+(?:է|են)\s+մտնում|ուժի\s+մեջ\s+մտնել", re.I)
+SIGNATURE = re.compile(r"\s*Հանրապետության\s+նախագահ.*$", re.S)
 
 
 def load_changing_act(cid: int | None, client=None) -> dict | None:
@@ -191,18 +192,30 @@ def load_changing_act(cid: int | None, client=None) -> dict | None:
     return fetch_and_store(client, f"{BASE}/hy/acts/{cid}")
 
 
+def changing_article_texts(act: dict) -> dict[str, str]:
+    """'art13' -> the article's text. Articles of an amending law have no titles: the parser puts
+    the first sentence in the title field, so title and parts are joined; the signature block
+    after the last article is cut off."""
+    out = {}
+    for a in articles(act.get("structure") or []):
+        bits = [a.get("title") or ""] + [p.get("text") or "" for p in a.get("parts") or []]
+        bits += [pt.get("text") or "" for p in a.get("parts") or [] for pt in p.get("points") or []]
+        text = SIGNATURE.sub("", " ".join(b.strip() for b in bits if b.strip())).strip()
+        out[f"art{a['number']}"] = text
+    return out
+
+
 def transitional(change: dict, client=None) -> list[dict]:
-    """Units of the changing acts on entry into force and transition, mentioning the code's article
-    or the act as a whole: [{address, text}]."""
+    """Articles of the changing acts on entry into force and transition: [{address, text, act}]."""
     out = []
     for ca in change["changing_acts"]:
         act = load_changing_act(ca.get("id"), client)
         if not act:
             continue
-        us = units(act.get("structure") or [])
-        for key, u in us.items():
-            if TRANS_TITLE.search(u["title"] or ""):
-                out.append({"address": f"{act['arlis_id']}:{key}", "text": u["text"], "act": ca.get("label")})
+        for key, text in changing_article_texts(act).items():
+            # a provision on entry into force or transition, not an amendment of the code itself
+            if TRANS.search(text) and not re.match(r"\s*(?:\d{4}\s+թվականի.*)?Օրենսգրք", text):
+                out.append({"address": f"{act['arlis_id']}:{key}", "text": text[:2500], "act": ca.get("label")})
     total, kept = 0, []
     for t in out:
         if total + len(t["text"]) > MAX_TRANSITIONAL:
@@ -327,7 +340,7 @@ def clean(card: dict, change: dict, trans: list[dict]) -> tuple[dict, list[str]]
     tr = []
     by_addr = {t["address"]: t for t in trans}
     for t in card.get("transitional") or []:
-        src = by_addr.get(t.get("address"))
+        src = by_addr.get(str(t.get("address") or "").strip().strip("<>[]").strip())
         q = (t.get("quote") or "").strip()
         if not src or not q:
             continue
@@ -503,6 +516,7 @@ def main() -> None:
     ap.add_argument("--publish-only", action="store_true")
     ap.add_argument("--redo", action="store_true", help="explain again changes already done")
     ap.add_argument("--redo-failed", action="store_true", help="explain again changes whose card needs a fix")
+    ap.add_argument("--redo-explained", action="store_true", help="explain again every change that is not technical")
     args = ap.parse_args()
     if args.publish_only:
         publish()
@@ -525,12 +539,16 @@ def main() -> None:
             print(f"  changing act {cid}: {'ok' if act else 'not found'}", flush=True)
         client = None  # all fetched (or not available): the workers only read the cache
     OUT.mkdir(parents=True, exist_ok=True)
+    def technical(c):
+        p = OUT / f"{c['id']}.json"
+        return p.exists() and json.loads(p.read_text("utf-8")).get("class") == "technical"
+
     def failed(c):
         p = OUT / f"{c['id']}.json"
         return p.exists() and json.loads(p.read_text("utf-8")).get("status") == "needs_fix"
 
     todo = [c for c in changes if args.redo or not (OUT / f"{c['id']}.json").exists()
-            or (args.redo_failed and failed(c))]
+            or (args.redo_failed and failed(c)) or (args.redo_explained and not technical(c))]
 
     def run(c):
         try:

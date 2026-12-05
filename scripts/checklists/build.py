@@ -143,7 +143,9 @@ def check_item(it: dict, roles: list[str]) -> tuple[dict | None, str | None]:
     side = it.get("side") if it.get("side") in roles else None
     out = {"kind": it["kind"], "side": side, "text": {k: text[k].strip() for k in ("hy", "ru", "en")},
            "address": None, "quote": None, "practice": False}
-    address, quote = str(it.get("address") or "").strip(), str(it.get("quote") or "").strip()
+    # the material marks units as "[233594:art662:p1]": the model often copies the brackets
+    address = str(it.get("address") or "").strip().strip("[]").strip()
+    quote = str(it.get("quote") or "").strip()
     if address and quote:
         why = verify.check(address, quote)
         if why == "quote":

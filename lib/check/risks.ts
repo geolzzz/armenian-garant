@@ -267,9 +267,11 @@ export async function analyzeContract(
         ? { checklistItem: f.checklist }
         : {}),
     };
+    // the material marks units as "[233594:art662:p1]": the model may copy the brackets
+    const address = f.address?.trim().replace(/^\[|\]$/g, "").trim();
     const cited =
-      f.address && f.quote
-        ? await confirmNorm(f.address, f.quote, scopes, input.date)
+      address && f.quote
+        ? await confirmNorm(address, f.quote, scopes, input.date)
         : null;
     if (cited) {
       finding.address = cited.address;

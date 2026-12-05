@@ -4,11 +4,7 @@
   "foreigners",
   "temporary-residence-permit"
  ],
- "related": [
-  "how-can-i-get-a-temporary-residence-permit-in-armenia-and-wh",
-  "what-documents-are-needed-to-obtain-a-residence-permit-in-ar",
-  "how-much-does-a-residence-permit-in-armenia-cost"
- ],
+ "related": [],
  "question": {
   "hy": "Կարո՞ղ եմ բնակության կարգավիճակի հայտը ներկայացնել առցանց և ստուգել դրա ընթացքը",
   "ru": "Можно ли подать заявление на статус проживания онлайн и отследить его",
@@ -16,17 +12,66 @@
  },
  "topic": "foreigners",
  "score": 54,
- "short_answer": null,
- "full_answer": null,
- "steps": [],
- "norms": [],
- "practice": [],
- "caveats": [],
- "as_of": "2026-12-05",
- "status": "needs_fix",
- "fix_reasons": [
-  "no norms found in the base for this question"
+ "short_answer": {
+  "hy": "Այո, բնակության կարգավիճակի հայտը ներկայացվում է միայն էլեկտրոնային միասնական հարթակի միջոցով, իսկ պետական տուրքը հնարավոր է վճարել նաև առցանց։",
+  "ru": "Да, заявление на статус проживания подается только через единую электронную платформу, а госпошлину можно оплатить онлайн.",
+  "en": "Yes, the residence status application is submitted only via the unified electronic platform, and the state duty can also be paid online."
+ },
+ "full_answer": {
+  "hy": "ՀՀ Օտարերկրացիների մասին օրենքի 14-րդ հոդվածի 3-րդ մասը սահմանում է, որ ժամանակավոր կամ մշտական կացության կարգավիճակ տալու վարույթն իրականացվում է միայն էլեկտրոնային միասնական հարթակի միջոցով, որը վարում է միգրացիայի և քաղաքացիության բնագավառում պետական կառավարման լիազոր մարմինը [[232965:art14:p3]]։ Նույն հոդվածի 3-րդ մասը նշում է, որ կացության կարգավիճակ տալու դիմումները քննարկելու և կարգավիճակը հավաստող փաստաթուղթը տալու համար գանձվում է պետական տուրք, որը հնարավոր է վճարել նաև առցանց՝ ՀՀ կառավարության որոշմամբ սահմանված կարգով [[232965:art14:p3]]։ Օրենքը ուղիղ չպատմում է հայտի ընթացքի jälitumի մասին, բայց միասնական հարթակը նախատեսված է վարուեցնելու համար, ուստի այն կարող է տրամադրել ստուգման հնարավորություն։",
+  "ru": "Согласно ч. 3 ст. 14 Закона РА об иностранцах, процедура предоставления статуса временного или постоянного проживания осуществляется только через единую электронную платформу, которой управляет уполномоченный государственный орган в сфере миграции и гражданства [[232965:art14:p3]]. Та же норма устанавливает, что за рассмотрение заявлений и выдачу документа, удостоверяющего статус, взимается госпошлина, которую можно оплатить онлайн в порядке, установленном Правительством РА [[232965:art14:p3]]. Закон прямо не регулирует отслеживание хода заявления, но поскольку платформа предназначена для ведения процедуры, она может предоставлять такую возможность.",
+  "en": "Article 14, part 3 of the Law on Foreigners provides that the procedure for granting temporary or permanent residence status is carried out only through the unified electronic platform managed by the authorized state body in migration and citizenship [[232965:art14:p3]]. The same provision states that a state duty is collected for considering applications and issuing the status document, which may also be paid online in the manner established by the Government of the Republic of Armenia [[232965:art14:p3]]. The law does not explicitly regulate tracking of the application progress, but since the platform is designed to handle the procedure, it may offer such functionality."
+ },
+ "steps": [
+  {
+   "hy": "Մուտք գործել էլեկտրոնային միասնական հարթակ, որը վարում է միգրացիայի և քաղաքացիության բնագավառում լիազոր մարմինը [[232965:art14:p3]]",
+   "ru": "Войти на единую электронную платформу, которой управляет уполномоченный орган в сфере миграции и гражданства [[232965:art14:p3]]",
+   "en": "Access the unified electronic platform managed by the authorized migration and citizenship body [[232965:art14:p3]]"
+  },
+  {
+   "hy": "Լրացնել և ներկայացնել կացության կարգավիճակի տալու դիմումը հարթակի միջոցով [[232965:art14:p3]]",
+   "ru": "Заполнить и подать заявление на предоставление статуса проживания через платформу [[232965:art14:p3]]",
+   "en": "Fill out and submit the residence status application via the platform [[232965:art14:p3]]"
+  },
+  {
+   "hy": "Վճարել պետական տուրքը առցանց՝ ՀՀ կառավարության որոշմամբ սահմանված կարգով [[232965:art14:p3]]",
+   "ru": "Оплатить госпошлину онлайн в порядке, установленном Правительством РА [[232965:art14:p3]]",
+   "en": "Pay the state duty online in the manner established by the Government of the Republic of Armenia [[232965:art14:p3]]"
+  },
+  {
+   "hy": "Հետևել հայտի մշակման ընթացքին հարթակի միջոցով (եթե տրամադրվում է նման ֆունկցիոնալ) [[232965:art14:p3]]",
+   "ru": "Отслеживать ход рассмотрения заявления через платформу (если предусмотрена такая функция) [[232965:art14:p3]]",
+   "en": "Track the application processing progress via the platform (if such functionality is provided) [[232965:art14:p3]]"
+  }
  ],
+ "norms": [
+  {
+   "address": "232965:art14:p3",
+   "quote": "Հայաստանի Հանրապետությունում ժամանակավոր կամ մշտական կացության կարգավիճակ տալու վարույթն իրականացվում է միայն էլեկտրոնային միասնական հարթակի միջոցով, որը վարում է միգրացիայի և քաղաքացիության բնագավառում պետական կառավարման լիազոր մարմինը։ Հայաստանի Հանրապետությունում օտարերկրացիներին կացության կարգավիճակ տալու դիմումները քննարկելու և կարգավիճակը հավաստող փաստաթուղթը տալու համար գանձվում է պետական տուրք՝ «Պետական տուրքի մասին» Հայաստանի Հանրապետության օրենքով սահմանված չափով, որը Հայաստանի Հանրապետության կառավարության որոշմամբ սահմանված կարգով հնարավոր է վճարել նաև առցանց։",
+   "why": {
+    "hy": "Այս դրույթը հաստատում է, որ բնակության կարգավիճակի հայտը ներկայացվում է միայն առցանց՝ միասնական հարթակի միջոցով, և պետական տուրքը կարող է վճարվել էլեկտրոնային ձևով։",
+    "ru": "Это положение устанавливает, что заявление на статус проживания подается только онлайн через единую платформу, а госпошлину можно оплатить электронно.",
+    "en": "This provision establishes that the residence status application is submitted only online via the unified platform, and the state duty can be paid electronically."
+   }
+  }
+ ],
+ "practice": [],
+ "caveats": [
+  {
+   "hy": "Օրենքը չսպեցիֆիկացնում է հայտի ընթացքի jälitumի մեխանիզմը՝ այն հարթակի ֆունկցիոնալից կախված է։ Ն아가, 20.01.26 ՀՕ-11-Ն օրենքի անցումային դրույթները կարող են впливати վարույթի վերլուծության վրա։",
+   "ru": "Закон не регламентирует механизм отслеживания заявления — это зависит от функционала платформы. Кроме того, переходные положения закона от 20.01.26 (ХО-11-Н) могут влиять на процедуру.",
+   "en": "The law does not specify the tracking mechanism for the application — it depends on the platform's functionality. Also, transitional provisions of the law dated 20.01.26 (HO-11-N) may affect the procedure."
+  }
+ ],
+ "checks": {
+  "quotes": true,
+  "footnotes": true,
+  "footnotes_partial": 1
+ },
+ "as_of": "2026-12-05",
+ "status": "auto_verified",
+ "fix_reasons": [],
  "generated_by": "nvidia/nemotron-3-ultra-550b-a55b",
- "reviewed_by": null
+ "reviewed_by": null,
+ "translation": "ai_unofficial"
 }
