@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { getFormatter, getLocale, getTranslations } from "next-intl/server";
+import { getLocale, getTranslations } from "next-intl/server";
 import { Suspense } from "react";
 import ActListSkeleton from "@/components/ActListSkeleton";
 import PageHeader from "@/components/PageHeader";
@@ -22,9 +22,8 @@ export async function generateMetadata(): Promise<Metadata> {
 async function Body({ searchParams }: { searchParams: Props["searchParams"] }) {
   const sp = await searchParams;
   const kind = KINDS.find((k) => k === sp.kind) ?? "in_force";
-  const [t, format, locale, feed, list] = await Promise.all([
+  const [t, locale, feed, list] = await Promise.all([
     getTranslations("Changes"),
-    getFormatter(),
     getLocale(),
     getChanges(),
     getActList({ limit: 1000 }),
@@ -76,7 +75,7 @@ async function Body({ searchParams }: { searchParams: Props["searchParams"] }) {
       </nav>
       <p className="text-muted text-sm">
         {t(`lead_${kind}`, {
-          date: feed.data_date ? formatDate(format, feed.data_date) : "—",
+          date: feed.data_date ? formatDate(locale, feed.data_date) : "—",
           days: feed.window_days,
         })}
       </p>
@@ -90,7 +89,7 @@ async function Body({ searchParams }: { searchParams: Props["searchParams"] }) {
               className="border-border grid grid-cols-[5.5rem_minmax(0,1fr)] gap-x-4 border-b py-3"
             >
               <span className="num display text-lg leading-tight">
-                {formatDate(format, c.date)}
+                {formatDate(locale, c.date)}
               </span>
               <div className="flex min-w-0 flex-col gap-1">
                 <Link

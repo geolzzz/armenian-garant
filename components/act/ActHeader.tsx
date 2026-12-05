@@ -1,4 +1,4 @@
-import { useFormatter, useLocale, useTranslations } from "next-intl";
+import { useLocale, useTranslations } from "next-intl";
 import { Link } from "@/i18n/navigation";
 import type { Act, ActListItem, Lang } from "@/lib/data/types";
 import { ActStatusBadge, TranslationBadge } from "../badges";
@@ -14,8 +14,8 @@ const LANGS: Lang[] = ["hy", "ru", "en"];
 /** The requisites of an act as [label, value] rows (the "About" tab). */
 function useRequisites(act: Act): [string, string][] {
   const t = useTranslations();
-  const format = useFormatter();
-  const d = (iso?: string | null) => formatDate(format, iso);
+  const locale = useLocale();
+  const d = (iso?: string | null) => formatDate(locale, iso);
   const ev = act.edition_valid;
   const newest = [...act.editions]
     .filter((e) => e.date)
@@ -63,7 +63,7 @@ function useRequisites(act: Act): [string, string][] {
 /** Requisites as a ruled two-column register, with the source of the text. */
 export function ActRequisites({ act }: { act: Act }) {
   const t = useTranslations();
-  const format = useFormatter();
+  const locale = useLocale();
   const meta = useRequisites(act);
   return (
     <div className="flex flex-col gap-3">
@@ -90,7 +90,7 @@ export function ActRequisites({ act }: { act: Act }) {
         <p className="text-muted text-[13px]">
           {act.data_source} ·{" "}
           {t("Act.fetched", {
-            date: formatDate(format, act.fetched_at.slice(0, 10)),
+            date: formatDate(locale, act.fetched_at.slice(0, 10)),
           })}
         </p>
       </div>
@@ -128,8 +128,7 @@ export default function ActHeader({
     act.lang === "hy"
       ? localTitle({ ...titles, hy: act.title }, locale)
       : { text: displayCase(act.title, act.lang), lang: act.lang, untranslated: false, ai: false, original: undefined };
-  const format = useFormatter();
-  const d = (iso?: string | null) => formatDate(format, iso);
+  const d = (iso?: string | null) => formatDate(locale, iso);
   const ev = act.edition_valid;
   const tabs: [ActTab, string][] = [
     ["document", t("Act.tabDocument")],

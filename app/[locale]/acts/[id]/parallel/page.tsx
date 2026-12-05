@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { getFormatter, getTranslations } from "next-intl/server";
+import { getTranslations } from "next-intl/server";
 import { Suspense } from "react";
 import ParallelArticle from "@/components/act/ParallelArticle";
 import ParallelSync from "@/components/act/ParallelSync";
@@ -94,7 +94,6 @@ async function Parallel({ params, searchParams }: Props) {
   const { id, locale } = await params;
   const sp = await searchParams;
   const t = await getTranslations();
-  const format = await getFormatter();
   const shown = await getAct(Number(id));
   if (!shown)
     return (
@@ -252,8 +251,7 @@ async function Parallel({ params, searchParams }: Props) {
                     {t("Parallel.ai")}.
                   </span>{" "}
                   {t("Parallel.aiMeta", {
-                    date: formatDate(
-                      format,
+                    date: formatDate(locale,
                       tr.act.ai_translation?.translated_at?.slice(0, 10),
                     ),
                   })}

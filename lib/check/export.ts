@@ -5,6 +5,7 @@ import "server-only";
 // DOCX: notes are Word comments. PDF: notes stand in the right margin next to the line.
 import { readFile } from "node:fs/promises";
 import path from "node:path";
+import { longDate } from "@/components/format";
 import fontkit from "@pdf-lib/fontkit";
 import {
   AlignmentType,
@@ -62,8 +63,7 @@ export interface ExportInput {
 
 const NOTE_TEXT = 400;
 
-const fmtDate = (locale: string, d: string) =>
-  new Intl.DateTimeFormat(locale, { dateStyle: "medium", timeZone: "UTC" }).format(new Date(d));
+const fmtDate = (locale: string, d: string) => longDate(locale, d);
 
 const upper = (s: string) => s.charAt(0).toLocaleUpperCase() + s.slice(1);
 

@@ -1,6 +1,7 @@
 "use client";
 
-import { useFormatter, useTranslations } from "next-intl";
+import { useLocale, useTranslations } from "next-intl";
+import { longDate } from "@/components/format";
 import { Link } from "@/i18n/navigation";
 import type { CheckRef } from "@/lib/check/types";
 import { STATUS_DOT } from "./status";
@@ -20,9 +21,9 @@ export default function RefCard({
   meaning?: MeaningHint;
 }) {
   const t = useTranslations("Check");
-  const format = useFormatter();
+  const locale = useLocale();
   const date = (d?: string | null) =>
-    d ? format.dateTime(new Date(d), { dateStyle: "medium" }) : "";
+    longDate(locale, d);
   const external = (href: string) => /^https?:/.test(href);
 
   return (

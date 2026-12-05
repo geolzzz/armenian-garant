@@ -3,7 +3,7 @@ import { test } from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync, readdirSync, statSync } from "node:fs";
 import { join } from "node:path";
-import { fixLongDate } from "../../components/format.ts";
+import { longDate } from "../../components/format.ts";
 
 const LOCALES = ["hy", "ru", "en"] as const;
 const messages = Object.fromEntries(
@@ -19,16 +19,14 @@ function strings(x: unknown, path = ""): [string, string][] {
 
 test("a long date inside a sentence gives no double full stop", () => {
   for (const l of LOCALES) {
-    const date = fixLongDate(
-      new Intl.DateTimeFormat(l, { dateStyle: "long", timeZone: "UTC" }).format(new Date("2026-12-03")),
-    );
+    const date = longDate(l, "2026-12-03");
     for (const [path, s] of strings(messages[l])) {
       if (!s.includes("{date}")) continue;
       const out = s.replaceAll("{date}", date);
       assert.ok(!/\.\./.test(out) && !/[.։]\s*[.։]/.test(out), `${l} ${path}: ${out}`);
     }
   }
-  assert.equal(fixLongDate("3 декабря 2026 г."), "3 декабря 2026 года");
+  assert.equal(longDate("ru", "2026-12-03"), "3 декабря 2026 года");
 });
 
 test("review statuses: one vocabulary in all languages", () => {

@@ -1,6 +1,6 @@
 "use client";
 
-import { useFormatter, useLocale, useTranslations } from "next-intl";
+import { useLocale, useTranslations } from "next-intl";
 import { useEffect, useRef, useState } from "react";
 import { Link } from "@/i18n/navigation";
 import type { PracticeHit } from "@/lib/data/types";
@@ -33,7 +33,6 @@ const WIDE = "(min-width: 80rem)";
 export default function PracticePanel({ actId }: { actId: number }) {
   const t = useTranslations("Practice");
   const locale = useLocale();
-  const format = useFormatter();
   const [state, setState] = useState<State>({ article: null });
   const [sheet, setSheet] = useState(false);
   const cache = useRef(new Map<string, Data>());
@@ -129,7 +128,7 @@ export default function PracticePanel({ actId }: { actId: number }) {
                     {[
                       t(`court_${d.court}`),
                       d.chamber && t(`chamber_${d.chamber}`),
-                      formatDate(format, d.date),
+                      formatDate(locale, d.date),
                       d.case_number,
                     ]
                       .filter(Boolean)

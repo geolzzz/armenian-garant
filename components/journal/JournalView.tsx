@@ -1,6 +1,7 @@
 "use client";
 
-import { useFormatter, useLocale, useTranslations } from "next-intl";
+import { useLocale, useTranslations } from "next-intl";
+import { formatDateTime } from "@/components/format";
 import { useState } from "react";
 import { Link } from "@/i18n/navigation";
 import { removeBookmark, useBookmarks } from "@/lib/client/bookmarks";
@@ -24,13 +25,11 @@ const hrefOf = (e: JournalEntry) =>
 export default function JournalView({ initial }: { initial: Tab }) {
   const t = useTranslations("Journal");
   const locale = useLocale() as "hy" | "ru" | "en";
-  const format = useFormatter();
   const [tab, setTab] = useState<Tab>(TABS.includes(initial) ? initial : "all");
   const journal = useJournal();
   const bookmarks = useBookmarks();
   const rows = tab === "all" ? journal : journal.filter((e) => e.kind === tab);
-  const when = (iso: string) =>
-    format.dateTime(new Date(iso), { dateStyle: "short", timeStyle: "short" });
+  const when = (iso: string) => formatDateTime(locale, iso);
 
   return (
     <div className="flex flex-col gap-4">

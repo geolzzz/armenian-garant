@@ -1,5 +1,5 @@
 // One act as a row of the register: the edition date hangs on the left, as in a gazette index.
-import { useFormatter, useLocale, useTranslations } from "next-intl";
+import { useLocale, useTranslations } from "next-intl";
 import { Link } from "@/i18n/navigation";
 import type { ActListItem, Lang } from "@/lib/data/types";
 import { localTitle } from "./titles";
@@ -8,7 +8,6 @@ import { formatDate } from "./format";
 
 export default function ActRow({ act }: { act: ActListItem }) {
   const t = useTranslations();
-  const format = useFormatter();
   const locale = useLocale();
   const tt = localTitle({ ...act.titles, [act.lang]: act.title }, locale as Lang, act.title);
   const changed = act.edition_valid?.from ?? act.last_change?.date;
@@ -26,7 +25,7 @@ export default function ActRow({ act }: { act: ActListItem }) {
           {changed && (
             <>
               <span className="text-fg font-semibold">
-                {formatDate(format, changed)}
+                {formatDate(locale, changed)}
               </span>
               <span className="ml-2 text-xs sm:ml-0 sm:block">
                 {t("Act.edition")}
@@ -53,7 +52,7 @@ export default function ActRow({ act }: { act: ActListItem }) {
             {act.dates.adopted && (
               <span>
                 {t("Acts.adopted", {
-                  date: formatDate(format, act.dates.adopted),
+                  date: formatDate(locale, act.dates.adopted),
                 })}
               </span>
             )}

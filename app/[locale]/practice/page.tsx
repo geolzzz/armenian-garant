@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { normShort } from "@/lib/cite";
-import { getFormatter, getLocale, getTranslations } from "next-intl/server";
+import { getLocale, getTranslations } from "next-intl/server";
 import { Suspense } from "react";
 import ActListSkeleton from "@/components/ActListSkeleton";
 import PageHeader from "@/components/PageHeader";
@@ -48,9 +48,8 @@ async function Body({ searchParams }: { searchParams: Props["searchParams"] }) {
   const article = one(sp.article).trim() || undefined;
   const withPositions = one(sp.pos) === "1";
   const page = Number(one(sp.page)) || 1;
-  const [t, format, locale, res, acts] = await Promise.all([
+  const [t, locale, res, acts] = await Promise.all([
     getTranslations("Practice"),
-    getFormatter(),
     getLocale(),
     searchPractice({
       q,
@@ -251,7 +250,7 @@ async function Body({ searchParams }: { searchParams: Props["searchParams"] }) {
                   {[
                     t(`court_${d.court}`),
                     d.chamber && t(`chamber_${d.chamber}`),
-                    formatDate(format, d.date),
+                    formatDate(locale, d.date),
                     d.case_number,
                   ]
                     .filter(Boolean)

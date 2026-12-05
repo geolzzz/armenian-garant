@@ -1,4 +1,4 @@
-import { getFormatter, getLocale, getTranslations } from "next-intl/server";
+import { getLocale, getTranslations } from "next-intl/server";
 import { Link } from "@/i18n/navigation";
 import { getActBrief } from "@/lib/data";
 import type { Act, Lang } from "@/lib/data/types";
@@ -16,7 +16,6 @@ export default async function ActBriefPanel({
   const t = await getTranslations("Act");
   const ts = await getTranslations("Status");
   const locale = (await getLocale()) as Lang;
-  const format = await getFormatter();
   const brief = await getActBrief(hyId);
   if (!brief)
     return <p className="text-muted max-w-[46rem] py-6">{t("briefNone")}</p>;
@@ -37,8 +36,8 @@ export default async function ActBriefPanel({
           </span>
           {" · "}
           {t("briefMeta", {
-            date: formatDate(format, brief.generated_at.slice(0, 10)),
-            source: formatDate(format, brief.source_fetched_at.slice(0, 10)),
+            date: formatDate(locale, brief.generated_at.slice(0, 10)),
+            source: formatDate(locale, brief.source_fetched_at.slice(0, 10)),
           })}
         </p>
       </div>

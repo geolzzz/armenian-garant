@@ -1,6 +1,6 @@
 "use client";
 
-import { useFormatter, useLocale, useTranslations } from "next-intl";
+import { useLocale, useTranslations } from "next-intl";
 import { longDate } from "@/components/format";
 import { Fragment, useEffect, useMemo, useRef, useState } from "react";
 import Button from "@/components/ui/Button";
@@ -48,7 +48,6 @@ const problem = (r: CheckRef) => r.status !== "ok";
  */
 export default function CheckTool() {
   const t = useTranslations("Check");
-  const format = useFormatter();
   const locale = useLocale();
   const [tab, setTab] = useState<"file" | "text">("file");
   const [file, setFile] = useState<File | null>(null);
@@ -71,7 +70,7 @@ export default function CheckTool() {
     setSaved(readSaved());
   }, []);
 
-  const fmt = (d: string) => longDate(format, d);
+  const fmt = (d: string) => longDate(locale, d);
 
   async function run(input?: { text: string; date: string | null }) {
     setBusy(true);

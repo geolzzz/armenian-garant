@@ -1,4 +1,4 @@
-import { getFormatter, getLocale, getTranslations } from "next-intl/server";
+import { getLocale, getTranslations } from "next-intl/server";
 import { Link } from "@/i18n/navigation";
 import { getRelatedActs } from "@/lib/data";
 import type { Act, Lang, RelatedAct } from "@/lib/data/types";
@@ -145,9 +145,8 @@ export default async function RelationsPanel({
 }) {
   const t = await getTranslations("Act");
   const tf = await getTranslations("Faq");
-  const format = await getFormatter();
   const locale = (await getLocale()) as Lang;
-  const d = (iso?: string | null) => formatDate(format, iso);
+  const d = (iso?: string | null) => formatDate(locale, iso);
 
   const answers: Entry[] = (await faqForAct(practiceActId(act))).map(
     ({ article, question }) => ({

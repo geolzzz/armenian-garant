@@ -35,7 +35,7 @@
     "all": "Բոլորը",
     "reset": "Մաքրել",
     "retry": "Կրկնել",
-    "articles": "{count, plural, one {# հոդված} other {# հոդված}}",
+    "articles": "{count} հոդված",
     "inDevelopment": "Մշակման փուլում է",
     "notFoundTitle": "Էջը չի գտնվել",
     "notFoundLead": "Հնարավոր է՝ հղումը սխալ է կամ էջը տեղափոխվել է։",

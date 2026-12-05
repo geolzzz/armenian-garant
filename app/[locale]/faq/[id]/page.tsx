@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
-import { getFormatter, getLocale, getTranslations } from "next-intl/server";
+import { getLocale, getTranslations } from "next-intl/server";
 import { Fragment, Suspense } from "react";
 import ActListSkeleton from "@/components/ActListSkeleton";
 import { isReviewStatus, ReviewBadge, TranslationBadge } from "@/components/badges";
@@ -106,9 +106,8 @@ const paragraphs = (s: string) =>
     .filter(Boolean);
 
 async function Body({ id }: { id: string }) {
-  const [t, format, locale, answer, questions] = await Promise.all([
+  const [t, locale, answer, questions] = await Promise.all([
     getTranslations("Faq"),
-    getFormatter(),
     getLocale(),
     getFaqAnswer(id),
     getFaqQuestions(),
@@ -254,7 +253,7 @@ async function Body({ id }: { id: string }) {
             ))}
           </ol>
           <p className="text-muted text-xs">
-            {t("normsNote", { date: formatDate(format, answer.as_of) })}
+            {t("normsNote", { date: formatDate(locale, answer.as_of) })}
           </p>
         </section>
 
@@ -277,7 +276,7 @@ async function Body({ id }: { id: string }) {
                   >
                     {t("practiceRef", {
                       number: p.case_number ?? p.id,
-                      date: formatDate(format, p.date),
+                      date: formatDate(locale, p.date),
                     })}
                   </Link>
                   <p lang="hy" className="leading-relaxed">
@@ -308,7 +307,7 @@ async function Body({ id }: { id: string }) {
         )}
 
         <p className="text-muted border-border border-t pt-3 text-xs">
-          {t("footer", { date: formatDate(format, answer.as_of) })}
+          {t("footer", { date: formatDate(locale, answer.as_of) })}
         </p>
       </article>
 

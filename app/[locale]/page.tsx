@@ -1,4 +1,4 @@
-import { getFormatter, getLocale, getTranslations } from "next-intl/server";
+import { getLocale, getTranslations } from "next-intl/server";
 import { formatDate } from "@/components/format";
 import SearchBox from "@/components/SearchBox";
 import { shortTitle } from "@/components/titles";
@@ -22,9 +22,8 @@ const CODE_TYPES = new Set(["constitution", "code"]);
 const DAY = 86_400_000;
 
 export default async function HomePage() {
-  const [t, format, locale] = await Promise.all([
+  const [t, locale] = await Promise.all([
     getTranslations(),
-    getFormatter(),
     getLocale(),
   ]);
   const [all, ru, en, changes] = await Promise.all([
@@ -59,7 +58,7 @@ export default async function HomePage() {
   const byBase = new Map(all.items.map((a) => [a.base_id ?? a.arlis_id, a]));
   const row = (c: ChangeItem): FeedRow => {
     const a = byBase.get(c.base_id ?? c.act_id);
-    const d = formatDate(format, c.date);
+    const d = formatDate(locale, c.date);
     return {
       kind: c.kind,
       day: d.slice(0, 5),
@@ -117,7 +116,7 @@ export default async function HomePage() {
   const figures: [string, string][] = [
     [String(all.total), t("Home.figActs")],
     [String(ru.total + en.total), t("Home.figTranslations")],
-    [formatDate(format, dataDate), t("Home.figDate")],
+    [formatDate(locale, dataDate), t("Home.figDate")],
   ];
 
   return (

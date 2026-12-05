@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { normShort } from "@/lib/cite";
 import { displayCase, localTitle } from "@/components/titles";
 import { notFound } from "next/navigation";
-import { getFormatter, getLocale, getTranslations } from "next-intl/server";
+import { getLocale, getTranslations } from "next-intl/server";
 import { Suspense } from "react";
 import ActListSkeleton from "@/components/ActListSkeleton";
 import { ARTICLE } from "@/components/act/labels";
@@ -96,9 +96,8 @@ function Paragraph({
 }
 
 async function Body({ id }: { id: string }) {
-  const [t, format, locale] = await Promise.all([
+  const [t, locale] = await Promise.all([
     getTranslations("Practice"),
-    getFormatter(),
     getLocale(),
   ]);
   const item = (await getPracticeIndex()).find((d) => d.id === id);
@@ -111,7 +110,7 @@ async function Body({ id }: { id: string }) {
   const tix = await getTitleIndex();
   const nameOf = (id: number | null | undefined, hy: string | null | undefined) =>
     localTitle({ ...(id ? tix.titles[String(id)] : {}), hy: hy ?? "" }, locale as Lang, hy ?? "");
-  const d = (iso?: string | null) => formatDate(format, iso);
+  const d = (iso?: string | null) => formatDate(locale, iso);
   const topic = topicOf(item, locale);
   const art = ARTICLE[locale as Lang];
 

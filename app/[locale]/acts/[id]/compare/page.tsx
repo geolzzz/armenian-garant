@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { getFormatter, getTranslations } from "next-intl/server";
+import { getLocale, getTranslations } from "next-intl/server";
 import { notFound } from "next/navigation";
 import { Suspense } from "react";
 import CompareNav from "@/components/act/CompareNav";
@@ -82,9 +82,9 @@ async function Body({ params, searchParams }: Props) {
   const { id } = await params;
   const sp = await searchParams;
   const actId = Number(id);
-  const [t, format, history] = await Promise.all([
+  const [t, locale, history] = await Promise.all([
     getTranslations("Compare"),
-    getFormatter(),
+    getLocale(),
     getEditionHistory(actId),
   ]);
   if (!history) notFound();
@@ -119,7 +119,7 @@ async function Body({ params, searchParams }: Props) {
     e.current
       ? t("current")
       : t("editionOf", {
-          date: e.date ? formatDate(format, e.date) : "—",
+          date: e.date ? formatDate(locale, e.date) : "—",
           act: (e.changing_act ?? "")
             .replace(/^[\d.]+,\s*/, "")
             .replace(/,$/, ""),
@@ -128,10 +128,10 @@ async function Body({ params, searchParams }: Props) {
     e.valid?.from
       ? e.valid.to
         ? t("validRange", {
-            from: formatDate(format, e.valid.from),
-            to: formatDate(format, e.valid.to),
+            from: formatDate(locale, e.valid.from),
+            to: formatDate(locale, e.valid.to),
           })
-        : t("validFrom", { from: formatDate(format, e.valid.from) })
+        : t("validFrom", { from: formatDate(locale, e.valid.from) })
       : null;
   const href = (f: StoredEdition, tt: StoredEdition, v = view) =>
     `/acts/${actId}/compare?from=${f.id}&to=${tt.id}${v !== "all" ? `&view=${v}` : ""}`;

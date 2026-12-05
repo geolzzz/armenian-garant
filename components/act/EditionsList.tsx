@@ -1,4 +1,4 @@
-import { getFormatter, getTranslations } from "next-intl/server";
+import { getLocale, getTranslations } from "next-intl/server";
 import { connection } from "next/server";
 import { Link } from "@/i18n/navigation";
 import { getEditionHistory } from "@/lib/data";
@@ -20,7 +20,7 @@ export default async function EditionsList({
   compact?: boolean;
 }) {
   const t = await getTranslations("Act");
-  const format = await getFormatter();
+  const locale = await getLocale();
   const storeId = act.historic?.current_id ?? act.arlis_id;
   const history = await getEditionHistory(storeId);
   const stored = new Map(
@@ -43,7 +43,7 @@ export default async function EditionsList({
       key: `${e.date}-${i}`,
       id: inStore ? cid : null,
       iso: e.date!,
-      day: formatDate(format, e.date),
+      day: formatDate(locale, e.date),
       num: e.changing_act?.replace(/^[\d.]+,\s*/, "").replace(/,$/, "") ?? null,
       changingHref: e.changing_act_id ? `${ARLIS}${e.changing_act_id}` : null,
       textHref: inStore ? `/acts/${cid}` : cid ? `${ARLIS}${cid}` : null,
