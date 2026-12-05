@@ -288,3 +288,20 @@ export const RiskSchema = z.object({
   foreign_law: z.boolean().default(false),
 });
 export type RiskModel = z.infer<typeof RiskSchema>;
+
+export const RiskWalkSchema = z.object({
+  items: z
+    .array(
+      z.object({
+        id: z.string(),
+        verdict: z.enum(["ok", "violated", "not_agreed"]),
+        para: z.number().int().nullable().default(null),
+        clause: z.string().nullable().default(null),
+        quote: z.string().nullable().default(null),
+        explanation: z.string().default(""),
+        fix: z.string().nullable().default(null),
+      }),
+    )
+    .default([]),
+});
+export type RiskWalk = z.infer<typeof RiskWalkSchema>;

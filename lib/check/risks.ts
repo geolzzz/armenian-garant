@@ -26,8 +26,15 @@ import {
   RISK_CLAIM_SYSTEM,
   RISK_DETECT_SYSTEM,
   RISK_SYSTEM,
+  RISK_WALK_SYSTEM,
 } from "../ai/prompts/risks";
-import { RiskDetectSchema, RiskSchema, type RiskModel } from "../ai/schema";
+import {
+  RiskDetectSchema,
+  RiskSchema,
+  RiskWalkSchema,
+  type RiskModel,
+  type RiskWalk,
+} from "../ai/schema";
 import { quoteMatches, repairQuote } from "../ai/verify";
 import { addressShort } from "../cite";
 import { normAnchor } from "../search/citation";
@@ -181,6 +188,19 @@ export async function analyzeContract(
     ),
   ].join("\n");
 
+  // the second pass: mandatory and essential items one by one
+  const rules = scopes.filter(
+    (s) => s.item.kind === "imperative" || s.item.kind === "essential",
+  );
+  const rulesMaterial = [
+    `Interface language: ${LANG_NAME[lang]}. The user's role: ${role.title.en}. Contract date: ${input.date}.`,
+    "\nRules:",
+    ...rules.map(
+      (s) =>
+        `- ${s.item.id} [${s.item.kind}] ${s.item.text.en}\n  Norm [${s.item.address}]: ${s.text.length > NORM_CHARS ? `${s.text.slice(0, NORM_CHARS)}…` : s.text}`,
+    ),
+  ].join("\n");
+
   // the contract, in parts when long (each part read with the whole checklist)
   const chunks: number[][] = [];
   let cur: number[] = [];
@@ -208,10 +228,34 @@ export async function analyzeContract(
       chunks.length > 1
         ? `\nThis is part ${ci + 1} of ${chunks.length} of the contract. Report missing terms (para null) only in part 1, judging by the outline.`
         : "";
-    const user = `${material}${outline}${part}\n\nContract:\n${chunk.map((i) => `[¶${i}] ${paragraphs[i]}`).join("\n")}`;
-    const res = await callModel(user, lang, signal);
+    const contract = `\n\nContract:\n${chunk.map((i) => `[¶${i}] ${paragraphs[i]}`).join("\n")}`;
+    const user = `${material}${outline}${part}${contract}`;
+    const [res, walk] = await Promise.all([
+      callModel(user, lang, signal),
+      walkRules(rules, `${rulesMaterial}${outline}${part}${contract}`, signal),
+    ]);
     if (!res) return { error: "failed" };
-    raw.push(...res.findings.filter((f) => ci === 0 || f.para !== null));
+    const own = res.findings.filter((f) => ci === 0 || f.para !== null);
+    const extra = walkFindings(walk, rules).filter((f) => ci === 0 || f.para !== null);
+    // a clause the walk found against a mandatory norm is not also reported as merely unfavorable
+    const article = (a: string | null) => a?.replace(/^\[|\]$/g, "").split(":").slice(0, 2).join(":");
+    raw.push(
+      ...own.filter(
+        (f) =>
+          !(
+            (f.kind === "unfavorable" || f.kind === "unclear") &&
+            extra.some((x) => x.para !== null && x.para === f.para && (!f.address || article(f.address) === article(x.address)))
+          ),
+      ),
+      ...extra.filter(
+        (x) =>
+          !own.some(
+            (f) =>
+              LAW_KINDS.includes(f.kind) &&
+              (f.checklist === x.checklist || article(f.address) === article(x.address)),
+          ),
+      ),
+    );
     if (ci === 0) {
       summary = res.summary;
       foreign = res.foreign_law;
@@ -357,6 +401,62 @@ export async function analyzeContract(
     ms: Date.now() - started,
     chars: text.length,
   };
+}
+
+async function walkRules(
+  rules: { item: ChecklistItem; text: string }[],
+  user: string,
+  signal?: AbortSignal,
+): Promise<RiskWalk | null> {
+  if (!rules.length) return null;
+  for (const t of readyTargets()) {
+    try {
+      const res = await llm(t).json({
+        system: RISK_WALK_SYSTEM,
+        user,
+        schema: RiskWalkSchema,
+        effort: "medium",
+        maxTokens: 12000,
+        signal,
+      });
+      if (res) return res;
+    } catch (err) {
+      if (isAbort(err, signal)) throw err;
+      console.error(`[risks] walk ${t.label}:`, errorSummary(err));
+    }
+  }
+  return null;
+}
+
+/** The walk's verdicts as findings of the main kind; they go through the same checks. */
+function walkFindings(
+  walk: RiskWalk | null,
+  rules: { item: ChecklistItem; text: string }[],
+): RiskModel["findings"] {
+  const out: RiskModel["findings"] = [];
+  for (const v of walk?.items ?? []) {
+    const rule = rules.find((r) => r.item.id === v.id);
+    if (!rule || v.verdict === "ok" || !v.quote || !v.explanation.trim()) continue;
+    const kind =
+      v.verdict === "violated" && rule.item.kind === "imperative"
+        ? "imperative"
+        : v.verdict === "not_agreed" && rule.item.kind === "essential"
+          ? "missing_essential"
+          : null;
+    if (!kind) continue;
+    out.push({
+      kind,
+      para: v.para,
+      clause: v.clause,
+      checklist: rule.item.id,
+      address: rule.item.address!,
+      quote: v.quote,
+      practice: false,
+      explanation: v.explanation,
+      fix: v.fix,
+    });
+  }
+  return out;
 }
 
 async function callModel(

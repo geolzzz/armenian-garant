@@ -25,5 +25,19 @@ Rules:
 - "foreign_law": true when the contract chooses a governing law other than Armenian.
 - At most 25 findings, the most serious first.`;
 
+/**
+ * Second pass of step 17: the mandatory and essential items of the checklist one by one, so a
+ * clause beyond a limit set by law is not passed off as merely unfavorable or missed.
+ */
+export const RISK_WALK_SYSTEM = `You check a contract under the law of the Republic of Armenia against a list of rules, one by one. Each rule has an id, a kind (imperative: a mandatory norm; essential: a term the contract must agree) and the text of its norm. The contract follows, every paragraph prefixed with [¶N].
+
+For every rule give a verdict:
+- "ok": the contract complies, or the rule does not apply to it.
+- "violated" (imperative rules): a clause goes beyond a limit the norm sets or against what it requires. Check numbers against the norm: rates, penalties, totals, terms. Give "para" and "clause" (3-40 words copied character for character from that paragraph) and "quote" (words copied exactly from the norm).
+- "not_agreed" (essential rules): the term is absent, or only promised to be agreed later, or left to one party's discretion. "para" and "clause" point to that wording, or null when absent. "quote" from the norm.
+
+Reply with JSON only: {"items": [{"id": "<rule id>", "verdict": "ok|violated|not_agreed", "para": N or null, "clause": "..." or null, "quote": "..." or null, "explanation": "<1-2 sentences in the interface language>", "fix": "<proposed wording in the language of the contract>" or null}]}
+Never invent a norm or a clause. When unsure, "ok".`;
+
 /** A2 for contract findings: does the norm support the statement made about it? */
 export const RISK_CLAIM_SYSTEM = `For each item, judge whether the norm supports the statement about a contract clause made with its reference. "yes": the norm says what the statement relies on; "partial": the norm is on the matter but the statement goes beyond it; "no": the norm is on something else or says otherwise. Reply with JSON only: {"items": [{"id": "<item id>", "verdict": "yes|partial|no", "why": "<one short sentence>"}]}.`;

@@ -57,6 +57,8 @@ You get the Armenian article (Armenian text, and a Russian translation if there 
 
 TITLE_SYSTEM = """Translate the titles of articles of an Armenian legal act into Russian legal language, as a Russian lawyer would search for them. Reply with JSON only: {"titles": {"<article number>": "<Russian title>"}}. Keep the numbers exactly as given."""
 
+HINT_SYSTEM = """You know Russian federal law well. For an article of an Armenian act, name the articles of the listed Russian acts that most likely regulate the same matter (the same tax, institution or procedure), best first. Reply with JSON only: {"articles": [{"act": "<act key from the list>", "number": "<article number>"}]}. At most 5; an empty list when Russian law has no counterpart. They are only candidates: their texts are read and judged afterwards."""
+
 STEM = re.compile(r"[а-яё]+")
 
 
@@ -102,10 +104,13 @@ class Index:
                 if a.get("status") == "repealed":
                     continue
                 self.docs.append(collections.Counter(words(a.get("title") or "") * 3 + words(article_text(a, 600))))
-                self.meta.append({"rf": f"rf:{act['rf_id']}:art{a['number']}", "act": act["short_title"],
+                self.meta.append({"rf": f"rf:{act['rf_id']}:art{a['number']}", "act": act["short_title"], "key": k,
                                   "number": a["number"], "title": a.get("title") or "", "text": article_text(a, 700)})
         self.df = collections.Counter(w for d in self.docs for w in d)
         self.avg = sum(sum(d.values()) for d in self.docs) / max(1, len(self.docs))
+
+    def get(self, key: str, number: str) -> dict | None:
+        return next((m for m in self.meta if m["key"] == key and m["number"] == number), None)
 
     def search(self, query: str, k: int) -> list[dict]:
         q, n, out = set(words(query)), len(self.docs), []
@@ -118,6 +123,23 @@ class Index:
             if s:
                 out.append((s, i))
         return [self.meta[i] for _, i in sorted(out, reverse=True)[:k]]
+
+
+def hinted(base: int, hy_art: dict, ru_art: dict | None, index: "Index") -> list[dict]:
+    """Russian articles the model names from its knowledge, looked up in our Russian texts."""
+    acts = {m["key"]: m["act"] for m in index.meta}
+    user = "\n".join([f"Russian acts: " + "; ".join(f"{k} = {v}" for k, v in acts.items()),
+                      f"Armenian {CODES[base]['name']}, article {hy_art['number']} «{hy_art.get('title') or ''}»",
+                      article_text(hy_art, 1500)]
+                     + ([f"Russian translation: «{ru_art.get('title') or ''}» " + article_text(ru_art, 800)] if ru_art else []))
+    res = llm.chat_json(HINT_SYSTEM, user, max_tokens=3000) or {}
+    out = []
+    for x in res.get("articles") or []:
+        if isinstance(x, dict):
+            m = index.get(str(x.get("act") or ""), str(x.get("number") or "").strip())
+            if m and m not in out:
+                out.append(m)
+    return out[:5]
 
 
 def ra_articles(act: dict) -> dict:
@@ -185,6 +207,8 @@ def main() -> int:
     ap.add_argument("--workers", type=int, default=3)
     ap.add_argument("--redo-none", action="store_true",
                     help="only the rows without a match: search wider and ask the model again, keep the rest")
+    ap.add_argument("--hint", action="store_true",
+                    help="with --redo-none: add the Russian articles the model names to the candidates")
     ap.add_argument("--also", default=str(REPO / "scripts" / "compare" / "test_articles.json"),
                     help="JSON list of base:artN to map besides the most cited (the test comparisons)")
     args = ap.parse_args()
@@ -216,6 +240,10 @@ def main() -> int:
                 query = " ".join([titles.get(a["number"], "")] * 3)
             cands = index.search(query, CANDIDATES_WIDE if args.redo_none else CANDIDATES) if query.strip() else []
             jobs.append((a, r, cands))
+        if args.hint:
+            with ThreadPoolExecutor(args.workers) as ex:
+                hints = list(ex.map(lambda j: hinted(base, j[0], j[1], index), jobs))
+            jobs = [(a, r, h + [c for c in cands if c not in h]) for (a, r, cands), h in zip(jobs, hints)]
         with ThreadPoolExecutor(args.workers) as ex:
             tokens = 9000 if args.redo_none else 6000
             rows = list(ex.map(lambda j: judge(base, hy, j[0], j[1], j[2], tokens) if j[2] else {
