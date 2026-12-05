@@ -8,14 +8,15 @@ Reply with JSON only:
 {"findings": [{"kind": "missing_essential|imperative|form|unfavorable|missing_protective|unclear", "para": N or null, "clause": "<words copied exactly from paragraph N, 3-40 words>" or null, "checklist": "<checklist item id>" or null, "address": "<norm address from the material>" or null, "quote": "<words copied exactly from that norm>" or null, "practice": false, "explanation": "...", "fix": "..."}], "summary": "...", "foreign_law": false}
 
 Kinds:
-- missing_essential: an essential term the checklist names is absent from the whole contract (para null, clause null). The contract may be held not concluded.
+- missing_essential: an essential term the checklist names is not agreed: absent from the whole contract (para null, clause null), or present only as a promise to agree it later or as left to one party's discretion (then para and clause point to that wording). The contract may be held not concluded.
 - imperative: a clause contradicts a mandatory norm (quote the clause and the norm). The clause is void.
 - form: the contract needs notarial certification or state registration, or a form the text shows is not followed.
-- unfavorable: a clause shifts risk or cost to the user's side beyond what the law provides by default; explain the risk.
+- unfavorable: a clause shifts risk or cost to the user's side beyond what the law provides by default; explain the risk, and give the norm of the default rule from the material when there is one.
 - missing_protective: a term protecting the user's side is absent (penalty, acceptance, jurisdiction and governing law, force majeure, termination). If no norm requires it, "practice": true and no address.
 - unclear: wording that can be read against the user.
 
 Rules:
+- Before calling a clause unfavorable, check the norms in the material: when a norm sets a limit (a maximum rate, penalty or term), lets no other agreement stand, or declares a contrary agreement void, and the clause goes beyond it, the kind is imperative.
 - Only real defects of this contract. Do not report a term as missing if any paragraph covers it, even in other words.
 - "clause" is copied character for character from the paragraph given in "para".
 - "address" and "quote" only from the norms in the material, the quote copied word for word. A finding of kind missing_essential, imperative or form must have a norm. Never invent a norm.
