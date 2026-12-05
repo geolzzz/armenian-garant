@@ -188,6 +188,46 @@ class PoliteClient:
             )
         return result
 
+    def post(self, url: str, data: Mapping[str, str], refresh: bool = False) -> CachedResponse:
+        """POST a form with the same politeness and cache (key: URL and body). For search APIs
+        that take no GET (ips.pravo.gov.ru); not for anything that changes state."""
+        body = requests.Request("POST", url, data=data).prepare().body or ""
+        body = body if isinstance(body, str) else body.decode()
+        key = hashlib.sha256(f"POST {url}\n{body}".encode()).hexdigest()
+        body_path, meta_path = self._cache_paths(url, key)
+        if not refresh and meta_path.exists() and body_path.exists():
+            meta = json.loads(meta_path.read_text("utf-8"))
+            return CachedResponse(url=url, status_code=meta["status_code"], headers=meta["headers"],
+                                  content=body_path.read_bytes(), from_cache=True,
+                                  fetched_at=meta["fetched_at"], encoding=meta.get("encoding"))
+        if self.respect_robots and not self._allowed(url):
+            raise RobotsDisallowed(url)
+        state = self._domain(url)
+        attempt = 0
+        while True:
+            with state.lock:
+                self._throttle(state)
+                self.network_requests += 1
+                try:
+                    resp, error = self._session.post(url, data=data, timeout=self.timeout), None
+                except requests.RequestException as exc:
+                    resp, error = None, exc
+            if not (error is not None or resp.status_code in RETRY_STATUSES) or attempt >= self.max_retries:
+                if resp is None:
+                    raise error  # type: ignore[misc]
+                break
+            time.sleep(self.backoff * (2**attempt) + random.uniform(0, 0.5))
+            attempt += 1
+        fetched_at = time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime())
+        if resp.ok:
+            body_path.parent.mkdir(parents=True, exist_ok=True)
+            body_path.write_bytes(resp.content)
+            meta_path.write_text(json.dumps({"url": url, "body": body, "status_code": resp.status_code,
+                                             "headers": dict(resp.headers), "encoding": resp.encoding,
+                                             "fetched_at": fetched_at}, ensure_ascii=False, indent=1), "utf-8")
+        return CachedResponse(url=url, status_code=resp.status_code, headers=dict(resp.headers),
+                              content=resp.content, from_cache=False, fetched_at=fetched_at, encoding=resp.encoding)
+
     # ---- internals --------------------------------------------------------
 
     def _cache_paths(self, url: str, key: str) -> tuple[Path, Path]:
