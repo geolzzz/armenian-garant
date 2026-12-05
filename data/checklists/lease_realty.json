@@ -1,0 +1,249 @@
+{
+ "type": "lease_realty",
+ "title": {
+  "hy": "Անշարժ գույքի վարձակալություն (վարձույթ)",
+  "ru": "Аренда (наём) недвижимости",
+  "en": "Lease of real estate"
+ },
+ "roles": [
+  {
+   "id": "landlord",
+   "title": {
+    "hy": "Վարձատու",
+    "ru": "Арендодатель (наймодатель)",
+    "en": "Landlord"
+   }
+  },
+  {
+   "id": "tenant",
+   "title": {
+    "hy": "Վարձակալ",
+    "ru": "Арендатор (наниматель)",
+    "en": "Tenant"
+   }
+  }
+ ],
+ "acts": [
+  233594
+ ],
+ "items": [
+  {
+   "kind": "protective",
+   "side": "tenant",
+   "text": {
+    "hy": "Ստուգեք, որ պայմանագրում պահպանված են վարձակալի օրենսդրությամբ սահմանված իրավունքները թերությունների դեպքում (վերանորոգում, վարձավճարի նվազեցում, ծախսերի հատուցում, լուծում):",
+    "ru": "Проверьте, что договор сохраняет законные права арендатора при дефектах (ремонт, уменьшение аренды, возмещение расходов, расторжение):",
+    "en": "Verify the contract preserves the tenant's statutory remedies for defects (repair, rent reduction, reimbursement, termination)."
+   },
+   "address": null,
+   "quote": null,
+   "practice": true,
+   "id": "lease_realty-1"
+  },
+  {
+   "kind": "protective",
+   "side": "landlord",
+   "text": {
+    "hy": "Ստուգեք, որ պայմանագրում վարձատունը ունի իրավունք լուծել պայմանագիրը, եթե վարձակալը օգտագործում է գույքը պայմանագրին կամ նշանակությանը հակառակ:",
+    "ru": "Убедитесь, что договор дает арендодателю право расторгнуть его, если арендатор использует имущество вопреки договору или назначению:",
+    "en": "Ensure the contract allows the landlord to terminate if the tenant uses the property contrary to the contract or its purpose."
+   },
+   "address": null,
+   "quote": null,
+   "practice": true,
+   "id": "lease_realty-2"
+  },
+  {
+   "kind": "protective",
+   "side": "tenant",
+   "text": {
+    "hy": "Ստուգեք, որ պայմանագրում վարձակալը կարող է պահանջել վարձավճարի նվազեցում, եթե գույքի վիճակը վատթարացել է անհաղթելի ուժի դեպքի պատճառով:",
+    "ru": "Проверьте, что договор не лишает арендатора права требовать уменьшение аренды, если состояние имущества ухудшилось из-за форс-мажора:",
+    "en": "Verify the contract does not waive the tenant's right to request rent reduction if the property condition deteriorates due to force majeure."
+   },
+   "address": null,
+   "quote": null,
+   "practice": true,
+   "id": "lease_realty-3"
+  },
+  {
+   "kind": "protective",
+   "side": "landlord",
+   "text": {
+    "hy": "Պայմանագրում պետք է նախատեսված լինի վարձատուի իրավունքը դատարանով վաղաժամկետ լուծել պայմանագիրը վարձակալի էական խախտումների, վարձավճարի չմուծման կամ հիմնական վերանորոգում կատարելը չպահպանելու դեպքում։",
+    "ru": "В договоре должно быть предусмотрено право арендодателя требовать досрочное расторжение договора через суд при существенных нарушениях арендатором, неуплате аренды или невыполнении капитального ремонта.",
+    "en": "The contract should provide the landlord's right to seek early termination by court for tenant's material breaches, non-payment of rent, or failure to perform major repairs."
+   },
+   "address": null,
+   "quote": null,
+   "practice": true,
+   "id": "lease_realty-4"
+  },
+  {
+   "kind": "protective",
+   "side": "tenant",
+   "text": {
+    "hy": "Պայմանագրում պետք է նախատեսված լինի վարձակալի իրավունքը դատարանով վաղաժամկետ լուծել պայմանագիրը վարձատուի գույքը չտրամադրելու, թերությունների առկայության, հիմնական վերանորոգում չկատարելու կամ գույքը ոչ piemն դարձնելու դեպքում։",
+    "ru": "В договоре должно быть предусмотрено право арендатора требовать досрочное расторжение договора через суд при непредоставлении имущества арендодателем, наличии дефектов, невыполнении капитального ремонта или непригодности имущества.",
+    "en": "The contract should provide the tenant's right to seek early termination by court if the landlord fails to deliver the property, there are defects, major repairs are not done, or the property becomes unfit."
+   },
+   "address": null,
+   "quote": null,
+   "practice": true,
+   "id": "lease_realty-5"
+  },
+  {
+   "kind": "protective",
+   "side": "tenant",
+   "text": {
+    "hy": "Պայմանագրում պետք է զերծ մնա, որ բնակելի տարածության սեփականության փոխանցումը չի լուծում վարձակալությունը, և նոր սեփականատերը դառնում է վարձատու։",
+    "ru": "В договоре должно быть закреплено, что переход права собственности на жилое помещение не расторгает аренду, а новый собственник становится арендодателем.",
+    "en": "The contract should stipulate that transfer of ownership of the residential premises does not terminate the lease, and the new owner becomes the landlord."
+   },
+   "address": null,
+   "quote": null,
+   "practice": true,
+   "id": "lease_realty-6"
+  },
+  {
+   "kind": "protective",
+   "side": "landlord",
+   "text": {
+    "hy": "Պայմանագրում պետք է սահմանվի վարձակալի պարտավորությունը վերադարձնել գույքը ստացված վիճակում, բնականոն մաշվածությամբ, և վարձատուի իրավունքը պահանջել վարձավճար կետանցի ամբողջ ժամկետի համար։",
+    "ru": "В договоре должно быть определено обязательство арендатора вернуть имущество в полученном состоянии с учетом естественного износа, и право арендодателя требовать арендную плату за весь период задержки.",
+    "en": "The contract should define the tenant's obligation to return the property in its received condition accounting for wear and tear, and the landlord's right to claim rent for the entire delay period."
+   },
+   "address": null,
+   "quote": null,
+   "practice": true,
+   "id": "lease_realty-7"
+  },
+  {
+   "kind": "protective",
+   "side": "tenant",
+   "text": {
+    "hy": "Համոզվեք, որ վարձատուն կարող է լուծել պայմանագիրը ցանկացած ժամանակ՝ երեք ամիս առաջ գրավոր տեղեկացնելով տերեւը:",
+    "ru": "Убедитесь, что арендатор может расторгнуть договор в любое время, уведомив арендодателя за три месяца в письменной форме.",
+    "en": "Ensure the tenant can terminate the contract at any time by giving the landlord three months' written notice."
+   },
+   "address": null,
+   "quote": null,
+   "practice": true,
+   "id": "lease_realty-8"
+  },
+  {
+   "kind": "protective",
+   "side": "landlord",
+   "text": {
+    "hy": "Ստուգեք, որ տերեւը կարող է դատարանով լուծել պայմանագիրը, եթե վարձատուն ավելի քան երկու անգամ չե վճարել վարձավճարը:",
+    "ru": "Проверьте, что арендодатель может в судебном порядке расторгнуть договор, если арендатор более двух раз не платил арендную плату.",
+    "en": "Check that the landlord can terminate the contract in court if the tenant fails to pay rent more than twice."
+   },
+   "address": null,
+   "quote": null,
+   "practice": true,
+   "id": "lease_realty-9"
+  },
+  {
+   "kind": "protective",
+   "side": "landlord",
+   "text": {
+    "hy": "Համոզվեք, որ պայմանագրում վարձատուի պարտավորությունը վճարել ամսական վարձավճարը և կոմունալ ծախսերը (եթե այլ բան չնախատեսված) է նշված:",
+    "ru": "Убедитесь, что в договоре закреплена обязанность арендатора платить ежемесячную арендную плату и коммунальные расходы (если иное не предусмотрено).",
+    "en": "Ensure the contract stipulates the tenant's obligation to pay monthly rent and utility costs (unless otherwise agreed)."
+   },
+   "address": null,
+   "quote": null,
+   "practice": true,
+   "id": "lease_realty-10"
+  },
+  {
+   "kind": "protective",
+   "side": "tenant",
+   "text": {
+    "hy": "Ստուգեք, որ տերեւը պարտավոր է ապահովել բնակելի տարածության պահպանությունը և պահել այն պատշաճ վիճակում:",
+    "ru": "Проверьте, что арендодатель обязан обеспечить сохранность жилого помещения и содержать его в надлежащем состоянии.",
+    "en": "Check that the landlord is obligated to ensure the preservation of the residential premises and keep it in proper condition."
+   },
+   "address": null,
+   "quote": null,
+   "practice": true,
+   "id": "lease_realty-11"
+  },
+  {
+   "kind": "protective",
+   "side": "tenant",
+   "text": {
+    "hy": "Համոզվեք, որ հիմնական վերանորոգումը կատարելու պարտավորությունը կրում է տերեւը, եթե պայմանագրում այլ բան չնախատեսված:",
+    "ru": "Убедитесь, что обязанность проводить капитальный ремонт лежит на арендодателе, если договором не предусмотрено иное.",
+    "en": "Ensure the obligation to carry out major repairs rests with the landlord, unless the contract provides otherwise."
+   },
+   "address": null,
+   "quote": null,
+   "practice": true,
+   "id": "lease_realty-12"
+  },
+  {
+   "kind": "protective",
+   "side": "landlord",
+   "text": {
+    "hy": "Ստուգեք, որ վարձատուի պատասխանատվությունը սահմանված է նրա հետ մշտապես բնակվող քաղաքացիների գործողությունների համար:",
+    "ru": "Проверьте, что ответственность арендатора установлена за действия постоянно проживающих с ним граждан.",
+    "en": "Check that the tenant's liability is established for actions of permanently residing individuals."
+   },
+   "address": null,
+   "quote": null,
+   "practice": true,
+   "id": "lease_realty-13"
+  },
+  {
+   "kind": "protective",
+   "side": "landlord",
+   "text": {
+    "hy": "Ներառել տուժանք վճարման կետանցի համար՝ վարձատիրոջ շահերը պաշտպանելու համար:",
+    "ru": "Включить пену за просрочку платежа для защиты интересов арендодателя:",
+    "en": "Include a penalty for late payment to protect the landlord's interests."
+   },
+   "address": null,
+   "quote": null,
+   "practice": true,
+   "id": "lease_realty-14"
+  },
+  {
+   "kind": "protective",
+   "side": "tenant",
+   "text": {
+    "hy": "Հաշվի առնել, որ դատարանը կարող է պակասեցնել տուժանքը, եթե այն ակնհայտորեն անհամաչափ է:",
+    "ru": "Учесть, что суд может уменьшить пену, если она явно несоразмерна:",
+    "en": "Note that the court may reduce the penalty if it is clearly disproportionate."
+   },
+   "address": null,
+   "quote": null,
+   "practice": true,
+   "id": "lease_realty-15"
+  },
+  {
+   "kind": "protective",
+   "side": "tenant",
+   "text": {
+    "hy": "Համոզվեք, որ տուժանք չի պահանջվում, եթե վարձակալը պատասխանատվություն չի կրում չկատարման համար:",
+    "ru": "Убедиться, что пена не взыскивается, если арендатор не несет ответственности за неисполнение:",
+    "en": "Ensure penalty is not claimed if tenant is not liable for non-performance."
+   },
+   "address": null,
+   "quote": null,
+   "practice": true,
+   "id": "lease_realty-16"
+  }
+ ],
+ "dropped": 32,
+ "dropped_reasons": [
+  "citation: address"
+ ],
+ "status": "draft",
+ "reviewed_by": null,
+ "reviewed_at": null,
+ "review_comment": null,
+ "generated_by": "nvidia/nemotron-3-ultra-550b-a55b",
+ "generated_at": "2026-12-05T19:42:42Z"
+}
