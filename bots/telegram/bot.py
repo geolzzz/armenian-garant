@@ -26,6 +26,7 @@ from pathlib import Path
 
 from bots.telegram.subscriptions import Store, follows_any, match_of, norm_key
 from scripts.monitoring.spheres import SPHERES
+from scripts.monitoring.summary_text import render
 
 REPO = Path(__file__).resolve().parents[2]
 CHANGES = REPO / "public" / "data" / "monitoring" / "changes.json"
@@ -227,7 +228,7 @@ class Bot:
         out = [head, name]
         summary = (it.get("summary") or {}).get(lang)
         if summary:
-            out.append(re.sub(r"\[\[\d+:art([\w.\-]+)\]\]", lambda m: f"{LABEL[lang]} {m[1]}", summary)[:600])
+            out.append(render(summary, lang)[:600])
         arts = [a["number"] for a in it.get("articles") or []]
         if arts and it["kind"] != "decision":
             out.append(f"{self.t(chat, 'articles' if len(arts) > 1 else 'article')}: {', '.join(arts[:12])}"

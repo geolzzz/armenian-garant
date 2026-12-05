@@ -14,9 +14,10 @@ from __future__ import annotations
 import argparse
 import json
 import os
-import re
 import sys
 from pathlib import Path
+
+from scripts.monitoring.summary_text import render
 
 REPO = Path(__file__).resolve().parents[2]
 CHANGES = REPO / "public" / "data" / "monitoring" / "changes.json"
@@ -64,8 +65,7 @@ def entry(it: dict, lang: str, site: str, titles: dict) -> str:
     lines = [f"**{t['kind'][it['kind']]} · {dmy(it['date'])}**", name]
     summary = (it.get("summary") or {}).get(lang)
     if summary:
-        lines.append(re.sub(r"\[\[(\d+):art([\w.\-]+)\]\]",
-                            lambda m: f"[{t['art']} {m[2]}]({site}/{lang}/acts/{m[1]}#art-{m[2]})", summary))
+        lines.append(render(summary, lang, lambda aid, art, shown: f"[{shown}]({site}/{lang}/acts/{aid}#art-{art})"))
     elif it.get("articles"):
         lines.append(", ".join(f"[{t['art']} {a['number']}]({url}#art-{a['number']})" for a in it["articles"][:8]))
     lines.append(url)

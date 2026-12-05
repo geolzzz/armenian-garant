@@ -37,7 +37,9 @@ function Summary({ text, lang }: { text: string; lang: Lang }) {
             href={`/acts/${p.actId}#art-${p.article}`}
             className="text-primary num hover:underline"
           >
-            {normShort({ article: p.article }, lang)}
+            {p.label === "number"
+              ? p.article
+              : normShort({ article: p.article }, lang)}
           </Link>
         ),
       )}

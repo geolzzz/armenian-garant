@@ -36,18 +36,46 @@ test("norm keys and empty subscriptions", () => {
 });
 
 test("description markers become norm pieces", () => {
+  assert.deepEqual(summaryPieces("Փոխվել է [[233594:art15]]։"), [
+    "Փոխվել է ",
+    { actId: 233594, article: "15", label: "full" },
+    "։",
+  ]);
+  assert.deepEqual(summaryPieces("без ссылок"), ["без ссылок"]);
+  assert.deepEqual(summaryPieces("[[1:art2]]"), [
+    { actId: 1, article: "2", label: "full" },
+  ]);
+});
+
+test("the word or the number already written is not repeated", () => {
+  // "Статья [[…:art106]]" -> "Статья 106"
+  assert.deepEqual(summaryPieces("Статья [[9:art106]] дополнена"), [
+    "Статья ",
+    { actId: 9, article: "106", label: "number" },
+    " дополнена",
+  ]);
+  // "Статьи 21 [[…:art21]] и 23 [[…:art23]]" -> "Статьи 21 и 23"
   assert.deepEqual(
-    summaryPieces("Փոխվել է [[233594:art15]] և [[233594:art17.1]]։"),
+    summaryPieces("Статьи 21 [[9:art21]] и 23 [[9:art23]] вводят"),
     [
-      "Փոխվել է ",
-      { actId: 233594, article: "15" },
-      " և ",
-      { actId: 233594, article: "17.1" },
-      "։",
+      "Статьи ",
+      { actId: 9, article: "21", label: "number" },
+      " и ",
+      { actId: 9, article: "23", label: "number" },
+      " вводят",
     ],
   );
-  assert.deepEqual(summaryPieces("без ссылок"), ["без ссылок"]);
-  assert.deepEqual(summaryPieces("[[1:art2]]"), [{ actId: 1, article: "2" }]);
+  // "Article 5 ([[…:art5]])" -> "Article 5"
+  assert.deepEqual(summaryPieces("Article 5 ([[9:art5]]) now"), [
+    "Article ",
+    { actId: 9, article: "5", label: "number" },
+    " now",
+  ]);
+  assert.deepEqual(summaryPieces("Հոդված [[9:art7]]-ում"), [
+    "Հոդված ",
+    { actId: 9, article: "7", label: "number" },
+    "-ում",
+  ]);
 });
 
 test("the published feed is well formed", () => {

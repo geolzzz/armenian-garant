@@ -110,3 +110,14 @@ class Passages(unittest.TestCase):
                   "Тексты идентичны, существенных изменений нет."):
             self.assertTrue(NO_CHANGE.search(s), s)
         self.assertFalse(NO_CHANGE.search("Добавлена статья о родительском часе."))
+
+
+class SummaryText(unittest.TestCase):
+    def test_same_rule_as_the_site(self):
+        from scripts.monitoring.summary_text import render
+        self.assertEqual(render("Статья [[9:art106]] дополнена", "ru"), "Статья 106 дополнена")
+        self.assertEqual(render("Статьи 21 [[9:art21]] и 23 [[9:art23]] вводят", "ru"), "Статьи 21 и 23 вводят")
+        self.assertEqual(render("Article 5 ([[9:art5]]) now", "en"), "Article 5 now")
+        self.assertEqual(render("Изменена [[9:art7]].", "ru"), "Изменена ст. 7.")
+        self.assertEqual(render("Изменена [[9:art7]].", "ru", lambda a, n, s: f"[{s}](/acts/{a}#art-{n})"),
+                         "Изменена [ст. 7](/acts/9#art-7).")
