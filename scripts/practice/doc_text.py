@@ -32,7 +32,9 @@ MIN_TEXT = 200
 
 
 def text_len(d: dict) -> int:
-    return sum(len(p) for p in d.get("paragraphs") or [])
+    """Letters of the decision's text: a PDF with a broken font gives only dots and boxes
+    ("․ ․ ■■■1 ■■■2"), which a length in characters would take for text."""
+    return sum(1 for p in d.get("paragraphs") or [] for c in p if c.isalpha())
 
 
 def convert(blobs: dict[str, bytes]) -> dict[str, str]:
@@ -80,7 +82,7 @@ def main() -> int:
         for p, d, doc in chunk:
             text = to_unicode(texts.get(p.stem, ""))
             paras = paragraphs(text, from_pdf=False)
-            if sum(len(x) for x in paras) < MIN_TEXT:
+            if sum(1 for x in paras for c in x if c.isalpha()) < MIN_TEXT:
                 failed += 1
                 continue
             got += 1
