@@ -23,6 +23,8 @@ export interface FeedRow {
   title: string;
   article?: string;
   changingAct?: string | null;
+  /** One line of the explained change (step 18), when there is one. */
+  note?: string | null;
 }
 
 export interface ProfileVariant {
@@ -73,6 +75,9 @@ function Feed({ rows, article }: { rows: FeedRow[]; article: string }) {
                     act: r.changingAct.replace(/^[\d.]+,\s*/, ""),
                   })}
                 </span>
+              )}
+              {r.note && (
+                <span className="text-[13px] leading-snug">{r.note}</span>
               )}
             </span>
           </Link>

@@ -26,6 +26,7 @@ from pathlib import Path
 
 from bots.telegram.subscriptions import Store, follows_any, match_of, norm_key
 from scripts.monitoring.spheres import SPHERES
+from scripts.changes.cards import card_lines
 from scripts.monitoring.summary_text import render
 
 REPO = Path(__file__).resolve().parents[2]
@@ -229,6 +230,8 @@ class Bot:
         summary = (it.get("summary") or {}).get(lang)
         if summary:
             out.append(render(summary, lang)[:600])
+        if it["kind"] == "amended":  # step 18: what changed in plain words, most important first
+            out += [x[:400] for x in card_lines(it["act_id"], lang)]
         arts = [a["number"] for a in it.get("articles") or []]
         if arts and it["kind"] != "decision":
             out.append(f"{self.t(chat, 'articles' if len(arts) > 1 else 'article')}: {', '.join(arts[:12])}"

@@ -499,6 +499,10 @@ export interface DataSource {
   getEditionHistory(actId: number): Promise<EditionHistory | null>;
   /** An earlier edition rebuilt as an act (historic set), null if it is not in the store. */
   getEdition(editionId: number): Promise<Act | null>;
+  /** Changes of the codes explained (public/data/explained/index.json, step 18), newest first. */
+  getExplainedIndex(): Promise<ExplainedRow[]>;
+  /** One explained change with its texts, null if there is none or a lawyer rejected it. */
+  getExplained(id: string): Promise<ExplainedChange | null>;
 }
 
 export type ChangeKind = "in_force" | "lost_force" | "amended";
@@ -590,4 +594,78 @@ export interface RfConcordanceEdit {
   reviewer: string;
   comment: string;
   at: string;
+}
+
+// --- step 18: changes explained (scripts/changes/classify.py, public/data/explained) ---------
+
+/** Who a change concerns (the profile ids of scripts/changes/classify.py). */
+export const CHANGE_PROFILES = [
+  "employers",
+  "employees",
+  "sole_proprietors",
+  "companies",
+  "accountants",
+  "foreigners",
+  "landlords",
+  "tenants",
+  "individuals",
+  "consumers",
+  "banks",
+] as const;
+export type ChangeProfile = (typeof CHANGE_PROFILES)[number];
+export type ChangeImportance = "high" | "medium" | "low";
+export type ChangeClass = "technical" | "substantive" | "new" | "repealed";
+export interface ExplainedUnit {
+  /** "art15:p2:pt3" in the act; the addresses below carry the edition ids. */
+  key: string;
+  change: "amended" | "new" | "repealed";
+  class: ChangeClass;
+  old: { address: string; text: string } | null;
+  new: { address: string; text: string } | null;
+}
+
+/** A lawyer's decision on a card (lib/changes/reviews.json). */
+export interface ChangeReview {
+  action: "approve" | "reject";
+  reviewer: string;
+  comment: string;
+  at: string;
+}
+
+/** One row of the feed: the changes of one article in one edition. */
+export interface ExplainedRow {
+  id: string;
+  base_id: number;
+  act_id: number;
+  code: "labour" | "tax" | "civil" | null;
+  act_title: string;
+  edition_id: number;
+  old_edition_id: number;
+  /** The day the edition took effect. */
+  date: string;
+  changing_acts: { id: number | null; label: string | null; date: string | null }[];
+  article: string;
+  article_title: string;
+  class: ChangeClass;
+  status?: "auto_verified" | "partial" | "needs_fix";
+  who: { profile: ChangeProfile; importance: ChangeImportance }[] | null;
+  technical_line: Tri | null;
+  /** First sentence of what changed. */
+  summary: Tri | null;
+  units: number;
+  /** A card with an explanation is shown (technical rows have a line only). */
+  explained: boolean;
+  review?: ChangeReview | null;
+}
+
+export interface ExplainedChange extends Omit<ExplainedRow, "units" | "summary"> {
+  units: ExplainedUnit[];
+  what_changed?: Tri;
+  by_profile?: Partial<Record<ChangeProfile, Tri>>;
+  actions?: Tri[];
+  transitional?: { address: string; quote: string; act: string | null }[];
+  claims?: { verdict: "yes" | "partial" | "no" | null } | null;
+  generated_at: string;
+  /** The lawyer's queue: important for some profile. */
+  queue?: boolean;
 }

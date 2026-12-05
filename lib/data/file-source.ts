@@ -26,6 +26,9 @@ import type {
   RfArticle,
   RfConcordance,
   RfConcordanceEdit,
+  ChangeReview,
+  ExplainedChange,
+  ExplainedRow,
   DecisionListItem,
   DecisionPositions,
   NormPracticeEntry,
@@ -44,6 +47,31 @@ export async function readRfEdits(): Promise<Record<string, RfConcordanceEdit>> 
   } catch {
     return {};
   }
+}
+
+export const CHANGE_REVIEWS = path.join(process.cwd(), "lib", "changes", "reviews.json");
+export const SAFE_CHANGE_ID = /^\d+-art[\w.-]{1,20}$/;
+
+/** The lawyer's decisions on explained changes (step 18). */
+export async function readChangeReviews(): Promise<Record<string, ChangeReview>> {
+  try {
+    return JSON.parse(await readRuntimeFile(CHANGE_REVIEWS)) as Record<string, ChangeReview>;
+  } catch {
+    return {};
+  }
+}
+
+/** A rejected card keeps its was -> became, without the explanation. */
+function withReview<T extends { explained?: boolean; class: string }>(
+  row: T,
+  review: ChangeReview | undefined,
+): T & { review: ChangeReview | null } {
+  if (!review) return { ...row, review: null };
+  return {
+    ...row,
+    review,
+    explained: row.class !== "technical" && review.action === "approve" ? true : review.action === "reject" ? false : row.explained,
+  };
 }
 
 const DATA_DIR = path.join(process.cwd(), "public", "data");
@@ -431,6 +459,25 @@ export const fileSource: DataSource = {
     return (
       (await readJson<MonitorRun>("monitoring", "changes.json")) ?? { from: "", to: "", items: [] }
     );
+  },
+
+  async getExplainedIndex(): Promise<ExplainedRow[]> {
+    const [rows, reviews] = await Promise.all([
+      readJson<ExplainedRow[]>("explained", "index.json"),
+      readChangeReviews(),
+    ]);
+    return (rows ?? []).map((r) => withReview(r, reviews[r.id]));
+  },
+
+  async getExplained(id: string): Promise<ExplainedChange | null> {
+    if (!SAFE_CHANGE_ID.test(id)) return null;
+    const [card, reviews] = await Promise.all([
+      readJson<ExplainedChange>("explained", `${id}.json`),
+      readChangeReviews(),
+    ]);
+    if (!card) return null;
+    const out = withReview(card, reviews[id]);
+    return out.class !== "technical" && !out.explained ? null : out;
   },
 
   async getRfConcordance(): Promise<Record<string, RfConcordance>> {

@@ -73,6 +73,8 @@ export interface CheckRef {
   future?: { date: string; act: string | null }[];
   /** Two editions side by side (step 08), when the act has an edition history. */
   compareHref?: string;
+  /** Changes of the article after the document date explained in plain words (step 18). */
+  explained?: { id: string; date: string; editionId: number; summary: Record<"hy" | "ru" | "en", string> }[];
   /** Nearest existing norms for a reference that does not exist. */
   suggestions?: RefLink[];
 }

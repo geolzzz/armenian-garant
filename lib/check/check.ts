@@ -7,6 +7,7 @@ import {
   getActList,
   getActOrEdition,
   getEditionHistory,
+  getExplainedIndex,
   getRefIndex,
 } from "../data";
 import type { Act, Lang, RefIndex, StructureNode } from "../data/types";
@@ -297,6 +298,18 @@ async function checkRef(r: DocRef, id: number, ctx: Ctx): Promise<CheckRef> {
       }));
       out.status = "changed";
       out.reason = "changed";
+      const base = act.base_id ?? act.arlis_id;
+      const explained = (await getExplainedIndex())
+        .filter(
+          (x) =>
+            x.explained &&
+            x.summary &&
+            x.base_id === base &&
+            x.article === article.number &&
+            x.date > ctx.docDate!,
+        )
+        .map((x) => ({ id: x.id, date: x.date, editionId: x.edition_id, summary: x.summary! }));
+      if (explained.length) out.explained = explained;
       // With the edition history (step 08) the cited unit itself is compared.
       const ed = await editionOn(act.arlis_id, ctx.docDate, ctx).catch(() => null);
       if (ed) {

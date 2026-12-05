@@ -17,6 +17,7 @@ import RfComparePanel from "@/components/act/RfComparePanel";
 import RelationsPanel from "@/components/act/RelationsPanel";
 import TocPanel from "@/components/act/TocPanel";
 import EmptyState from "@/components/EmptyState";
+import EditionChanges from "@/components/changes/EditionChanges";
 import { BookIcon } from "@/components/ui/icons";
 import { tocHtml } from "@/lib/act-html";
 import {
@@ -168,6 +169,9 @@ async function ActDetails({ params, searchParams }: Props) {
         tab={tab}
         compare={await compareLinks(act)}
       />
+      {tab === "document" && act.lang === "hy" && (
+        <EditionChanges editionId={act.arlis_id} locale={locale as Lang} />
+      )}
       <div
         className={
           tab === "document"

@@ -177,6 +177,26 @@ export async function getMonitoring() {
   return source.getMonitoring();
 }
 
+export async function getExplainedIndex() {
+  "use cache";
+  cacheLife("hours");
+  return source.getExplainedIndex();
+}
+
+export async function getExplained(id: string) {
+  "use cache";
+  cacheLife("hours");
+  return source.getExplained(id);
+}
+
+/** Explained changes of one edition (the act page block «Что изменилось»). */
+export async function getExplainedForEdition(editionId: number) {
+  "use cache";
+  cacheLife("hours");
+  const rows = await source.getExplainedIndex();
+  return rows.filter((r) => r.edition_id === editionId);
+}
+
 export async function getRfConcordance() {
   "use cache";
   cacheLife("hours");

@@ -11,7 +11,7 @@ import { Link } from "@/i18n/navigation";
 import { PROFILES, type Profile } from "@/lib/client/profile-types";
 import FollowedChanges from "@/components/monitoring/FollowedChanges";
 import { monitorRows } from "@/components/monitoring/rows";
-import { getActList, getChanges } from "@/lib/data";
+import { getActList, getChanges, getExplainedIndex } from "@/lib/data";
 import type {
   ActListItem,
   ChangeItem,
@@ -55,6 +55,13 @@ export default async function HomePage() {
 
   // Profile pages: the current edition of each profile's acts and the changes that concern them.
   const byBase = new Map(all.items.map((a) => [a.base_id ?? a.arlis_id, a]));
+  // Step 18: one line of explanation where the change of the article was explained.
+  const notes = new Map<string, string>();
+  for (const r of await getExplainedIndex())
+    if (r.explained && r.summary) {
+      const k = `${r.base_id}:${r.article}`;
+      if (!notes.has(k)) notes.set(k, r.summary[locale as Lang]);
+    }
   const row = (c: ChangeItem): FeedRow => {
     const a = byBase.get(c.base_id ?? c.act_id);
     const d = formatDate(locale, c.date);
@@ -66,6 +73,7 @@ export default async function HomePage() {
       title: a ? titleIn(a) : shortTitle(c.title),
       article: c.article,
       changingAct: c.changing_act,
+      note: c.article ? (notes.get(`${c.base_id}:${c.article}`) ?? null) : null,
     };
   };
   // One line per act and day: a law coming into force touches many articles at once.

@@ -21,6 +21,7 @@ export default function RefCard({
   meaning?: MeaningHint;
 }) {
   const t = useTranslations("Check");
+  const te = useTranslations("Explained");
   const locale = useLocale();
   const date = (d?: string | null) =>
     longDate(locale, d);
@@ -111,6 +112,25 @@ export default function RefCard({
         </div>
       )}
 
+      {r.explained && r.explained.length > 0 && (
+        <div className="border-changed bg-changed-soft flex flex-col gap-1 border-l-4 px-3 py-2">
+          <h4 className="text-xs font-semibold">{te("homeLine")}</h4>
+          <ul className="flex flex-col gap-1">
+            {r.explained.map((x) => (
+              <li key={x.id}>
+                <span className="num text-muted text-xs">{date(x.date)}</span>{" "}
+                {x.summary[locale as "hy" | "ru" | "en"]}{" "}
+                <Link
+                  href={`/acts/${x.editionId}`}
+                  className="text-primary text-xs hover:underline"
+                >
+                  {te("more")}
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </div>
+      )}
       {r.oldText && (
         <div className="flex flex-col gap-1">
           <h4 className="text-muted text-xs">{t("oldText")}</h4>

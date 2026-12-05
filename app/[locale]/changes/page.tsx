@@ -11,8 +11,9 @@ import { Link } from "@/i18n/navigation";
 import MonitorFeed from "@/components/monitoring/MonitorFeed";
 import { monitorRows } from "@/components/monitoring/rows";
 import FollowButton from "@/components/monitoring/FollowButton";
-import { getActList, getChanges } from "@/lib/data";
-import type { ChangeItem, ChangeKind, Lang } from "@/lib/data/types";
+import ExplainedFeed from "@/components/changes/ExplainedFeed";
+import { getActList, getChanges, getExplained, getExplainedIndex } from "@/lib/data";
+import type { ChangeItem, ChangeKind, ExplainedChange, Lang } from "@/lib/data/types";
 
 type Props = PageProps<"/[locale]/changes">;
 const KINDS: ChangeKind[] = ["in_force", "lost_force", "amended"];
@@ -23,6 +24,17 @@ function daysBefore(iso: string, days: number) {
   const d = new Date(`${iso}T00:00:00Z`);
   d.setUTCDate(d.getUTCDate() - days);
   return d.toISOString().slice(0, 10);
+}
+
+/** Step 18: changes of the codes explained in plain words. */
+async function Explained() {
+  const rows = await getExplainedIndex();
+  const cards = Object.fromEntries(
+    (await Promise.all(rows.filter((r) => r.explained).map((r) => getExplained(r.id))))
+      .filter((c): c is ExplainedChange => !!c)
+      .map((c) => [c.id, c]),
+  );
+  return <ExplainedFeed rows={rows} cards={cards} />;
 }
 
 /** Step 14: the newest run of change detection, by sphere and period. */
@@ -120,7 +132,8 @@ export async function generateMetadata(): Promise<Metadata> {
 
 async function Body({ searchParams }: { searchParams: Props["searchParams"] }) {
   const sp = await searchParams;
-  const monitor = one(sp.view) === "monitor" || (!sp.kind && !sp.view);
+  const explained = one(sp.view) === "explained";
+  const monitor = !explained && (one(sp.view) === "monitor" || (!sp.kind && !sp.view));
   const kind = KINDS.find((k) => k === sp.kind) ?? "in_force";
   const [t, tm, locale, feed, list] = await Promise.all([
     getTranslations("Changes"),
@@ -170,15 +183,28 @@ async function Body({ searchParams }: { searchParams: Props["searchParams"] }) {
         >
           {tm("tab")}
         </Link>
+        <Link
+          href="/changes?view=explained"
+          scroll={false}
+          aria-current={explained ? "page" : undefined}
+          className={cn(
+            "-mb-[2px] border-b-[3px] px-3 py-2 text-sm",
+            explained
+              ? "border-primary font-semibold"
+              : "text-muted hover:text-fg border-transparent",
+          )}
+        >
+          {t("tab_explained")}
+        </Link>
         {KINDS.map((k) => (
           <Link
             key={k}
             href={`/changes?kind=${k}`}
             scroll={false}
-            aria-current={!monitor && k === kind ? "page" : undefined}
+            aria-current={!monitor && !explained && k === kind ? "page" : undefined}
             className={cn(
               "-mb-[2px] border-b-[3px] px-3 py-2 text-sm",
-              !monitor && k === kind
+              !monitor && !explained && k === kind
                 ? "border-primary font-semibold"
                 : "text-muted hover:text-fg border-transparent",
             )}
@@ -187,7 +213,9 @@ async function Body({ searchParams }: { searchParams: Props["searchParams"] }) {
           </Link>
         ))}
       </nav>
-      {monitor ? (
+      {explained ? (
+        <Explained />
+      ) : monitor ? (
         <Monitor
           sphere={one(sp.sphere)}
           period={PERIODS.find((p) => p === one(sp.days)) ?? "30"}

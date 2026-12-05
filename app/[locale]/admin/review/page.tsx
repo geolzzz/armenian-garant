@@ -8,6 +8,7 @@ import { Suspense } from "react";
 import ReviewForm from "@/components/admin/ReviewForm";
 import RfReview from "@/components/admin/RfReview";
 import ChecklistReview from "@/components/admin/ChecklistReview";
+import ChangeReview from "@/components/admin/ChangeReview";
 import ActListSkeleton from "@/components/ActListSkeleton";
 import PageHeader from "@/components/PageHeader";
 import { isReviewStatus, REVIEW_TONE } from "@/components/badges";
@@ -67,7 +68,7 @@ async function Body({
   clType,
 }: {
   selected?: string;
-  tab: "answers" | "rf" | "checklists";
+  tab: "answers" | "rf" | "checklists" | "changes";
   rfKey?: string;
   clType?: string;
 }) {
@@ -84,7 +85,7 @@ async function Body({
   const lang = locale as Lang;
   const tabs = (
     <nav aria-label={t("tabs")} className="border-border flex gap-1 border-b">
-      {(["answers", "rf", "checklists"] as const).map((k) => (
+      {(["answers", "rf", "checklists", "changes"] as const).map((k) => (
         <Link
           key={k}
           href={k === "answers" ? "/admin/review" : `/admin/review?tab=${k}`}
@@ -101,6 +102,17 @@ async function Body({
       ))}
     </nav>
   );
+  if (tab === "changes")
+    return (
+      <div className="flex flex-col gap-8">
+        <PageHeader title={t("title")} lead={t("leadChanges")} />
+        <p className="bg-warn-soft text-warn self-start rounded-[3px] px-3 py-2 text-sm">
+          {t("localOnly")}
+        </p>
+        {tabs}
+        <ChangeReview selected={rfKey} locale={lang} />
+      </div>
+    );
   if (tab === "checklists")
     return (
       <div className="flex flex-col gap-8">
@@ -465,7 +477,7 @@ async function Page({ searchParams }: { searchParams: Props["searchParams"] }) {
   return (
     <Body
       selected={id}
-      tab={sp.tab === "rf" || sp.tab === "checklists" ? sp.tab : "answers"}
+      tab={sp.tab === "rf" || sp.tab === "checklists" || sp.tab === "changes" ? sp.tab : "answers"}
       rfKey={rfKey}
       clType={clType}
     />

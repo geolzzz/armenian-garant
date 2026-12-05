@@ -17,6 +17,7 @@ import os
 import sys
 from pathlib import Path
 
+from scripts.changes.cards import card_lines
 from scripts.monitoring.summary_text import render
 
 REPO = Path(__file__).resolve().parents[2]
@@ -66,7 +67,9 @@ def entry(it: dict, lang: str, site: str, titles: dict) -> str:
     summary = (it.get("summary") or {}).get(lang)
     if summary:
         lines.append(render(summary, lang, lambda aid, art, shown: f"[{shown}]({site}/{lang}/acts/{aid}#art-{art})"))
-    elif it.get("articles"):
+    if it["kind"] == "amended":  # step 18: the explained articles, one line each
+        lines += card_lines(it["act_id"], lang, link=lambda art, shown: f"[{shown}]({url}#art-{art})")
+    if not summary and it.get("articles"):
         lines.append(", ".join(f"[{t['art']} {a['number']}]({url}#art-{a['number']})" for a in it["articles"][:8]))
     lines.append(url)
     return "\n".join(lines)
