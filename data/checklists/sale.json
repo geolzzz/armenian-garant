@@ -1,0 +1,392 @@
+{
+ "type": "sale",
+ "title": {
+  "hy": "Առուվաճառք",
+  "ru": "Купля-продажа",
+  "en": "Sale"
+ },
+ "roles": [
+  {
+   "id": "seller",
+   "title": {
+    "hy": "Վաճառող",
+    "ru": "Продавец",
+    "en": "Seller"
+   }
+  },
+  {
+   "id": "buyer",
+   "title": {
+    "hy": "Գնորդ",
+    "ru": "Покупатель",
+    "en": "Buyer"
+   }
+  }
+ ],
+ "acts": [
+  233594
+ ],
+ "items": [
+  {
+   "kind": "essential",
+   "side": null,
+   "text": {
+    "hy": "Ստուգել, որ պայմանագրում ապրանքը և նրա քանակը որոշելու կարգը նշված են։",
+    "ru": "Проверить, что договор определяет товар и порядок определения его количества.",
+    "en": "Check that the contract specifies the goods and the method for determining their quantity."
+   },
+   "address": "233594:art481:p2",
+   "quote": "Եթե առուվաճառքի պայմանագիրը հնարավորություն չի ընձեռում որոշել հանձնման ենթակա ապրանքի քանակը, պայմանագիրը համարվում է չկնքված",
+   "practice": false,
+   "id": "sale-1"
+  },
+  {
+   "kind": "imperative",
+   "side": null,
+   "text": {
+    "hy": "Ստուգել, որ պայմանագրում վաճառողի պարտականությունը հանձնել երրորդ անձանց իրավունքներից ազատ ապրանք չհնարավորված է, իսկ գնորդին տրամադրված են գնի նվազեցման կամ լուծման իրավունքները։",
+    "ru": "Проверить, что договор не исключает обязанность продавца передать товар, свободный от прав третьих лиц, и предоставляет покупателю права на снижение цены или расторжение.",
+    "en": "Check that the contract does not exclude the seller's obligation to deliver goods free of third-party rights and provides the buyer with rights to price reduction or termination."
+   },
+   "address": "233594:art476:p1",
+   "quote": "Վաճառողը պարտավոր է գնորդին հանձնել երրորդ անձանց իրավունքներից ազատ ապրանք",
+   "practice": false,
+   "id": "sale-2"
+  },
+  {
+   "kind": "imperative",
+   "side": null,
+   "text": {
+    "hy": "Ստուգել, որ պայմանագրում վաճառողի պատասխանատվությունը երրորդ անձների требаниях սահմանափակող պայմաններ բացակայում են, քանի որ դրանք առոչին են։",
+    "ru": "Проверить, что в договоре отсутствуют условия, ограничивающие ответственность продавца по претензиям третьих лиц, так как они ничтожны.",
+    "en": "Check that the contract contains no clauses limiting the seller's liability for third-party claims, as such clauses are void."
+   },
+   "address": "233594:art477:p2",
+   "quote": "Երրորդ անձանց կողմից գնորդի ձեռք բերած ապրանքը պահանջելու դեպքում վաճառողին պատասխանատվությունից ազատելու կամ նրա պատասխանատվությունը սահմանափակելու մասին կողմերի համաձայնությունն առոչինչ է:",
+   "practice": false,
+   "id": "sale-3"
+  },
+  {
+   "kind": "imperative",
+   "side": null,
+   "text": {
+    "hy": "Ստուգել, որ ռիսկի անցման պայմանները համապատասխանում են օրենքի, և դատարանը կարող է համարել անվավեր ռիսկի անցման պայմանը առաջին փոխադրողին հանձնելիս, եթե վաճառողը գիտեր ապրանքի կորուստի մասին։",
+    "ru": "Проверить, что условия перехода риска соответствуют закону, и суд может признать недействительным условие перехода риска при передаче первому перевозчику, если продавец знал о гибели товара.",
+    "en": "Check that risk allocation terms comply with law, and that a term passing risk upon handover to the first carrier may be invalidated by court if the seller knew of the loss."
+   },
+   "address": "233594:art475:p3",
+   "quote": "Պայմանագրի պայմանը, որի համաձայն ապրանքի պատահական կորստի կամ պատահական վնասվածքի ռիսկն անցնում է գնորդին` ապրանքն առաջին փոխադրողին հանձնելու պահից, դատարանը գնորդի պահանջով կարող է համարել անվավեր",
+   "practice": false,
+   "id": "sale-4"
+  },
+  {
+   "kind": "imperative",
+   "side": null,
+   "text": {
+    "hy": "Ստուգել, որ պայմանագրում սահմանված է ապրանքի հանձնման ժամկետը, և վաճառողը չի կարող կատարել այն շուտ կամ ուշ գնորդի համաձայնությամբ, եթե ժամկետը էական է։",
+    "ru": "Проверить, что договор определяет срок передачи товара, и продавец не может исполнить его раньше или позже без согласия покупателя, если срок является существенным.",
+    "en": "Check that the contract specifies the delivery time, and the seller cannot perform early or late without the buyer's consent if the time is essential."
+   },
+   "address": "233594:art473:p2",
+   "quote": "Վաճառողն իրավունք ունի նման պայմանագիրը կատարել դրանում սահմանված ժամկետից շուտ կամ ավարտից հետո` միայն գնորդի համաձայնությամբ",
+   "practice": false,
+   "id": "sale-5"
+  },
+  {
+   "kind": "imperative",
+   "side": null,
+   "text": {
+    "hy": "Ստուգել, որ վաճառողի պարտականությունը հանձնել ապրանքը, նրա պատկանելիքները և փաստաթղթերը համապատասխանում է օրենքի և պայմանագրի պահանջներին։",
+    "ru": "Проверить, что обязанность продавца передать товар, его принадлежности и документы соответствует требованиям закона и договора.",
+    "en": "Check that the seller's obligation to deliver the goods, accessories, and documents complies with legal and contractual requirements."
+   },
+   "address": "233594:art472:p1",
+   "quote": "Վաճառողը պարտավոր է գնորդին հանձնել առուվաճառքի պայմանագրով նախատեսված ապրանք",
+   "practice": false,
+   "id": "sale-6"
+  },
+  {
+   "kind": "protective",
+   "side": "buyer",
+   "text": {
+    "hy": "Ստուգել, որ պայմանագրում գնորդին տրամադրված է իրավունք հրաժարվել պայմանագրի կատարելուց վաճառողի ապրանքը չհանձնելու դեպքում։",
+    "ru": "Проверить, что договор предоставляет покупателю право отказаться от исполнения, если продавец не передает товар.",
+    "en": "Check that the contract grants the buyer the right to refuse performance if the seller fails to deliver the goods."
+   },
+   "address": "233594:art479:p1",
+   "quote": "Եթե վաճառողը հրաժարվում է գնորդին հանձնել վաճառված ապրանքը, ապա գնորդն իրավունք ունի հրաժարվել առուվաճառքի պայմանագիրը կատարելուց",
+   "practice": false,
+   "id": "sale-7"
+  },
+  {
+   "kind": "protective",
+   "side": "buyer",
+   "text": {
+    "hy": "Ստուգել, որ գնորդը կարող է սահմանել ժամկետ ապրանքի պատկանելիքների և փաստաթղթերի հանձնման համար, և հրաժարվել ապրանքից դրանց չհանձնման դեպքում։",
+    "ru": "Проверить, что покупатель может установить срок передачи принадлежностей и документов, и отказаться от товара при их непредоставлении.",
+    "en": "Check that the buyer can set a deadline for delivery of accessories and documents, and may refuse the goods if they are not provided."
+   },
+   "address": "233594:art480:p1",
+   "quote": "Ապրանքի պատկանելիքները կամ փաստաթղթերը վաճառողի կողմից սահմանված ժամկետում չհանձնվելու դեպքում գնորդն իրավունք ունի հրաժարվել ապրանքից",
+   "practice": false,
+   "id": "sale-8"
+  },
+  {
+   "kind": "protective",
+   "side": "buyer",
+   "text": {
+    "hy": "Ստուգել, որ գնորդի իրավունքները պակաս քանակի ապրանք հանձնման դեպքում ներառում են լրացման պահանջը կամ ապրանքի հրաժարմանը և վճարված գումարի վերադարձը։",
+    "ru": "Проверить, что права покупателя при передаче товара в меньшем количестве включают требование дозаправки или отказ от товара с возвратом уплаченной суммы.",
+    "en": "Check that the buyer's remedies for short delivery include the right to demand completion or to refuse the goods and obtain a refund."
+   },
+   "address": "233594:art482:p1",
+   "quote": "գնորդն իրավունք ունի պահանջել լրացնելու ապրանքի պակաս հանձնված քանակը կամ հրաժարվել հանձնված ապրանքից և դրա համար վճարելուց",
+   "practice": false,
+   "id": "sale-9"
+  },
+  {
+   "kind": "protective",
+   "side": "buyer",
+   "text": {
+    "hy": "Ստուգել, որ գնորդը կարող է ընտրել՝ ընդունել համապատասխան ապրանքները, հրաժարվել մնացածից, պահանջել փոխարինում կամ հրաժարվել բոլոր ապրանքներից։",
+    "ru": "Проверить, что покупатель может выбрать: принять соответствующие товары, отказаться от остальных, потребовать замену или отказаться от всех товаров.",
+    "en": "Check that the buyer may choose to accept conforming goods, refuse the rest, demand replacement, or refuse all goods."
+   },
+   "address": null,
+   "quote": null,
+   "practice": true,
+   "id": "sale-10"
+  },
+  {
+   "kind": "protective",
+   "side": "buyer",
+   "text": {
+    "hy": "Համոզվեք, որ գնորդը ունի իրավունք պահանջել գնի պակասեցում, ուղղում, ծախսերի վճար, կամ պայմանագրի լուծում անպատշաճ որակի ապրանքի դեպքում:",
+    "ru": "Убедитесь, что покупатель имеет право требовать снижение цены, устранение дефектов, возмещение расходов или расторжение договора при передаче товара ненадлежащего качества:",
+    "en": "Ensure the buyer can demand price reduction, repair, expense reimbursement, or contract termination for non-conforming goods:"
+   },
+   "address": null,
+   "quote": null,
+   "practice": true,
+   "id": "sale-11"
+  },
+  {
+   "kind": "protective",
+   "side": "buyer",
+   "text": {
+    "hy": "Համոզվեք, որ երաշխիքային ժամկետը սկսվում է ապրանքի հանձնման պահից և երկարաձգվում է ուղղման ժամանակով:",
+    "ru": "Убедитесь, что гарантийный срок начинается с момента передачи товара и продлевается на время устранения дефектов:",
+    "en": "Confirm that the warranty period starts at delivery and extends for the repair duration:"
+   },
+   "address": null,
+   "quote": null,
+   "practice": true,
+   "id": "sale-12"
+  },
+  {
+   "kind": "protective",
+   "side": "buyer",
+   "text": {
+    "hy": "Համոզվեք, որ անկոմպլեկտ ապրանքի դեպքում գնորդը կարող է պահանջել գնի պակասեցում, կոմպլեկտավորում, փոխարինում կամ պայմանագրի լուծում:",
+    "ru": "Убедитесь, что при некомплектной поставке покупатель может требовать снижение цены, комплектацию, замену или расторжение договора:",
+    "en": "Ensure the buyer can demand price reduction, completion, replacement, or termination for incomplete delivery:"
+   },
+   "address": null,
+   "quote": null,
+   "practice": true,
+   "id": "sale-13"
+  },
+  {
+   "kind": "protective",
+   "side": "buyer",
+   "text": {
+    "hy": "Համոզվեք, որ անպատշաճ տարայի դեպքում գնորդը կարող է պահանջել տարավորում կամ կիրառել հոդված 491-ի 구խերը:",
+    "ru": "Убедитесь, что при несоответствующей таре покупатель может требовать упаковку или применить средства ст. 491:",
+    "en": "Confirm that for improper packaging the buyer can demand packaging or invoke Article 491 remedies:"
+   },
+   "address": null,
+   "quote": null,
+   "practice": true,
+   "id": "sale-14"
+  },
+  {
+   "kind": "protective",
+   "side": "buyer",
+   "text": {
+    "hy": "Ստուգեք, որ վաճառողը պարտավոր է տրամադրել ապրանքի որակի ստուգման ապացույցներ, եթե դա նախատեսված է օրենքի կամ պայմանագրի:",
+    "ru": "Проверьте, что продавец обязан предоставить доказательства проверки качества товара, если это предусмотрено законом или договором:",
+    "en": "Check that the seller must provide proof of quality inspection if required by law or contract:"
+   },
+   "address": null,
+   "quote": null,
+   "practice": true,
+   "id": "sale-15"
+  },
+  {
+   "kind": "protective",
+   "side": "buyer",
+   "text": {
+    "hy": "Համոզվեք, որ նմուշով կամ նկարագրով վաճառվող ապրանքը համապատասխանում է նմուշին կամ նկարագրին:",
+    "ru": "Убедитесь, что товар, проданный по образцу или описанию, соответствует образцу или описанию:",
+    "en": "Ensure goods sold by sample or description conform to that sample or description:"
+   },
+   "address": null,
+   "quote": null,
+   "practice": true,
+   "id": "sale-16"
+  },
+  {
+   "kind": "protective",
+   "side": "buyer",
+   "text": {
+    "hy": "Ստուգեք, որ վաճառողը հանձնում է ապրանքը այնպես, որ գնորդը կարողանա օգտագործել այն պիտանիության ժամկետի ավարտը:",
+    "ru": "Проверьте, что продавец передает товар так, чтобы покупатель мог использовать его до истечения срока годности:",
+    "en": "Verify that the seller delivers goods so the buyer can use them before the shelf life expires:"
+   },
+   "address": null,
+   "quote": null,
+   "practice": true,
+   "id": "sale-17"
+  },
+  {
+   "kind": "protective",
+   "side": "buyer",
+   "text": {
+    "hy": "Ստուգել, որ պայմանագրում սահմանված է կամ հղում է օրինական ժամկետին, որի ընթացքում գնորդը պետք է ծանուցի վաճառողին ապրանքի ոչ համապատասխանության մասին՝ պահպանելու իր իրավունքը։",
+    "ru": "Проверить, что в договоре установлена или отсылается к законному сроку, в течение которого покупатель должен уведомить продавца о несоответствии товара, чтобы сохранить свои права.",
+    "en": "Check that the contract sets or refers to the statutory period within which the buyer must notify the seller of non-conformity to preserve its rights."
+   },
+   "address": null,
+   "quote": null,
+   "practice": true,
+   "id": "sale-18"
+  },
+  {
+   "kind": "protective",
+   "side": "seller",
+   "text": {
+    "hy": "Ստուգել, որ պայմանագրում չկա դրույթ, որը սահմանափակում է վաճառողի իրավունքը հրաժարվել գնորդի պահանջներից, եթե գնորդը չծանուցել է ոչ համապատասխանության մասին և վաճառողը ապացուցում է անհամաչափ ծախսեր։",
+    "ru": "Проверить, что в договоре нет условия, ограничивающего право продавца отказать в удовлетворении требований покупателя, если покупатель не уведомил о несоответствии и продавец доказывает несоразмерные расходы.",
+    "en": "Check that the contract does not limit the seller's right to refuse the buyer's claims if the buyer failed to notify of non-conformity and the seller proves disproportionate costs."
+   },
+   "address": null,
+   "quote": null,
+   "practice": true,
+   "id": "sale-19"
+  },
+  {
+   "kind": "protective",
+   "side": "buyer",
+   "text": {
+    "hy": "Ստուգել, որ պայմանագրում պահպանված է գնորդի իրավունքը պահանջել ապրանքի փոխարինումը կամ հրաժարվել պայմանագրի կատարումից՝ չհամապատասխանության դեպքում։",
+    "ru": "Проверить, что в договоре сохранено право покупателя требовать замену товара или отказаться от исполнения договора в случае несоответствия.",
+    "en": "Check that the contract preserves the buyer's right to demand replacement of the goods or to refuse performance in case of non-conformity."
+   },
+   "address": null,
+   "quote": null,
+   "practice": true,
+   "id": "sale-20"
+  },
+  {
+   "kind": "protective",
+   "side": "seller",
+   "text": {
+    "hy": "Ստուգել, որ պայմանագրում նախատեսված է վաճառողի իրավունքը պահանջել տոկոսներ` 411-րդ հոդվածի համաձայն, եթե գնորդը ուշացնում է վճարումը։",
+    "ru": "Проверить, что в договоре предусмотрено право продавца требовать проценты по ст. 411, если покупатель задерживает оплату.",
+    "en": "Check that the contract provides for the seller's right to claim interest under Art. 411 if the buyer delays payment."
+   },
+   "address": null,
+   "quote": null,
+   "practice": true,
+   "id": "sale-21"
+  },
+  {
+   "kind": "protective",
+   "side": "buyer",
+   "text": {
+    "hy": "Ստուգել, որ պայմանագրում նախատեսված է գնորդի իրավունքը 되돌ать կանխավճարները հատուկ hisobից, եթե փոխանցման ակտը չկնքված է կառուցման ավարտի գրանցումից հետո վեց ամիսում։",
+    "ru": "Проверить, что договор предусматривает право покупателя вернуть авансы со спецсчёта, если акт передачи не подписан в течение шести месяцев после регистрации окончания строительства.",
+    "en": "Check that the contract provides the buyer's right to reclaim prepayments from the special account if the transfer act is not concluded within six months after construction completion registration."
+   },
+   "address": null,
+   "quote": null,
+   "practice": true,
+   "id": "sale-22"
+  },
+  {
+   "kind": "protective",
+   "side": "buyer",
+   "text": {
+    "hy": "Ստուգել, որ գնորդը կարող է պահանջել փոխանցման ակտի հարկադիր կնքում կամ սեփականության իրավունքի ճանաչում, եթե իր պարտավորությունները ամբողջությամբ կատարված են։",
+    "ru": "Проверить, что покупатель может требовать принудительного заключения акта передачи или признания права собственности, если его обязательства полностью исполнены.",
+    "en": "Check that the buyer may demand compulsory conclusion of the transfer act or recognition of ownership if its obligations are fully performed."
+   },
+   "address": null,
+   "quote": null,
+   "practice": true,
+   "id": "sale-23"
+  },
+  {
+   "kind": "protective",
+   "side": "seller",
+   "text": {
+    "hy": "Ստուգել, որ կառուցապատողը կարող է պահել տուժանքը վերադարձվող գումարից, եթե գնորդը պատասխանատու է ակտը չկնքելու կամ պայմանագիրը վաղաժամկետ լուծելու համար։",
+    "ru": "Проверить, что застройщик может удержать штраф из возвращаемой суммы, если покупатель виновен в несогласовании акта или досрочном расторжении договора.",
+    "en": "Check that the builder may retain the penalty from the returned funds if the buyer is at fault for non-conclusion of the act or early termination."
+   },
+   "address": null,
+   "quote": null,
+   "practice": true,
+   "id": "sale-24"
+  },
+  {
+   "kind": "protective",
+   "side": "buyer",
+   "text": {
+    "hy": "Համոզվեք, որ վաճառողի պարտավորությունների չկատարման դեպքում տուժանքը կարող է պահանջել առանց վնասի ապացուցման (պաշտպանում է գնորդին):",
+    "ru": "Убедитесь, что неустойка за неисполнение продавцом может быть взыскана без доказательства ущерба (защищает покупателя):",
+    "en": "Verify that penalty for seller's non-performance can be claimed without proof of loss (protects buyer):"
+   },
+   "address": null,
+   "quote": null,
+   "practice": true,
+   "id": "sale-25"
+  },
+  {
+   "kind": "protective",
+   "side": "seller",
+   "text": {
+    "hy": "Համոզվեք, որ գնորդի պարտավորությունների չկատարման դեպքում տուժանքը կարող է պահանջել առանց վնասի ապացուցման (պաշտպանում է վաճառողին):",
+    "ru": "Убедитесь, что неустойка за неисполнение покупателем может быть взыскана без доказательства ущерба (защищает продавца):",
+    "en": "Verify that penalty for buyer's non-performance can be claimed without proof of loss (protects seller):"
+   },
+   "address": null,
+   "quote": null,
+   "practice": true,
+   "id": "sale-26"
+  },
+  {
+   "kind": "protective",
+   "side": "buyer",
+   "text": {
+    "hy": "Համոզվեք, որ եթե վաճառողը կատարել է պարտավորությունները, իսկ գնորդը խուսափում է գրանցումից, դատարան կարող է պարտադրել գրանցումը գնորդի պահանջով:",
+    "ru": "Убедитесь, что если продавец исполнил обязательства, а покупатель уклоняется от регистрации, суд может приказать регистрацию по требованию покупателя:",
+    "en": "Ensure that if the seller has performed but the buyer avoids registration, the court can order registration at the buyer's request:"
+   },
+   "address": null,
+   "quote": null,
+   "practice": true,
+   "id": "sale-27"
+  }
+ ],
+ "dropped": 31,
+ "dropped_reasons": [
+  "citation: address"
+ ],
+ "status": "draft",
+ "reviewed_by": null,
+ "reviewed_at": null,
+ "review_comment": null,
+ "generated_by": "nvidia/nemotron-3-ultra-550b-a55b",
+ "generated_at": "2026-12-05T19:23:47Z"
+}

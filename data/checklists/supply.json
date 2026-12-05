@@ -1,0 +1,328 @@
+{
+ "type": "supply",
+ "title": {
+  "hy": "Մատակարարում",
+  "ru": "Поставка",
+  "en": "Supply"
+ },
+ "roles": [
+  {
+   "id": "supplier",
+   "title": {
+    "hy": "Մատակարար",
+    "ru": "Поставщик",
+    "en": "Supplier"
+   }
+  },
+  {
+   "id": "buyer",
+   "title": {
+    "hy": "Գնորդ",
+    "ru": "Покупатель",
+    "en": "Buyer"
+   }
+  }
+ ],
+ "acts": [
+  233594
+ ],
+ "items": [
+  {
+   "kind": "essential",
+   "side": null,
+   "text": {
+    "hy": "Ստուգել, որ պայմանագրի բոլոր էական պայմաններ (առարկան, օրենսդրությամբ նախատեսված և կողմերի հայտարարությամբ պահանջվող պայմաններ) համաձայնված են:",
+    "ru": "Проверить, что все существенные условия договора (предмет, предусмотренные законом и требующиеся по заявлению сторон) согласованы:",
+    "en": "Verify that all essential terms of the contract (subject matter, those required by law, and those requiring a party's declaration) are agreed:"
+   },
+   "address": "233594:art448:p1",
+   "quote": "Պայմանագիրը համարվում է կնքված, եթե կողմերի միջև պահանջվող ձևով համաձայնություն է ձեռք բերվել պայմանագրի բոլոր էական պայմանների վերաբերյալ:",
+   "practice": false,
+   "id": "supply-1"
+  },
+  {
+   "kind": "form",
+   "side": null,
+   "text": {
+    "hy": "Համոզվել, որ պայմանագիրը կնքված է գրավոր ձևով:",
+    "ru": "Убедиться, что договор заключен в письменной форме:",
+    "en": "Ensure the contract is concluded in writing:"
+   },
+   "address": "233594:art521:p2",
+   "quote": "Մատակարարման պայմանագիրը կնքվում է գրավոր",
+   "practice": false,
+   "id": "supply-2"
+  },
+  {
+   "kind": "form",
+   "side": null,
+   "text": {
+    "hy": "Հաստատել, որ պայմանագիրը կնքված է օրենքի által թույլատրված ցանկացած ձևով, եթե հատուկ ձև չսահմանված է:",
+    "ru": "Убедиться, что договор заключен в любой форме, разрешенной законом, если особая форма не предписана:",
+    "en": "Confirm that the contract is concluded in any form permitted by law, unless a specific form is prescribed:"
+   },
+   "address": "233594:art450:p1",
+   "quote": "Պայմանագիրը կարող է կնքվել գործարքները կնքելու համար նախատեսված ցանկացած ձևով, եթե տվյալ տեսակի պայմանագիր կնքելու համար օրենքով որոշակի ձև սահմանված չէ:",
+   "practice": false,
+   "id": "supply-3"
+  },
+  {
+   "kind": "form",
+   "side": null,
+   "text": {
+    "hy": "Եթե կողմերը համաձայնել են հատուկ ձև, ապա ստուգել, որ պայմանագիրը կնքված է այն ձև տալուց հետո:",
+    "ru": "Если стороны согласовали особую форму, проверить, что договор считается заключенным после предоставления этой формы:",
+    "en": "If the parties agreed on a specific form, ensure the contract is deemed concluded only after that form is observed:"
+   },
+   "address": "233594:art450:p2",
+   "quote": "Եթե կողմերը պայմանավորվել են պայմանագիրը կնքել որոշակի ձևով, ապա այն կնքված է համարվում դրան պայմանավորված ձև տալուց հետո, թեկուզև պայմանագրի տվյալ տեսակի համար այդ ձևը օրենքով չի պահանջվում:",
+   "practice": false,
+   "id": "supply-4"
+  },
+  {
+   "kind": "form",
+   "side": null,
+   "text": {
+    "hy": "Ստուգել, որ գրավոր ձևը վավերացված է ստորագրված փաստաթղթով, փոստով փոխանակված փաստաթղթերով կամ էլեկտրոնային միջոցներով:",
+    "ru": "Проверить, что письменная форма соблюдена посредством подписанного документа, обмена документами по почте или электронными средствами:",
+    "en": "Check that the written form is satisfied by a signed document, exchange of documents by post, or electronic means:"
+   },
+   "address": "233594:art450:p3",
+   "quote": "Պայմանագիրը գրավոր ձևով կարող է կնքվել՝",
+   "practice": false,
+   "id": "supply-5"
+  },
+  {
+   "kind": "form",
+   "side": null,
+   "text": {
+    "hy": "Ելեկտրոնային ձևով կնքելիս ապահովել էլեկտրոնային հաղորդագրության իսկությունը, կողմի նույնականացումը և տվյալների պահպանությունը:",
+    "ru": "При заключении в электронной форме обеспечить подлинность электронного сообщения, идентификацию стороны и сохранение данных:",
+    "en": "When concluding electronically, ensure authenticity of the electronic message, identification of the party, and data preservation:"
+   },
+   "address": "233594:art450:p3.2",
+   "quote": "Էլեկտրոնային եղանակով պայմանագիր կնքելիս պետք է՝",
+   "practice": false,
+   "id": "supply-6"
+  },
+  {
+   "kind": "form",
+   "side": null,
+   "text": {
+    "hy": "Տուժանքի պայմանը պետք է լինի գրավոր, հակառակ դեպքում այն անվավեր է:",
+    "ru": "Условие о неустойке должно быть в письменной форме, иначе оно недействительно:",
+    "en": "The penalty clause must be in writing, otherwise it is invalid:"
+   },
+   "address": "233594:art370:p1",
+   "quote": "Տուժանքի մասին համաձայնությունը պետք է կնքվի գրավոր` անկախ հիմնական պարտավորության ձևից: Գրավոր ձևը չպահպանելը հանգեցնում է տուժանքի մասին համաձայնության անվավերության:",
+   "practice": false,
+   "id": "supply-7"
+  },
+  {
+   "kind": "form",
+   "side": null,
+   "text": {
+    "hy": "Ստուգել, որ գրավոր ձևը պահպանված է, եթե գրավոր առաջարկը ընդունված է 454-րդ հոդվածի 3-րդ կետով սահմանված կարգով:",
+    "ru": "Проверить, что письменная форма считается соблюденной, если письменное предложение принято в порядке, установленном п. 3 ст. 454:",
+    "en": "Verify that the written form is preserved if the written offer is accepted in the manner prescribed by Article 454(3):"
+   },
+   "address": "233594:art450:p4",
+   "quote": "Պայմանագրի գրավոր ձևը պահպանված է համարվում, եթե պայմանագիր կնքելու գրավոր առաջարկն ընդունված է սույն օրենսգրքի 454 հոդվածի 3-րդ կետով սահմանված կարգով:",
+   "practice": false,
+   "id": "supply-8"
+  },
+  {
+   "kind": "imperative",
+   "side": null,
+   "text": {
+    "hy": "Տուժանքի տարեկան առավելագույն չափը չպետք է գերազանցի ԿԲ հաշվարկային դրույքի քառապատիկը, իսկ ընդհանուր տուժանքները՝ պարտքի հիմնական գումարը:",
+    "ru": "Годовой максимальный размер неустойки не должен превышать учетную ставку ЦБ в четырехкратном размере, а сумма всех неустоек — основную сумму долга:",
+    "en": "The annual maximum penalty must not exceed four times the Central Bank's refinancing rate, and total penalties must not exceed the principal debt:"
+   },
+   "address": "233594:art372:p1",
+   "quote": "Պայմանագրով որոշված տուժանքի տարեկան առավելագույն չափը չի կարող գերազանցել Հայաստանի Հանրապետության կենտրոնական բանկի սահմանած բանկային տոկոսի հաշվարկային դրույքի քառապատիկը, եթե այլ բան նախատեսված չէ օրենքով:",
+   "practice": false,
+   "id": "supply-9"
+  },
+  {
+   "kind": "imperative",
+   "side": null,
+   "text": {
+    "hy": "Տուժանքի առավելագույն չափը խախտող համաձայնությունը վավեր չէ:",
+    "ru": "Соглашение, нарушающее максимальный размер неустойки, недействительно:",
+    "en": "An agreement violating the maximum penalty limit is void:"
+   },
+   "address": "233594:art372:p2",
+   "quote": "Սույն հոդվածի 1-ին կետով սահմանված պայմանը խախտող համաձայնությունն առ ոչինչ է:",
+   "practice": false,
+   "id": "supply-10"
+  },
+  {
+   "kind": "imperative",
+   "side": null,
+   "text": {
+    "hy": "Դատարը կամ հաշտարարը կարող է պակասեցնել տուժանքը, եթե այն ակնհայտորեն անհամաչափ է խախտման հետևանքներին, зокрема անհաղթահարելի ուժի դեպքում:",
+    "ru": "Суд или арбитр может уменьшить неустойку, если она явно несоразмерна последствиям нарушения, в том числе при форс-мажоре:",
+    "en": "The court or arbitrator may reduce the penalty if it is clearly disproportionate to the breach consequences, including force majeure cases:"
+   },
+   "address": "233594:art372:p3",
+   "quote": "Դատարանը կամ ֆինանսական համակարգի հաշտարարը պարտապանի պահանջով պակասեցնում է վճարման ենթակա կամ վճարված պայմանագրով որոշված տուժանքի չափը, եթե տուժանքն ակնհայտորեն անհամաչափ է պարտավորության խախտման հետևանքներին, և՝",
+   "practice": false,
+   "id": "supply-11"
+  },
+  {
+   "kind": "protective",
+   "side": "supplier",
+   "text": {
+    "hy": "Ստուգել, որ պայմանագրում սահմանված է բեռնման կարգադրագիրը տրամադրելու կարգը և ժամկետը, և մատակարարի իրավունքը հրաժարվել կատարումից կամ պահանջել վճարումը՝ չտրամադրության դեպքում:",
+    "ru": "Проверить, что договор определяет порядок и срок предоставления распоряжения на погрузку, и право поставщика отказаться от исполнения или потребовать оплату при не предоставлении:",
+    "en": "Verify the contract sets the procedure and deadline for shipping instructions and the supplier's right to refuse performance or demand payment if they are not provided:"
+   },
+   "address": "233594:art524:p4",
+   "quote": "չտրամադրելը վերջինիս իրավունք է տալիս հրաժարվել մատակարարման պայմանագիրը կատարելուց",
+   "practice": false,
+   "id": "supply-12"
+  },
+  {
+   "kind": "protective",
+   "side": "buyer",
+   "text": {
+    "hy": "Համոզվել, որ գնորդը կարող է ձեռք բերել չմատակարարված ապրանքները այլ անձանց՝ մատակարարի ծախսերով, եթե վերջինս չկատարում է պարտավորությունները:",
+    "ru": "Убедиться, что покупатель может закупить непоставленные товары у третьих лиц за счет поставщика, если тот не исполняет обязательства:",
+    "en": "Confirm the buyer may cover by purchasing undelivered goods from third parties at supplier's expense if supplier fails to perform:"
+   },
+   "address": "233594:art535:p1",
+   "quote": "գնորդն իրավունք ունի չմատակարարված ապրանքները ձեռք բերել այլ անձանցից",
+   "practice": false,
+   "id": "supply-13"
+  },
+  {
+   "kind": "protective",
+   "side": "supplier",
+   "text": {
+    "hy": "Ստուգել, որ մատակարարը կարող է պահանջել վճարումը գնորդից, եթե պայմանագրով նախատեսված վճարողը (ստացողը) չվճարում է:",
+    "ru": "Проверить, что поставщик может потребовать оплату от покупателя, если плательщик (получатель), указанный в договоре, не платит:",
+    "en": "Verify the supplier may demand payment from the buyer if the designated payer (recipient) fails to pay:"
+   },
+   "address": "233594:art531:p2",
+   "quote": "մատակարարն իրավունք ունի գնորդից պահանջել վճարելու մատակարարված ապրանքների համար:",
+   "practice": false,
+   "id": "supply-14"
+  },
+  {
+   "kind": "protective",
+   "side": "buyer",
+   "text": {
+    "hy": "Զգուշացնել, որ վաճառողը (գնորդը) կարող է պահանջել օրինական տուժանքը նույնիսկ պայմանագրով չնախատեսված լինելու դեպքում:",
+    "ru": "Убедиться, что покупатель может требовать законную неустойку даже если она не предусмотрена договором:",
+    "en": "Ensure the buyer can claim the statutory penalty even if not provided for in the contract:"
+   },
+   "address": "233594:art371:p1",
+   "quote": "Պարտատերն իրավունք ունի պահանջել վճարելու օրենքով սահմանված տուժանքը (օրինական տուժանքը), անկախ այն բանից, կողմերի համաձայնությամբ նախատեսվա՞ծ է այն վճարելու պարտականություն, թե՞ ոչ:",
+   "practice": false,
+   "id": "supply-15"
+  },
+  {
+   "kind": "protective",
+   "side": "supplier",
+   "text": {
+    "hy": "Զգուշացնել, որ տրամադրողը (վաճառողը) կարող է պահանջել օրինական տուժանքը նույնիսկ պայմանագրով չնախատեսված լինելու դեպքում:",
+    "ru": "Убедиться, что поставщик может требовать законную неустойку даже если она не предусмотрена договором:",
+    "en": "Ensure the supplier can claim the statutory penalty even if not provided for in the contract:"
+   },
+   "address": "233594:art371:p1",
+   "quote": "Պարտատերն իրավունք ունի պահանջել վճարելու օրենքով սահմանված տուժանքը (օրինական տուժանքը), անկախ այն բանից, կողմերի համաձայնությամբ նախատեսվա՞ծ է այն վճարելու պարտականություն, թե՞ ոչ:",
+   "practice": false,
+   "id": "supply-16"
+  },
+  {
+   "kind": "protective",
+   "side": "buyer",
+   "text": {
+    "hy": "Համոզվել, որ գնորդը կարող է հրաժարվել ուշ մատակարարված ապրանքներից, եթե պայմանագրում այլ բան չկա:",
+    "ru": "Убедиться, что покупатель может отказаться от принятия товаров, поставленных с опозданием, если договором не предусмотрено иное:",
+    "en": "Confirm the buyer may refuse late-delivered goods unless the contract provides otherwise:"
+   },
+   "address": null,
+   "quote": null,
+   "practice": true,
+   "id": "supply-17"
+  },
+  {
+   "kind": "protective",
+   "side": "buyer",
+   "text": {
+    "hy": "Ստուգել, որ պայմանագրում կան ապրանքների քանակի և որակի ստուգման ժամկետներ և անհամապատասխանությունների մասին անհապաղ գրավոր տեղեկացման պարտավորություն:",
+    "ru": "Проверить, что договор устанавливает сроки проверки количества и качества товаров и обязанность немедленно уведомить в письменной форме о несоответствиях:",
+    "en": "Check that the contract sets deadlines for inspecting quantity and quality and requires immediate written notice of discrepancies:"
+   },
+   "address": null,
+   "quote": null,
+   "practice": true,
+   "id": "supply-18"
+  },
+  {
+   "kind": "protective",
+   "side": "buyer",
+   "text": {
+    "hy": "Համոզվել, որ գնորդը կարող է ներկայացնել պահանջներ 491 հոդվածի հիման վրա անպատշաճ որակի ապրանքների դեպքում:",
+    "ru": "Убедиться, что покупатель может предъявить требования по ст. 491 при поставке товаров ненадлежащего качества:",
+    "en": "Confirm the buyer may claim remedies under Article 491 for goods of improper quality:"
+   },
+   "address": null,
+   "quote": null,
+   "practice": true,
+   "id": "supply-19"
+  },
+  {
+   "kind": "protective",
+   "side": "buyer",
+   "text": {
+    "hy": "Ստուգել, որ գնորդը կարող է ներկայացնել պահանջներ 496 հոդվածի հիման վրա անկոմպլեկտ ապրանքների դեպքում:",
+    "ru": "Проверить, что покупатель может предъявить требования по ст. 496 при поставке некомплектных товаров:",
+    "en": "Check that the buyer may claim remedies under Article 496 for incomplete sets of goods:"
+   },
+   "address": null,
+   "quote": null,
+   "practice": true,
+   "id": "supply-20"
+  },
+  {
+   "kind": "protective",
+   "side": "buyer",
+   "text": {
+    "hy": "Ստուգել, որ գնորդը կարող է հրաժարվել վճարելը անպատշաճ որակի կամ անկոմպլեկտ ապրանքների համար և պահանջել վերադարձ վճարված գումարը:",
+    "ru": "Проверить, что покупатель может отказаться от оплаты товаров ненадлежащего качества или некомплектных и потребовать возврат уплаченной суммы:",
+    "en": "Check that the buyer may withhold payment for defective or incomplete goods and demand refund of any amount paid:"
+   },
+   "address": null,
+   "quote": null,
+   "practice": true,
+   "id": "supply-21"
+  },
+  {
+   "kind": "protective",
+   "side": "buyer",
+   "text": {
+    "hy": "Համոզվել, որ տուժանքը թերի կամ ուշ մատակարման համար գանձվում է մինչև իրական կատարումը, եթե այլ կարգ չկա:",
+    "ru": "Убедиться, что пена за недопоставку или просрочку начисляется до фактического исполнения, если иной порядок не установлен:",
+    "en": "Confirm that penalty for short or late delivery accrues until actual performance unless otherwise agreed:"
+   },
+   "address": null,
+   "quote": null,
+   "practice": true,
+   "id": "supply-22"
+  }
+ ],
+ "dropped": 13,
+ "dropped_reasons": [
+  "citation: address",
+  "citation: quote"
+ ],
+ "status": "draft",
+ "reviewed_by": null,
+ "reviewed_at": null,
+ "review_comment": null,
+ "generated_by": "nvidia/nemotron-3-ultra-550b-a55b",
+ "generated_at": "2026-12-05T19:16:44Z"
+}

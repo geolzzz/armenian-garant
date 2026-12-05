@@ -52,7 +52,8 @@ TYPES: dict[str, dict] = {
     "agency": {"title": {"hy": "Գործակալություն", "ru": "Агентский договор", "en": "Agency"},
                "roles": ["principal", "agent"], "ranges": [(GK, "806", "812"), (GK, "782", "790")]},
     "employment": {"title": {"hy": "Աշխատանքային պայմանագիր", "ru": "Трудовой договор", "en": "Employment contract"},
-                   "roles": ["employer", "employee"], "ranges": [(TK, "83", "108.2"), (TK, "109", "114")],
+                   "roles": ["employer", "employee"],
+                   "ranges": [(TK, "83", "108.2"), (TK, "109", "114"), (TK, "139", "146"), (TK, "158", "162")],
                    "general": False},
 }
 
