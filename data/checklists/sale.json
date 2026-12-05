@@ -41,6 +41,201 @@
    "id": "sale-1"
   },
   {
+   "kind": "essential",
+   "side": null,
+   "text": {
+    "hy": "Ստուգել, որ պայմանագրում նշված են անշարժ գույքի դիրքը և այլ տվյալները, որոնք հնարավորություն են տալիս այն որոշակիորեն azonosել։",
+    "ru": "Проверить, что в договоре указаны местоположение и иные данные недвижимого имущества, позволяющие его однозначно идентифицировать.",
+    "en": "Check that the contract specifies the location and other data allowing unambiguous identification of the immovable property."
+   },
+   "address": "233594:art566:p1",
+   "quote": "Անշարժ գույքի վաճառքի պայմանագրում պետք է նշվեն տվյալներ, որոնք հնարավորություն են տալիս որոշակիորեն սահմանել գնորդին` պայմանագրով փոխանցման ենթակա անշարժ գույքը",
+   "practice": false,
+   "id": "sale-2"
+  },
+  {
+   "kind": "essential",
+   "side": null,
+   "text": {
+    "hy": "Ստուգել, որ պայմանագրում 명확որեն սահմանված է անշարժ գույքի վաճառքի գինը, քանի որ առանց այն պայմանագիրը համարվում է չկնքված։",
+    "ru": "Проверить, что в договоре четко определена цена продажи недвижимости, поскольку без неё договор считается незаключенным.",
+    "en": "Check that the contract clearly states the sale price of the immovable property, since without it the contract is deemed not concluded."
+   },
+   "address": "233594:art567:p2",
+   "quote": "Անշարժ գույքի վաճառքի պայմանագրում, կողմերի գրավոր համաձայնեցված գնի մասին պայմանի բացակայության դեպքում, դրա վաճառքի պայմանագիրը համարվում է չկնքված",
+   "practice": false,
+   "id": "sale-3"
+  },
+  {
+   "kind": "essential",
+   "side": null,
+   "text": {
+    "hy": "Բնակելի տան կամ բնակարանի վաճառքի դեպքում ստուգել, որ պայմանագրում կա այն անձանց ցուցակը, որոնց օգտագործման իրավունքը գրանցված է։",
+    "ru": "При продаже жилого дома или квартиры проверить, что в договоре имеется перечень лиц, чье право пользования зарегистрировано.",
+    "en": "When selling a residential house or apartment, check that the contract includes the list of persons whose right of use is registered."
+   },
+   "address": "233594:art570:p1",
+   "quote": "Բնակելի տան, բնակարանի, բնակելի տան մասի կամ բնակարանի մասի վաճառքի պայմանագրի էական պայման է այն անձանց անվանացանկը, որոնց բնակելի տարածության օգտագործման իրավունքը, մինչև վաճառքի պայմանագիր կնքելը, գրանցված է օրենքով սահմանված կարգով",
+   "practice": false,
+   "id": "sale-4"
+  },
+  {
+   "kind": "essential",
+   "side": null,
+   "text": {
+    "hy": "Ստուգել, որ պայմանագրում նշված են ապագա անշարժ գույքի նույնականացնող տվյալները ճարտարապետաշինարարական նախագծի հատակագծի համաձայն և նկարագրված է ներքին հարդարման վիճակը հանձնման պահին։",
+    "ru": "Проверить, что в договоре указаны идентифицирующие данные будущего недвижимого имущества по архитектурно-строительному проекту и описано состояние внутренней отделки при передаче.",
+    "en": "Check that the contract specifies the identifying data of the future real estate per the architectural project and describes the internal finishing condition at handover."
+   },
+   "address": "233594:art570.1:p1",
+   "quote": "ապագայում ձեռք բերվող անշարժ գույքը նույնականացնող տվյալները՝ ըստ կառուցվող շինության ճարտարապետաշինարարական նախագծից վերցված հատակագծի, և բնութագրվի անշարժ գույքը հանձնելու ժամանակ դրա ներքին հարդարման վիճակի նկարագիրը։",
+   "practice": false,
+   "id": "sale-5"
+  },
+  {
+   "kind": "essential",
+   "side": null,
+   "text": {
+    "hy": "Ստուգել, որ պայմանագրում նախատեսված է ապագա անշարժ գույքի գինը, քանի որ գնի պայմանի բացակայությունը դեռնում է պայմանագրի չկնքված համարվելը։",
+    "ru": "Проверить, что в договоре предусмотрена цена будущего недвижимого имущества, так как отсутствие условия о цене влечет признание договора не заключенным.",
+    "en": "Check that the contract provides the price of the future real estate, since absence of a price term renders the contract unconcluded."
+   },
+   "address": "233594:art570.1:p2",
+   "quote": "Պայմանագրում գնի մասին պայմանի բացակայության դեպքում պայմանագիրը համարվում է չկնքված։",
+   "practice": false,
+   "id": "sale-6"
+  },
+  {
+   "kind": "essential",
+   "side": null,
+   "text": {
+    "hy": "Ստուգել, որ ռեպո պայմանագրում վաճառողը պարտավորություն ունի փոխանցել արժեթղթերը որպես սեփականություն և գնորդը՝ վճարել դրանց դիմաց գումարը։",
+    "ru": "Проверить, что в репо-сделке продавец обязан передать ценные бумаги в собственность, а покупатель — оплатить их по согласованной цене.",
+    "en": "Check that the repo agreement obliges the seller to transfer securities as ownership and the buyer to pay the agreed price."
+   },
+   "address": "233594:art570.2:p1",
+   "quote": "վաճառողը, պարտավորվում է մյուս կողմին՝ գնորդին, պայմանագրով սահմանված ժամկետում որպես սեփականություն փոխանցել արժեթղթեր,",
+   "practice": false,
+   "id": "sale-7"
+  },
+  {
+   "kind": "essential",
+   "side": null,
+   "text": {
+    "hy": "Ստուգեք, որ պայմանագրում կան բոլոր էական պայմաններ (առարկա, գին և այլ օրենքի պահանջվողներ):",
+    "ru": "Проверьте, что договор содержит все существенные условия (предмет, цена и иные, предусмотренные законом):",
+    "en": "Verify that the contract includes all essential terms (subject, price, and any others required by law):"
+   },
+   "address": "233594:art448:p1",
+   "quote": "Պայմանագիրը համարվում է կնքված, եթե կողմերի միջև պահանջվող ձևով համաձայնություն է ձեռք բերվել պայմանագրի բոլոր էական պայմանների վերաբերյալ:",
+   "practice": false,
+   "id": "sale-8"
+  },
+  {
+   "kind": "form",
+   "side": null,
+   "text": {
+    "hy": "Ստուգել, որ անշարժ գույքի վաճառքի պայմանագիրը կնքված է գրավոր ձևով, մեկ փաստաթղթով և կողմերի ստորագրություններով։",
+    "ru": "Проверить, что договор купли-продажи недвижимости заключен в письменной форме, одним документом с подписями сторон.",
+    "en": "Check that the immovable property sale contract is executed in writing, as a single document signed by the parties."
+   },
+   "address": "233594:art562:p1",
+   "quote": "Անշարժ գույքի վաճառքի պայմանագիրը կնքվում է գրավոր` կողմերի ստորագրությամբ մեկ փաստաթուղթ կազմելու միջոցով",
+   "practice": false,
+   "id": "sale-9"
+  },
+  {
+   "kind": "form",
+   "side": null,
+   "text": {
+    "hy": "Ստուգել, որ անշարժ գույքի վաճառքի պայմանագիրը ենթարկվել է նոտարական վավերացման։",
+    "ru": "Проверить, что договор купли-продажи недвижимости подвергся нотариальному удостоверению.",
+    "en": "Check that the immovable property sale contract has been notarized."
+   },
+   "address": "233594:art562:p2",
+   "quote": "Անշարժ գույքի վաճառքի պայմանագիրը ենթակա է նոտարական վավերացման",
+   "practice": false,
+   "id": "sale-10"
+  },
+  {
+   "kind": "form",
+   "side": null,
+   "text": {
+    "hy": "Ստուգել, որ անշարժ գույքի սեփականության իրավունքի փոխանցումը գրանցված է պետական գրանցման կարգով։",
+    "ru": "Проверить, что переход права собственности на недвижимость зарегистрирован в установленном порядке государственной регистрации.",
+    "en": "Check that the transfer of ownership of the immovable property is registered under the state registration procedure."
+   },
+   "address": "233594:art563:p1",
+   "quote": "Անշարժ գույքի վաճառքի պայմանագրով անշարժ գույքի նկատմամբ սեփականության իրավունքի փոխանցումը գնորդին ենթակա է պետական գրանցման",
+   "practice": false,
+   "id": "sale-11"
+  },
+  {
+   "kind": "form",
+   "side": null,
+   "text": {
+    "hy": "Ստուգել, որ ռեպո պայմանագիրը կնքված է գրավոր ձևով, ևнак՝ գրավոր ձևը չպահպանելը հանգեցնում է դրա անվավերությանը։",
+    "ru": "Проверить, что репо-сделка заключена в письменной форме, иначе она недействительна.",
+    "en": "Check that the repo agreement is in writing, as non-compliance with written form leads to its invalidity."
+   },
+   "address": "233594:art570.2:p5",
+   "quote": "Ռեպո պայմանագիրը կնքվում է գրավոր: Գրավոր ձևը չպահպանելը հանգեցնում է ռեպո պայմանագրի անվավերության:",
+   "practice": false,
+   "id": "sale-12"
+  },
+  {
+   "kind": "form",
+   "side": null,
+   "text": {
+    "hy": "Ստուգել, որ գործարքը կնքված է փաստաթղթի միջոցով, արտահայտում է բովանդակությունը և ստորագրված է կողմերի կողմից։",
+    "ru": "Проверить, что сделка оформлена документом, выражающим её содержание, и подписана сторонами.",
+    "en": "Check that the transaction is documented, expresses its content, and is signed by the parties."
+   },
+   "address": "233594:art296:p1",
+   "quote": "Գրավոր գործարքը պետք է կնքվի փաստաթուղթ կազմելու միջոցով, որն արտահայտում է գործարքի բովանդակությունը և ստորագրված է գործարք կնքող անձի կամ անձանց կամ նրանց կողմից պատշաճ ձևով լիազորված անձանց կողմից:",
+   "practice": false,
+   "id": "sale-13"
+  },
+  {
+   "kind": "form",
+   "side": null,
+   "text": {
+    "hy": "Համոզվեք, թե արդյոք այս տեսակի վաճառքի համար օրենսգրքով նախատեսված է նոտարական վավերացում, և եթե է՝ ապահովեք այն:",
+    "ru": "Установите, требует ли закон нотариальное удостоверение для данного типа купли-продажи, и если да — обеспечьте его:",
+    "en": "Determine whether the law requires notarization for this type of sale, and if so, ensure it is obtained:"
+   },
+   "address": "233594:art299:p3",
+   "quote": "Գործարքների նոտարական վավերացումը պարտադիր է`",
+   "practice": false,
+   "id": "sale-14"
+  },
+  {
+   "kind": "form",
+   "side": null,
+   "text": {
+    "hy": "Համոզվեք, որ տուժանքի մասին համաձայնությունը կնքված է գրավոր ձևով, անկախ հիմնական պարտավորության ձևից:",
+    "ru": "Убедитесь, что соглашение о неустойке заключено в письменной форме, независимо от формы основного обязательства:",
+    "en": "Ensure the penalty agreement is in writing, regardless of the form of the main obligation:"
+   },
+   "address": "233594:art370:p1",
+   "quote": "Տուժանքի մասին համաձայնությունը պետք է կնքվի գրավոր` անկախ հիմնական պարտավորության ձևից:",
+   "practice": false,
+   "id": "sale-15"
+  },
+  {
+   "kind": "form",
+   "side": null,
+   "text": {
+    "hy": "Անշարժ գույքի վաճառքի դեպքում ստուգեք, որ պայմանագրում նախատեսված է իրավունքների պետական գրանցման կարգը:",
+    "ru": "При продаже недвижимости проверьте, что договор предусматривает порядок государственной регистрации прав:",
+    "en": "For sale of immovable property, verify that the contract provides for state registration of rights:"
+   },
+   "address": "233594:art301:p1",
+   "quote": "Անշարժ գույքի հետ կատարվող գործարքներից ծագող իրավունքները ենթակա են պետական գրանցման:",
+   "practice": false,
+   "id": "sale-16"
+  },
+  {
    "kind": "imperative",
    "side": null,
    "text": {
@@ -51,7 +246,7 @@
    "address": "233594:art476:p1",
    "quote": "Վաճառողը պարտավոր է գնորդին հանձնել երրորդ անձանց իրավունքներից ազատ ապրանք",
    "practice": false,
-   "id": "sale-2"
+   "id": "sale-17"
   },
   {
    "kind": "imperative",
@@ -64,7 +259,7 @@
    "address": "233594:art477:p2",
    "quote": "Երրորդ անձանց կողմից գնորդի ձեռք բերած ապրանքը պահանջելու դեպքում վաճառողին պատասխանատվությունից ազատելու կամ նրա պատասխանատվությունը սահմանափակելու մասին կողմերի համաձայնությունն առոչինչ է:",
    "practice": false,
-   "id": "sale-3"
+   "id": "sale-18"
   },
   {
    "kind": "imperative",
@@ -77,7 +272,7 @@
    "address": "233594:art475:p3",
    "quote": "Պայմանագրի պայմանը, որի համաձայն ապրանքի պատահական կորստի կամ պատահական վնասվածքի ռիսկն անցնում է գնորդին` ապրանքն առաջին փոխադրողին հանձնելու պահից, դատարանը գնորդի պահանջով կարող է համարել անվավեր",
    "practice": false,
-   "id": "sale-4"
+   "id": "sale-19"
   },
   {
    "kind": "imperative",
@@ -90,7 +285,7 @@
    "address": "233594:art473:p2",
    "quote": "Վաճառողն իրավունք ունի նման պայմանագիրը կատարել դրանում սահմանված ժամկետից շուտ կամ ավարտից հետո` միայն գնորդի համաձայնությամբ",
    "practice": false,
-   "id": "sale-5"
+   "id": "sale-20"
   },
   {
    "kind": "imperative",
@@ -103,7 +298,163 @@
    "address": "233594:art472:p1",
    "quote": "Վաճառողը պարտավոր է գնորդին հանձնել առուվաճառքի պայմանագրով նախատեսված ապրանք",
    "practice": false,
-   "id": "sale-6"
+   "id": "sale-21"
+  },
+  {
+   "kind": "imperative",
+   "side": null,
+   "text": {
+    "hy": "Արդյոք պայմանագրում կան կլաուզուլներ, որոնք սահմանափակում են հոդված 491-ի 구խերը, որոնք արգելված են օրենսգրքով:",
+    "ru": "Содержит ли договор условия, ограничивающие средства правовой защиты по ст. 491, что запрещено кодексом:",
+    "en": "Does the contract contain clauses limiting the remedies under Article 491, which the Code prohibits:"
+   },
+   "address": "233594:art491:p5",
+   "quote": "Սույն հոդվածով նախատեսված կանոնները կիրառվում են, եթե այլ բան նախատեսված չէ սույն օրենսգրքով կամ այլ օրենքով",
+   "practice": false,
+   "id": "sale-22"
+  },
+  {
+   "kind": "imperative",
+   "side": null,
+   "text": {
+    "hy": "Ստուգեք, որ ապրանքի թերությունների համար պահանջների ներկայացման ժամկետը չկրճատվի երկու տարուց քիչ:",
+    "ru": "Проверьте, что срок предъявления претензий по дефектам товара не сокращен ниже двух лет:",
+    "en": "Verify that the time limit for claiming defects is not reduced below two years:"
+   },
+   "address": "233594:art493:p2",
+   "quote": "գնորդը կարող է ապրանքի թերությունների հետ կապված պահանջներ ներկայացնել պայմանով, որ վաճառված ապրանքի թերությունները հայտնաբերված լինեն ապրանքը գնորդին հանձնելուց հետո ողջամիտ ժամկետում` ոչ պակաս, քան երկու տարվա ընթացքում",
+   "practice": false,
+   "id": "sale-23"
+  },
+  {
+   "kind": "imperative",
+   "side": null,
+   "text": {
+    "hy": "Ստուգեք, որ վաճառողը պատասխանատվություն կրում է թերությունների համար, որոնք առաջացել են ապրանքի հանձնմանից առաջ, եթե այլ բան ապացուցված չէ:",
+    "ru": "Проверьте, что продавец несет ответственность за дефекты, возникшие до передачи товара, если иное не доказано:",
+    "en": "Check that the seller is liable for defects existing before delivery unless proven otherwise:"
+   },
+   "address": "233594:art492:p1",
+   "quote": "Վաճառողը պատասխանատվություն է կրում ապրանքի թերությունների համար, եթե գնորդն ապացուցում է, որ ապրանքի թերություններն առաջացել են մինչև իրեն հանձնելու պահը",
+   "practice": false,
+   "id": "sale-24"
+  },
+  {
+   "kind": "imperative",
+   "side": null,
+   "text": {
+    "hy": "Ստուգել, որ պայմանագրում չկա դրույթ, որը лишава վաճառողը իրավունքից հղվել է 499-րդ հոդվածի 1-ին և 2-րդ կետերի դրույթների, եթե վաճառողը գիտեր կամ պետք է իմանար ապրանքի ոչ համապատասխանության մասին։",
+    "ru": "Проверить, что в договоре нет условия, лишающего продавца права ссылаться на нормы п.1 и 2 ст. 499, если продавец знал или должен был знать о несоответствии товара.",
+    "en": "Check that the contract does not contain a clause depriving the seller of the right to invoke Art. 499(1) and (2) if the seller knew or should have known of the goods' non-conformity."
+   },
+   "address": "233594:art499:p3",
+   "quote": "Եթե վաճառողը գիտեր կամ պետք է իմանար, որ գնորդին հանձնված ապրանքները չեն համապատասխանում առուվաճառքի պայմանագրի պայմաններին, նա իրավունք չունի վկայակոչել սույն հոդվածի 1-ին և 2-րդ կետերով նախատեսված դրույթները",
+   "practice": false,
+   "id": "sale-25"
+  },
+  {
+   "kind": "imperative",
+   "side": null,
+   "text": {
+    "hy": "Ստուգել, որ անշարժ գույքի վաճառքի պայմանագրում գնի որոշման օրենքով նախատեսված կանոնները (440-րդ հոդվածի 3-րդ կետ) չիրականացվում են, եթե կողմերը չհամաձայնել գինը։",
+    "ru": "Проверить, что в договоре купли-продажи недвижимости не применяются законные правила определения цены (п.3 ст. 440), если стороны не договорились о цене.",
+    "en": "Check that the statutory price determination rules (Art. 440(3)) do not apply to an immovable sale contract if the parties have not agreed on a price."
+   },
+   "address": "233594:art567:p2",
+   "quote": "Ընդ որում, չեն կիրառվում սույն օրենսգրքի 440 հոդվածի 3-րդ կետով նախատեսված` գնի որոշման կանոնները:",
+   "practice": false,
+   "id": "sale-26"
+  },
+  {
+   "kind": "imperative",
+   "side": null,
+   "text": {
+    "hy": "Ստուգել, որ պայմանագրում չկա հրաժարական գնի որոշման օրենսդրական կանոններից, քանի որ դրանք կիրառ չեն լինում կառուցվող անշարժ գույքի վաճառքի դեպքում։",
+    "ru": "Проверить, что в договоре не предусмотрено отказ от законодательных правил определения цены, так как они не применяются при продаже строящегося недвижимого имущества.",
+    "en": "Check that the contract does not opt out of statutory price determination rules, as they are inapplicable to sale of real estate under construction."
+   },
+   "address": "233594:art570.1:p2",
+   "quote": "Ընդ որում, չեն կիրառվում սույն օրենսգրքի 440-րդ հոդվածի 3-րդ մասով նախատեսված` գնի որոշման կանոնները:",
+   "practice": false,
+   "id": "sale-27"
+  },
+  {
+   "kind": "imperative",
+   "side": null,
+   "text": {
+    "hy": "Ստուգել, որ ռեպո պայմանագրի շրջանակներում կատարվող վճարումները (տոկոսներ, մարումներ) չհամարվում են նվիրատվություն։",
+    "ru": "Проверить, что платежи по репо-сделке (проценты, погашения) не считаются дарением.",
+    "en": "Check that payments under the repo agreement (interest, redemptions) are not treated as donations."
+   },
+   "address": "233594:art570.3:p3",
+   "quote": "Սույն հոդվածի 1-ին մասում նշված վճարումները չեն համարվում նվիրատվություն:",
+   "practice": false,
+   "id": "sale-28"
+  },
+  {
+   "kind": "imperative",
+   "side": null,
+   "text": {
+    "hy": "Ստուգեք, որ պայմանագրով սահմանված տուժանքը չի գերազանցում օրինական առավելագույն չափը (4-կրկի կենտրոնական բանկի տոկոս, ընդհանուր տուժանքը՝ պարտքի հիմնական գումարը):",
+    "ru": "Проверьте, что договорная неустойка не превышает законный максимум (4-кратная ставка ЦБ, сумма всех неустоек — основной долг):",
+    "en": "Check that the contractual penalty does not exceed the statutory maximum (4x central bank rate annually, total penalties not exceeding principal debt):"
+   },
+   "address": "233594:art372:p1",
+   "quote": "Պայմանագրով որոշված տուժանքի տարեկան առավելագույն չափը չի կարող գերազանցել Հայաստանի Հանրապետության կենտրոնական բանկի սահմանած բանկային տոկոսի հաշվարկային դրույքի քառապատիկը, եթե այլ բան նախատեսված չէ օրենքով:",
+   "practice": false,
+   "id": "sale-29"
+  },
+  {
+   "kind": "imperative",
+   "side": null,
+   "text": {
+    "hy": "Համոզվեք, որ պայմանագրում չկա պայման, որը բացառում է օրինական տուժանքի կիրառումը:",
+    "ru": "Убедитесь, что в договоре нет условия, исключающего применение законной неустойки:",
+    "en": "Ensure the contract does not exclude the application of statutory penalty:"
+   },
+   "address": "233594:art371:p1",
+   "quote": "Պարտատերն իրավունք ունի պահանջել վճարելու օրենքով սահմանված տուժանքը (օրինական տուժանքը), անկախ այն բանից, կողմերի համաձայնությամբ նախատեսվա՞ծ է այն վճարելու պարտականություն, թե՞ ոչ:",
+   "practice": false,
+   "id": "sale-30"
+  },
+  {
+   "kind": "imperative",
+   "side": null,
+   "text": {
+    "hy": "Համոզվեք, որ պայմանագրում չկան պայմաններ, որոնք հրաժարվում են անվավեր գործարքի դեպքում փոխադարձ վերադարձումից:",
+    "ru": "Убедитесь, что в договоре нет условий, отказывающихся от взаимного возврата при недействительности сделки:",
+    "en": "Ensure the contract does not waive mutual restitution in case of invalidity:"
+   },
+   "address": "233594:art304:p1",
+   "quote": "Անվավեր գործարքը չի հանգեցնում իրավաբանական հետևանքների, բացառությամբ այն հետևանքների, որոնք կապված են գործարքի անվավերության հետ:",
+   "practice": false,
+   "id": "sale-31"
+  },
+  {
+   "kind": "imperative",
+   "side": null,
+   "text": {
+    "hy": "Տե՛ս, որ նոտարական վավերացում չունեցող պայմանագրի դեպքում կողմերը գիտակցեն դրա անվավերությունը և դատարանի վավերացման հնարավորությունը:",
+    "ru": "Обратите внимание, что несохранение нотариальной формы влечет недействительность, но суд может признать сделку действительной по требованию исполнившей сторону:",
+    "en": "Note that failure to notarize renders the contract void, but a court may validate it at the request of the performing party:"
+   },
+   "address": "233594:art300:p1",
+   "quote": "Գործարքի նոտարական ձևը չպահպանելը հանգեցնում է գործարքի անվավերության: Նման գործարքն առոչինչ է:",
+   "practice": false,
+   "id": "sale-32"
+  },
+  {
+   "kind": "imperative",
+   "side": null,
+   "text": {
+    "hy": "Տե՛ս, որ իրավունքների պետական գրանցման բացակայության դեպքում պայմանագիրը անվավեր է, բայց դատարան կարող է պարտադրել գրանցումը:",
+    "ru": "Обратите внимание, что отсутствие государственной регистрации прав делает сделку недействительной, но суд может приказать регистрацию:",
+    "en": "Note that lack of state registration renders the contract void, but a court may order registration:"
+   },
+   "address": "233594:art302:p1",
+   "quote": "Գործարքներից ծագող իրավունքների պետական գրանցման պահանջը չպահպանելը հանգեցնում է դրա անվավերության: Նման գործարքն առոչինչ է:",
+   "practice": false,
+   "id": "sale-33"
   },
   {
    "kind": "protective",
@@ -116,7 +467,7 @@
    "address": "233594:art479:p1",
    "quote": "Եթե վաճառողը հրաժարվում է գնորդին հանձնել վաճառված ապրանքը, ապա գնորդն իրավունք ունի հրաժարվել առուվաճառքի պայմանագիրը կատարելուց",
    "practice": false,
-   "id": "sale-7"
+   "id": "sale-34"
   },
   {
    "kind": "protective",
@@ -129,7 +480,7 @@
    "address": "233594:art480:p1",
    "quote": "Ապրանքի պատկանելիքները կամ փաստաթղթերը վաճառողի կողմից սահմանված ժամկետում չհանձնվելու դեպքում գնորդն իրավունք ունի հրաժարվել ապրանքից",
    "practice": false,
-   "id": "sale-8"
+   "id": "sale-35"
   },
   {
    "kind": "protective",
@@ -142,20 +493,7 @@
    "address": "233594:art482:p1",
    "quote": "գնորդն իրավունք ունի պահանջել լրացնելու ապրանքի պակաս հանձնված քանակը կամ հրաժարվել հանձնված ապրանքից և դրա համար վճարելուց",
    "practice": false,
-   "id": "sale-9"
-  },
-  {
-   "kind": "protective",
-   "side": "buyer",
-   "text": {
-    "hy": "Ստուգել, որ գնորդը կարող է ընտրել՝ ընդունել համապատասխան ապրանքները, հրաժարվել մնացածից, պահանջել փոխարինում կամ հրաժարվել բոլոր ապրանքներից։",
-    "ru": "Проверить, что покупатель может выбрать: принять соответствующие товары, отказаться от остальных, потребовать замену или отказаться от всех товаров.",
-    "en": "Check that the buyer may choose to accept conforming goods, refuse the rest, demand replacement, or refuse all goods."
-   },
-   "address": null,
-   "quote": null,
-   "practice": true,
-   "id": "sale-10"
+   "id": "sale-36"
   },
   {
    "kind": "protective",
@@ -165,10 +503,10 @@
     "ru": "Убедитесь, что покупатель имеет право требовать снижение цены, устранение дефектов, возмещение расходов или расторжение договора при передаче товара ненадлежащего качества:",
     "en": "Ensure the buyer can demand price reduction, repair, expense reimbursement, or contract termination for non-conforming goods:"
    },
-   "address": null,
-   "quote": null,
-   "practice": true,
-   "id": "sale-11"
+   "address": "233594:art491:p1",
+   "quote": "գնորդը, ում հանձնված է անպատշաճ որակի ապրանքը, իրավունք ունի վաճառողից, իր ընտրությամբ, պահանջել",
+   "practice": false,
+   "id": "sale-37"
   },
   {
    "kind": "protective",
@@ -178,23 +516,10 @@
     "ru": "Убедитесь, что гарантийный срок начинается с момента передачи товара и продлевается на время устранения дефектов:",
     "en": "Confirm that the warranty period starts at delivery and extends for the repair duration:"
    },
-   "address": null,
-   "quote": null,
-   "practice": true,
-   "id": "sale-12"
-  },
-  {
-   "kind": "protective",
-   "side": "buyer",
-   "text": {
-    "hy": "Համոզվեք, որ անկոմպլեկտ ապրանքի դեպքում գնորդը կարող է պահանջել գնի պակասեցում, կոմպլեկտավորում, փոխարինում կամ պայմանագրի լուծում:",
-    "ru": "Убедитесь, что при некомплектной поставке покупатель может требовать снижение цены, комплектацию, замену или расторжение договора:",
-    "en": "Ensure the buyer can demand price reduction, completion, replacement, or termination for incomplete delivery:"
-   },
-   "address": null,
-   "quote": null,
-   "practice": true,
-   "id": "sale-13"
+   "address": "233594:art487:p1",
+   "quote": "Երաշխիքային ժամկետն սկսվում է ապրանքը գնորդին հանձնելու պահից (հոդված 474), եթե այլ բան նախատեսված չէ առուվաճառքի պայմանագրով",
+   "practice": false,
+   "id": "sale-38"
   },
   {
    "kind": "protective",
@@ -204,23 +529,10 @@
     "ru": "Убедитесь, что при несоответствующей таре покупатель может требовать упаковку или применить средства ст. 491:",
     "en": "Confirm that for improper packaging the buyer can demand packaging or invoke Article 491 remedies:"
    },
-   "address": null,
-   "quote": null,
-   "practice": true,
-   "id": "sale-14"
-  },
-  {
-   "kind": "protective",
-   "side": "buyer",
-   "text": {
-    "hy": "Ստուգեք, որ վաճառողը պարտավոր է տրամադրել ապրանքի որակի ստուգման ապացույցներ, եթե դա նախատեսված է օրենքի կամ պայմանագրի:",
-    "ru": "Проверьте, что продавец обязан предоставить доказательства проверки качества товара, если это предусмотрено законом или договором:",
-    "en": "Check that the seller must provide proof of quality inspection if required by law or contract:"
-   },
-   "address": null,
-   "quote": null,
-   "practice": true,
-   "id": "sale-15"
+   "address": "233594:art498:p1",
+   "quote": "գնորդն իրավունք ունի վաճառողից պահանջել տարավորելու և (կամ) փաթեթավորելու ապրանքը կամ փոխարինելու անպատշաճ տարան և (կամ) փաթեթը",
+   "practice": false,
+   "id": "sale-39"
   },
   {
    "kind": "protective",
@@ -230,163 +542,20 @@
     "ru": "Убедитесь, что товар, проданный по образцу или описанию, соответствует образцу или описанию:",
     "en": "Ensure goods sold by sample or description conform to that sample or description:"
    },
-   "address": null,
-   "quote": null,
-   "practice": true,
-   "id": "sale-16"
-  },
-  {
-   "kind": "protective",
-   "side": "buyer",
-   "text": {
-    "hy": "Ստուգեք, որ վաճառողը հանձնում է ապրանքը այնպես, որ գնորդը կարողանա օգտագործել այն պիտանիության ժամկետի ավարտը:",
-    "ru": "Проверьте, что продавец передает товар так, чтобы покупатель мог использовать его до истечения срока годности:",
-    "en": "Verify that the seller delivers goods so the buyer can use them before the shelf life expires:"
-   },
-   "address": null,
-   "quote": null,
-   "practice": true,
-   "id": "sale-17"
-  },
-  {
-   "kind": "protective",
-   "side": "buyer",
-   "text": {
-    "hy": "Ստուգել, որ պայմանագրում սահմանված է կամ հղում է օրինական ժամկետին, որի ընթացքում գնորդը պետք է ծանուցի վաճառողին ապրանքի ոչ համապատասխանության մասին՝ պահպանելու իր իրավունքը։",
-    "ru": "Проверить, что в договоре установлена или отсылается к законному сроку, в течение которого покупатель должен уведомить продавца о несоответствии товара, чтобы сохранить свои права.",
-    "en": "Check that the contract sets or refers to the statutory period within which the buyer must notify the seller of non-conformity to preserve its rights."
-   },
-   "address": null,
-   "quote": null,
-   "practice": true,
-   "id": "sale-18"
-  },
-  {
-   "kind": "protective",
-   "side": "seller",
-   "text": {
-    "hy": "Ստուգել, որ պայմանագրում չկա դրույթ, որը սահմանափակում է վաճառողի իրավունքը հրաժարվել գնորդի պահանջներից, եթե գնորդը չծանուցել է ոչ համապատասխանության մասին և վաճառողը ապացուցում է անհամաչափ ծախսեր։",
-    "ru": "Проверить, что в договоре нет условия, ограничивающего право продавца отказать в удовлетворении требований покупателя, если покупатель не уведомил о несоответствии и продавец доказывает несоразмерные расходы.",
-    "en": "Check that the contract does not limit the seller's right to refuse the buyer's claims if the buyer failed to notify of non-conformity and the seller proves disproportionate costs."
-   },
-   "address": null,
-   "quote": null,
-   "practice": true,
-   "id": "sale-19"
-  },
-  {
-   "kind": "protective",
-   "side": "buyer",
-   "text": {
-    "hy": "Ստուգել, որ պայմանագրում պահպանված է գնորդի իրավունքը պահանջել ապրանքի փոխարինումը կամ հրաժարվել պայմանագրի կատարումից՝ չհամապատասխանության դեպքում։",
-    "ru": "Проверить, что в договоре сохранено право покупателя требовать замену товара или отказаться от исполнения договора в случае несоответствия.",
-    "en": "Check that the contract preserves the buyer's right to demand replacement of the goods or to refuse performance in case of non-conformity."
-   },
-   "address": null,
-   "quote": null,
-   "practice": true,
-   "id": "sale-20"
-  },
-  {
-   "kind": "protective",
-   "side": "seller",
-   "text": {
-    "hy": "Ստուգել, որ պայմանագրում նախատեսված է վաճառողի իրավունքը պահանջել տոկոսներ` 411-րդ հոդվածի համաձայն, եթե գնորդը ուշացնում է վճարումը։",
-    "ru": "Проверить, что в договоре предусмотрено право продавца требовать проценты по ст. 411, если покупатель задерживает оплату.",
-    "en": "Check that the contract provides for the seller's right to claim interest under Art. 411 if the buyer delays payment."
-   },
-   "address": null,
-   "quote": null,
-   "practice": true,
-   "id": "sale-21"
-  },
-  {
-   "kind": "protective",
-   "side": "buyer",
-   "text": {
-    "hy": "Ստուգել, որ պայմանագրում նախատեսված է գնորդի իրավունքը 되돌ать կանխավճարները հատուկ hisobից, եթե փոխանցման ակտը չկնքված է կառուցման ավարտի գրանցումից հետո վեց ամիսում։",
-    "ru": "Проверить, что договор предусматривает право покупателя вернуть авансы со спецсчёта, если акт передачи не подписан в течение шести месяцев после регистрации окончания строительства.",
-    "en": "Check that the contract provides the buyer's right to reclaim prepayments from the special account if the transfer act is not concluded within six months after construction completion registration."
-   },
-   "address": null,
-   "quote": null,
-   "practice": true,
-   "id": "sale-22"
-  },
-  {
-   "kind": "protective",
-   "side": "buyer",
-   "text": {
-    "hy": "Ստուգել, որ գնորդը կարող է պահանջել փոխանցման ակտի հարկադիր կնքում կամ սեփականության իրավունքի ճանաչում, եթե իր պարտավորությունները ամբողջությամբ կատարված են։",
-    "ru": "Проверить, что покупатель может требовать принудительного заключения акта передачи или признания права собственности, если его обязательства полностью исполнены.",
-    "en": "Check that the buyer may demand compulsory conclusion of the transfer act or recognition of ownership if its obligations are fully performed."
-   },
-   "address": null,
-   "quote": null,
-   "practice": true,
-   "id": "sale-23"
-  },
-  {
-   "kind": "protective",
-   "side": "seller",
-   "text": {
-    "hy": "Ստուգել, որ կառուցապատողը կարող է պահել տուժանքը վերադարձվող գումարից, եթե գնորդը պատասխանատու է ակտը չկնքելու կամ պայմանագիրը վաղաժամկետ լուծելու համար։",
-    "ru": "Проверить, что застройщик может удержать штраф из возвращаемой суммы, если покупатель виновен в несогласовании акта или досрочном расторжении договора.",
-    "en": "Check that the builder may retain the penalty from the returned funds if the buyer is at fault for non-conclusion of the act or early termination."
-   },
-   "address": null,
-   "quote": null,
-   "practice": true,
-   "id": "sale-24"
-  },
-  {
-   "kind": "protective",
-   "side": "buyer",
-   "text": {
-    "hy": "Համոզվեք, որ վաճառողի պարտավորությունների չկատարման դեպքում տուժանքը կարող է պահանջել առանց վնասի ապացուցման (պաշտպանում է գնորդին):",
-    "ru": "Убедитесь, что неустойка за неисполнение продавцом может быть взыскана без доказательства ущерба (защищает покупателя):",
-    "en": "Verify that penalty for seller's non-performance can be claimed without proof of loss (protects buyer):"
-   },
-   "address": null,
-   "quote": null,
-   "practice": true,
-   "id": "sale-25"
-  },
-  {
-   "kind": "protective",
-   "side": "seller",
-   "text": {
-    "hy": "Համոզվեք, որ գնորդի պարտավորությունների չկատարման դեպքում տուժանքը կարող է պահանջել առանց վնասի ապացուցման (պաշտպանում է վաճառողին):",
-    "ru": "Убедитесь, что неустойка за неисполнение покупателем может быть взыскана без доказательства ущерба (защищает продавца):",
-    "en": "Verify that penalty for buyer's non-performance can be claimed without proof of loss (protects seller):"
-   },
-   "address": null,
-   "quote": null,
-   "practice": true,
-   "id": "sale-26"
-  },
-  {
-   "kind": "protective",
-   "side": "buyer",
-   "text": {
-    "hy": "Համոզվեք, որ եթե վաճառողը կատարել է պարտավորությունները, իսկ գնորդը խուսափում է գրանցումից, դատարան կարող է պարտադրել գրանցումը գնորդի պահանջով:",
-    "ru": "Убедитесь, что если продавец исполнил обязательства, а покупатель уклоняется от регистрации, суд может приказать регистрацию по требованию покупателя:",
-    "en": "Ensure that if the seller has performed but the buyer avoids registration, the court can order registration at the buyer's request:"
-   },
-   "address": null,
-   "quote": null,
-   "practice": true,
-   "id": "sale-27"
+   "address": "233594:art485:p3",
+   "quote": "Նմուշով և (կամ) նկարագրով ապրանք վաճառելիս վաճառողը պարտավոր է գնորդին հանձնել նմուշին և (կամ) նկարագրին համապատասխանող ապրանք",
+   "practice": false,
+   "id": "sale-40"
   }
  ],
- "dropped": 31,
+ "dropped": 4,
  "dropped_reasons": [
-  "citation: address"
+  "citation: quote"
  ],
  "status": "draft",
  "reviewed_by": null,
  "reviewed_at": null,
  "review_comment": null,
  "generated_by": "nvidia/nemotron-3-ultra-550b-a55b",
- "generated_at": "2026-12-05T19:23:47Z"
+ "generated_at": "2026-12-05T20:28:05Z"
 }

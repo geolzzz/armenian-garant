@@ -57,6 +57,32 @@
    "kind": "form",
    "side": null,
    "text": {
+    "hy": "Ստուգել, որ մատակարարման պայմանագիրը կնքված է գրավոր ձևով, ինչպես պահանջվում է իրավաբանական անձանց միջև գործարքների համար։",
+    "ru": "Проверить, что договор поставки заключен в письменной форме, как требуется для сделок между юридическими лицами.",
+    "en": "Check that the supply contract is concluded in writing, as required for transactions between legal entities."
+   },
+   "address": "233594:art297:p1:pt1",
+   "quote": "իրավաբանական անձանց` միմյանց միջև և քաղաքացիների հետ գործարքները.",
+   "practice": false,
+   "id": "supply-3"
+  },
+  {
+   "kind": "form",
+   "side": null,
+   "text": {
+    "hy": "Անհամալիր տնտեսական գործարքի դեպքում ստուգել, որ պայմանագիրը գրավոր է, հակառակ դեպքում այն անվավեր է։",
+    "ru": "В случае внешнеэкономической сделки проверить, что договор в письменной форме; иначе он недействителен.",
+    "en": "For foreign economic transactions, verify the contract is in writing; otherwise it is void."
+   },
+   "address": "233594:art298:p3",
+   "quote": "Արտաքին տնտեսական գործարքի հասարակ գրավոր ձևը չպահպանելը հանգեցնում է դրա անվավերության։",
+   "practice": false,
+   "id": "supply-4"
+  },
+  {
+   "kind": "form",
+   "side": null,
+   "text": {
     "hy": "Հաստատել, որ պայմանագիրը կնքված է օրենքի által թույլատրված ցանկացած ձևով, եթե հատուկ ձև չսահմանված է:",
     "ru": "Убедиться, что договор заключен в любой форме, разрешенной законом, если особая форма не предписана:",
     "en": "Confirm that the contract is concluded in any form permitted by law, unless a specific form is prescribed:"
@@ -64,7 +90,7 @@
    "address": "233594:art450:p1",
    "quote": "Պայմանագիրը կարող է կնքվել գործարքները կնքելու համար նախատեսված ցանկացած ձևով, եթե տվյալ տեսակի պայմանագիր կնքելու համար օրենքով որոշակի ձև սահմանված չէ:",
    "practice": false,
-   "id": "supply-3"
+   "id": "supply-5"
   },
   {
    "kind": "form",
@@ -77,7 +103,7 @@
    "address": "233594:art450:p2",
    "quote": "Եթե կողմերը պայմանավորվել են պայմանագիրը կնքել որոշակի ձևով, ապա այն կնքված է համարվում դրան պայմանավորված ձև տալուց հետո, թեկուզև պայմանագրի տվյալ տեսակի համար այդ ձևը օրենքով չի պահանջվում:",
    "practice": false,
-   "id": "supply-4"
+   "id": "supply-6"
   },
   {
    "kind": "form",
@@ -90,7 +116,7 @@
    "address": "233594:art450:p3",
    "quote": "Պայմանագիրը գրավոր ձևով կարող է կնքվել՝",
    "practice": false,
-   "id": "supply-5"
+   "id": "supply-7"
   },
   {
    "kind": "form",
@@ -103,7 +129,7 @@
    "address": "233594:art450:p3.2",
    "quote": "Էլեկտրոնային եղանակով պայմանագիր կնքելիս պետք է՝",
    "practice": false,
-   "id": "supply-6"
+   "id": "supply-8"
   },
   {
    "kind": "form",
@@ -116,7 +142,7 @@
    "address": "233594:art370:p1",
    "quote": "Տուժանքի մասին համաձայնությունը պետք է կնքվի գրավոր` անկախ հիմնական պարտավորության ձևից: Գրավոր ձևը չպահպանելը հանգեցնում է տուժանքի մասին համաձայնության անվավերության:",
    "practice": false,
-   "id": "supply-7"
+   "id": "supply-9"
   },
   {
    "kind": "form",
@@ -129,7 +155,124 @@
    "address": "233594:art450:p4",
    "quote": "Պայմանագրի գրավոր ձևը պահպանված է համարվում, եթե պայմանագիր կնքելու գրավոր առաջարկն ընդունված է սույն օրենսգրքի 454 հոդվածի 3-րդ կետով սահմանված կարգով:",
    "practice": false,
-   "id": "supply-8"
+   "id": "supply-10"
+  },
+  {
+   "kind": "imperative",
+   "side": null,
+   "text": {
+    "hy": "Համոզվել, որ պայմանագիրը չխախտում է օրենսդրությամբ սահմանված կանոնը մի քանի պայմանագրերի դեպքում մատակարարված ապրանքների բաշխման մասին։",
+    "ru": "Убедиться, что договор не противоречит закону о распределении поставленных товаров при нескольких договорах на одни и те же товары.",
+    "en": "Ensure the contract does not override the statutory rule for allocating delivered goods under multiple contracts for the same goods."
+   },
+   "address": "233594:art537:p1",
+   "quote": "մատակարարված ապրանքները պետք է հաշվարկվեն մատակարարման ընթացքում կամ մատակարարումից անմիջապես հետո` մատակարարի կողմից նշված պայմանագրի կատարման հաշվին:",
+   "practice": false,
+   "id": "supply-11"
+  },
+  {
+   "kind": "imperative",
+   "side": null,
+   "text": {
+    "hy": "Համոզվել, որ պայմանագիրը չխախտում է կանոնը մի քանի պայմանագրերի դեպքում վճարած գումարների բաշխման մասին։",
+    "ru": "Убедиться, что договор не противоречит правилу распределения уплаченных сумм при нескольких договорах на одни и те же товары.",
+    "en": "Ensure the contract does not override the statutory rule for allocating payments under multiple contracts for the same goods."
+   },
+   "address": "233594:art537:p2",
+   "quote": "վճարված գումարը պետք է հաշվարկվի գնորդի կողմից նշված պայմանագրի կատարման հաշվին:",
+   "practice": false,
+   "id": "supply-12"
+  },
+  {
+   "kind": "imperative",
+   "side": null,
+   "text": {
+    "hy": "Ստուգել, որ պայմանագիրը չբացառում է օրենսդրությամբ նախատեսված լռելյայն բաշխման կանոնը, երբ կողմերը չնշել են կատարումն կիրառվող պայմանագիրը։",
+    "ru": "Проверить, что договор не исключает законное правило распределения по умолчанию, когда стороны не указали договор для зачета исполнения.",
+    "en": "Check that the contract does not exclude the statutory default allocation rule when parties do not specify the contract for performance allocation."
+   },
+   "address": "233594:art537:p3",
+   "quote": "պարտավորության կատարումը հաշվարկվում է որպես այն պայմանագրով նախատեսված պարտավորության մարում, որի կատարման ժամկետը լրացել է ավելի վաղ:",
+   "practice": false,
+   "id": "supply-13"
+  },
+  {
+   "kind": "imperative",
+   "side": null,
+   "text": {
+    "hy": "Համոզվել, որ միակողմանի լուծման կամ փոփոխման pogojը պահանջում է մյուս կողմի էական խախտում։",
+    "ru": "Убедиться, что условие о одностороннем расторжении или изменении требует существенного нарушения другой стороной.",
+    "en": "Verify that any unilateral termination or modification clause requires a material breach by the other party."
+   },
+   "address": "233594:art538:p1",
+   "quote": "Մատակարարման պայմանագիրը միակողմանի փոփոխել կամ այն կատարելուց միակողմանի հրաժարվել (լրիվ կամ մասնակի) թույլատրվում է, եթե պայմանագրի մյուս կողմն էականորեն խախտել է պայմանագիրը (466 հոդվածի 2-րդ կետ):",
+   "practice": false,
+   "id": "supply-14"
+  },
+  {
+   "kind": "imperative",
+   "side": null,
+   "text": {
+    "hy": "Ստուգել, որ պայմանագիրը չսահմանափակում է մատակարարի էական խախտման սահմանումը անպատշաճ որակի ապրանքների և դրանց թերությունների չվերացվելու դեպքում։",
+    "ru": "Проверить, что договор не сужает определение существенного нарушения поставщика в отношении некачественных товаров, дефекты которых не могут быть устранены в приемлемый срок.",
+    "en": "Check that the contract does not narrow the statutory definition of supplier's material breach for non-conforming goods that cannot be cured in acceptable time."
+   },
+   "address": "233594:art538:p2:pt1",
+   "quote": "մատակարարվել են անպատշաճ որակի ապրանքներ, որոնց թերությունները չեն կարող վերացվել գնորդի համար ընդունելի ժամկետում.",
+   "practice": false,
+   "id": "supply-15"
+  },
+  {
+   "kind": "imperative",
+   "side": null,
+   "text": {
+    "hy": "Համոզվել, որ պայմանագիրը չբացառում է բազմակի մատակարարման վաղացումները մատակարարի էական խախտում որպես։",
+    "ru": "Убедиться, что договор не исключает повторные задержки поставки из числа существенных нарушений поставщика.",
+    "en": "Ensure the contract does not exclude repeated delivery delays as a material breach by the supplier."
+   },
+   "address": "233594:art538:p2:pt2",
+   "quote": "բազմիցս խախտվել են ապրանքների մատակարարման ժամկետները:",
+   "practice": false,
+   "id": "supply-16"
+  },
+  {
+   "kind": "imperative",
+   "side": null,
+   "text": {
+    "hy": "Համոզվել, որ պայմանագիրը չբացառում է բազմակի վճարման վաղացումները գնորդի էական խախտում որպես։",
+    "ru": "Убедиться, что договор не исключает повторные задержки оплаты из числа существенных нарушений покупателя.",
+    "en": "Ensure the contract does not exclude repeated payment delays as a material breach by the buyer."
+   },
+   "address": "233594:art538:p3:pt1",
+   "quote": "բազմիցս խախտվել են ապրանքների համար վճարելու ժամկետները:",
+   "practice": false,
+   "id": "supply-17"
+  },
+  {
+   "kind": "imperative",
+   "side": null,
+   "text": {
+    "hy": "Համոզվել, որ պայմանագիրը չբացառում է ապրանքների բազմակի չընտրումը գնորդի էական խախտում որպես։",
+    "ru": "Убедиться, что договор не исключает повторный отказ от приемки товаров из числа существенных нарушений покупателя.",
+    "en": "Ensure the contract does not exclude repeated non-acceptance of goods as a material breach by the buyer."
+   },
+   "address": "233594:art538:p3:pt2",
+   "quote": "ապրանքները բազմիցս չեն ընտրվել:",
+   "practice": false,
+   "id": "supply-18"
+  },
+  {
+   "kind": "imperative",
+   "side": null,
+   "text": {
+    "hy": "Ստուգել, որ պայմանագրում նշված է լուծման կամ փոփոխման ուժի մեջ մտման պահը (ծանուցման ստացման պահից), եթե կողմերը այլք չսահմանել։",
+    "ru": "Проверить, что в договоре указан момент вступления в силу расторжения или изменения (с момента получения уведомления), если стороны не договорились иначе.",
+    "en": "Check that the contract specifies when termination or modification takes effect (upon receipt of notice) unless the parties agree otherwise."
+   },
+   "address": "233594:art538:p5",
+   "quote": "Մատակարարման պայմանագիրը համարվում է փոփոխված կամ լուծված` այդ մասին կողմերից մեկի ծանուցումը մյուս կողմի ստանալու պահից, եթե ծանուցման մեջ նախատեսված չէ կամ կողմերի համաձայնությամբ սահմանված չէ պայմանագրի փոփոխման կամ լուծման այլ ժամկետ:",
+   "practice": false,
+   "id": "supply-19"
   },
   {
    "kind": "imperative",
@@ -142,7 +285,7 @@
    "address": "233594:art372:p1",
    "quote": "Պայմանագրով որոշված տուժանքի տարեկան առավելագույն չափը չի կարող գերազանցել Հայաստանի Հանրապետության կենտրոնական բանկի սահմանած բանկային տոկոսի հաշվարկային դրույքի քառապատիկը, եթե այլ բան նախատեսված չէ օրենքով:",
    "practice": false,
-   "id": "supply-9"
+   "id": "supply-20"
   },
   {
    "kind": "imperative",
@@ -155,7 +298,7 @@
    "address": "233594:art372:p2",
    "quote": "Սույն հոդվածի 1-ին կետով սահմանված պայմանը խախտող համաձայնությունն առ ոչինչ է:",
    "practice": false,
-   "id": "supply-10"
+   "id": "supply-21"
   },
   {
    "kind": "imperative",
@@ -168,7 +311,7 @@
    "address": "233594:art372:p3",
    "quote": "Դատարանը կամ ֆինանսական համակարգի հաշտարարը պարտապանի պահանջով պակասեցնում է վճարման ենթակա կամ վճարված պայմանագրով որոշված տուժանքի չափը, եթե տուժանքն ակնհայտորեն անհամաչափ է պարտավորության խախտման հետևանքներին, և՝",
    "practice": false,
-   "id": "supply-11"
+   "id": "supply-22"
   },
   {
    "kind": "protective",
@@ -181,7 +324,7 @@
    "address": "233594:art524:p4",
    "quote": "չտրամադրելը վերջինիս իրավունք է տալիս հրաժարվել մատակարարման պայմանագիրը կատարելուց",
    "practice": false,
-   "id": "supply-12"
+   "id": "supply-23"
   },
   {
    "kind": "protective",
@@ -194,7 +337,7 @@
    "address": "233594:art535:p1",
    "quote": "գնորդն իրավունք ունի չմատակարարված ապրանքները ձեռք բերել այլ անձանցից",
    "practice": false,
-   "id": "supply-13"
+   "id": "supply-24"
   },
   {
    "kind": "protective",
@@ -207,7 +350,7 @@
    "address": "233594:art531:p2",
    "quote": "մատակարարն իրավունք ունի գնորդից պահանջել վճարելու մատակարարված ապրանքների համար:",
    "practice": false,
-   "id": "supply-14"
+   "id": "supply-25"
   },
   {
    "kind": "protective",
@@ -220,7 +363,7 @@
    "address": "233594:art371:p1",
    "quote": "Պարտատերն իրավունք ունի պահանջել վճարելու օրենքով սահմանված տուժանքը (օրինական տուժանքը), անկախ այն բանից, կողմերի համաձայնությամբ նախատեսվա՞ծ է այն վճարելու պարտականություն, թե՞ ոչ:",
    "practice": false,
-   "id": "supply-15"
+   "id": "supply-26"
   },
   {
    "kind": "protective",
@@ -233,7 +376,7 @@
    "address": "233594:art371:p1",
    "quote": "Պարտատերն իրավունք ունի պահանջել վճարելու օրենքով սահմանված տուժանքը (օրինական տուժանքը), անկախ այն բանից, կողմերի համաձայնությամբ նախատեսվա՞ծ է այն վճարելու պարտականություն, թե՞ ոչ:",
    "practice": false,
-   "id": "supply-16"
+   "id": "supply-27"
   },
   {
    "kind": "protective",
@@ -246,7 +389,7 @@
    "address": null,
    "quote": null,
    "practice": true,
-   "id": "supply-17"
+   "id": "supply-28"
   },
   {
    "kind": "protective",
@@ -259,7 +402,7 @@
    "address": null,
    "quote": null,
    "practice": true,
-   "id": "supply-18"
+   "id": "supply-29"
   },
   {
    "kind": "protective",
@@ -272,7 +415,7 @@
    "address": null,
    "quote": null,
    "practice": true,
-   "id": "supply-19"
+   "id": "supply-30"
   },
   {
    "kind": "protective",
@@ -285,7 +428,7 @@
    "address": null,
    "quote": null,
    "practice": true,
-   "id": "supply-20"
+   "id": "supply-31"
   },
   {
    "kind": "protective",
@@ -298,7 +441,7 @@
    "address": null,
    "quote": null,
    "practice": true,
-   "id": "supply-21"
+   "id": "supply-32"
   },
   {
    "kind": "protective",
@@ -311,12 +454,11 @@
    "address": null,
    "quote": null,
    "practice": true,
-   "id": "supply-22"
+   "id": "supply-33"
   }
  ],
- "dropped": 13,
+ "dropped": 2,
  "dropped_reasons": [
-  "citation: address",
   "citation: quote"
  ],
  "status": "draft",
@@ -324,5 +466,5 @@
  "reviewed_at": null,
  "review_comment": null,
  "generated_by": "nvidia/nemotron-3-ultra-550b-a55b",
- "generated_at": "2026-12-05T19:16:44Z"
+ "generated_at": "2026-12-05T20:28:05Z"
 }

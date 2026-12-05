@@ -28,6 +28,175 @@
  ],
  "items": [
   {
+   "kind": "essential",
+   "side": null,
+   "text": {
+    "hy": "Պայմանագրում պետք է նշված լինի փոխառվող գույքի տեսակը (դրամ կամ տեսակային հատկանիշներով որոշվող այլ գույք) և փոխառուի պարտավորությունը վերադարձնել միևնույն գումարը կամ հավասար քանակի և որակի գույք։",
+    "ru": "В договоре должен быть указан вид передаваемого имущества (деньги или иное вещно-определенное имущество) и обязанность заемщика вернуть ту же сумму или равное количество и качество имущества.",
+    "en": "The contract must specify the type of property lent (money or fungible goods) and the borrower's obligation to return the same amount or equivalent quantity and quality of goods."
+   },
+   "address": "233594:art877:p1",
+   "quote": "Փոխառության պայմանագրով մեկ կողմը (փոխատուն) մյուս կողմի (փոխառուի) սեփականությանն է հանձնում դրամ կամ տեսակային հատկանիշով որոշվող այլ գույք",
+   "practice": false,
+   "id": "loan-1"
+  },
+  {
+   "kind": "essential",
+   "side": null,
+   "text": {
+    "hy": "Ստուգեք, որ վարկային պայմանագրի բոլոր էական պայմանները (առարկա, գումար, տոկոս, ժամկետ և այլն) համաձայնված են:",
+    "ru": "Проверьте, что все существенные условия кредитного договора (предмет, сумма, процент, срок и др.) согласованы:",
+    "en": "Verify that all essential terms of the loan agreement (subject, amount, interest, term, etc.) are agreed upon:"
+   },
+   "address": "233594:art448:p1",
+   "quote": "համաձայնություն է ձեռք բերվել պայմանագրի բոլոր էական պայմանների",
+   "practice": false,
+   "id": "loan-2"
+  },
+  {
+   "kind": "form",
+   "side": null,
+   "text": {
+    "hy": "Պայմանագիրը պարտադիր է գրավոր ձևով կնքել, հակառակ դեպքում այն անվավեր է (առոչինչ)։",
+    "ru": "Договор обязательно должен быть заключен в письменной форме, иначе он недействителен (ничтожен).",
+    "en": "The contract must be in written form; non-compliance renders it void."
+   },
+   "address": "233594:art878:p1",
+   "quote": "Փոխառության պայմանագիրը կնքվում է գրավոր",
+   "practice": false,
+   "id": "loan-3"
+  },
+  {
+   "kind": "form",
+   "side": null,
+   "text": {
+    "hy": "Գրավոր ձևը չպահպանելը հանգեցնում է պայմանագրի անվավերությանը, ապացույցը կարող է լինել ստացականը կամ այլ փաստաթուղթ։",
+    "ru": "Несоблюдение письменной формы влечет недействительность договора, доказательством может служить квитанция или иной документ.",
+    "en": "Failure to observe written form leads to invalidity; evidence may be a receipt or other document proving transfer."
+   },
+   "address": "233594:art878:p3",
+   "quote": "Գրավոր ձևը չպահպանելը հանգեցնում է փոխառության պայմանագրի անվավերության",
+   "practice": false,
+   "id": "loan-4"
+  },
+  {
+   "kind": "form",
+   "side": null,
+   "text": {
+    "hy": "Ապահովեք, որ վարկային պայմանագիրը կնքված է համարվում դրամական միջոցների հանձնման պահից:",
+    "ru": "Убедитесь, что кредитный договор считается заключенным с момента передачи денежных средств:",
+    "en": "Confirm that the loan contract is deemed concluded upon delivery of the money:"
+   },
+   "address": "233594:art449:p2",
+   "quote": "պայմանագիրը կնքված է համարվում համապատասխան գույքը հանձնելու պահից",
+   "practice": false,
+   "id": "loan-5"
+  },
+  {
+   "kind": "form",
+   "side": null,
+   "text": {
+    "hy": "Եթե վարկից ծագող իրավունքները ենթակա են պետական գրանցման, ապա պայմանագիրը կնքված է համարվում գրանցման պահից:",
+    "ru": "Если права, возникающие из займа, подлежат государственной регистрации, договор считается заключенным только при такой регистрации:",
+    "en": "If rights arising from the loan require state registration, the contract is deemed concluded only upon such registration:"
+   },
+   "address": "233594:art449:p3",
+   "quote": "կնքված է համարվում այդ իրավունքի գրանցման պահից",
+   "practice": false,
+   "id": "loan-6"
+  },
+  {
+   "kind": "form",
+   "side": null,
+   "text": {
+    "hy": "Ստուգեք, որ տուժանքի մասին համաձայնությունը գրավոր է, քանի որ տուժանքի մասին मौխիկ համաձայնությունը առոչինք է:",
+    "ru": "Проверьте, что условие о неустойке оформлено в письменной форме, так как устное соглашение о неустойке ничтожно:",
+    "en": "Verify that any penalty clause is in writing, as oral penalty agreements are void:"
+   },
+   "address": "233594:art370:p1",
+   "quote": "Տուժանքի մասին համաձայնությունը պետք է կնքվի գրավոր",
+   "practice": false,
+   "id": "loan-7"
+  },
+  {
+   "kind": "form",
+   "side": null,
+   "text": {
+    "hy": "Վարկային պայմանագրի ձևը համապատասխանում է օրենքի պահանջներին և կողմերի համաձայնությանը, գրավոր ձևը կարող է լինել էլեկտրոնային:",
+    "ru": "Форма кредитного договора соответствует требованиям закона и соглашению сторон; письменная форма может быть электронной:",
+    "en": "Ensure the loan agreement form complies with legal requirements and any agreed form; written form may be electronic:"
+   },
+   "address": "233594:art450:p1",
+   "quote": "կնքվել գործարքները կնքելու համար նախատեսված ցանկացած ձևով",
+   "practice": false,
+   "id": "loan-8"
+  },
+  {
+   "kind": "imperative",
+   "side": null,
+   "text": {
+    "hy": "Տոկոսադրույքն ու հաշվարկման կարգը պայմանագրում հստակ պետք է սահմանվեն, իսկ կնքման պահին տոկոսադրույքը չի կարող գերազանցել ԿԲ-ի բանկային տոկոսի կրկնապատիկը։",
+    "ru": "Процентная ставка и порядок расчета должны быть точно определены в договоре, а на момент заключения ставка не может превышать удвоенный банковский процент ЦБ.",
+    "en": "The interest rate and calculation method must be clearly defined in the contract, and at conclusion the rate cannot exceed double the Central Bank's refinancing rate."
+   },
+   "address": "233594:art879:p1",
+   "quote": "Փոխառության պայմանագրում հստակ պետք է սահմանվեն տոկոսների չափը և հաշվարկման կարգը",
+   "practice": false,
+   "id": "loan-9"
+  },
+  {
+   "kind": "imperative",
+   "side": null,
+   "text": {
+    "hy": "Վկաների ցուցմունքները չհասարակական են փոխառության պայմանագիրը վիճարկելու համար, բացառությամբ խաբեության, բռնության, սպառնալիքի կամ չարամիտ համաձայնության դեպքերի։",
+    "ru": "Показания свидетелей не допускаются для оспаривания договора займа, за исключением случаев мошенничества, насилия, угрозы или злогоумышленного сговора.",
+    "en": "Witness testimony is inadmissible to contest the loan contract, except in cases of fraud, violence, threat, or bad faith collusion."
+   },
+   "address": "233594:art882:p2",
+   "quote": "Վկաների ցուցմունքների միջոցով սույն հոդվածի 1-ին կետով սահմանված հիմքերով փոխառության պայմանագրի վիճարկում չի թույլատրվում",
+   "practice": false,
+   "id": "loan-10"
+  },
+  {
+   "kind": "imperative",
+   "side": null,
+   "text": {
+    "hy": "Անտոկոս փոխառությունը կարող է վերադառնալ վաղաժամկետ, տոկոսով՝ միայն փոխատուի համաձայնությամբ, եթե այլ բան չնախատեսված օրենքով կամ պայմանագրով։",
+    "ru": "Беспроцентный займ может быть возвращен досрочно, с процентами — только с согласия кредитора, если иное не предусмотрено законом или договором.",
+    "en": "An interest-free loan may be repaid early; an interest-bearing loan may be repaid early only with the lender's consent, unless otherwise provided by law or contract."
+   },
+   "address": "233594:art880:p2",
+   "quote": "Տոկոսներով տրամադրված փոխառության գումարը կարող է վաղաժամկետ հետ վերադարձվել միայն փոխատուի համաձայնությամբ",
+   "practice": false,
+   "id": "loan-11"
+  },
+  {
+   "kind": "imperative",
+   "side": null,
+   "text": {
+    "hy": "Ստուգեք, որ պայմանագրում չկա արգելք վերադարձնելու ստացվածը գործարքի անվավերության դեպքում:",
+    "ru": "Проверьте, что договор не исключает обязательства по возврату полученного в случае недействительности; каждая сторона должна вернуть полученное:",
+    "en": "Verify that the contract does not exclude restitution obligations in case of invalidity; each party must return what was received:"
+   },
+   "address": "233594:art304:p2",
+   "quote": "կողմերից յուրաքանչյուրը պարտավոր է մյուս կողմին վերադարձնել գործարքով ամբողջ ստացածը",
+   "practice": false,
+   "id": "loan-12"
+  },
+  {
+   "kind": "imperative",
+   "side": null,
+   "text": {
+    "hy": "Ստուգեք, որ օրինական տուժանքը կիրառվում է օրենքով, անկախ կողմերի համաձայնությունից:",
+    "ru": "Убедитесь, что законовая неустойка применяется по закону независимо от соглашения сторон:",
+    "en": "Confirm that statutory penalty applies by law regardless of whether the parties agreed on a penalty:"
+   },
+   "address": "233594:art371:p1",
+   "quote": "Պարտատերն իրավունք ունի պահանջել վճարելու օրենքով սահմանված տուժանքը",
+   "practice": false,
+   "id": "loan-13"
+  },
+  {
    "kind": "protective",
    "side": "lender",
    "text": {
@@ -35,10 +204,10 @@
     "ru": "При рассроченном возврате нарушение одного платежа дает кредитору право потребовать весь остаток долга с процентами.",
     "en": "In case of installment repayment, breach of one payment entitles the lender to demand the entire remaining amount with accrued interest."
    },
-   "address": null,
-   "quote": null,
-   "practice": true,
-   "id": "loan-1"
+   "address": "233594:art881:p2",
+   "quote": "փոխատուն իրավունք ունի պահանջել վերադարձնելու փոխառության մնացած ամբողջ գումարը` հասանելիք տոկոսների հետ միասին",
+   "practice": false,
+   "id": "loan-14"
   },
   {
    "kind": "protective",
@@ -48,10 +217,10 @@
     "ru": "Если заемщик не исполнит обязательства по обеспечению или обеспечение погибло/ухудшилось не по вине кредитора, последний может потребовать досрочного возврата и процентов.",
     "en": "If the borrower fails to perform security obligations or security is lost/deteriorated not due to lender's fault, the lender may demand early repayment and interest."
    },
-   "address": null,
-   "quote": null,
-   "practice": true,
-   "id": "loan-2"
+   "address": "233594:art883:p1",
+   "quote": "վերջինս իրավունք ունի փոխառուից պահանջել վաղաժամկետ վերադարձնելու փոխառության գումարը և վճարելու հասանելիք տոկոսները",
+   "practice": false,
+   "id": "loan-15"
   },
   {
    "kind": "protective",
@@ -61,10 +230,10 @@
     "ru": "При целевом займе заемщик должен обеспечить контроль кредитора за целевым использованием, нарушение дает право требовать досрочного возврата.",
     "en": "In a purpose loan, the borrower must ensure the lender's control over the use of funds; breach entitles the lender to demand early repayment."
    },
-   "address": null,
-   "quote": null,
-   "practice": true,
-   "id": "loan-3"
+   "address": "233594:art884:p1",
+   "quote": "փոխառուն պարտավոր է ապահովել փոխառության գումարի նպատակային օգտագործման նկատմամբ փոխատուի վերահսկողության հնարավորությունը",
+   "practice": false,
+   "id": "loan-16"
   },
   {
    "kind": "protective",
@@ -74,10 +243,10 @@
     "ru": "Заемщик может оспорить договор, доказав, что не получил деньги или получил меньше — тогда договор считается незаключенным или заключенным за полученную сумму.",
     "en": "The borrower may contest the contract by proving non-receipt or receipt of a lesser amount; the contract is then deemed not concluded or concluded for the received amount."
    },
-   "address": null,
-   "quote": null,
-   "practice": true,
-   "id": "loan-4"
+   "address": "233594:art882:p1",
+   "quote": "Փոխառուն իրավունք ունի վիճարկել փոխառության պայմանագիրը, եթե ապացուցում է, որ ինքը փոխատուից իրականում դրամ կամ այլ գույք չի ստացել",
+   "practice": false,
+   "id": "loan-17"
   },
   {
    "kind": "protective",
@@ -87,10 +256,10 @@
     "ru": "Если заемщик отказывается регистрировать права, возникающие из займа, кредитор может добиться судебного приказа о регистрации:",
     "en": "If the borrower refuses to register rights arising from the loan, the lender can seek a court order for registration:"
    },
-   "address": null,
-   "quote": null,
-   "practice": true,
-   "id": "loan-5"
+   "address": "233594:art302:p2",
+   "quote": "դատարանն իրավունք ունի մյուս կողմի պահանջով վճիռ կայացնել այդ իրավունքների գրանցման մասին",
+   "practice": false,
+   "id": "loan-18"
   },
   {
    "kind": "protective",
@@ -100,10 +269,10 @@
     "ru": "Кредитор при требовании неустойки не обязан доказывать, что ему причинен ущерб:",
     "en": "The lender can claim penalty without proving actual damages:"
    },
-   "address": null,
-   "quote": null,
-   "practice": true,
-   "id": "loan-6"
+   "address": "233594:art369:p1",
+   "quote": "Տուժանք վճարելու պահանջով պարտատերը պարտավոր չէ ապացուցել, որ իրեն վնաս է պատճառվել",
+   "practice": false,
+   "id": "loan-19"
   },
   {
    "kind": "protective",
@@ -113,20 +282,20 @@
     "ru": "Заемщик может обратиться в суд с просьбой уменьшить неустойку, если она явно несоразмерна последствиям нарушения:",
     "en": "The borrower may request court reduction of penalty if it is clearly disproportionate to the breach consequences:"
    },
-   "address": null,
-   "quote": null,
-   "practice": true,
-   "id": "loan-7"
+   "address": "233594:art372:p3",
+   "quote": "Դատարանը կամ ֆինանսական համակարգի հաշտարարը պարտապանի պահանջով պակասեցնում է վճարման ենթակա կամ վճարված պայմանագրով որոշված տուժանքի չափը",
+   "practice": false,
+   "id": "loan-20"
   }
  ],
- "dropped": 17,
+ "dropped": 3,
  "dropped_reasons": [
-  "citation: address"
+  "citation: quote"
  ],
  "status": "draft",
  "reviewed_by": null,
  "reviewed_at": null,
  "review_comment": null,
  "generated_by": "nvidia/nemotron-3-ultra-550b-a55b",
- "generated_at": "2026-12-05T19:54:04Z"
+ "generated_at": "2026-12-05T20:28:05Z"
 }

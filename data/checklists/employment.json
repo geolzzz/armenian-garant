@@ -1,0 +1,367 @@
+{
+ "type": "employment",
+ "title": {
+  "hy": "Աշխատանքային պայմանագիր",
+  "ru": "Трудовой договор",
+  "en": "Employment contract"
+ },
+ "roles": [
+  {
+   "id": "employer",
+   "title": {
+    "hy": "Գործատու",
+    "ru": "Работодатель",
+    "en": "Employer"
+   }
+  },
+  {
+   "id": "employee",
+   "title": {
+    "hy": "Աշխատող",
+    "ru": "Работник",
+    "en": "Employee"
+   }
+  }
+ ],
+ "acts": [
+  227661
+ ],
+ "items": [
+  {
+   "kind": "essential",
+   "side": null,
+   "text": {
+    "hy": "Տնաշխատի պայմանագրում ստուգել, որ սահմանված են գործիքների վճարում, նյութերի ապահովում, արտադրանքի տեղափոխում և աշխատավարձի վճարման կարգը։",
+    "ru": "В договоре с домашним работником проверить, что определены оплата инструментов, обеспечение материалами, передача продукции и порядок выплаты заработной платы.",
+    "en": "In home worker contract, check that tool compensation, material supply, product delivery, and wage payment terms are defined."
+   },
+   "address": "227661:art98:p1",
+   "quote": "Տնաշխատին հումքով, նյութերով և կիսաֆաբրիկատներով ապահովելու կարգը և ժամկետները, տնաշխատին պատկանող նյութերի դիմաց վճարման կարգը, պատրաստի արտադրանքի տեղափոխման, ինչպես նաև աշխատավարձի վճարման կարգն ու ժամկետները սահմանվում են աշխատանքային պայմանագրով։",
+   "practice": false,
+   "id": "employment-1"
+  },
+  {
+   "kind": "essential",
+   "side": null,
+   "text": {
+    "hy": "Համատեղությամբ աշխատանքի պայմանագրում ստուգել, որ նշված է, որ աշխատանքը կատարվում է համատեղությամբ։",
+    "ru": "В договоре о совмещении проверить, что указано, что работа выполняется по совместительству.",
+    "en": "In secondary employment contract, check that it states the work is performed as secondary employment."
+   },
+   "address": "227661:art99:p3",
+   "quote": "Համատեղությամբ աշխատանքի համար կնքվող աշխատանքային պայմանագրում նշվում է, որ աշխատանքը կատարվում է համատեղությամբ։",
+   "practice": false,
+   "id": "employment-2"
+  },
+  {
+   "kind": "form",
+   "side": null,
+   "text": {
+    "hy": "Ստուգել, որ 2027 թվականի հուլիսի 1-ից հետո օտարերկրացիների հետ պայմանագրերը թղթային են, նշված է Հայաստանում գտնվելու ժամկետը, և կնքված պայմանագիրը մուտքագրված է թվային համակարգ։",
+    "ru": "Проверить, что с 1 июля 2027 года договоры с иностранцами в письменной форме, указан срок пребывания в Армении, и заключенный договор внесен в электронную систему.",
+    "en": "Check that from July 1, 2027, contracts with foreigners are in writing, specify the period of stay in Armenia, and are entered into the digital system."
+   },
+   "address": "227661:art95.1:p1",
+   "quote": "2027 թվականի հուլիսի 1-ից հետո օտարերկրացիների հետ աշխատանքային պայմանագրերը կնքվում են թղթային եղանակով",
+   "practice": false,
+   "id": "employment-3"
+  },
+  {
+   "kind": "form",
+   "side": null,
+   "text": {
+    "hy": "Ստուգել, որ պայմանագրում նախատեսված է կողմերի համաձայնությամբ լուծման գրավոր կարգ՝ առաջարկ, 7-օրյա ընդունում և գրավոր համաձայնագիր:",
+    "ru": "Проверить, что договор предусматривает письменную процедуру расторжения по соглашению сторон: предложение, 7-дневное принятие и письменное соглашение:",
+    "en": "Check that the contract provides a written procedure for mutual termination: proposal, 7-day acceptance, and written agreement:"
+   },
+   "address": "227661:art110:p1",
+   "quote": "Կողմերի համաձայնությամբ աշխատանքային պայմանագիրը լուծելիս աշխատանքային պայմանագրի մի կողմը գրավոր ձևով առաջարկում է մյուս կողմին լուծելու պայմանագիրը",
+   "practice": false,
+   "id": "employment-4"
+  },
+  {
+   "kind": "form",
+   "side": "employer",
+   "text": {
+    "hy": "Հաստատել, որ գործատուի կողմից լուծման դեպքում անհրաժեշտ է անհատական իրավական ակտ:",
+    "ru": "Убедиться, что при расторжении работодателем требуется индивидуальный правовой акт:",
+    "en": "Confirm that employer's termination requires an individual legal act:"
+   },
+   "address": "227661:art109:p2",
+   "quote": "աշխատողին աշխատանքից ազատելը ձևակերպվում է գործատուի ընդունած անհատական իրավական ակտով,",
+   "practice": false,
+   "id": "employment-5"
+  },
+  {
+   "kind": "imperative",
+   "side": null,
+   "text": {
+    "hy": "Ստուգել, որ պայմանագրում չկա կlausուլա, որը պահանջում է օրենքով նախատեսված չլինող փաստաթղթեր։",
+    "ru": "Проверить, что в договоре нет условия, требующего документы, не предусмотренные законом.",
+    "en": "Check that the contract does not require documents not provided for by law."
+   },
+   "address": "227661:art89:p2",
+   "quote": "Աշխատանքի ընդունելիս արգելվում է պահանջել այնպիսի փաստաթղթեր, որոնք նախատեսված չեն օրենքով կամ այլ նորմատիվ իրավական ակտերով։",
+   "practice": false,
+   "id": "employment-6"
+  },
+  {
+   "kind": "imperative",
+   "side": null,
+   "text": {
+    "hy": "Ստուգել, որ փորձաշրջանի պայմանները ներառված են աշխատանքային պայմանագրում։",
+    "ru": "Проверить, что условия испытательного срока включены в трудовой договор.",
+    "en": "Check that probation terms are included in the employment contract."
+   },
+   "address": "227661:art91:p1",
+   "quote": "Փորձաշրջանի մասին պայմանները պետք է սահմանվեն աշխատանքային պայմանագրով։",
+   "practice": false,
+   "id": "employment-7"
+  },
+  {
+   "kind": "imperative",
+   "side": null,
+   "text": {
+    "hy": "Ստուգել, որ փորձաշրջանի ժամանակ աշխատողը պահպանում է բոլոր իրավունքները և պարտականությունները։",
+    "ru": "Проверить, что в период испытания работник сохраняет все права и обязанности.",
+    "en": "Check that during probation the employee retains all rights and duties."
+   },
+   "address": "227661:art91:p2",
+   "quote": "Փորձաշրջանի ընթացքում աշխատողն ունի բոլոր իրավունքները և կրում է բոլոր պարտականությունները",
+   "practice": false,
+   "id": "employment-8"
+  },
+  {
+   "kind": "imperative",
+   "side": null,
+   "text": {
+    "hy": "Ստուգել, որ փորձաշրջանի տևողությունը չգերազանցի 3 ամիս (կամ 12 ամիս օրենքով նախատեսված դեպքերում)։",
+    "ru": "Проверить, что продолжительность испытательного срока не превышает 3 месяцев (или 12 месяцев в случаях, предусмотренных законом).",
+    "en": "Check that probation period does not exceed 3 months (or 12 months in cases provided by law)."
+   },
+   "address": "227661:art92:p1",
+   "quote": "Փորձաշրջանի ժամկետը չի կարող երեք ամսից ավելի լինել, բացառությամբ սույն հոդվածի 2-րդ մասով նախատեսված դեպքերի։",
+   "practice": false,
+   "id": "employment-9"
+  },
+  {
+   "kind": "imperative",
+   "side": null,
+   "text": {
+    "hy": "Ստուգել, որ փորձաշրջանի ժամկետից välja են մնացել աշխատողի բացակայությունների ժամանակահատվածները։",
+    "ru": "Проверить, что из срока испытания исключены периоды отсутствия работника.",
+    "en": "Check that periods of employee absence are excluded from the probation period."
+   },
+   "address": "227661:art92:p3",
+   "quote": "Փորձաշրջանի համար սահմանված ժամկետում չեն ներառվում աշխատանքից աշխատողի բացակայության հետևյալ ժամանակահատվածները։",
+   "practice": false,
+   "id": "employment-10"
+  },
+  {
+   "kind": "imperative",
+   "side": null,
+   "text": {
+    "hy": "Ստուգել, որ որոշակի ժամկետով պայմանագիրը կնքված է միայն օրենսգրքով նախատեսված դեպքերում, և կրկին կնքման դեպքում (մեկ ամսից քիչ ընդհատում) համարվում է անորոշ ժամկետով։",
+    "ru": "Проверить, что срочный договор заключен только в предусмотренных кодексом случаях, и при повторном заключении (перерыв менее месяца) считается бессрочным.",
+    "en": "Check that fixed-term contract is only in cases provided by the Code, and re-employment with break less than one month is deemed indefinite."
+   },
+   "address": "227661:art95:p1",
+   "quote": "Որոշակի ժամկետով աշխատանքային պայմանագիր է կնքվում, եթե աշխատանքային հարաբերությունները չեն կարող որոշվել անորոշ ժամկետով",
+   "practice": false,
+   "id": "employment-11"
+  },
+  {
+   "kind": "imperative",
+   "side": "employee",
+   "text": {
+    "hy": "Հաստատել, որ որոշակի ժամկետով պայմանագրի լրացման դեպքում գործատուն պարտավոր է ծանուցել 10 օր առաջ և վճարել տուժանք, եթե չպահպանում է ժամկետը:",
+    "ru": "Убедиться, что при истечении срока фиксированного договора работодатель обязан уведомить за 10 дней и выплатить компенсацию, если срок не соблюден:",
+    "en": "Confirm that for fixed-term contract expiry the employer must give 10 days' notice and pay severance if notice period not observed:"
+   },
+   "address": "227661:art111:p2",
+   "quote": "Գործատուն կարող է ժամկետը լրանալու պատճառով լուծել որոշակի ժամկետով կնքված աշխատանքային պայմանագիրը` այդ մասին գրավոր ծանուցելով աշխատողին առնվազն տասն օր առաջ",
+   "practice": false,
+   "id": "employment-12"
+  },
+  {
+   "kind": "protective",
+   "side": "employee",
+   "text": {
+    "hy": "Հաստատել, որ աշխատողը կարող է հետ վերցնել հրաժարականը 3 աշխատանքային օրում՝ առանց գործատուի համաձայնության:",
+    "ru": "Убедиться, что работник может отозвать уведомление об увольнении в течение 3 рабочих дней без согласия работодателя:",
+    "en": "Confirm that the employee may withdraw resignation within 3 working days without employer consent:"
+   },
+   "address": "227661:art112:p3",
+   "quote": "Աշխատողն իրավունք ունի աշխատանքային պայմանագրի լուծման մասին ծանուցումը հետ վերցնելու ոչ ուշ, քան այն ներկայացվելու օրվանից հետո` երեք աշխատանքային օրվա ընթացքում",
+   "practice": false,
+   "id": "employment-13"
+  },
+  {
+   "kind": "protective",
+   "side": "employer",
+   "text": {
+    "hy": "Հաստատել, որ գործատուն կարող է պահանջել տուժանք, եթե աշխատողը չպահպանում է նախազգուշացման ժամկետը և գործատուն հակադրվում է:",
+    "ru": "Убедиться, что работодатель может требовать компенсацию, если работник не соблюдает срок уведомления и работодатель возражает:",
+    "en": "Confirm that the employer may claim compensation if the employee fails to observe the notice period and the employer objects:"
+   },
+   "address": "227661:art112:p2.2",
+   "quote": "աշխատողը պարտավոր է գործատուին վճարել տուժանք` ծանուցման յուրաքանչյուր ժամկետանց օրվա համար՝ միջին օրական աշխատավարձի չափով, բայց ոչ ավելի, քան միջին ամսական աշխատավարձը:",
+   "practice": false,
+   "id": "employment-14"
+  },
+  {
+   "kind": "protective",
+   "side": "employee",
+   "text": {
+    "hy": "Հաստատել, որ վերջին աշխատանքային օրը սահմանվում է օրենսգրքով՝ գործատուի ակտով, ոչ թե proizволով:",
+    "ru": "Убедиться, что последний рабочий день определяется законом — актом работодателя, а не произвольно:",
+    "en": "Confirm that the last working day is determined by law via employer's act, not arbitrarily:"
+   },
+   "address": "227661:art109:p3",
+   "quote": "Աշխատողի վերջին աշխատանքային օր է համարվում՝",
+   "practice": false,
+   "id": "employment-15"
+  },
+  {
+   "kind": "protective",
+   "side": "employee",
+   "text": {
+    "hy": "Ստուգել, որ գործատուն աշխատանքի սկզբնից առաջ ծանոթացրել է աշխատողը աշխատանքի պայմաններին, կոլեկտիվ պայմանագրին և ներքին կանոնադրությանը։",
+    "ru": "Проверить, что работодатель до начала работы ознакомил работника с условиями труда, коллективным договором и локальными нормативными актами.",
+    "en": "Verify the employer familiarized the employee with working conditions, collective agreement, and internal rules before work commencement."
+   },
+   "address": null,
+   "quote": null,
+   "practice": true,
+   "id": "employment-16"
+  },
+  {
+   "kind": "protective",
+   "side": "employer",
+   "text": {
+    "hy": "Համոզվել, որ պայմանագրում նշված է աշխատողի պարտավորությունը սկսել աշխատանку նշված օրը, իսկ անհարգելի չներկայանալը՝ լուծման հիմք։",
+    "ru": "Убедиться, что договор фиксирует обязанность работника приступить к работе в указанный день, а неявка без уважительной причины — основание для расторжения.",
+    "en": "Confirm the contract states the employee's duty to start work on the specified day, and unexcused absence is grounds for termination."
+   },
+   "address": null,
+   "quote": null,
+   "practice": true,
+   "id": "employment-17"
+  },
+  {
+   "kind": "protective",
+   "side": "employee",
+   "text": {
+    "hy": "Համոզվել, որ պայմանագրում կան օրենսդրությամբ նախատեսված հավելումներ, հավելավճարներ և լրավճարներ՝ հոդված 84-ի 1-ին մասի 8.1 կետով։",
+    "ru": "Убедиться, что в договоре предусмотрены законом установленные надбавки, доплаты и премии согласно п. 8.1 ч. 1 ст. 84.",
+    "en": "Ensure the contract includes statutory supplements, additional payments, and bonuses per Article 84(1) item 8.1."
+   },
+   "address": null,
+   "quote": null,
+   "practice": true,
+   "id": "employment-18"
+  },
+  {
+   "kind": "protective",
+   "side": "employee",
+   "text": {
+    "hy": "Ստուգեք, որ պայմանագրում չնախատեսվի աշխատողի տեղափոխում առողջական վիճակին հակացուցված աշխատանքի։",
+    "ru": "Проверьте, что договор не предусматривает перевода работника на работу, противопоказанную его состоянием здоровья.",
+    "en": "Verify the contract does not allow transfer of the employee to work contraindicated by their health condition."
+   },
+   "address": null,
+   "quote": null,
+   "practice": true,
+   "id": "employment-19"
+  },
+  {
+   "kind": "protective",
+   "side": "employee",
+   "text": {
+    "hy": "Համոզվել, որ հեռավար աշխատանքի կարգը, սարքավորությունը և ծախսերի փոխհատուցումը սահմանված են կոլեկտիվ պայմանագրով, ներքին կանոններով կամ գրավոր համաձայնությամբ:",
+    "ru": "Убедиться, что порядок удаленной работы, оборудование и возмещение расходов определены коллективным договором, локальными актами или письменным соглашением.",
+    "en": "Ensure remote work procedure, equipment, and expense reimbursement are set by collective agreement, internal rules, or written agreement."
+   },
+   "address": null,
+   "quote": null,
+   "practice": true,
+   "id": "employment-20"
+  },
+  {
+   "kind": "protective",
+   "side": "employer",
+   "text": {
+    "hy": "Ներառել կլաուզու, որ աշխատողը պետք է ապահովի աշխատանքի որակին ու հասանելիությունը հեռավար աշխատանքի ժամանակ:",
+    "ru": "Включить условие, что работник должен обеспечивать качество работы и доступность во время удаленной работы.",
+    "en": "Include a clause requiring the employee to maintain work quality and availability during remote work."
+   },
+   "address": null,
+   "quote": null,
+   "practice": true,
+   "id": "employment-21"
+  },
+  {
+   "kind": "protective",
+   "side": "employee",
+   "text": {
+    "hy": "Ստուգել, որ պարապուրդի ժամանակ այլ աշխատանքի փոխադրումը հնարավոր է միայն աշխատողի գրավոր համաձայնությամբ:",
+    "ru": "Проверить, что перевод на другую работу во время простоя возможен только с письменным согласием работника.",
+    "en": "Verify that transfer to other work during downtime requires employee's written consent."
+   },
+   "address": null,
+   "quote": null,
+   "practice": true,
+   "id": "employment-22"
+  },
+  {
+   "kind": "protective",
+   "side": "employee",
+   "text": {
+    "hy": "Հաստատել, որ պայմանագրը չի հրաժարվում աշխատողի իրավունքից պահանջել վնասների հատուցում անհիմն աշխատանքի չթույլատրման դեպքում:",
+    "ru": "Убедиться, что договор не лишает работника права требовать компенсацию ущерба при необоснованном недопущении к работе.",
+    "en": "Confirm the contract does not waive employee's right to claim damages for unlawful refusal to allow work."
+   },
+   "address": null,
+   "quote": null,
+   "practice": true,
+   "id": "employment-23"
+  },
+  {
+   "kind": "protective",
+   "side": "employee",
+   "text": {
+    "hy": "Ստուգել, որ աշխատողը կարող է լուծել պայմանագիրը 5 օր առաջ հիվանդության, վնասի կամ գործատուի խախտման դեպքում:",
+    "ru": "Проверить, что работник может расторгнуть договор за 5 дней при болезни, травме или нарушении работодателем:",
+    "en": "Verify that the employee may terminate with 5 days' notice for health, injury, or employer breach:"
+   },
+   "address": null,
+   "quote": null,
+   "practice": true,
+   "id": "employment-24"
+  },
+  {
+   "kind": "protective",
+   "side": "employee",
+   "text": {
+    "hy": "Պայմանագրում պետք է նշվի կրճատման դեպքում նախապատվության իրավունքը նախկին զինծառայողների և զոհված զինծառայողի ընտանիքի անդամների համար։",
+    "ru": "В договоре должно быть указано преимущественное право на сохранение работы при сокращении для бывших военнослужащих и членов семей погибших военнослужащих.",
+    "en": "The contract should specify the priority retention right in redundancy for former servicemen and family members of deceased servicemen."
+   },
+   "address": null,
+   "quote": null,
+   "practice": true,
+   "id": "employment-25"
+  }
+ ],
+ "dropped": 44,
+ "dropped_reasons": [
+  "citation: address",
+  "citation: quote"
+ ],
+ "status": "draft",
+ "reviewed_by": null,
+ "reviewed_at": null,
+ "review_comment": null,
+ "generated_by": "nvidia/nemotron-3-ultra-550b-a55b",
+ "generated_at": "2026-12-05T20:27:36Z"
+}

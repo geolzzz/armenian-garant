@@ -28,6 +28,214 @@
  ],
  "items": [
   {
+   "kind": "essential",
+   "side": null,
+   "text": {
+    "hy": "Զգուշացնել, որ պայմանագրում նշված է գործակալի վարձատրության չափը և վճարման կարգը։",
+    "ru": "Убедиться, что в договоре указан размер и порядок выплаты вознаграждения агенту.",
+    "en": "Ensure the contract specifies the amount and payment procedure of the agent's remuneration."
+   },
+   "address": "233594:art807:p1",
+   "quote": "Պրինցիպալը պարտավոր է գործակալության պայմանագրում սահմանված չափով և կարգով վարձատրել գործակալին",
+   "practice": false,
+   "id": "agency-1"
+  },
+  {
+   "kind": "form",
+   "side": null,
+   "text": {
+    "hy": "Ստուգել, որ գործակալության պայմանագիրը գրավոր ձևով է կնքված։",
+    "ru": "Проверить, что агентский договор заключен в письменной форме.",
+    "en": "Check that the agency agreement is concluded in writing."
+   },
+   "address": "233594:art806:p2",
+   "quote": "Գործակալության պայմանագիրը կնքվում է գրավոր",
+   "practice": false,
+   "id": "agency-2"
+  },
+  {
+   "kind": "form",
+   "side": null,
+   "text": {
+    "hy": "Ստուգել, որ գործակալության պայմանագիրը գրավոր է, եթե կողմերը իրավաբանական անձեր են:",
+    "ru": "Проверить, что агентский договор в письменной форме, если стороны — юридические лица:",
+    "en": "Verify that the agency agreement is in writing if the parties are legal entities:"
+   },
+   "address": "233594:art297:p1:pt1",
+   "quote": "իրավաբանական անձանց` միմյանց միջև և քաղաքացիների հետ գործարքները",
+   "practice": false,
+   "id": "agency-3"
+  },
+  {
+   "kind": "form",
+   "side": null,
+   "text": {
+    "hy": "Ստուգել, որ քաղաքացիների միջև կնքված գործակալության պայմանագիրը գրավոր է, եթե գումարը գերազանցում է աշխատավարձի նվազագույն չափի 10-բազմիկը:",
+    "ru": "Проверить, что агентский договор между гражданами в письменной форме, если сумма превышает 10-кратный минимальный размер заработной платы:",
+    "en": "Verify that an agency agreement between individuals is in writing if the amount exceeds 10 times the minimum wage:"
+   },
+   "address": "233594:art297:p1:pt2",
+   "quote": "քաղաքացիների միջև աշխատավարձի սահմանված նվազագույն չափի քսանապատիկ գումարը գերազանցող, իսկ օրենքով նախատեսված դեպքերում` անկախ գումարի չափից, գործարքները",
+   "practice": false,
+   "id": "agency-4"
+  },
+  {
+   "kind": "form",
+   "side": null,
+   "text": {
+    "hy": "Ստուգել, որ եթե կողմերը համաձայնել են հատուկ ձև, պայմանագիրը համարվում է կնքված միայն այդ ձևի տալուց հետո:",
+    "ru": "Проверить, что если стороны согласовали особую форму, договор считается заключенным только после соблюдения этой формы:",
+    "en": "Check that if the parties agreed on a specific form, the contract is deemed concluded only after that form is observed:"
+   },
+   "address": "233594:art450:p2",
+   "quote": "Եթե կողմերը պայմանավորվել են պայմանագիրը կնքել որոշակի ձևով, ապա այն կնքված է համարվում դրան պայմանավորված ձև տալուց հետո, թեկուզև պայմանագրի տվյալ տեսակի համար այդ ձևը օրենքով չի պահանջվում",
+   "practice": false,
+   "id": "agency-5"
+  },
+  {
+   "kind": "imperative",
+   "side": null,
+   "text": {
+    "hy": "Արժանել, որ պայմանագրում չկան գործակալի مشترի կատեգորիաներ կամ տարածքներ սահմանափակող կլաուզուլեր, քանի որ դրանք վավեր չեն։",
+    "ru": "Исключить условия, ограничивающие агента определенными категориями клиентов или территориями, так как они недействительны.",
+    "en": "Exclude clauses restricting the agent to specific customer categories or territories, as they are void."
+   },
+   "address": "233594:art808:p3",
+   "quote": "Գործակալության պայմանագրի պայմանները, որոնց ուժով գործակալն իրավունք ունի ապրանքներ վաճառել, աշխատանքներ կատարել կամ ծառայություններ մատուցել բացառապես որոշակի կատեգորիայի գնորդներին (պատվիրատուներին) կամ պայմանագրով սահմանված տարածքում գտնվելու կամ բնակության վայր ունեցող գնորդներին (պատվիրատուներին), առոչինչ են",
+   "practice": false,
+   "id": "agency-6"
+  },
+  {
+   "kind": "imperative",
+   "side": null,
+   "text": {
+    "hy": "Համոզվել, որ պայմանագիրը չպորձում է չեղարկել օրենսգրքի՝ երրորդ անձների շահերը պաշտպանող անհաղթական կանոնը՝ գործակալի լիազորությունների մասին։",
+    "ru": "Убедиться, что договор не пытается обойти императивное правило защиты третьих лиц в отношении полномочий агента.",
+    "en": "Ensure the contract does not attempt to override the statutory protection of third parties regarding the agent's authority."
+   },
+   "address": "233594:art806:p3",
+   "quote": "պրինցիպալն իրավունք չունի երրորդ անձանց հետ հարաբերություններում վկայակոչել գործակալի մոտ պատշաճ լիազորությունների բացակայությունը, եթե չի ապացուցում, որ երրորդ անձը գիտեր կամ պետք է իմանար գործակալի լիազորությունների սահմանափակման մասին:",
+   "practice": false,
+   "id": "agency-7"
+  },
+  {
+   "kind": "imperative",
+   "side": null,
+   "text": {
+    "hy": "Արժանել, որ պայմանագիրը չբացառում է օրենսգրքով նախատեսված դադարման հիմքերը՝ գործակալի մահվան, անգործունակության կամ անհայտ բացակայող ճանաչման դեպքում։",
+    "ru": "Исключить возможность отказаться от законных оснований прекращения договора при смерти, недееспособности или признании агента безвестно отсутствующим.",
+    "en": "Exclude any waiver of statutory termination grounds such as the agent's death, incapacity, or declaration as missing."
+   },
+   "address": "233594:art811:p1:pt2",
+   "quote": "գործակալի մահվան, նրան անգործունակ, սահմանափակ գործունակ կամ անհայտ բացակայող ճանաչելու",
+   "practice": false,
+   "id": "agency-8"
+  },
+  {
+   "kind": "imperative",
+   "side": null,
+   "text": {
+    "hy": "Արժանել, որ պայմանագիրը չբացառում է գործակալի սնանկ ճանաչման դեպքում դադարման հիմքը։",
+    "ru": "Исключить возможность отказаться от основания прекращения договора при объявлении агента банкротом.",
+    "en": "Exclude any waiver of the termination ground upon the agent's bankruptcy."
+   },
+   "address": "233594:art811:p1:pt3",
+   "quote": "գործակալին սնանկ ճանաչելու:",
+   "practice": false,
+   "id": "agency-9"
+  },
+  {
+   "kind": "imperative",
+   "side": null,
+   "text": {
+    "hy": "Համոզվել, որ պայմանագիրը չսահմանափակում է կողմերի իրավունքը մեկ կողմի հրաժարվելը կատարելուց, եթե ժամկետը չնշված է։",
+    "ru": "Убедиться, что договор не ограничивает право сторон отказаться от исполнения, если срок не определен.",
+    "en": "Confirm the contract does not restrict either party's right to withdraw if no term is fixed."
+   },
+   "address": "233594:art811:p1:pt1",
+   "quote": "պայմանագիրը կատարելուց կողմերից որևէ մեկի հրաժարվելու, եթե այն կնքվել է առանց ավարտի ժամկետը որոշելու",
+   "practice": false,
+   "id": "agency-10"
+  },
+  {
+   "kind": "imperative",
+   "side": null,
+   "text": {
+    "hy": "Ստուգել, որ տուժանքի (ժարangers) պայմանը գրավոր է, հակառակ դեպքում այն անվավեր է:",
+    "ru": "Проверить, что условие о неустойке (штрафе) в письменной форме, иначе оно недействительно:",
+    "en": "Verify that any penalty clause is in writing, otherwise it is invalid:"
+   },
+   "address": "233594:art370:p1",
+   "quote": "Տուժանքի մասին համաձայնությունը պետք է կնքվի գրավոր` անկախ հիմնական պարտավորության ձևից: Գրավոր ձևը չպահպանելը հանգեցնում է տուժանքի մասին համաձայնության անվավերության",
+   "practice": false,
+   "id": "agency-11"
+  },
+  {
+   "kind": "imperative",
+   "side": null,
+   "text": {
+    "hy": "Հաշվի առնել, որ օրինական տուժանքը կիրառվում է նույնիսկ պայմանագրով չնախատեսված լինելու դեպքում, և դրանից չհրաժարվել է:",
+    "ru": "Учесть, что законная неустойка применяется даже если не предусмотрена договором, и от неё нельзя отказаться:",
+    "en": "Note that statutory penalty applies even if not provided in the contract, and cannot be waived:"
+   },
+   "address": "233594:art371:p1",
+   "quote": "Պարտատերն իրավունք ունի պահանջել վճարելու օրենքով սահմանված տուժանքը (օրինական տուժանքը), անկախ այն բանից, կողմերի համաձայնությամբ նախատեսվա՞ծ է այն վճարելու պարտականություն, թե՞ ոչ",
+   "practice": false,
+   "id": "agency-12"
+  },
+  {
+   "kind": "imperative",
+   "side": null,
+   "text": {
+    "hy": "Հաստատել, որ եթե օրենքով կամ կողմերի համաձայնությամբ պահանջվում է նոտարական վավերացում, annak բացակայությունը վավերացնում է պայմանագրին:",
+    "ru": "Убедиться, что если законом или соглашением сторон требуется нотариальное удостоверение, его отсутствие делает договор недействительным:",
+    "en": "Confirm that if notarization is required by law or party agreement, its absence renders the contract void:"
+   },
+   "address": "233594:art300:p1",
+   "quote": "Գործարքի նոտարական ձևը չպահպանելը հանգեցնում է գործարքի անվավերության: Նման գործարքն առոչինչ է",
+   "practice": false,
+   "id": "agency-13"
+  },
+  {
+   "kind": "imperative",
+   "side": null,
+   "text": {
+    "hy": "Հաշվի առնել, որ իրավունքների պետական գրանցման պահանջը չպահպանելը հանգեցնում է պայմանագրի անվավերությանը:",
+    "ru": "Учесть, что несоблюдение требования государственной регистрации прав ведет к недействительности договора:",
+    "en": "Note that failure to comply with state registration of rights results in contract invalidity:"
+   },
+   "address": "233594:art302:p1",
+   "quote": "Գործարքներից ծագող իրավունքների պետական գրանցման պահանջը չպահպանելը հանգեցնում է դրա անվավերության: Նման գործարքն առոչինչ է",
+   "practice": false,
+   "id": "agency-14"
+  },
+  {
+   "kind": "imperative",
+   "side": null,
+   "text": {
+    "hy": "Ստուգել, որ պայմանագրում տուժանքի տարեկան առավելագույն չափը չգերազանցի ԿԲ հաշվարկային դրույքի քառապատիկը, իսկ բոլոր տուժանքների գումարը՝ պարտքի հիմնական գումարը։",
+    "ru": "Проверить, что в договоре годовой максимальный размер неустойки не превышает учетной ставки ЦБ в четырехкратном размере, а сумма всех неустоек — основную сумму долга.",
+    "en": "Check that the contract's maximum annual penalty rate does not exceed four times the Central Bank's refinancing rate, and that the total penalties do not exceed the principal debt amount."
+   },
+   "address": "233594:art372:p1",
+   "quote": "Պայմանագրով որոշված տուժանքի տարեկան առավելագույն չափը չի կարող գերազանցել Հայաստանի Հանրապետության կենտրոնական բանկի սահմանած բանկային տոկոսի հաշվարկային դրույքի քառապատիկը, եթե այլ բան նախատեսված չէ օրենքով: Պայմանագրով որոշված բոլոր տուժանքների հանրագումարի չափը չի կարող գերազանցել տվյալ պահին առկա պարտքի հիմնական գումարը:",
+   "practice": false,
+   "id": "agency-15"
+  },
+  {
+   "kind": "imperative",
+   "side": null,
+   "text": {
+    "hy": "Հաստատել, որ պայմանագրում չկա տուժանքի առավելագույն չափի սահմանը խախտող պայման, քանի որ այն առ ոչինչ է։",
+    "ru": "Убедиться, что в договоре нет условия, нарушающего лимит максимального размера неустойки, так как оно ничтожно.",
+    "en": "Ensure the contract contains no term violating the maximum penalty limit, as such term is void."
+   },
+   "address": "233594:art372:p2",
+   "quote": "Սույն հոդվածի 1-ին կետով սահմանված պայմանը խախտող համաձայնությունն առ ոչինչ է:",
+   "practice": false,
+   "id": "agency-16"
+  },
+  {
    "kind": "protective",
    "side": "agent",
    "text": {
@@ -35,10 +243,10 @@
     "ru": "Предусмотреть, что принципал обязан выплатить вознаграждение в течение недели после представления агентом отчета, если иное не согласовано.",
     "en": "Provide that the principal must pay remuneration within one week after the agent submits accounts, unless otherwise agreed."
    },
-   "address": null,
-   "quote": null,
-   "practice": true,
-   "id": "agency-1"
+   "address": "233594:art807:p2",
+   "quote": "պրինցիպալը պարտավոր է գործակալի կողմից անցած ժամանակահատվածի մասին հաշվետվությունը ներկայացնելու օրվանից մեկ շաբաթվա ընթացքում վճարել վարձատրությունը,",
+   "practice": false,
+   "id": "agency-17"
   },
   {
    "kind": "protective",
@@ -48,10 +256,10 @@
     "ru": "Предусмотреть, что отчет считается принятым, если принципал не выразил возражений в течение трех дней, если иное не согласовано.",
     "en": "Provide that accounts are deemed accepted if the principal does not object within three days, unless otherwise agreed."
    },
-   "address": null,
-   "quote": null,
-   "practice": true,
-   "id": "agency-2"
+   "address": "233594:art809:p3",
+   "quote": "Հակառակ դեպքում` հաշվետվությունը համարվում է ընդունված, եթե այլ բան նախատեսված չէ գործակալության պայմանագրով",
+   "practice": false,
+   "id": "agency-18"
   },
   {
    "kind": "protective",
@@ -61,10 +269,10 @@
     "ru": "Требовать, чтобы агент прилагал к отчету подтверждения расходов, совершенных за счет принципала.",
     "en": "Require the agent to attach evidence of expenses incurred on the principal's account to the accounts."
    },
-   "address": null,
-   "quote": null,
-   "practice": true,
-   "id": "agency-3"
+   "address": "233594:art809:p2",
+   "quote": "Գործակալի հաշվետվությանը պետք է կցվեն գործակալի կողմից պրինցիպալի հաշվին կատարված ծախսերի անհրաժեշտ ապացույցներ,",
+   "practice": false,
+   "id": "agency-19"
   },
   {
    "kind": "protective",
@@ -74,10 +282,10 @@
     "ru": "Убедиться, что договор предусматривает ответственность агента за действия субагента.",
     "en": "Confirm the contract stipulates the agent's liability for the sub-agent's actions."
    },
-   "address": null,
-   "quote": null,
-   "practice": true,
-   "id": "agency-4"
+   "address": "233594:art810:p1",
+   "quote": "Գործակալը պայմանագիրը կատարելու նպատակներով կարող է ենթագործակալության պայմանագիր կնքել այլ անձի հետ` մնալով պատասխանատու պրինցիպալի հանդեպ վերջինիս գործողությունների համար",
+   "practice": false,
+   "id": "agency-20"
   },
   {
    "kind": "protective",
@@ -87,10 +295,10 @@
     "ru": "Проверить, что договор предусматривает неустойку за неисполнение или ненадлежащее исполнение агентом, или применяется законная неустойка:",
     "en": "Check that the contract provides a penalty for the agent's non-performance or improper performance, or that statutory penalty applies:"
    },
-   "address": null,
-   "quote": null,
-   "practice": true,
-   "id": "agency-5"
+   "address": "233594:art369:p1",
+   "quote": "Տուժանք (տուգանք, տույժ) է համարվում օրենքով կամ պայմանագրով որոշված այն դրամական գումարը, որը պարտապանը պարտավոր է վճարել պարտատիրոջը` պարտավորությունը չկատարելու կամ անպատշաճ կատարելու դեպքում` ներառյալ կատարման կետանցի դեպքում",
+   "practice": false,
+   "id": "agency-21"
   },
   {
    "kind": "protective",
@@ -100,10 +308,10 @@
     "ru": "Проверить, что договор не исключает право суда или арбитража уменьшить неустойку, если она явно несоразмерна и должник относится к защищенным категориям (выгодоприобретатель по закону о компенсации ущерба военнослужащим, наследники социально незащищенных семей, случай непреодолимой силы).",
     "en": "Check that the contract does not exclude the court's or arbitrator's power to reduce the penalty if it is clearly disproportionate and the debtor belongs to a protected category (beneficiary under law for servicemen damages, heirs of socially vulnerable families, or force majeure case)."
    },
-   "address": null,
-   "quote": null,
-   "practice": true,
-   "id": "agency-6"
+   "address": "233594:art372:p3",
+   "quote": "Դատարանը կամ ֆինանսական համակարգի հաշտարարը պարտապանի պահանջով պակասեցնում է վճարման ենթակա կամ վճարված պայմանագրով որոշված տուժանքի չափը, եթե տուժանքն ակնհայտորեն անհամաչափ է պարտավորության խախտման հետևանքներին, և՝",
+   "practice": false,
+   "id": "agency-22"
   },
   {
    "kind": "protective",
@@ -113,20 +321,20 @@
     "ru": "Убедиться, что договор предусматривает порядок пересчета и возврата неустойки по решению суда или арбитража в случае ее уменьшения.",
     "en": "Ensure the contract provides for recalculation and refund of the penalty upon a court or arbitrator decision reducing it."
    },
-   "address": null,
-   "quote": null,
-   "practice": true,
-   "id": "agency-7"
+   "address": "233594:art372:p4",
+   "quote": "Դատարանի կամ ֆինանսական համակարգի հաշտարարի կողմից տուժանքը պակասեցնելու դեպքում պարտատերը պարտապանի դիմումի հիման վրա դատական ակտի օրինական ուժի մեջ մտնելու կամ ֆինանսական համակարգի հաշտարարի որոշումը պարտադիր դառնալու պահից կատարում է վերահաշվարկ, իսկ տուժանքը վճարված լինելու դեպքում պարտապանին վերադարձնում է վճարված տուժանքի պակասեցված չափին համապատասխան գումար:",
+   "practice": false,
+   "id": "agency-23"
   }
  ],
- "dropped": 20,
+ "dropped": 4,
  "dropped_reasons": [
-  "citation: address"
+  "citation: quote"
  ],
  "status": "draft",
  "reviewed_by": null,
  "reviewed_at": null,
  "review_comment": null,
  "generated_by": "nvidia/nemotron-3-ultra-550b-a55b",
- "generated_at": "2026-12-05T20:08:57Z"
+ "generated_at": "2026-12-05T20:28:05Z"
 }

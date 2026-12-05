@@ -28,6 +28,383 @@
  ],
  "items": [
   {
+   "kind": "essential",
+   "side": null,
+   "text": {
+    "hy": "Ստուգեք, որ պայմանագրում կան տվյալներ, որոնք թույլ են տալիս որոշակիորեն սահմանել վարձակալվող գույքը:",
+    "ru": "Проверьте, что договор содержит данные, позволяющие точно определить сдаваемое в аренду имущество:",
+    "en": "Verify that the contract includes data allowing precise identification of the leased property."
+   },
+   "address": "233594:art608:p3",
+   "quote": "Վարձակալության պայմանագրում պետք է նշվեն տվյալներ, որոնք թույլ են տալիս որոշակիորեն սահմանել այն գույքը, որը որպես վարձակալության օբյեկտ հանձնվում է վարձակալին: Պայմանագրում այդպիսի տվյալների բացակայության դեպքում վարձակալության օբյեկտի մասին պայմանը համարվում է չհամաձայնեցված, իսկ համապատասխան պայմանագիրը` չկնքված:",
+   "practice": false,
+   "id": "lease_realty-1"
+  },
+  {
+   "kind": "essential",
+   "side": null,
+   "text": {
+    "hy": "Պայմանագրում պետք է նշված լինի վարձավճարի չափը, հակառակ դեպքում պայմանագիրը համարվում է չկնքված։",
+    "ru": "В договоре должен быть указан размер арендной платы, иначе договор считается не заключенным.",
+    "en": "The contract must specify the rent amount; otherwise the contract is deemed not concluded."
+   },
+   "address": "233594:art658:p1",
+   "quote": "Շենքի կամ շինության վարձակալության պայմանագիրը պետք է նախատեսի վարձավճարի չափ",
+   "practice": false,
+   "id": "lease_realty-2"
+  },
+  {
+   "kind": "essential",
+   "side": null,
+   "text": {
+    "hy": "Ստուգել, որ պայմանագրում համաձայնված են բոլոր էական պայմաններ (առարկա, վարձակալության վճար, ժամկետ):",
+    "ru": "Проверить, что в договоре согласованы все существенные условия (предмет, арендная плата, срок):",
+    "en": "Verify that all essential terms (subject, rent, term) are agreed in the contract."
+   },
+   "address": "233594:art448:p1",
+   "quote": "Պայմանագիրը համարվում է կնքված, եթե կողմերի միջև պահանջվող ձևով համաձայնություն է ձեռք բերվել պայմանագրի բոլոր էական պայմանների վերաբերյալ:",
+   "practice": false,
+   "id": "lease_realty-3"
+  },
+  {
+   "kind": "form",
+   "side": null,
+   "text": {
+    "hy": "Ստուգեք, որ վարձակալության պայմանագիրը կնքված է գրավոր ձևով:",
+    "ru": "Убедитесь, что договор аренды заключен в письменной форме:",
+    "en": "Ensure the lease contract is concluded in writing."
+   },
+   "address": "233594:art610:p1",
+   "quote": "Վարձակալության պայմանագիրը կնքվում է գրավոր:",
+   "practice": false,
+   "id": "lease_realty-4"
+  },
+  {
+   "kind": "form",
+   "side": null,
+   "text": {
+    "hy": "Ստուգեք, որ անշարժ գույքի վարձակալության պայմանագիրը նոտարական է վավերացված:",
+    "ru": "Проверьте, что договор аренды недвижимого имущества нотариально заверен:",
+    "en": "Verify that the lease of immovable property is notarized."
+   },
+   "address": "233594:art610:p2",
+   "quote": "Անշարժ գույքի վարձակալության պայմանագիրը ենթակա է նոտարական վավերացման:",
+   "practice": false,
+   "id": "lease_realty-5"
+  },
+  {
+   "kind": "form",
+   "side": null,
+   "text": {
+    "hy": "Ստուգեք, որ անշարժ գույքի վարձակալության պայմանագրից ծագող իրավունքները ենթակա են պետական գրանցման:",
+    "ru": "Подтвердите, что права по договору аренды недвижимого имущества подлежат государственной регистрации:",
+    "en": "Confirm that rights arising from the lease of immovable property are subject to state registration."
+   },
+   "address": "233594:art611:p1",
+   "quote": "Անշարժ գույքի վարձակալության պայմանագրից ծագող իրավունքները ենթակա են պետական գրանցման:",
+   "practice": false,
+   "id": "lease_realty-6"
+  },
+  {
+   "kind": "form",
+   "side": null,
+   "text": {
+    "hy": "Շենքի կամ շինության վարձակալության պայմանագիրը պետք է կնքվի գրավոր՝ մեկ փաստաթուղթով՝ կողմերի ստորագրությամբ։",
+    "ru": "Договор аренды здания или сооружения должен быть заключен в письменной форме в виде одного документа с подписями сторон.",
+    "en": "The lease of a building or structure must be in writing as a single document signed by the parties."
+   },
+   "address": "233594:art654:p1",
+   "quote": "Շենքի կամ շինության վարձակալության պայմանագիրը կնքվում է գրավոր` կողմերի ստորագրությամբ մեկ փաստաթուղթ կազմելու միջոցով",
+   "practice": false,
+   "id": "lease_realty-7"
+  },
+  {
+   "kind": "form",
+   "side": null,
+   "text": {
+    "hy": "Շենքի կամ շինության վարձակալության պայմանագիրը ենթակա է նոտարական վավերացման։",
+    "ru": "Договор аренды здания или сооружения подлежит нотариальному удостоверению.",
+    "en": "The lease of a building or structure is subject to notarial certification."
+   },
+   "address": "233594:art654:p2",
+   "quote": "Շենքի կամ շինության վարձակալության պայմանագիրը ենթակա է նոտարական վավերացման",
+   "practice": false,
+   "id": "lease_realty-8"
+  },
+  {
+   "kind": "form",
+   "side": null,
+   "text": {
+    "hy": "Շենքի կամ շինության վարձակալությունից ծագող իրավունքները պետք է ենթակա լինեն պետական գրանցման։",
+    "ru": "Права, возникающие из договора аренды здания или сооружения, подлежат государственной регистрации.",
+    "en": "Rights arising from the lease of a building or structure must be subject to state registration."
+   },
+   "address": "233594:art655:p1",
+   "quote": "Շենքի կամ շինության վարձակալության պայմանագրից ծագող իրավունքները ենթակա են պետական գրանցման",
+   "practice": false,
+   "id": "lease_realty-9"
+  },
+  {
+   "kind": "form",
+   "side": null,
+   "text": {
+    "hy": "Բնակելի տարածության վարձակալության պայմանագիրը պետք է կնքվի գրավոր՝ մեկ փաստաթուղթով՝ կողմերի ստորագրությամբ։",
+    "ru": "Договор аренды жилого помещения должен быть заключен в письменной форме в виде одного документа с подписями сторон.",
+    "en": "The residential lease must be in writing as a single document signed by the parties."
+   },
+   "address": "233594:art662:p1",
+   "quote": "Բնակելի տարածության վարձակալության պայմանագիրը կնքվում է գրավոր` կողմերի ստորագրությամբ մեկ փաստաթուղթ կազմելու միջոցով",
+   "practice": false,
+   "id": "lease_realty-10"
+  },
+  {
+   "kind": "form",
+   "side": null,
+   "text": {
+    "hy": "Բնակելի տարածության վարձակալության պայմանագիրը ենթակա է նոտարական վավերացման։",
+    "ru": "Договор аренды жилого помещения подлежит нотариальному удостоверению.",
+    "en": "The residential lease is subject to notarial certification."
+   },
+   "address": "233594:art662:p2",
+   "quote": "Բնակելի տարածության վարձակալության պայմանագիրը ենթակա է նոտարական վավերացման",
+   "practice": false,
+   "id": "lease_realty-11"
+  },
+  {
+   "kind": "form",
+   "side": null,
+   "text": {
+    "hy": "Բնակելի տարածության վարձակալությունից ծագող իրավունքները պետք է ենթակա լինեն պետական գրանցման։",
+    "ru": "Права, возникающие из договора аренды жилого помещения, подлежат государственной регистрации.",
+    "en": "Rights arising from the residential lease must be subject to state registration."
+   },
+   "address": "233594:art663:p1",
+   "quote": "Բնակելի տարածության վարձակալության պայմանագրից ծագող իրավունքները ենթակա են պետական գրանցման",
+   "practice": false,
+   "id": "lease_realty-12"
+  },
+  {
+   "kind": "form",
+   "side": null,
+   "text": {
+    "hy": "Ստուգեք, որ պայմանագիրը կնքված է գրավոր ձևով, քանի որ քաղաքացիների միջև գործարքները, որոնք գերազանցում են աշխատավարձի նվազագույն չափի քսանապատիկը, պետք է լինեն գրավոր:",
+    "ru": "Проверьте, что договор заключен в письменной форме, поскольку сделки между гражданами, превышающие десятикратный минимальный размер заработной платы, должны быть в письменной форме.",
+    "en": "Check that the contract is in written form, since transactions between individuals exceeding ten times the minimum wage must be in writing."
+   },
+   "address": "233594:art297:p1:pt2",
+   "quote": "քաղաքացիների միջև աշխատավարձի սահմանված նվազագույն չափի քսանապատիկ գումարը գերազանցող, իսկ օրենքով նախատեսված դեպքերում` անկախ գումարի չափից, գործարքները:",
+   "practice": false,
+   "id": "lease_realty-13"
+  },
+  {
+   "kind": "form",
+   "side": null,
+   "text": {
+    "hy": "Ստուգեք, որ պայմանագրից ծագող իրավունքները ենթակա են պետական գրանցման, քանի որ անշարժ գույքի հետ գործարքները պահանջում են գրանցում:",
+    "ru": "Проверьте, что права по договору подлежат государственной регистрации, поскольку сделки с недвижимым имуществом требуют регистрации.",
+    "en": "Check that rights arising from the contract are subject to state registration, since transactions with immovable property require registration."
+   },
+   "address": "233594:art301:p1",
+   "quote": "Անշարժ գույքի հետ կատարվող գործարքներից ծագող իրավունքները ենթակա են պետական գրանցման:",
+   "practice": false,
+   "id": "lease_realty-14"
+  },
+  {
+   "kind": "form",
+   "side": null,
+   "text": {
+    "hy": "Ստուգել, որ վարձակալության պայմանագիրը կնքված է գրավոր ձևով (ստորագրված փաստաթուղթ, փոստով փոխանակում կամ էլեկտրոնային ձև):",
+    "ru": "Проверить, что договор аренды заключен в письменной форме (подписанный документ, почтовый обмен или электронная форма):",
+    "en": "Verify that the lease contract is concluded in written form (signed document, postal exchange, or electronic form)."
+   },
+   "address": "233594:art450:p3:pt1",
+   "quote": "կողմերի ստորագրությամբ մեկ փաստաթուղթ կազմելու միջոցով.",
+   "practice": false,
+   "id": "lease_realty-15"
+  },
+  {
+   "kind": "form",
+   "side": null,
+   "text": {
+    "hy": "Եթե կողմերը համաձայնել են հատուկ ձև, ստուգել, որ այն դրսեւորված է:",
+    "ru": "Если стороны согласовали особую форму, проверить, что она соблюдена:",
+    "en": "If parties agreed on a specific form, verify that it is observed."
+   },
+   "address": "233594:art450:p2",
+   "quote": "Եթե կողմերը պայմանավորվել են պայմանագիրը կնքել որոշակի ձևով, ապա այն կնքված է համարվում դրան պայմանավորված ձև տալուց հետո",
+   "practice": false,
+   "id": "lease_realty-16"
+  },
+  {
+   "kind": "imperative",
+   "side": null,
+   "text": {
+    "hy": "Ստուգեք, որ վարձատունը է սեփականատերը կամ օրինական կերպով լիազորված անձը վարձակալելու համար:",
+    "ru": "Проверьте, что арендодатель является собственником или уполномоченным законным образом лицом для сдачи в аренду:",
+    "en": "Verify that the landlord is the owner or a duly authorized person to lease the property."
+   },
+   "address": "233594:art609:p1",
+   "quote": "Գույքը վարձակալության հանձնելու իրավունքը պատկանում է դրա սեփականատիրոջը:",
+   "practice": false,
+   "id": "lease_realty-17"
+  },
+  {
+   "kind": "imperative",
+   "side": null,
+   "text": {
+    "hy": "Ստուգեք, որ պայմանագրում չկա վարձատուի պատասխանատվությունը բացառող կետեր գույքի թերությունների համար, որոնք կան հանձնման պահին:",
+    "ru": "Убедитесь, что договор не исключает ответственность арендодателя за дефекты имущества, существовавшие при передаче:",
+    "en": "Ensure the contract does not exclude the landlord's liability for defects existing at the time of handover."
+   },
+   "address": "233594:art614:p1",
+   "quote": "Վարձատուն պատասխանատվություն է կրում վարձակալության հանձնված գույքի օգտագործմանը լրիվ կամ մասնակիորեն խոչընդոտող թերությունների համար, եթե նույնիսկ վարձակալության պայմանագիրը կնքելիս նա չի իմացել այդ թերությունների մասին:",
+   "practice": false,
+   "id": "lease_realty-18"
+  },
+  {
+   "kind": "imperative",
+   "side": null,
+   "text": {
+    "hy": "Ստուգեք, որ ենթավարձակալության ժամկետը չգերազանցի հիմնական վարձակալության ժամկետը:",
+    "ru": "Убедитесь, что срок субаренды не превышает срок основного договора аренды:",
+    "en": "Ensure any sublease term does not exceed the main lease term."
+   },
+   "address": "233594:art620:p2",
+   "quote": "Ենթավարձակալության պայմանագիրը չի կարող կնքվել վարձակալության պայմանագրի ժամկետը գերազանցող ժամկետով:",
+   "practice": false,
+   "id": "lease_realty-19"
+  },
+  {
+   "kind": "imperative",
+   "side": null,
+   "text": {
+    "hy": "Ստուգեք, որ ենթավարձակալության պայմանագիրը նախատեսում է դադարելը հիմնական վարձակալության վաղաժամկետ դադարելուն դեպքում:",
+    "ru": "Подтвердите, что договор субаренды предусматривает прекращение при досрочном прекращении основного договора аренды:",
+    "en": "Confirm the sublease agreement provides for termination upon early termination of the main lease."
+   },
+   "address": "233594:art621:p1",
+   "quote": "Վարձակալության պայմանագիրը վաղաժամկետ դադարելու հետ միասին դադարում է նաև դրան համապատասխան կնքված ենթավարձակալության պայմանագիրը:",
+   "practice": false,
+   "id": "lease_realty-20"
+  },
+  {
+   "kind": "imperative",
+   "side": null,
+   "text": {
+    "hy": "Համոզվեք, որ պայմանագիրը պետական գրանցման է անցել, ևнакամ այն համարվում է անվավեր և առոչինք:",
+    "ru": "Убедитесь, что договор прошел государственную регистрацию, иначе он считается недействительным и ничтожным.",
+    "en": "Ensure the contract has undergone state registration, otherwise it is deemed invalid and void."
+   },
+   "address": "233594:art302:p1",
+   "quote": "Գործարքներից ծագող իրավունքների պետական գրանցման պահանջը չպահպանելը հանգեցնում է դրա անվավերության: Նման գործարքն առոչինչ է:",
+   "practice": false,
+   "id": "lease_realty-21"
+  },
+  {
+   "kind": "imperative",
+   "side": null,
+   "text": {
+    "hy": "Համոզվեք, որ ենթավարձակալության ժամկետը չգերազանցում է հիմնական վարձակալության ժամկետը, քանի որ օրենքն արգելում է դա:",
+    "ru": "Убедитесь, что срок субаренды не превышает срок основной аренды, так как закон это запрещает.",
+    "en": "Ensure the sublease term does not exceed the main lease term, as the law prohibits this."
+   },
+   "address": "233594:art673:p3",
+   "quote": "Բնակելի տարածության ենթավարձակալության պայմանագրի ժամկետը չի կարող գերազանցել բնակելի տարածության վարձակալության պայմանագրի ժամկետը:",
+   "practice": false,
+   "id": "lease_realty-22"
+  },
+  {
+   "kind": "imperative",
+   "side": null,
+   "text": {
+    "hy": "Ստուգեք, որ պայմանագրում նախատեսված է ենթավարձակալության դադարումը հիմնական վարձակալության վաղաժամկետ դադարման դեպքում:",
+    "ru": "Проверьте, что договор предусматривает прекращение субаренды при досрочном прекращении основной аренды.",
+    "en": "Check that the contract provides for termination of the sublease upon early termination of the main lease."
+   },
+   "address": "233594:art673:p4",
+   "quote": "Բնակելի տարածության վարձակալության պայմանագիրը վաղաժամկետ դադարելու դեպքում միաժամանակ դադարում է բնակելի տարածության ենթավարձակալության պայմանագիրը:",
+   "practice": false,
+   "id": "lease_realty-23"
+  },
+  {
+   "kind": "imperative",
+   "side": null,
+   "text": {
+    "hy": "Ստուգել, որ տուժանքը չի գերազանցում օրինական առավելագույն չափը (4-բնական բանկային տոկոս, ընդհանուր տուժանքները ≤ հիմնական պարտք):",
+    "ru": "Проверить, что пена не превышает законный максимум (4-кратная банковская ставка, сумма пеней ≤ основной долг):",
+    "en": "Verify that the penalty does not exceed the statutory maximum (4x central bank rate, total penalties ≤ principal debt)."
+   },
+   "address": "233594:art372:p1",
+   "quote": "Պայմանագրով որոշված տուժանքի տարեկան առավելագույն չափը չի կարող գերազանցել Հայաստանի Հանրապետության կենտրոնական բանկի սահմանած բանկային տոկոսի հաշվարկային դրույքի քառապատիկը",
+   "practice": false,
+   "id": "lease_realty-24"
+  },
+  {
+   "kind": "imperative",
+   "side": null,
+   "text": {
+    "hy": "Ստուգել, որ տուժանքի պայմանը, որը խախտում է առավելագույն չափը, համարվում է առ ոչինչ:",
+    "ru": "Проверить, что условие о пене, нарушающее максимальный размер, является ничтожным:",
+    "en": "Verify that a penalty term violating the maximum limit is void."
+   },
+   "address": "233594:art372:p2",
+   "quote": "Սույն հոդվածի 1-ին կետով սահմանված պայմանը խախտող համաձայնությունն առ ոչինչ է:",
+   "practice": false,
+   "id": "lease_realty-25"
+  },
+  {
+   "kind": "imperative",
+   "side": null,
+   "text": {
+    "hy": "Ստուգել, որ տուժանքի մասին համաձայնությունը կնքված է գրավոր ձևով:",
+    "ru": "Проверить, что соглашение о пене заключено в письменной форме:",
+    "en": "Verify that the penalty agreement is in writing."
+   },
+   "address": "233594:art370:p1",
+   "quote": "Տուժանքի մասին համաձայնությունը պետք է կնքվի գրավոր` անկախ հիմնական պարտավորության ձևից:",
+   "practice": false,
+   "id": "lease_realty-26"
+  },
+  {
+   "kind": "imperative",
+   "side": null,
+   "text": {
+    "hy": "Հիշել, որ օրինական տուժանքը կիրառվում է՝ անկախ կողմերի համաձայնությունից:",
+    "ru": "Помнить, что законная пена применяется независимо от согласия сторон:",
+    "en": "Note that statutory penalty applies regardless of parties' agreement."
+   },
+   "address": "233594:art371:p1",
+   "quote": "Պարտատերն իրավունք ունի պահանջել վճարելու օրենքով սահմանված տուժանքը (օրինական տուժանքը), անկախ այն բանից, կողմերի համաձայնությամբ",
+   "practice": false,
+   "id": "lease_realty-27"
+  },
+  {
+   "kind": "imperative",
+   "side": null,
+   "text": {
+    "hy": "Հիշել, որ անվավեր գործարքը վախճան է կնքման պահից և կողմերը պետք է վերադարձնեն ստացվածը:",
+    "ru": "Помнить, что недействительная сделка недействительна с момента заключения, и стороны должны вернуть полученное:",
+    "en": "Note that an invalid transaction is void from inception and parties must return what they received."
+   },
+   "address": "233594:art304:p1",
+   "quote": "Անվավեր գործարքը չի հանգեցնում իրավաբանական հետևանքների, բացառությամբ այն հետևանքների, որոնք կապված են գործարքի անվավերության հետ:",
+   "practice": false,
+   "id": "lease_realty-28"
+  },
+  {
+   "kind": "imperative",
+   "side": null,
+   "text": {
+    "hy": "Ստուգել, որ պայմանագիրը համապատասխանում է օրենքի պահանջներին, հակառակ դեպքում այն անվավեր է:",
+    "ru": "Проверить, что договор соответствует требованиям закона, иначе он недействителен:",
+    "en": "Verify that the contract complies with legal requirements, otherwise it is void."
+   },
+   "address": "233594:art305:p1",
+   "quote": "Օրենքի կամ այլ իրավական ակտերի պահանջներին չհամապատասխանող գործարքն անվավեր է, եթե օրենքը չի սահմանում, որ նման գործարքն առոչինչ է",
+   "practice": false,
+   "id": "lease_realty-29"
+  },
+  {
    "kind": "protective",
    "side": "tenant",
    "text": {
@@ -35,10 +412,10 @@
     "ru": "Проверьте, что договор сохраняет законные права арендатора при дефектах (ремонт, уменьшение аренды, возмещение расходов, расторжение):",
     "en": "Verify the contract preserves the tenant's statutory remedies for defects (repair, rent reduction, reimbursement, termination)."
    },
-   "address": null,
-   "quote": null,
-   "practice": true,
-   "id": "lease_realty-1"
+   "address": "233594:art614:p1:pt1",
+   "quote": "վարձատուից պահանջել անհատույց վերացնելու գույքի թերությունները կամ համաչափորեն իջեցնելու վարձավճարը, կամ հատուցելու գույքի թերությունները վերացնելու համար իր կատարած ծախսերը.",
+   "practice": false,
+   "id": "lease_realty-30"
   },
   {
    "kind": "protective",
@@ -48,10 +425,10 @@
     "ru": "Убедитесь, что договор дает арендодателю право расторгнуть его, если арендатор использует имущество вопреки договору или назначению:",
     "en": "Ensure the contract allows the landlord to terminate if the tenant uses the property contrary to the contract or its purpose."
    },
-   "address": null,
-   "quote": null,
-   "practice": true,
-   "id": "lease_realty-2"
+   "address": "233594:art617:p2",
+   "quote": "Եթե վարձակալը գույքից օգտվում է վարձակալության պայմանագրի պայմաններին կամ գույքի նշանակությանն անհամապատասխան, վարձատուն իրավունք ունի պահանջել լուծելու պայմանագիրը և հատուցելու վնասները:",
+   "practice": false,
+   "id": "lease_realty-31"
   },
   {
    "kind": "protective",
@@ -61,36 +438,10 @@
     "ru": "Проверьте, что договор не лишает арендатора права требовать уменьшение аренды, если состояние имущества ухудшилось из-за форс-мажора:",
     "en": "Verify the contract does not waive the tenant's right to request rent reduction if the property condition deteriorates due to force majeure."
    },
-   "address": null,
-   "quote": null,
-   "practice": true,
-   "id": "lease_realty-3"
-  },
-  {
-   "kind": "protective",
-   "side": "landlord",
-   "text": {
-    "hy": "Պայմանագրում պետք է նախատեսված լինի վարձատուի իրավունքը դատարանով վաղաժամկետ լուծել պայմանագիրը վարձակալի էական խախտումների, վարձավճարի չմուծման կամ հիմնական վերանորոգում կատարելը չպահպանելու դեպքում։",
-    "ru": "В договоре должно быть предусмотрено право арендодателя требовать досрочное расторжение договора через суд при существенных нарушениях арендатором, неуплате аренды или невыполнении капитального ремонта.",
-    "en": "The contract should provide the landlord's right to seek early termination by court for tenant's material breaches, non-payment of rent, or failure to perform major repairs."
-   },
-   "address": null,
-   "quote": null,
-   "practice": true,
-   "id": "lease_realty-4"
-  },
-  {
-   "kind": "protective",
-   "side": "tenant",
-   "text": {
-    "hy": "Պայմանագրում պետք է նախատեսված լինի վարձակալի իրավունքը դատարանով վաղաժամկետ լուծել պայմանագիրը վարձատուի գույքը չտրամադրելու, թերությունների առկայության, հիմնական վերանորոգում չկատարելու կամ գույքը ոչ piemն դարձնելու դեպքում։",
-    "ru": "В договоре должно быть предусмотрено право арендатора требовать досрочное расторжение договора через суд при непредоставлении имущества арендодателем, наличии дефектов, невыполнении капитального ремонта или непригодности имущества.",
-    "en": "The contract should provide the tenant's right to seek early termination by court if the landlord fails to deliver the property, there are defects, major repairs are not done, or the property becomes unfit."
-   },
-   "address": null,
-   "quote": null,
-   "practice": true,
-   "id": "lease_realty-5"
+   "address": "233594:art616:p4",
+   "quote": "Եթե այլ բան նախատեսված չէ օրենքով, վարձակալն իրավունք ունի պահանջել նվազեցնելու վարձավճարի չափը, եթե, հանգամանքների ուժով, որոնց համար ինքը պատասխանատվություն չի կրում, վարձակալության պայմանագրով նախատեսված օգտագործման պայմանները կամ գույքի վիճակը վատթարացել են:",
+   "practice": false,
+   "id": "lease_realty-32"
   },
   {
    "kind": "protective",
@@ -100,10 +451,10 @@
     "ru": "В договоре должно быть закреплено, что переход права собственности на жилое помещение не расторгает аренду, а новый собственник становится арендодателем.",
     "en": "The contract should stipulate that transfer of ownership of the residential premises does not terminate the lease, and the new owner becomes the landlord."
    },
-   "address": null,
-   "quote": null,
-   "practice": true,
-   "id": "lease_realty-6"
+   "address": "233594:art664:p1",
+   "quote": "Զբաղեցված բնակելի տարածության նկատմամբ վարձակալության պայմանագրով սեփականության իրավունքի փոխանցումը հիմք չէ բնակելի տարածության վարձակալության պայմանագիրը լուծելու կամ փոփոխելու համար,",
+   "practice": false,
+   "id": "lease_realty-33"
   },
   {
    "kind": "protective",
@@ -113,10 +464,10 @@
     "ru": "В договоре должно быть определено обязательство арендатора вернуть имущество в полученном состоянии с учетом естественного износа, и право арендодателя требовать арендную плату за весь период задержки.",
     "en": "The contract should define the tenant's obligation to return the property in its received condition accounting for wear and tear, and the landlord's right to claim rent for the entire delay period."
    },
-   "address": null,
-   "quote": null,
-   "practice": true,
-   "id": "lease_realty-7"
+   "address": "233594:art625:p1",
+   "quote": "Վարձակալության պայմանագիրը դադարելու դեպքում վարձակալը պարտավոր է վարձատուին վերադարձնել գույքն իր կողմից ստացված վիճակում` բնականոն մաշվածության հաշվառմամբ",
+   "practice": false,
+   "id": "lease_realty-34"
   },
   {
    "kind": "protective",
@@ -126,10 +477,10 @@
     "ru": "Убедитесь, что арендатор может расторгнуть договор в любое время, уведомив арендодателя за три месяца в письменной форме.",
     "en": "Ensure the tenant can terminate the contract at any time by giving the landlord three months' written notice."
    },
-   "address": null,
-   "quote": null,
-   "practice": true,
-   "id": "lease_realty-8"
+   "address": "233594:art675:p1",
+   "quote": "Բնակելի տարածության վարձակալը և նրա հետ մշտապես բնակվող մյուս քաղաքացիներն ընդհանուր համաձայնությամբ իրավունք ունեն ցանկացած ժամանակ լուծելու վարձակալության պայմանագիրը` երեք ամիս առաջ գրավոր նախազգուշացնելով վարձատուին:",
+   "practice": false,
+   "id": "lease_realty-35"
   },
   {
    "kind": "protective",
@@ -139,10 +490,10 @@
     "ru": "Проверьте, что арендодатель может в судебном порядке расторгнуть договор, если арендатор более двух раз не платил арендную плату.",
     "en": "Check that the landlord can terminate the contract in court if the tenant fails to pay rent more than twice."
    },
-   "address": null,
-   "quote": null,
-   "practice": true,
-   "id": "lease_realty-9"
+   "address": "233594:art675:p2:pt1",
+   "quote": "վարձակալը պայմանագրով նախատեսված ժամկետի ավարտից հետո ավելի քան երկու անգամ չի վճարել բնակելի տարածության վարձավճարը.",
+   "practice": false,
+   "id": "lease_realty-36"
   },
   {
    "kind": "protective",
@@ -152,10 +503,10 @@
     "ru": "Убедитесь, что в договоре закреплена обязанность арендатора платить ежемесячную арендную плату и коммунальные расходы (если иное не предусмотрено).",
     "en": "Ensure the contract stipulates the tenant's obligation to pay monthly rent and utility costs (unless otherwise agreed)."
    },
-   "address": null,
-   "quote": null,
-   "practice": true,
-   "id": "lease_realty-10"
+   "address": "233594:art667:p3",
+   "quote": "Վարձակալը պարտավոր է ժամանակին մուծել բնակելի տարածության վարձակալության վճարը: Վարձակալը պարտավոր է վճարել կոմունալ ծախսերը, եթե այլ բան նախատեսված չէ պայմանագրով:",
+   "practice": false,
+   "id": "lease_realty-37"
   },
   {
    "kind": "protective",
@@ -165,10 +516,10 @@
     "ru": "Проверьте, что арендодатель обязан обеспечить сохранность жилого помещения и содержать его в надлежащем состоянии.",
     "en": "Check that the landlord is obligated to ensure the preservation of the residential premises and keep it in proper condition."
    },
-   "address": null,
-   "quote": null,
-   "practice": true,
-   "id": "lease_realty-11"
+   "address": "233594:art667:p1",
+   "quote": "Վարձակալը պարտավոր է ապահովել բնակելի տարածության պահպանությունը և այն պահպանել պատշաճ վիճակում:",
+   "practice": false,
+   "id": "lease_realty-38"
   },
   {
    "kind": "protective",
@@ -178,10 +529,10 @@
     "ru": "Убедитесь, что обязанность проводить капитальный ремонт лежит на арендодателе, если договором не предусмотрено иное.",
     "en": "Ensure the obligation to carry out major repairs rests with the landlord, unless the contract provides otherwise."
    },
-   "address": null,
-   "quote": null,
-   "practice": true,
-   "id": "lease_realty-12"
+   "address": "233594:art670:p2",
+   "quote": "Վարձակալության հանձնված բնակելի տարածության հիմնական վերանորոգումը վարձատուի պարտականությունն է, եթե այլ բան նախատեսված չէ բնակելի տարածության վարձակալության պայմանագրով:",
+   "practice": false,
+   "id": "lease_realty-39"
   },
   {
    "kind": "protective",
@@ -191,59 +542,20 @@
     "ru": "Проверьте, что ответственность арендатора установлена за действия постоянно проживающих с ним граждан.",
     "en": "Check that the tenant's liability is established for actions of permanently residing individuals."
    },
-   "address": null,
-   "quote": null,
-   "practice": true,
-   "id": "lease_realty-13"
-  },
-  {
-   "kind": "protective",
-   "side": "landlord",
-   "text": {
-    "hy": "Ներառել տուժանք վճարման կետանցի համար՝ վարձատիրոջ շահերը պաշտպանելու համար:",
-    "ru": "Включить пену за просрочку платежа для защиты интересов арендодателя:",
-    "en": "Include a penalty for late payment to protect the landlord's interests."
-   },
-   "address": null,
-   "quote": null,
-   "practice": true,
-   "id": "lease_realty-14"
-  },
-  {
-   "kind": "protective",
-   "side": "tenant",
-   "text": {
-    "hy": "Հաշվի առնել, որ դատարանը կարող է պակասեցնել տուժանքը, եթե այն ակնհայտորեն անհամաչափ է:",
-    "ru": "Учесть, что суд может уменьшить пену, если она явно несоразмерна:",
-    "en": "Note that the court may reduce the penalty if it is clearly disproportionate."
-   },
-   "address": null,
-   "quote": null,
-   "practice": true,
-   "id": "lease_realty-15"
-  },
-  {
-   "kind": "protective",
-   "side": "tenant",
-   "text": {
-    "hy": "Համոզվեք, որ տուժանք չի պահանջվում, եթե վարձակալը պատասխանատվություն չի կրում չկատարման համար:",
-    "ru": "Убедиться, что пена не взыскивается, если арендатор не несет ответственности за неисполнение:",
-    "en": "Ensure penalty is not claimed if tenant is not liable for non-performance."
-   },
-   "address": null,
-   "quote": null,
-   "practice": true,
-   "id": "lease_realty-16"
+   "address": "233594:art668:p2",
+   "quote": "Վարձակալը վարձատուի առջև պատասխանատվություն է կրում իր հետ մշտապես բնակվող քաղաքացիների բնակելի տարածության վարձակալության պայմանագրի պայմանները խախտող գործողությունների համար:",
+   "practice": false,
+   "id": "lease_realty-40"
   }
  ],
- "dropped": 32,
+ "dropped": 3,
  "dropped_reasons": [
-  "citation: address"
+  "citation: quote"
  ],
  "status": "draft",
  "reviewed_by": null,
  "reviewed_at": null,
  "review_comment": null,
  "generated_by": "nvidia/nemotron-3-ultra-550b-a55b",
- "generated_at": "2026-12-05T19:42:42Z"
+ "generated_at": "2026-12-05T20:28:05Z"
 }
