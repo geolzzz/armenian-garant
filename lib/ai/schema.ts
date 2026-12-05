@@ -224,3 +224,33 @@ export const ClaimCheckSchema = z.object({
   ),
 });
 export type ClaimCheck = z.infer<typeof ClaimCheckSchema>;
+
+// Step 16: comparison with Russian law.
+const RfCiteSchema = z.object({ address: z.string(), quote: z.string() });
+const RfRowSchema = z.object({
+  text: z.string(),
+  ra: z.array(RfCiteSchema).default([]),
+  rf: z.array(RfCiteSchema).default([]),
+});
+export const CompareRfSchema = z.object({
+  same: z.array(RfRowSchema).default([]),
+  differences: z
+    .array(
+      RfRowSchema.extend({
+        aspect: z
+          .enum([
+            "term",
+            "amount",
+            "subject",
+            "condition",
+            "consequence",
+            "procedure",
+            "other",
+          ])
+          .catch("other"),
+      }),
+    )
+    .default([]),
+  practical: z.array(RfRowSchema).default([]),
+});
+export type CompareRfModel = z.infer<typeof CompareRfSchema>;

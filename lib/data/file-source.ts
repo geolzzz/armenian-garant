@@ -22,6 +22,8 @@ import type {
   Decision,
   MonitorRun,
   MonitorSphere,
+  RfArticle,
+  RfConcordance,
   DecisionListItem,
   DecisionPositions,
   NormPracticeEntry,
@@ -416,6 +418,14 @@ export const fileSource: DataSource = {
     return (
       (await readJson<MonitorRun>("monitoring", "changes.json")) ?? { from: "", to: "", items: [] }
     );
+  },
+
+  async getRfConcordance(): Promise<Record<string, RfConcordance>> {
+    return (await readJson<Record<string, RfConcordance>>("rf", "concordance.json")) ?? {};
+  },
+
+  async getRfArticles(): Promise<Record<string, RfArticle>> {
+    return (await readJson<Record<string, RfArticle>>("rf", "articles.json")) ?? {};
   },
 
   async getSpheres(): Promise<MonitorSphere[]> {

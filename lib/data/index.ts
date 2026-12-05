@@ -177,6 +177,29 @@ export async function getMonitoring() {
   return source.getMonitoring();
 }
 
+export async function getRfConcordance() {
+  "use cache";
+  cacheLife("hours");
+  return source.getRfConcordance();
+}
+
+/** Article numbers of an Armenian act (by base id) that have Russian counterparts (step 16). */
+export async function getRfComparable(base: number): Promise<string[]> {
+  "use cache";
+  cacheLife("hours");
+  const map = await source.getRfConcordance();
+  const prefix = `${base}:art`;
+  return Object.entries(map)
+    .filter(([k, v]) => k.startsWith(prefix) && v.rf_addresses.length)
+    .map(([k]) => k.slice(prefix.length));
+}
+
+export async function getRfArticles() {
+  "use cache";
+  cacheLife("hours");
+  return source.getRfArticles();
+}
+
 export async function getSpheres() {
   "use cache";
   cacheLife("hours");

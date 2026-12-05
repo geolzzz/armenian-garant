@@ -483,6 +483,10 @@ export interface DataSource {
   getMonitoring(): Promise<MonitorRun>;
   /** Spheres of monitoring with their titles (lib/monitoring/topics.json). */
   getSpheres(): Promise<MonitorSphere[]>;
+  /** RA -> RF map by "{base_id}:art{N}" (public/data/rf/concordance.json, step 16). */
+  getRfConcordance(): Promise<Record<string, RfConcordance>>;
+  /** Russian articles the map points to, by "rf:{nd}:art{N}" (public/data/rf/articles.json). */
+  getRfArticles(): Promise<Record<string, RfArticle>>;
   /** Editions with texts in the store for an act (by its current id), null if none are stored. */
   getEditionHistory(actId: number): Promise<EditionHistory | null>;
   /** An earlier edition rebuilt as an act (historic set), null if it is not in the store. */
@@ -530,4 +534,40 @@ export interface ActBrief {
   status: "auto_verified" | "needs_fix";
   summary: Record<Lang, string>;
   key_articles: { article: string; why: Record<Lang, string> }[];
+}
+
+// --- Step 16: Russian law for comparison only ---------------------------------------------
+
+/** A Russian federal act as the comparison cites it (ips.pravo.gov.ru). */
+export interface RfActRef {
+  rf_id: string;
+  short_title: string;
+  title: string;
+  number: string;
+  /** The date of the edition the text is in ("редакция от …"). */
+  edition_as_of: string | null;
+  source_url: string;
+  fetched_at: string;
+}
+
+export interface RfArticle {
+  act: RfActRef;
+  article: StructureNode;
+}
+
+/** Armenian article -> Russian articles on the same matter (scripts/compare/build_concordance.py). */
+export interface RfConcordance {
+  ra_address: string;
+  ra_base: string;
+  ra_title: string;
+  rf_addresses: string[];
+  match: "full" | "partial" | "none";
+  matches: {
+    rf: string;
+    match: "full" | "partial";
+    confidence: number;
+    note: string;
+  }[];
+  note: string;
+  review: boolean;
 }

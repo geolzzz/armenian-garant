@@ -17,6 +17,7 @@ import { isFollowed, toggleFollow, useFollows } from "@/lib/client/follows";
 import { normKey } from "@/lib/monitoring/match";
 import { ACT_MENTIONS } from "./MentionsPanel";
 import { ACT_PRACTICE } from "./PracticePanel";
+import { ACT_COMPARE_RF } from "./rf-event";
 
 type Copied = "link" | "quote" | null;
 
@@ -74,11 +75,14 @@ export default function NormActions({
   act,
   actId,
   ai,
+  rf,
 }: {
   act: CiteAct;
   actId: number;
   /** Show "Ask AI about this fragment" (a model is configured). */
   ai?: boolean;
+  /** Articles with a Russian counterpart: «Как в России» (step 16). */
+  rf?: string[];
 }) {
   const t = useTranslations("Act");
   const tm = useTranslations("Monitor");
@@ -360,6 +364,33 @@ export default function NormActions({
             >
               <ChatIcon className="size-4 shrink-0" />
               {t("menuAskAi")}
+            </button>
+          )}
+          {norm.article && rf?.includes(norm.article) && (
+            <button
+              type="button"
+              role="menuitem"
+              className={item}
+              onClick={() => {
+                close(false);
+                window.dispatchEvent(
+                  new CustomEvent(ACT_COMPARE_RF, {
+                    detail: { article: norm.article },
+                  }),
+                );
+              }}
+            >
+              <svg
+                viewBox="0 0 24 24"
+                aria-hidden
+                className="size-4 shrink-0"
+                fill="none"
+                stroke="currentColor"
+                strokeWidth="1.8"
+              >
+                <path d="M4 7h11m0 0-3-3m3 3-3 3M20 17H9m0 0 3-3m-3 3 3 3" />
+              </svg>
+              {t("menuCompareRf")}
             </button>
           )}
           <div className="border-border my-1 border-t" />

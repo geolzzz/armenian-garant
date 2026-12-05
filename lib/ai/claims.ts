@@ -29,15 +29,25 @@ export async function judgeClaims(
   claims: Claim[],
   loadAct: (id: number) => Promise<Act | null>,
   signal?: AbortSignal,
+  /** Text of a norm by address, for addresses outside the Armenian base (rf:…, step 16). */
+  textOf?: (address: string) => Promise<string | null>,
+  system: string = CLAIM_SYSTEM,
 ): Promise<JudgedClaim[] | null> {
   if (!claims.length) return [];
   const list = claims.slice(0, MAX_CLAIMS);
   const blocks: string[] = [];
   for (const [i, c] of list.entries()) {
-    const a = parseAddress(c.address);
+    const own = textOf ? await textOf(c.address) : undefined;
+    const a =
+      own === undefined || own === null ? parseAddress(c.address) : null;
     const act = a?.article ? await loadAct(a.arlisId) : null;
-    const text = act && a?.article ? normText(act, a.article, a.part, a.point) : null;
-    const norm = text && text.length > NORM_CHARS ? `${text.slice(0, NORM_CHARS)}…` : (text ?? "");
+    const text =
+      own ??
+      (act && a?.article ? normText(act, a.article, a.part, a.point) : null);
+    const norm =
+      text && text.length > NORM_CHARS
+        ? `${text.slice(0, NORM_CHARS)}…`
+        : (text ?? "");
     blocks.push(
       `<item id="c${i}">\n<statement>\n${c.sentence}\n</statement>\n<norm address="${c.address}">\n${norm}\n</norm>\n</item>`,
     );
@@ -45,7 +55,7 @@ export async function judgeClaims(
   for (const t of readyTargets()) {
     try {
       const res = await llm(t).json({
-        system: CLAIM_SYSTEM,
+        system,
         user: blocks.join("\n"),
         schema: ClaimCheckSchema,
         effort: "low",

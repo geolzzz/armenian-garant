@@ -13,6 +13,7 @@ import { MarksPainter } from "@/components/act/MyMarks";
 import ActBody from "@/components/act/ActBody";
 import DocSearch from "@/components/act/DocSearch";
 import NormActions from "@/components/act/NormActions";
+import RfComparePanel from "@/components/act/RfComparePanel";
 import RelationsPanel from "@/components/act/RelationsPanel";
 import TocPanel from "@/components/act/TocPanel";
 import EmptyState from "@/components/EmptyState";
@@ -26,6 +27,7 @@ import {
   getAiTranslationIndex,
   getTitles,
   getTranslationFor,
+  getRfComparable,
 } from "@/lib/data";
 import { localTitle } from "@/components/titles";
 import { xrefContext } from "@/lib/xref/context";
@@ -38,8 +40,17 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { id, locale } = await params;
   const act = await getActOrEdition(Number(id));
   if (!act) return { title: id };
-  const titles = act.lang === "hy" ? await getTitles(act.historic?.current_id ?? act.arlis_id) : null;
-  return { title: localTitle({ ...titles, [act.lang]: act.title }, locale as Lang, act.title).text };
+  const titles =
+    act.lang === "hy"
+      ? await getTitles(act.historic?.current_id ?? act.arlis_id)
+      : null;
+  return {
+    title: localTitle(
+      { ...titles, [act.lang]: act.title },
+      locale as Lang,
+      act.title,
+    ).text,
+  };
 }
 
 /** The Armenian act and its translations in the working set. */
@@ -104,7 +115,14 @@ async function ActDetails({ params, searchParams }: Props) {
   const titles = await getTitles(act.historic?.current_id ?? hyId);
   const tocTr =
     hasToc && tab === "document" && act.lang === "hy" && locale !== "hy"
-      ? (await getTranslationFor(act.historic ? ((await getAct(act.historic.current_id)) ?? act) : act, locale as Lang))?.act
+      ? (
+          await getTranslationFor(
+            act.historic
+              ? ((await getAct(act.historic.current_id)) ?? act)
+              : act,
+            locale as Lang,
+          )
+        )?.act
       : null;
   const xref = await xrefContext(act);
   // Base act of this document (a translation shares its Armenian original's base).
@@ -121,6 +139,16 @@ async function ActDetails({ params, searchParams }: Props) {
     )?.[0] ??
     act.base_id ??
     null;
+
+  // Step 16: «Как в России» for articles of the Armenian edition in force that have a concordance.
+  const rfArticles =
+    tab === "document" &&
+    act.lang === "hy" &&
+    aiConfigured("compare-rf") &&
+    act.status === "active" &&
+    !act.edition_valid?.to
+      ? await getRfComparable(act.base_id ?? act.arlis_id)
+      : [];
 
   return (
     <div className="flex flex-col gap-6">
@@ -190,6 +218,7 @@ async function ActDetails({ params, searchParams }: Props) {
             <NormActions
               actId={act.arlis_id}
               ai={aiConfigured()}
+              rf={rfArticles}
               act={{
                 lang: act.lang,
                 title: act.title,
@@ -199,6 +228,7 @@ async function ActDetails({ params, searchParams }: Props) {
                 style: xref.style,
               }}
             />
+            {rfArticles.length > 0 && <RfComparePanel actId={act.arlis_id} />}
           </div>
         )}
         <aside

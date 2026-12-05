@@ -344,7 +344,8 @@
     "compareNext": "Compare with next",
     "hubPractice": "Case law: {n}",
     "titleNoTranslation": "no translation",
-    "titleAi": "unofficial translation of the title"
+    "titleAi": "unofficial translation of the title",
+    "menuCompareRf": "Compare with Russia"
   },
   "Search": {
     "aiTitle": "AI picks by the meaning of the question",
@@ -483,7 +484,8 @@
     "practiceNote": "Positions are extracted by AI from decisions of the Court of Cassation (summaries in Russian); quotes are checked against the decisions. They are not norms: the answer rests on the norms above.",
     "langMismatch": "The model wrote part of the answer in a language other than the question's, and a second try did not help. Check the answer more carefully.",
     "footnotesChecked": "Every footnote is checked twice: the quote is in the norm, and the norm supports the statement it stands at.",
-    "footnotesQuoteOnly": "The footnotes passed only the quote check: whether the norms support the statements could not be checked now."
+    "footnotesQuoteOnly": "The footnotes passed only the quote check: whether the norms support the statements could not be checked now.",
+    "mode_rf": "Compare with Russia"
   },
   "Faq": {
     "title": "Editorial answers",
@@ -913,5 +915,38 @@
     "needs_fix": "Needs revision",
     "lawyer_approved": "Approved by a lawyer",
     "rejected": "Rejected"
+  },
+  "CompareRf": {
+    "title": "Compared with Russia: Article {article}",
+    "close": "Close",
+    "loading": "Matching the norms and checking quotes. This takes up to a minute.",
+    "error_none": "There is no corresponding norm of Russian law for this article.",
+    "error_failed": "The comparison could not be prepared. Try again later.",
+    "error_rate_limited": "Too many requests. Try again in a few minutes.",
+    "error_not_configured": "Comparison is unavailable: no AI model is configured.",
+    "rfNorms": "Russian norms",
+    "rfArticle": "Article {number}",
+    "partial": "Partial match",
+    "editionAsOf": "Version of {date}.",
+    "source": "Text on pravo.gov.ru",
+    "differences": "Differences",
+    "same": "Same in both",
+    "practical": "What this means in practice",
+    "ra": "Republic of Armenia",
+    "rf": "Russian Federation",
+    "noQuote": "No such norm",
+    "empty": "The model found no differences it could support with quotes.",
+    "aspect_term": "Time limit",
+    "aspect_amount": "Amount",
+    "aspect_subject": "Who it covers",
+    "aspect_condition": "Conditions",
+    "aspect_consequence": "Consequences",
+    "aspect_procedure": "Procedure",
+    "disclaimer": "The Russian norm is shown for comparison as of {date}. The law of the Republic of Armenia applies.",
+    "aiNote": "Comparison prepared by AI from the texts of the norms; every quote is checked word for word against the text.",
+    "claimsChecked": "A second model checked that the quotes support the statements.",
+    "askTitle": "How Russian law compares",
+    "askArticle": "Article {article}.",
+    "askNone": "The cited norms have no counterpart in the Russian acts we cover."
   }
 }

@@ -10,6 +10,7 @@ import { useEffect, useRef, useState } from "react";
 import type { AskAnswer, AskEvent } from "@/lib/ai/schema";
 import Button from "../ui/Button";
 import { cn } from "../ui/cn";
+import RfAfterAnswer from "./RfAfterAnswer";
 
 type Step = Extract<AskEvent, { t: "status" }>["step"];
 type ErrorCode = Extract<AskEvent, { t: "error" }>["code"];
@@ -23,10 +24,12 @@ interface Run {
   error: ErrorCode | null;
   /** The model asked one clarifying question before answering. */
   clarify?: string;
+  /** «Сравнить с РФ»: compare the cited articles with Russian law after the answer. */
+  rf?: boolean;
 }
 
-type Mode = "general" | "practice" | "tax" | "check";
-const MODES: Mode[] = ["general", "practice", "tax", "check"];
+type Mode = "general" | "practice" | "tax" | "rf" | "check";
+const MODES: Mode[] = ["general", "practice", "tax", "rf", "check"];
 
 const HISTORY_KEY = "ask:history:v1";
 const HISTORY_MAX = 30;
@@ -246,7 +249,10 @@ function AnswerView({ answer }: { answer: AskAnswer }) {
   return (
     <div className="flex flex-col gap-5">
       {answer.langMismatch && (
-        <p role="note" className="bg-warn-soft text-warn rounded-[3px] px-3 py-2 text-sm">
+        <p
+          role="note"
+          className="bg-warn-soft text-warn rounded-[3px] px-3 py-2 text-sm"
+        >
           {t("langMismatch")}
         </p>
       )}
@@ -419,7 +425,9 @@ function AnswerView({ answer }: { answer: AskAnswer }) {
       <Feedback answer={answer} />
       {answer.footnotesChecked !== undefined && (
         <p className="text-muted text-xs">
-          {answer.footnotesChecked ? t("footnotesChecked") : t("footnotesQuoteOnly")}
+          {answer.footnotesChecked
+            ? t("footnotesChecked")
+            : t("footnotesQuoteOnly")}
         </p>
       )}
       <p className="text-muted text-xs">{t("footer", { date })}</p>
@@ -504,6 +512,7 @@ export default function AskChat({
     ctrl.current = c;
     setRun({
       question: text,
+      rf: mode === "rf",
       step: null,
       draft: null,
       answer: null,
@@ -767,6 +776,9 @@ export default function AskChat({
             </p>
           )}
           {run.answer && <AnswerView answer={run.answer} />}
+          {run.answer && run.rf && run.answer.citations.length > 0 && (
+            <RfAfterAnswer citations={run.answer.citations} />
+          )}
           {run.answer && (
             <button
               type="button"
