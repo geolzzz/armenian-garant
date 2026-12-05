@@ -7,7 +7,7 @@
  "number": "ՀՕ-14-Ն",
  "type": "law",
  "type_raw": "Օրենք",
- "title": "ЗАКОН РА О СРЕДСТВАХ МАССОВОЙ ИНФОРМАЦИИ",
+ "title": "ЗАКОН РА О РЕКЛАМЕ",
  "status": "active",
  "status_raw": "Գործում է (01.09.2026-մինչ օրս)",
  "edition_valid": {
@@ -546,19 +546,19 @@
   "unconstitutional": []
  },
  "parse_issues": [],
+ "source_header": [
+  "ՀԱՅԱՍՏԱՆԻ ՀԱՆՐԱՊԵՏՈՒԹՅԱՆ",
+  "Օ Ր Ե Ն Ք Ը",
+  "Ընդունված է 2003 թվականի դեկտեմբերի 13-ին",
+  "ԶԱՆԳՎԱԾԱՅԻՆ ԼՐԱՏՎՈՒԹՅԱՆ ՄԱՍԻՆ"
+ ],
  "translation_outdated": false,
  "ai_translation": {
   "model": "nvidia/nemotron-3-ultra-550b-a55b",
-  "translated_at": "2026-12-04T22:55:42Z",
+  "translated_at": "2026-12-05T16:02:31Z",
   "source_fetched_at": "2026-12-03T14:36:37Z",
   "glossary_terms": 148,
   "units": 15,
   "untranslated": []
- },
- "source_header": [
-  "РЕСПУБЛИКИ АРМЕНИЯ",
-  "З А К О Н",
-  "Принят 13 декабря 2003 года",
-  "О СРЕДСТВАХ МАССОВОЙ ИНФОРМАЦИИ"
- ]
+ }
 }

@@ -5186,7 +5186,7 @@
  "translation_outdated": false,
  "ai_translation": {
   "model": "z-ai/glm-5.3-flash",
-  "translated_at": "2026-12-05T14:43:04Z",
+  "translated_at": "2026-12-05T18:25:58Z",
   "source_fetched_at": "2026-12-03T14:42:02Z",
   "glossary_terms": 491,
   "units": 153,

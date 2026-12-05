@@ -5169,7 +5169,7 @@
  "translation_outdated": false,
  "ai_translation": {
   "model": "z-ai/glm-5.3-flash",
-  "translated_at": "2026-12-05T14:43:09Z",
+  "translated_at": "2026-12-05T18:26:01Z",
   "source_fetched_at": "2026-12-03T14:35:19Z",
   "glossary_terms": 351,
   "units": 162,
