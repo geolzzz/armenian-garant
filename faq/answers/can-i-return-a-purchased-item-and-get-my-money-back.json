@@ -4,7 +4,9 @@
   "consumer",
   "return-of-goods"
  ],
- "related": [],
+ "related": [
+  "how-do-i-return-a-product-bought-from-an-online-store"
+ ],
  "question": {
   "hy": "Կարո՞ղ եմ գնված ապրանքը ետ վերադարձնել և գումարը հետ վերցնել",
   "ru": "Могу ли я вернуть купленный товар и получить деньги обратно?",

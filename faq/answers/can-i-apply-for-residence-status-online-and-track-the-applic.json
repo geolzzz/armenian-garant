@@ -2,14 +2,12 @@
  "id": "can-i-apply-for-residence-status-online-and-track-the-applic",
  "tree_path": [
   "foreigners",
-  "foreigners-other"
+  "temporary-residence-permit"
  ],
  "related": [
   "how-can-i-get-a-temporary-residence-permit-in-armenia-and-wh",
-  "how-to-get-armenian-citizenship-by-naturalization-and-how-ma",
   "what-documents-are-needed-to-obtain-a-residence-permit-in-ar",
-  "what-is-a-permanent-residence-permit-in-armenia-and-how-to-g",
-  "what-is-the-difference-between-temporary-permanent-and-speci"
+  "how-much-does-a-residence-permit-in-armenia-cost"
  ],
  "question": {
   "hy": "Կարո՞ղ եմ բնակության կարգավիճակի հայտը ներկայացնել առցանց և ստուգել դրա ընթացքը",
@@ -18,68 +16,17 @@
  },
  "topic": "foreigners",
  "score": 54,
- "short_answer": {
-  "hy": "Այո, բնակության կարգավիճակի հայտը պետք է ներկայացվի միայն էլեկտրոնային միասնական հարթակի միջոցով, իսկ պետական տուրքը հնարավոր է վճարել առցանց։ Հարթակը վարում է միգրացիայի և քաղաքացիության բնագավառում լիազոր մարմինը։",
-  "ru": "Да, заявление на статус проживания должно быть подано только через единую электронную платформу, а госпошлину можно оплатить онлайн. Платформой управляет уполномоченный орган по миграции и гражданству.",
-  "en": "Yes, the residence status application must be submitted only through the unified electronic platform, and the state duty can be paid online. The platform is operated by the authorized body for migration and citizenship."
- },
- "full_answer": {
-  "hy": "ՀՀ Օտարերկրացիների մասին օրենքի 14-րդ հոդվածի 3-րդ մասը սահմանում է, որ ժամանակավոր կամ մշտական կացության կարգավիճակ տալու վարույթն իրականացվում է միայն էլեկտրոնային միասնական հարթակի միջոցով, որը վարում է միգրացիայի և քաղաքացիության բնագավառում պետական կառավարման լիազոր մարմինը [[232965:art14:p3]]։ Սա նշանակում է, որ օտարերկրացիները պարտադիր են ներկայացնել իրենց դիմումները առցանց՝ հարթակի միջոցով։ Նույն դրույթը նշում է, որ կացության կարգավիճակ տալու համար գանձվող պետական տուրքը հնարավոր է վճարել նաև առցանց՝ ՀՀ կառավարության որոշմամբ սահմանված կարգով [[232965:art14:p3]]։ Օրենքում առանձին նշված չէ՝ ինչպես հետևել հայտի ընթացքին, սակայն, քանի որ ամբողջ վարույթն էլեկտրոնային է, հարթակը տրամադրում է հնարավորություն ստուգել ստատուսը։",
-  "ru": "Статья 14, часть 3 Закона РА об иностранцах устанавливает, что процедура предоставления статуса временного или постоянного проживания осуществляется только через единую электронную платформу, которой управляет уполномоченный орган по миграции и гражданству [[232965:art14:p3]]. Это означает, что иностранцы обязаны подавать свои заявления онлайн через платформу. То же положение указывает, что госпошлина за предоставление статуса может быть оплачена онлайн в порядке, установленном решением Правительства РА [[232965:art14:p3]]. В законе отдельно не указано, как отслеживать ход заявления, однако, поскольку вся процедура электронная, платформа предоставляет возможность проверить статус.",
-  "en": "Article 14, part 3 of the Law on Foreigners provides that the procedure for granting temporary or permanent residence status is carried out only through the unified electronic platform operated by the authorized body for migration and citizenship [[232965:art14:p3]]. This means that foreigners must submit their applications online via the platform. The same provision states that the state duty for granting the status can also be paid online in the manner established by a Government decision [[232965:art14:p3]]. The law does not explicitly describe how to track the application progress, but since the entire procedure is electronic, the platform presumably allows status checking."
- },
- "steps": [
-  {
-   "hy": "Մուտք գործել էլեկտրոնային միասնական հարթակ (միգրացիայի և քաղաքացիության լիազոր մարմնի վեբ կայք)։",
-   "ru": "Зайти на единую электронную платформу (веб-сайт уполномоченного органа по миграции и гражданству).",
-   "en": "Access the unified electronic platform (website of the authorized migration and citizenship body)."
-  },
-  {
-   "hy": "Լրացնել և ներկայացնել կացության կարգավիճակի տրամադրման դիմումը՝ բեռնելով պահանջվող փաստաթղթերը (որոնք օրենքով չեն նշված)։",
-   "ru": "Заполнить и подать заявление на предоставление статуса проживания, загрузив требуемые документы (которые не указаны в законе).",
-   "en": "Complete and submit the residence status application, uploading required documents (not specified in the given law)."
-  },
-  {
-   "hy": "Վճարել պետական տուրքը առցանց՝ ՀՀ կառավարության որոշմամբ սահմանված կարգով։",
-   "ru": "Оплатить госпошлину онлайн в порядке, установленном решением Правительства РА.",
-   "en": "Pay the state duty online per the Government's procedure."
-  },
-  {
-   "hy": "Հետևել հայտի մշակման ընթացքին հարթակի անձնական գրասենյակի միջոցով։",
-   "ru": "Отслеживать ход рассмотрения заявления через личный кабинет на платформе.",
-   "en": "Monitor the application processing progress through the platform's personal account."
-  }
- ],
- "norms": [
-  {
-   "address": "232965:art14:p3",
-   "quote": "Հայաստանի Հանրապետությունում ժամանակավոր կամ մշտական կացության կարգավիճակ տալու վարույթն իրականացվում է միայն էլեկտրոնային միասնական հարթակի միջոցով, որը վարում է միգրացիայի և քաղաքացիության բնագավառում պետական կառավարման լիազոր մարմինը։ Հայաստանի Հանրապետությունում օտարերկրացիներին կացության կարգավիճակ տալու դիմումները քննարկելու և կարգավիճակը հավաստող փաստաթուղթը տալու համար գանձվում է պետական տուրք՝ «Պետական տուրքի մասին» Հայաստանի Հանրապետության օրենքով սահմանված չափով, որը Հայաստանի Հանրապետության կառավարության որոշմամբ սահմանված կարգով հնարավոր է վճարել նաև առցանց։",
-   "why": {
-    "hy": "Դրույթը սահմանում է, որ կացության կարգավիճակի տրամադրման վարույթը միայն էլեկտրոնային է և տուրքը կարող է վճարվել առցանց։",
-    "ru": "Положение устанавливает, что процедура предоставления статуса проживания только электронная, а пошлину можно оплатить онлайн.",
-    "en": "The provision establishes that the residence status granting procedure is only electronic and the duty can be paid online."
-   }
-  }
- ],
+ "short_answer": null,
+ "full_answer": null,
+ "steps": [],
+ "norms": [],
  "practice": [],
- "caveats": [
-  {
-   "hy": "Օրենքը չսպեցիֆիկացնում է պահանջվող փաստաթղթերի ցանկը, մշակման ժամկետները և հարթակի ֆունկցիոնալությունը (օրինակ՝ ստատուսի հետևման մեխանիզմը)։ Կա անցումային դրույթ (20.01.26 ՀՕ-11-Ն և 11.05.26 ՀՕ-214-Ն օրենքներ), որոնք կարող են впливати որոշ դեպքերում։ Պատասխանն վերաբերում է միայն օտարերկրացիներին, որոնք դիմում են ժամանակավոր կամ մշտական կացության կարգավիճակ։",
-   "ru": "Закон не регламентирует перечень требуемых документов, сроки рассмотрения и функционал платформы (например, механизм отслеживания статуса). Существуют переходные положения (законы от 20.01.26 ХО-11-Н и 11.05.26 ХО-214-Н), которые могут влиять в отдельных случаях. Ответ касается только иностранцев, запрашивающих статус временного или постоянного проживания.",
-   "en": "The law does not specify the list of required documents, processing deadlines, or platform functionality (e.g., status tracking mechanism). Transitional provisions (laws of 20.01.26 HO-11-N and 11.05.26 HO-214-N) may apply in certain cases. The answer applies only to foreigners seeking temporary or permanent residence status."
-  }
- ],
- "as_of": "2026-12-04",
+ "caveats": [],
+ "as_of": "2026-12-05",
  "status": "needs_fix",
  "fix_reasons": [
-  "footnote not supported by its norm: [[232965:art14:p3]] «Վճարել պետական տուրքը առցանց՝ ՀՀ կառավարության որոշմամբ սահմանված կարգով։»"
+  "no norms found in the base for this question"
  ],
  "generated_by": "nvidia/nemotron-3-ultra-550b-a55b",
- "reviewed_by": null,
- "translation": "ai_unofficial",
- "checks": {
-  "quotes": true,
-  "footnotes": true,
-  "footnotes_partial": 0
- }
+ "reviewed_by": null
 }

@@ -2,9 +2,13 @@
  "id": "how-can-i-get-a-temporary-residence-permit-in-armenia-and-wh",
  "tree_path": [
   "foreigners",
-  "foreigners-other"
+  "temporary-residence-permit"
  ],
- "related": [],
+ "related": [
+  "what-documents-are-needed-to-obtain-a-residence-permit-in-ar",
+  "how-much-does-a-residence-permit-in-armenia-cost",
+  "how-long-is-a-residence-permit-valid-in-armenia-and-how-long"
+ ],
  "question": {
   "hy": "Ինչպես կարող եմ ստանալ ժամանակավոր կացության կարգավիճակ Հայաստանում և ի՞նչ հիմքեր կան դրա համար",
   "ru": "Как получить временный вид на жительство в Армении и какие есть основания?",

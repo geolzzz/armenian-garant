@@ -7,7 +7,7 @@
  "number": "ՀՕ-351-Ն",
  "type": "law",
  "type_raw": "Օրենք",
- "title": "ЗАКОН РЕСПУБЛИКИ АРМЕНИЯ О ПРИМИРЕНИИ",
+ "title": "ЗАКОН РА О ПРИМИРЕНИИ",
  "status": "active",
  "status_raw": "Գործում է (25.12.2025-մինչ օրս)",
  "edition_valid": {
@@ -38,11 +38,7 @@
  "files": [],
  "data_source": "arlis.am",
  "fetched_at": "2026-12-03T14:35:49Z",
- "preamble": [
-  "РЕСПУБЛИКА АРМЕНИЯ",
-  "З А К О Н",
-  "Принят 13 июня 2018 года"
- ],
+ "preamble": [],
  "structure": [
   {
    "kind": "section",
@@ -1912,10 +1908,15 @@
   "unconstitutional": []
  },
  "parse_issues": [],
+ "source_header": [
+  "ՀԱՅԱՍՏԱՆԻ ՀԱՆՐԱՊԵՏՈՒԹՅԱՆ",
+  "Օ Ր Ե Ն Ք Ը",
+  "Ընդունված է 2018 թվականի հունիսի 13-ին"
+ ],
  "translation_outdated": false,
  "ai_translation": {
   "model": "z-ai/glm-5.3-flash",
-  "translated_at": "2026-12-04T13:01:06Z",
+  "translated_at": "2026-12-05T14:43:09Z",
   "source_fetched_at": "2026-12-03T14:35:49Z",
   "glossary_terms": 258,
   "units": 48,

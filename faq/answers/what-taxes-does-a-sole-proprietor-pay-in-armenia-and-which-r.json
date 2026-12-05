@@ -4,7 +4,10 @@
   "tax",
   "individual-entrepreneur-tax-regimes"
  ],
- "related": [],
+ "related": [
+  "how-is-turnover-tax-calculated",
+  "can-a-sole-proprietor-use-the-turnover-tax-simplified-regime"
+ ],
  "question": {
   "hy": "Ի՞նչ հարկեր է վճարում անհատ ձեռնարկատերը և ո՞ր հարկային ռեժիմն է ավելի շահավետ",
   "ru": "Какие налоги платит ИП в Армении и какой режим выбрать",

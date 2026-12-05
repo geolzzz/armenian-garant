@@ -2,9 +2,12 @@
  "id": "how-to-get-armenian-citizenship-by-naturalization-and-how-ma",
  "tree_path": [
   "foreigners",
-  "foreigners-other"
+  "citizenship-acquisition"
  ],
- "related": [],
+ "related": [
+  "what-documents-are-needed-to-apply-for-armenian-citizenship",
+  "can-i-get-armenian-citizenship-by-origin-or-by-birth"
+ ],
  "question": {
   "hy": "Ինչպե՞ս ստանալ Հայաստանի քաղաքացիություն նատուրալիզացիայով և քանի՞ տարի է պետք ապրել",
   "ru": "Как получить гражданство Армении по натурализации и сколько лет нужно прожить?",

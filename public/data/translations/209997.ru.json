@@ -1172,21 +1172,21 @@
   "unconstitutional": []
  },
  "parse_issues": [],
+ "source_header": [
+  "ՀԱՅԱՍՏԱՆԻ ՀԱՆՐԱՊԵՏՈՒԹՅԱՆ",
+  "Օ Ր Ե Ն Ք Ը",
+  "Ընդունված է 2002 թվականի մայիսի 29-ին",
+  "ՎԱՐԿԱՅԻՆ ԿԱԶՄԱԿԵՐՊՈՒԹՅՈՒՆՆԵՐԻ ՄԱՍԻՆ"
+ ],
  "translation_outdated": false,
  "ai_translation": {
   "model": "z-ai/glm-5.3-flash",
-  "translated_at": "2026-12-04T12:53:46Z",
+  "translated_at": "2026-12-05T15:39:11Z",
   "source_fetched_at": "2026-12-03T14:36:05Z",
   "glossary_terms": 282,
   "units": 39,
   "untranslated": [
    "art10"
   ]
- },
- "source_header": [
-  "РЕСПУБЛИКИ АРМЕНИЯ",
-  "З А К О Н",
-  "Принят 29 мая 2002 года",
-  "О КРЕДИТНЫХ ОРГАНИЗАЦИЯХ"
- ]
+ }
 }

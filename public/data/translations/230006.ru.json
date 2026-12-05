@@ -7,7 +7,7 @@
  "number": "ՀՕ-134-Ն",
  "type": "law",
  "type_raw": "Օրենք",
- "title": "ЗАКОН РЕСПУБЛИКИ АРМЕНИЯ О ТОРГОВЛЕ И УСЛУГАХ",
+ "title": "ЗАКОН РА О ТОРГОВЛЕ И УСЛУГАХ",
  "status": "active",
  "status_raw": "Գործում է (30.08.2026-մինչ օրս)",
  "edition_valid": {
@@ -2294,21 +2294,21 @@
   "unconstitutional": []
  },
  "parse_issues": [],
+ "source_header": [
+  "ՀԱՅԱՍՏԱՆԻ ՀԱՆՐԱՊԵՏՈՒԹՅԱՆ",
+  "Օ Ր Ե Ն Ք Ը",
+  "Ընդունված է 2004 թվականի նոյեմբերի 24-ին",
+  "ԱՌԵՎՏՐԻ ԵՎ ԾԱՌԱՅՈՒԹՅՈՒՆՆԵՐԻ ՄԱՍԻՆ"
+ ],
  "translation_outdated": false,
  "ai_translation": {
   "model": "z-ai/glm-5.3-flash",
-  "translated_at": "2026-12-04T13:30:44Z",
+  "translated_at": "2026-12-05T15:09:33Z",
   "source_fetched_at": "2026-12-03T14:36:19Z",
   "glossary_terms": 257,
   "units": 57,
   "untranslated": [
    "art17"
   ]
- },
- "source_header": [
-  "РЕСПУБЛИКИ АРМЕНИЯ",
-  "З А К О Н",
-  "Принят 24 ноября 2004 года",
-  "О ТОРГОВЛЕ И УСЛУГАХ"
- ]
+ }
 }

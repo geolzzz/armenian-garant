@@ -5,8 +5,8 @@
   "purchase-sale"
  ],
  "related": [
-  "how-do-i-register-ownership-rights-to-real-estate-in-the-sta",
-  "can-i-buy-an-apartment-in-instalments-and-what-does-the-law"
+  "can-i-buy-an-apartment-in-instalments-and-what-does-the-law",
+  "how-do-i-check-encumbrances-and-restrictions-on-an-apartment"
  ],
  "question": {
   "hy": "Ի՞նչ փաստաթղթեր են պետք բնակարանի առուվաճառքի պայմանագիր կնքելու համար",
@@ -15,67 +15,17 @@
  },
  "topic": "property",
  "score": 52,
- "short_answer": {
-  "hy": "Տրված կանոնները չկանխատեսում են փաստաթղթերի ցանկը բնակարանի վաճառքի պայմանագիր կնքելու համար, միայն սահմանում են պայմանագրի ձևը և բովանդակությունը։",
-  "ru": "Данные нормы не устанавливают перечень документов для заключения договора купли-продажи квартиры, а лишь определяют форму и содержание договора.",
-  "en": "The provided norms do not list documents required to conclude a sale contract for an apartment; they only prescribe the form and content of the contract."
- },
- "full_answer": {
-  "hy": "ՀՀ Քաղաքացիական օրենսգրքի 562-րդ հոդվածի 1-ին մասով անշարժ գույքի վաճառքի պայմանագիրը կնքվում է գրավոր՝ կողմերի ստորագրությամբ մեկ փաստաթուղթ կազմելու միջոցով, և 2-րդ մասով այն ենթակա է նոտարական վավերացման [[233594:art562:p1]]։ 566-րդ հոդվածի 1-ին մասով պայմանագրում պետք է նշվեն տվյալներ, որոնք հնարավորություն են տալիս որոշակիորեն սահմանել փոխանցման ենթակա անշարժ գույքը, ներառյալ դիրքը որոշող տվյալները։ 567-րդ հոդվածի 1-ին և 2-րդ մասերով պայմանագիրը պետք է նախատեսի անշարժ գույքի գինը, իսկ գրավոր համաձայնեցված գնի պայմանի բացակայության դեպքում պայմանագիրը համարվում է չկնքված։ 563-րդ հոդվածի 1-ին մասով սեփականության իրավունքի փոխանցումը գնորդին ենթակա է պետական գրանցման։ ՀՀ Օրենքի «Գույքի իրավունքների պետական գրանցման մասին» 27-րդ հոդվածի 1-ին մասով գրանցման համար ներկայացվում են իրավահաստատող փաստաթղթերը, բայց այն վերաբերում է գրանցման փուլին, ոչ թե պայմանագրի կնքման փուլին։",
-  "ru": "Согласно ст. 562 ч. 1 ГК РА договор купли-продажи недвижимости заключается в письменной форме путем составления одного документа с подписями сторон, а ч. 2 требует нотариального удостоверения [[233594:art562:p1]]. Ст. 566 ч. 1 обязывает указывать в договоре данные, позволяющие определить передаваемое недвижимое имущество, включая его местоположение. Ст. 567 ч. 1 и 2 предписывают предусмотреть в договоре цену, и при отсутствии письменного согласия о цене договор считается не заключенным. Ст. 563 ч. 1 устанавливает, что переход права собственности покупателю подлежит государственной регистрации. Ст. 27 ч. 1 Закона «О государственной регистрации прав на недвижимое имущество» упоминает, что для регистрации представляются правоустанавливающие документы, но это касается этапа регистрации, а не заключения договора.",
-  "en": "Under Civil Code Art. 562(1) the sale contract for immovable property must be in writing, signed by the parties in a single document, and Art. 562(2) requires notarisation [[233594:art562:p1]]. Art. 566(1) obliges the contract to contain data allowing precise identification of the property, including its location. Art. 567(1) and (2) require the contract to stipulate the price; absence of a written agreement on price renders the contract non‑existent. Art. 563(1) states that transfer of ownership to the buyer is subject to state registration. The Law on State Registration of Rights to Property, Art. 27(1), provides that right‑establishing documents are submitted for registration, but this concerns the registration stage, not the conclusion of the contract."
- },
- "steps": [
-  {
-   "hy": "Պատրաստել գրավոր վաճառքի պայմանագիր՝ նշելով անշարժ գույքի տվյալները և գինը (ստ. 562, 566, 567) [1,2,3].",
-   "ru": "Подготовить письменный договор купли-продажи с указанием данных недвижимости и цены (ст. 562, 566, 567) [1,2,3].",
-   "en": "Prepare a written sale contract specifying the property details and price (Arts. 562, 566, 567) [1,2,3]."
-  },
-  {
-   "hy": "Նոտարական վավերացնել պայմանագիրը (ստ. 562 հ. 2).",
-   "ru": "Нотариально удостоверить договор (ст. 562 ч. 2).",
-   "en": "Have the contract notarised (Art. 562(2)) [[233594:art562:p1]]."
-  },
-  {
-   "hy": "Պատրաստել իրավահաստատող փաստաթղթերը և դիմել պետական գրանցման մարմին սեփականության իրավունքի փոխանցման գրանցման համար (ստ. 563, 27) [4,5].",
-   "ru": "Подготовить правоустанавливающие документы и обратиться в орган госрегистрации для регистрации перехода права собственности (ст. 563, 27) [4,5].",
-   "en": "Gather right‑establishing documents and apply to the registration authority for registration of the ownership transfer (Arts. 563, 27) [4,5]."
-  }
- ],
- "norms": [
-  {
-   "address": "233594:art562:p1",
-   "quote": "Անշարժ գույքի վաճառքի պայմանագիրը կնքվում է գրավոր` կողմերի ստորագրությամբ մեկ փաստաթուղթ կազմելու միջոցով",
-   "why": {
-    "hy": "Կանոնադրում է վաճառքի պայմանագրի գրավոր ձևը և մի փաստաթուղթ կազմելու պահանջը։",
-    "ru": "Устанавливает письменную форму договора купли-продажи и требование составления одного документа.",
-    "en": "Prescribes the written form of the sale contract and the requirement to execute a single document."
-   }
-  }
- ],
+ "short_answer": null,
+ "full_answer": null,
+ "steps": [],
+ "norms": [],
  "practice": [],
- "caveats": [
-  {
-   "hy": "Տրված կանոններում չկա փաստաթղթերի լիակատար ցանկը, որոնք պետք է ներկայացնել պայմանագիր կնքելու ժամանակ (օրինակ՝ սեփականության վկայագիր, անձնագրեր, համագծի համաձայնություն և այլն)։ Դրանք կարող են կանոնադրել այլ օրենսգրքի ակտերով կամ նոտարական praktyկայով։",
-   "ru": "В данных нормах отсутствует исчерпывающий перечень документов, необходимых при заключении договора (например, свидетельство о праве, паспорта, согласие супруга и др.). Они могут быть установлены иными законодательными актами или нотариальной практикой.",
-   "en": "The given norms do not contain an exhaustive list of documents required at the time of concluding the contract (e.g., title certificate, IDs, spousal consent, etc.). Those may be prescribed by other legislative acts or notarial practice."
-  }
- ],
- "as_of": "2026-12-04",
+ "caveats": [],
+ "as_of": "2026-12-05",
  "status": "needs_fix",
  "fix_reasons": [
-  "footnote not supported by its norm: [[233594:art562:p2]] «566-րդ հոդվածի 1-ին մասով պայմանագրում պետք է նշվեն տվյալներ, որոնք հնարավորություն են տալիս որոշակիորեն սահմանել փոխանց»",
-  "footnote not supported by its norm: [[233594:art566:p1]] «567-րդ հոդվածի 1-ին և 2-րդ մասերով պայմանագիրը պետք է նախատեսի անշարժ գույքի գինը, իսկ գրավոր համաձայնեցված գնի պայմանի »",
-  "footnote not supported by its norm: [[233594:art567:p1]] «563-րդ հոդվածի 1-ին մասով սեփականության իրավունքի փոխանցումը գնորդին ենթակա է պետական գրանցման։»",
-  "footnote not supported by its norm: [[233594:art567:p2]] «ՀՀ Օրենքի «Գույքի իրավունքների պետական գրանցման մասին» 27-րդ հոդվածի 1-ին մասով գրանցման համար ներկայացվում են իրավահաստ»",
-  "footnote not supported by its norm: [[233594:art562:p1]] «2).»"
+  "no norms found in the base for this question"
  ],
  "generated_by": "nvidia/nemotron-3-ultra-550b-a55b",
- "reviewed_by": null,
- "translation": "ai_unofficial",
- "checks": {
-  "quotes": true,
-  "footnotes": true,
-  "footnotes_partial": 1
- }
+ "reviewed_by": null
 }
