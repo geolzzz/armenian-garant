@@ -1,9 +1,17 @@
 import type { DecisionListItem, LegalPosition } from "@/lib/data/types";
 
-/** The topic and positions in the reader's language: Russian for ru and en, Armenian for hy. */
+/** The topic in the reader's language (B5), falling back to Russian, then Armenian. */
 export function topicOf(d: DecisionListItem, locale: string): string | null {
-  if (locale === "hy") return d.topic_hy ?? d.topic_ru;
-  return d.topic_ru ?? d.topic_hy;
+  if (locale === "hy") return d.topic_hy ?? d.topic_ru ?? null;
+  if (locale === "en") return d.topic_en ?? d.topic_ru ?? d.topic_hy ?? null;
+  return d.topic_ru ?? d.topic_hy ?? null;
+}
+
+/** Language of topicOf's result. */
+export function topicLang(d: DecisionListItem, locale: string): "hy" | "ru" | "en" {
+  if (locale === "hy") return d.topic_hy ? "hy" : "ru";
+  if (locale === "en" && d.topic_en) return "en";
+  return d.topic_ru ? "ru" : "hy";
 }
 
 export function positionText(p: LegalPosition, locale: string): string {

@@ -246,6 +246,10 @@ export interface DecisionListItem {
   title: string | null;
   topic_hy: string | null;
   topic_ru: string | null;
+  /** English topic (B5); null for older builds. */
+  topic_en?: string | null;
+  /** The topic is machine-made: "ai" from the decision's text, "norm" from its first applied norm. */
+  topic_auto?: "ai" | "norm" | null;
   /** The first norms on the court's card, «ՀՀ Քրեական օրենսգիրք, Հոդված 243.1. …». */
   subject: string | null;
   outcome: Outcome | null;

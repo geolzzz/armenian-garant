@@ -40,6 +40,14 @@ def act_names() -> dict[int, dict]:
     return out
 
 
+def load_topics() -> dict:
+    p = PRACTICE / "topics.json"
+    return json.loads(p.read_text("utf-8")) if p.exists() else {}
+
+
+topics = load_topics()
+
+
 def main() -> int:
     names = act_names()
     current = {
@@ -83,8 +91,12 @@ def main() -> int:
                 "case_number": d.get("case_number"),
                 "date": d.get("date"),
                 "title": title,
-                "topic_hy": pos and pos.get("topic_hy"),
-                "topic_ru": pos and pos.get("topic_ru"),
+                # B5: a one-line topic for every decision (scripts/practice/topics.py); the topic of
+                # the positions run first. Both are machine-made: "topic_auto" marks the source.
+                "topic_hy": (pos and pos.get("topic_hy")) or topics.get(d["id"], {}).get("hy"),
+                "topic_ru": (pos and pos.get("topic_ru")) or topics.get(d["id"], {}).get("ru"),
+                "topic_en": topics.get(d["id"], {}).get("en"),
+                "topic_auto": "ai" if pos and pos.get("topic_ru") else topics.get(d["id"], {}).get("source"),
                 "outcome": pos and pos.get("outcome"),
                 "positions": len(pos["positions"]) if pos else 0,
                 "addresses": [n["address"] for n in d.get("norms") or [] if n.get("address")][:40],

@@ -9,9 +9,10 @@ import { formatDate } from "@/components/format";
 import {
   positionLang,
   positionText,
+  topicLang,
   topicOf,
 } from "@/components/practice/labels";
-import { localTitle, shortTitle } from "@/components/titles";
+import { displayCase, localTitle, shortTitle } from "@/components/titles";
 import { cn } from "@/components/ui/cn";
 import { Link } from "@/i18n/navigation";
 import { getTitleIndex, getPracticeActs } from "@/lib/data";
@@ -259,16 +260,23 @@ async function Body({ searchParams }: { searchParams: Props["searchParams"] }) {
                     <> · {t(`outcome_${d.outcome}`)}</>
                   )}
                 </span>
+                {/* B5: the one-line topic in the reader's language, marked as machine-made; the
+                    court's own title (Constitutional Court) when there is no topic */}
                 <Link
                   href={`/practice/${d.id}`}
-                  lang={d.title || !topic || locale === "hy" ? "hy" : "ru"}
+                  lang={topic ? topicLang(d, locale) : "hy"}
                   className="hover:text-primary line-clamp-2 leading-snug font-medium hover:underline"
                 >
-                  {d.title ??
-                    topic ??
+                  {topic ??
+                    (d.title ? displayCase(d.title, "hy") : null) ??
                     d.subject ??
                     t("untitled", { number: d.case_number ?? d.id })}
                 </Link>
+                {topic && d.topic_auto && (
+                  <span className="text-muted text-xs" data-topic-auto={d.topic_auto}>
+                    {t(d.topic_auto === "norm" ? "topicNorm" : "topicAuto")}
+                  </span>
+                )}
                 {d.legal[0] && (
                   <p
                     lang={positionLang(locale)}

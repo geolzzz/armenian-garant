@@ -10,6 +10,7 @@ import { formatDate } from "@/components/format";
 import {
   positionLang,
   positionText,
+  topicLang,
   topicOf,
 } from "@/components/practice/labels";
 import { ExternalIcon } from "@/components/ui/icons";
@@ -150,12 +151,19 @@ async function Body({ id }: { id: string }) {
         <h1 className="display max-w-[34ch] text-[28px] text-balance sm:text-[36px]">
           {heading(t, item)}
         </h1>
-        {(item.title || topic || item.subject) && (
-          <p
-            lang={item.title || !topic || locale === "hy" ? "hy" : "ru"}
-            className="max-w-[70ch] text-[17px] leading-snug"
-          >
-            {item.title ?? topic ?? item.subject}
+        {topic && (
+          <p lang={topicLang(item, locale)} className="max-w-[70ch] text-[17px] leading-snug">
+            {topic}
+            {item.topic_auto && (
+              <span className="text-muted ml-2 text-xs" data-topic-auto={item.topic_auto}>
+                {t(item.topic_auto === "norm" ? "topicNorm" : "topicAuto")}
+              </span>
+            )}
+          </p>
+        )}
+        {(item.title || (!topic && item.subject)) && (
+          <p lang="hy" className="text-muted max-w-[70ch] text-sm leading-snug">
+            {item.title ? displayCase(item.title, "hy") : item.subject}
           </p>
         )}
         <dl className="border-fg num mt-2 border-t-2 text-sm">

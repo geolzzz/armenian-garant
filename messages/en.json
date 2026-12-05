@@ -807,7 +807,8 @@
     "pageOf": "Page {page} of {pages}",
     "privacyNote": "The search covers the case number, topic, legal positions and the official title. There is no search by people's names: decisions contain personal data.",
     "chamber_civil_admin": "Civil and Administrative Chamber",
-    "topicAuto": "topic determined automatically"
+    "topicAuto": "topic determined automatically",
+    "topicNorm": "topic from the first norm applied"
   },
   "Admin": {
     "title": "Lawyer review",
