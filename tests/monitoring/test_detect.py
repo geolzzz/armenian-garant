@@ -69,8 +69,44 @@ class Detect(unittest.TestCase):
         self.assertEqual(len(items), 1)
         self.assertEqual(items[0]["date"], "2027-01-01")
         self.assertEqual(len(items[0]["changing_acts"]), 2)
+        self.assertEqual([a["number"] for a in items[0]["articles"]], ["15"])
         self.assertEqual(len({i["id"] for i in items}), len(items))
+
+    def test_coming_into_force_grouped_by_act_and_day(self):
+        old = act(100, {"15": art("x"), "16": art("y")}, [ED1])
+        new = act(200, {"15": art("x", notes=[LATER]), "16": art("y", notes=[LATER.replace("15-րդ", "16-րդ")])},
+                  [ED1, ED2])
+        items = [i for i in detect(self.snap("2026-06-01", old), self.snap("2026-12-03", new), self.spheres)
+                 if i["kind"] == "in_force_soon"]
+        self.assertEqual(len(items), 1)
+        self.assertEqual([a["number"] for a in items[0]["articles"]], ["15", "16"])
+        self.assertEqual(items[0]["spheres"], ["contracts", "property"])
+
+    def test_plain_description(self):
+        from scripts.monitoring.detect_changes import plain
+        d = plain({"articles": [{"number": "15", "change": "amended"}, {"number": "17", "change": "repealed"}],
+                   "changing_acts": ["12.11.2026, ՀՕ-468-Ն"]})
+        self.assertEqual(d["ru"], "Изменены статьи 15; утратили силу статьи 17.")
+        self.assertNotIn("ՀՕ-468", d["hy"])
 
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class Passages(unittest.TestCase):
+    def test_changed_place_deep_in_a_long_article_is_sent(self):
+        from scripts.monitoring.detect_changes import passages
+        o = "ա " * 2000 + "հինգ տոկոս " + "ե " * 2000
+        n = "ա " * 2000 + "յոթ տոկոս " + "ե " * 2000
+        po, pn = passages(o, n)
+        self.assertIn("հինգ", po)
+        self.assertIn("յոթ", pn)
+        self.assertLess(len(pn), 1600)
+
+    def test_notes_that_deny_the_change_are_rejected(self):
+        from scripts.monitoring.detect_changes import NO_CHANGE
+        for s in ("Статья 29 была изменена, однако текст остался прежним.", "The old and new texts are identical.",
+                  "Тексты идентичны, существенных изменений нет."):
+            self.assertTrue(NO_CHANGE.search(s), s)
+        self.assertFalse(NO_CHANGE.search("Добавлена статья о родительском часе."))

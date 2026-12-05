@@ -27,6 +27,7 @@ by /changes, the home page and the Telegram bot).
 from __future__ import annotations
 
 import argparse
+import difflib
 import json
 import re
 import sys
@@ -65,8 +66,8 @@ class Spheres:
                     for n in a["articles"]:
                         self.part.setdefault(a["base_id"], {}).setdefault(n, set()).add(s["id"])
 
-    def of(self, base_id: int, articles: list[str] | None = None) -> list[str]:
-        out = set(self.whole.get(base_id, set()))
+    def of(self, base_id: int, articles: list[str] | None = None, whole: bool = True) -> list[str]:
+        out = set(self.whole.get(base_id, set())) if whole else set()
         part = self.part.get(base_id, {})
         for n in articles if articles is not None else list(part):
             out |= part.get(n, set())
@@ -148,18 +149,21 @@ def detect(old: dict, new: dict, spheres: Spheres) -> list[dict]:
                 "articles": arts, "texts_compared": bool(rec["texts"] and prev["texts"]),
                 "spheres": spheres.of(base, [a["number"] for a in arts]) if arts else spheres.of(base),
             })
-        # One item per article and day: an article can carry two notes of the same date (two
-        # changing acts, or the note repeated for two parts).
-        soon: dict[tuple[str, str, str], list[str]] = {}
+        # One item per act and day with all its articles: a code amended by one law gets one
+        # line "articles 56, 57, 60 come into force on 01.02.2027", not one line per article; an
+        # article with two notes of the same date (two changing acts) is listed once.
+        soon: dict[tuple[str, str], dict[str, list[str]]] = {}
         for kind, day, num, chg in sorted(coming(rec, today) - coming(prev, today), key=lambda x: (x[:3], x[3] or "")):
-            acts = soon.setdefault((kind, day, num), [])
+            acts = soon.setdefault((kind, day), {}).setdefault(num, [])
             if chg and chg not in acts:
                 acts.append(chg)
-        for (kind, day, num), chg in soon.items():
-            art = rec["articles"].get(num) or {}
-            items.append({**ref, "id": f"{kind}:{rec['act_id']}:{num}:{day}", "kind": "in_force_soon" if kind == "in_force" else "stops_soon",
-                          "date": day, "articles": [{"number": num, "change": kind, "title": art.get("title", "")}],
-                          "changing_acts": chg, "spheres": spheres.of(base, [num])})
+        for (kind, day), arts in soon.items():
+            nums = sorted(arts, key=article_order)
+            chg = list(dict.fromkeys(c for n in nums for c in arts[n]))
+            items.append({**ref, "id": f"{kind}:{rec['act_id']}:{day}", "kind": "in_force_soon" if kind == "in_force" else "stops_soon",
+                          "date": day, "articles": [{"number": n, "change": kind, "title": (rec["articles"].get(n) or {}).get("title", "")}
+                                                    for n in nums],
+                          "changing_acts": chg, "spheres": spheres.of(base, nums)})
 
     act_base = {}
     for p in ACTS.glob("*.json"):
@@ -173,7 +177,11 @@ def detect(old: dict, new: dict, spheres: Spheres) -> list[dict]:
             m = re.match(r"(\d+)(?::art([\w.\-]+))?", addr)
             if m and int(m[1]) in act_base:
                 cited.setdefault(act_base[int(m[1])], []).append(m[2]) if m[2] else cited.setdefault(act_base[int(m[1])], [])
-        sph = sorted({s for b, arts in cited.items() for s in spheres.of(b, [a for a in arts if a])})
+        # Nearly every decision cites the Constitution (fair trial, access to court): its act-level
+        # sphere would put every decision under "public". Only its chapter spheres count here.
+        sph = sorted({s for b, arts in cited.items()
+                      for s in spheres.of(b, [a for a in arts if a],
+                                          whole=(new["acts"].get(str(b)) or {}).get("type") != "constitution")})
         items.append({
             "id": f"decision:{did}", "kind": "decision", "date": d["date"], "decision_id": did,
             "court": d["court"], "chamber": d.get("chamber"), "case_number": d.get("case_number"),
@@ -210,13 +218,53 @@ def importance(it: dict) -> int:
 
 SYSTEM = """You write short notes for a legal monitoring service about a change of Armenian legislation, for lawyers, accountants and businesses.
 
-You get an act, the acts that changed it and, for the most important articles, the old and the new text. Reply with JSON only:
+You get an act, the acts that changed it and, for the most important articles, what changed: for an amended article the changed passages, old and new, with some words around them ("…" marks text left out); for an added or repealed article its text. Reply with JSON only:
 {{"hy": "...", "ru": "...", "en": "..."}}
 
 Each note: 2-3 sentences in its own language (Armenian, Russian, English): what changed and for whom it matters. Plain words, no introductions.
 - Mark the main changed article as [[{act_id}:artN]] (N the article number), at least once in each note; only articles from the list.
-- Say only what the texts show. Every number, amount, date and term you write must be in the texts given. If the texts do not show what changed in substance, say which articles changed.
+- Say only what the passages show. Every number, amount, date and term you write must be in them. An amount "N-ապատիկ" is N times the base amount (հարյուրապատիկ = one hundred times), never a fraction.
+- Every listed article did change. Never write that a text stayed the same or that there is no difference; if a passage is unclear, say which articles changed.
 - "ru" is in Russian and "en" in English even though the texts are Armenian; no Armenian quotes."""
+
+# A note that says nothing changed contradicts the comparison: the passages given differ.
+NO_CHANGE = re.compile(r"идентичн|остал(?:ся|ась|ось|ись) (?:прежн|без изменени)|различий нет|не изменил|существенных (?:изменений|отличий) нет"
+                       r"|identical|no (?:substantive |real )?(?:change|difference)s?|remain(?:s|ed)? (?:the same|unchanged)|unchanged"
+                       r"|նույնն? (?:է|են|մնաց)|տարբերություն(?:ներ)? չկա|չի փոխվել", re.I)
+CONTEXT = 220
+
+
+def passages(o: str, n: str, limit: int = MAX_TEXT) -> tuple[str, str]:
+    """The changed places of an article, old and new, with CONTEXT characters around them."""
+    a, b = o.split(" "), n.split(" ")
+    sm = difflib.SequenceMatcher(None, a, b, autojunk=False)
+    spans_a, spans_b = [], []
+    pos_a = [0]
+    for w in a:
+        pos_a.append(pos_a[-1] + len(w) + 1)
+    pos_b = [0]
+    for w in b:
+        pos_b.append(pos_b[-1] + len(w) + 1)
+    for tag, i1, i2, j1, j2 in sm.get_opcodes():
+        if tag != "equal":
+            spans_a.append((max(0, pos_a[i1] - CONTEXT), min(len(o), pos_a[i2] + CONTEXT)))
+            spans_b.append((max(0, pos_b[j1] - CONTEXT), min(len(n), pos_b[j2] + CONTEXT)))
+
+    def cut(text, spans):
+        merged = []
+        for x, y in spans:
+            if merged and x <= merged[-1][1]:
+                merged[-1] = (merged[-1][0], max(merged[-1][1], y))
+            else:
+                merged.append((x, y))
+        out = " … ".join(text[x:y].strip() for x, y in merged)
+        if merged and merged[0][0] > 0:
+            out = "… " + out
+        if merged and merged[-1][1] < len(text):
+            out += " …"
+        return out[:limit]
+
+    return cut(o, spans_a) or o[:limit], cut(n, spans_b) or n[:limit]
 
 
 def model_input(it: dict, old: dict, new: dict) -> tuple[str, str]:
@@ -231,9 +279,10 @@ def model_input(it: dict, old: dict, new: dict) -> tuple[str, str]:
         o = prev["articles"].get(a["number"], {}).get("text", "")
         n = rec["articles"].get(a["number"], {}).get("text", "")
         lines.append(f"\nArticle {a['number']} «{a['title']}» — {a['change']}")
-        lines.append(f"OLD: {o[:MAX_TEXT] or '—'}")
-        lines.append(f"NEW: {n[:MAX_TEXT] or '—'}")
-        texts += [o[:MAX_TEXT], n[:MAX_TEXT], a["number"]]
+        po, pn = passages(o, n) if o and n else (o[:MAX_TEXT], n[:MAX_TEXT])
+        lines.append(f"OLD: {po or '—'}")
+        lines.append(f"NEW: {pn or '—'}")
+        texts += [po, pn, a["number"]]
     return "\n".join(lines), "\n".join(texts)
 
 
@@ -255,22 +304,49 @@ def problems(summary: dict, it: dict, given: str) -> list[str]:
         for n in NUM.findall(MARKER.sub(" ", s)):
             if n not in pool and n.replace(",", ".") not in pool:
                 out.append(f"{lang}: number {n} is not in the texts")
+        if NO_CHANGE.search(s):
+            out.append(f"{lang}: says that an article did not change, but every listed article did")
     out += [f"{f}: wrong language" for f in wrong_fields({"s": summary}, ["s"])]
     return out
 
 
 def plain(it: dict) -> dict:
-    """The description without the model: which articles changed."""
-    arts = [a["number"] for a in it["articles"]]
-    by = ", ".join(it.get("changing_acts") or [])
-    if not arts:
-        return {"hy": f"Ակտը փոփոխվել է{(' ' + by + ' ակտով') if by else ''}։",
-                "ru": f"В акт внесены изменения{(' (' + by + ')') if by else ''}.",
-                "en": f"The act was amended{(' (' + by + ')') if by else ''}."}
-    lst = ", ".join(arts[:12]) + ("…" if len(arts) > 12 else "")
-    return {"hy": f"Փոփոխվել են հոդվածներ՝ {lst}{(' (' + by + ')') if by else ''}։",
-            "ru": f"Изменены статьи {lst}{(' (' + by + ')') if by else ''}.",
-            "en": f"Articles {lst} were amended{(' (' + by + ')') if by else ''}."}
+    """The description without the model: which articles were amended, added and repealed. The
+    changing acts are not repeated here: the page and the bot show them next to it."""
+    groups: dict[str, list[str]] = {}
+    for x in it["articles"]:
+        groups.setdefault(x["change"], []).append(x["number"])
+
+    def lst(nums):
+        return ", ".join(nums[:12]) + ("…" if len(nums) > 12 else "")
+
+    words = {
+        "hy": {"amended": "փոփոխվել են հոդվածներ՝ {}", "added": "լրացվել են հոդվածներ՝ {}",
+               "repealed": "ուժը կորցրել են հոդվածներ՝ {}"},
+        "ru": {"amended": "изменены статьи {}", "added": "добавлены статьи {}", "repealed": "утратили силу статьи {}"},
+        "en": {"amended": "articles {} amended", "added": "articles {} added", "repealed": "articles {} repealed"},
+    }
+    if not groups:
+        return {"hy": "Ակտը փոփոխվել է։", "ru": "В акт внесены изменения.", "en": "The act was amended."}
+    out = {}
+    for lang, w in words.items():
+        text = "; ".join(w[k].format(lst(v)) for k, v in groups.items() if k in w)
+        out[lang] = text[:1].upper() + text[1:] + ("։" if lang == "hy" else ".")
+    return out
+
+
+def soon_summary(it: dict) -> dict:
+    nums = [a["number"] for a in it["articles"]]
+    lst = ", ".join(nums[:12]) + ("…" if len(nums) > 12 else "")
+    d = f"{it['date'][8:10]}.{it['date'][5:7]}.{it['date'][:4]}"
+    many = len(nums) > 1
+    if it["kind"] == "in_force_soon":
+        return {"hy": f"{d}-ից ուժի մեջ {'են' if many else 'է'} մտնում {'հոդվածներ' if many else 'հոդված'} {lst}։",
+                "ru": f"С {d} вступа{'ют' if many else 'ет'} в силу {'статьи' if many else 'статья'} {lst}.",
+                "en": f"{'Articles' if many else 'Article'} {lst} come{'' if many else 's'} into force on {d}."}
+    return {"hy": f"{'Հոդվածներ' if many else 'Հոդված'} {lst} գործ{'ում են' if many else 'ում է'} մինչև {d}։",
+            "ru": f"{'Статьи' if many else 'Статья'} {lst} действу{'ют' if many else 'ет'} до {d}.",
+            "en": f"{'Articles' if many else 'Article'} {lst} appl{'y' if many else 'ies'} until {d}."}
 
 
 def describe(it: dict, old: dict, new: dict) -> None:
@@ -312,12 +388,7 @@ def main() -> int:
             list(ex.map(lambda it: describe(it, old, new), items))
     for it in items:
         if it["kind"] in ("in_force_soon", "stops_soon"):
-            n = it["articles"][0]["number"]
-            d = it["date"]
-            it["summary"] = {
-                "hy": f"Հոդված {n}-ը {'ուժի մեջ է մտնում' if it['kind'] == 'in_force_soon' else 'գործում է մինչև'} {d}։",
-                "ru": f"Статья {n} {'вступает в силу' if it['kind'] == 'in_force_soon' else 'действует до'} {d}.",
-                "en": f"Article {n} {'comes into force on' if it['kind'] == 'in_force_soon' else 'applies until'} {d}."}
+            it["summary"] = soon_summary(it)
             it["summary_ai"] = False
         elif it["kind"] in ("new_act", "lost_force"):
             it.setdefault("summary", None)

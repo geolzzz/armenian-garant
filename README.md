@@ -22,6 +22,8 @@ AI_MODELS='[{"endpoint":"nvidia","model":"z-ai/glm-5.3-flash","extra":{"reasonin
 
 Остальные переменные — в `.env.example`, подробности — `docs/ask.md`.
 
+Мониторинг изменений, Telegram-бот и черновики для канала — `docs/monitoring.md`.
+
 Подробная инструкция для проверки на своём компьютере (рабочий режим, что отличается от полной версии, задание для Claude в Chrome) — `docs/local-run.md`.
 
 Проверки: `npm run lint`, `npm run typecheck`, `npm run format:check`, `npm run build`.

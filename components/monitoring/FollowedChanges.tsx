@@ -52,6 +52,16 @@ export default function FollowedChanges({ rows }: { rows: FeedRow[] }) {
                 >
                   {r.label}
                 </Link>
+                {r.kind !== "decision" && (r.articles?.length ?? 0) > 0 && (
+                  <span className="text-muted num text-[13px]">
+                    {t("articles")}:{" "}
+                    {r
+                      .articles!.slice(0, 8)
+                      .map((a) => a.number)
+                      .join(", ")}
+                    {r.articles!.length > 8 ? "…" : ""}
+                  </span>
+                )}
               </span>
             </li>
           ))}

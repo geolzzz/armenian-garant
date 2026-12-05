@@ -100,7 +100,7 @@ function Row({ it, spheres }: { it: FeedRow; spheres: Map<string, string> }) {
         )}
         {it.changing_acts &&
           it.changing_acts.length > 0 &&
-          it.kind === "amended" && (
+          it.kind !== "decision" && (
             <p className="text-muted num text-[13px]">
               {t("changedBy", {
                 acts: it.changing_acts
@@ -109,7 +109,7 @@ function Row({ it, spheres }: { it: FeedRow; spheres: Map<string, string> }) {
               })}
             </p>
           )}
-        {arts.length > 0 && it.kind === "amended" && (
+        {arts.length > 0 && it.kind !== "decision" && (
           <p className="flex flex-wrap gap-x-3 gap-y-1 text-sm">
             <span className="text-muted">{t("articles")}:</span>
             {arts.slice(0, MAX_ARTICLES).map((a) => (
