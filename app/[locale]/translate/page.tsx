@@ -17,7 +17,7 @@ export async function generateMetadata(): Promise<Metadata> {
 async function Body() {
   await connection();
   const t = await getTranslations("Translate");
-  return aiConfigured() ? (
+  return aiConfigured("translate") ? (
     <TranslateForm />
   ) : (
     <EmptyState title={t("errorNotConfigured")} />

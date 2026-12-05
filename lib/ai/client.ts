@@ -169,8 +169,43 @@ export function readyTargets(): Target[] {
   return aiTargets().filter((t) => Boolean(t.apiKey));
 }
 
-export function aiConfigured(): boolean {
-  return readyTargets().length > 0;
+/**
+ * What is missing in the model setup, for the administrator: names of variables only, never
+ * values. null when at least one model has a key.
+ */
+export function aiSetupProblem(): string | null {
+  if (readyTargets().length) return null;
+  const targets = aiTargets();
+  if (!targets.length)
+    return "AI_MODELS lists no usable model (unknown endpoint or invalid JSON)";
+  const missing = [
+    ...new Set(
+      targets.map((t) => {
+        const name = t.label.split(":")[0];
+        return name === "default" ? "AI_API_KEY" : (ENDPOINTS[name]?.keyVar ?? name);
+      }),
+    ),
+  ];
+  return `no model has a key: set ${missing.join(" or ")} (models: ${targets.map((t) => t.label).join(", ")})`;
+}
+
+// one line per feature per process: the page and the API route are separate bundles
+const reported = ((globalThis as { __aiOffReported?: Set<string> }).__aiOffReported ??= new Set<string>());
+
+/**
+ * True when at least one model has a key. When none has, the administrator gets one clear line
+ * in the server log per feature (fix-review-01 C1); users see only "service temporarily
+ * unavailable".
+ */
+export function aiConfigured(feature = "ai"): boolean {
+  const problem = aiSetupProblem();
+  if (problem && !reported.has(feature)) {
+    reported.add(feature);
+    console.error(
+      `[ai] ${feature} is off: ${problem}. Put the key in .env.local (see .env.example: AI_MODELS + NVIDIA_API_KEY, or AI_PROVIDER + AI_API_KEY + AI_MODEL) and restart the server.`,
+    );
+  }
+  return !problem;
 }
 
 /** Models that accept the server-side refusal fallback ("default" routing by category). */

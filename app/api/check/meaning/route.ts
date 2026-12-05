@@ -20,7 +20,7 @@ const NORM_CHARS = 2500;
 const LANG_NAME = { hy: "Armenian", ru: "Russian", en: "English" } as const;
 
 export async function POST(request: NextRequest) {
-  if (!aiConfigured()) return Response.json({ error: "not_configured" }, { status: 503 });
+  if (!aiConfigured("check")) return Response.json({ error: "not_configured" }, { status: 503 });
   let body: { items?: unknown; locale?: unknown };
   try {
     body = await request.json();

@@ -5,5 +5,5 @@ import SelectionTranslate from "./SelectionTranslate";
 /** Mounts the selection popup only when a model is configured; checked per request, not at build. */
 export default async function SelectionTranslateGate() {
   await connection();
-  return aiConfigured() ? <SelectionTranslate /> : null;
+  return aiConfigured("translate") ? <SelectionTranslate /> : null;
 }

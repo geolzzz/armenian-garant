@@ -18,7 +18,7 @@ const fail = (
 
 /** The AI lawyer: answers as a stream of JSON lines (status, drafts, the checked answer). */
 export async function POST(request: NextRequest) {
-  if (!aiConfigured()) return fail("not_configured", 503);
+  if (!aiConfigured("ask")) return fail("not_configured", 503);
   let body: {
     question?: unknown;
     locale?: unknown;

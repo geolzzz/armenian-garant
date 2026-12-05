@@ -12,7 +12,7 @@ export async function GET(
   request: NextRequest,
   ctx: RouteContext<"/api/acts/[id]/semantic">,
 ) {
-  if (!aiConfigured())
+  if (!aiConfigured("semantic-search"))
     return Response.json({ error: "not_configured" }, { status: 503 });
   const { id } = await ctx.params;
   const actId = Number(id);

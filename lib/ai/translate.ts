@@ -3,22 +3,19 @@ import "server-only";
 // Translation of a text on request (step 07): a fragment selected on the site, or a user's own
 // document. Long texts are cut at paragraph boundaries; each piece goes to the model chain with
 // the glossary terms it contains. Numbers are checked: a piece whose numbers differ from the
-// source is retried with the next model and, failing that, shown with a warning.
+// source, or with letters of another script, is retried with the next model and, failing that,
+// shown with a warning.
 import { readFile } from "node:fs/promises";
 import path from "node:path";
 import type { Lang } from "../data/types";
 import { queryLang } from "../search/engine";
 import { readyTargets } from "./client";
+import { type GlossaryTerm, scriptKept, usableFor } from "./translate-rules";
 import { errorSummary, isAbort, llm } from "./llm";
 import { TRANSLATE_SYSTEM } from "./prompts/ask";
 import { TranslateSchema, type TranslateEvent } from "./schema";
 
-interface Term {
-  hy: string;
-  ru: string;
-  en: string;
-  disputed?: boolean;
-}
+type Term = GlossaryTerm;
 
 const LANG_NAME: Record<Lang, string> = {
   hy: "Armenian",
@@ -80,7 +77,7 @@ export async function termsFor(
   const hay = norm(text);
   const out: [string, string][] = [];
   const list = (await glossary())
-    .filter((t) => t[from] && t[to] && !t.disputed)
+    .filter((t) => usableFor(t, from, to))
     .sort((a, b) => b[from].length - a[from].length);
   for (const t of list) {
     if (matches(t[from], hay)) out.push([t[from], t[to]]);
@@ -168,7 +165,9 @@ export async function* translateText(
         });
         if (!res?.translation.trim()) continue;
         best ??= res.translation.trim();
-        if (numbersKept(src, res.translation)) {
+        // a piece is "checked" when its numbers match the source and it is in the target
+        // script only; otherwise the next model is tried, and failing all, shown with a warning
+        if (numbersKept(src, res.translation) && scriptKept(to, res.translation)) {
           best = res.translation.trim();
           checked = true;
           break;

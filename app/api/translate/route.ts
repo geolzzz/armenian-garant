@@ -18,7 +18,7 @@ const fail = (
 
 /** AI translation of a text: streamed as JSON lines, one per piece of the text. */
 export async function POST(request: NextRequest) {
-  if (!aiConfigured()) return fail("not_configured", 503);
+  if (!aiConfigured("translate")) return fail("not_configured", 503);
   let body: { text?: unknown; to?: unknown };
   try {
     body = await request.json();

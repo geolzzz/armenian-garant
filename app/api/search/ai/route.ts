@@ -9,7 +9,7 @@ const PER_WINDOW = Number(process.env.AI_SEARCH_PER_10MIN ?? 40);
 
 /** A question in plain words → Armenian keyword queries → articles found by the index. */
 export async function GET(request: NextRequest) {
-  if (!aiConfigured())
+  if (!aiConfigured("ai-search"))
     return Response.json({ error: "not_configured" }, { status: 503 });
   const q = (request.nextUrl.searchParams.get("q") ?? "").trim();
   if (q.length < 3 || q.length > 500)
