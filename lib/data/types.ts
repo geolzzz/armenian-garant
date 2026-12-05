@@ -178,7 +178,10 @@ export type ActListItem = ActSummary & {
 
 /** Titles of acts in three languages by Armenian act id; `alias` maps translation ids to it. */
 export interface TitleIndex {
-  titles: Record<string, Partial<Record<Lang, string>> & { ai?: Lang[] }>;
+  titles: Record<
+    string,
+    Partial<Record<Lang, string>> & { ai?: Lang[]; edited?: Lang[] }
+  >;
   alias: Record<string, number>;
 }
 
