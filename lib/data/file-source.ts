@@ -1,6 +1,7 @@
 import "server-only";
 
 import { readRuntimeDir, readRuntimeFile } from "./runtime-fs";
+import { applyRfEdits } from "../compare/edits";
 import path from "node:path";
 import { addressWithin, formatAddress, parseAddress } from "./address";
 import { decodeEdition, sortEditions, type EditionStoreFile } from "./edition-decode";
@@ -24,6 +25,7 @@ import type {
   MonitorSphere,
   RfArticle,
   RfConcordance,
+  RfConcordanceEdit,
   DecisionListItem,
   DecisionPositions,
   NormPracticeEntry,
@@ -32,6 +34,17 @@ import type {
   RefIndex,
   RelatedAct,
   StructureNode, ActBrief, ChangesFeed, EditionHistory, Part, StoredEdition } from "./types";
+
+export const RF_EDITS = path.join(process.cwd(), "lib", "compare", "concordance_edits.json");
+
+/** The lawyer's decisions over the RA-RF map; none yet: an empty layer. */
+export async function readRfEdits(): Promise<Record<string, RfConcordanceEdit>> {
+  try {
+    return JSON.parse(await readRuntimeFile(RF_EDITS)) as Record<string, RfConcordanceEdit>;
+  } catch {
+    return {};
+  }
+}
 
 const DATA_DIR = path.join(process.cwd(), "public", "data");
 
@@ -421,7 +434,8 @@ export const fileSource: DataSource = {
   },
 
   async getRfConcordance(): Promise<Record<string, RfConcordance>> {
-    return (await readJson<Record<string, RfConcordance>>("rf", "concordance.json")) ?? {};
+    const map = (await readJson<Record<string, RfConcordance>>("rf", "concordance.json")) ?? {};
+    return applyRfEdits(map, await readRfEdits());
   },
 
   async getRfArticles(): Promise<Record<string, RfArticle>> {

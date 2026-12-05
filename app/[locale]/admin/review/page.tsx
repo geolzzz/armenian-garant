@@ -6,6 +6,7 @@ import { connection } from "next/server";
 import { getLocale, getTranslations } from "next-intl/server";
 import { Suspense } from "react";
 import ReviewForm from "@/components/admin/ReviewForm";
+import RfReview from "@/components/admin/RfReview";
 import ActListSkeleton from "@/components/ActListSkeleton";
 import PageHeader from "@/components/PageHeader";
 import { isReviewStatus, REVIEW_TONE } from "@/components/badges";
@@ -45,7 +46,10 @@ const STATUS_TONE: Record<string, BadgeTone> = REVIEW_TONE;
 /** Text of the cited unit as the current edition has it: point, part with its points, or article. */
 function unitText(r: ArticleResult): string {
   if (r.point)
-    return [r.point.text, ...(r.point.subpoints ?? []).map((s) => `${s.number}) ${s.text}`)].join("\n");
+    return [
+      r.point.text,
+      ...(r.point.subpoints ?? []).map((s) => `${s.number}) ${s.text}`),
+    ].join("\n");
   const partText = (p: NonNullable<ArticleResult["part"]>) =>
     [
       p.numbered === false ? p.text : `${p.number}. ${p.text}`,
@@ -55,7 +59,15 @@ function unitText(r: ArticleResult): string {
   return (r.article.parts ?? []).map(partText).join("\n");
 }
 
-async function Body({ selected }: { selected?: string }) {
+async function Body({
+  selected,
+  tab,
+  rfKey,
+}: {
+  selected?: string;
+  tab: "answers" | "rf";
+  rfKey?: string;
+}) {
   await connection();
   const host = (await headers()).get("host") ?? "";
   if (!adminReviewEnabled() || !LOCAL.test(host)) notFound();
@@ -67,6 +79,36 @@ async function Body({ selected }: { selected?: string }) {
     getReviewQueue(),
   ]);
   const lang = locale as Lang;
+  const tabs = (
+    <nav aria-label={t("tabs")} className="border-border flex gap-1 border-b">
+      {(["answers", "rf"] as const).map((k) => (
+        <Link
+          key={k}
+          href={k === "rf" ? "/admin/review?tab=rf" : "/admin/review"}
+          aria-current={tab === k ? "page" : undefined}
+          className={cn(
+            "-mb-px border-b-2 px-3 py-2 text-sm",
+            tab === k
+              ? "border-primary font-semibold"
+              : "text-muted hover:text-fg border-transparent",
+          )}
+        >
+          {t(`tab_${k}`)}
+        </Link>
+      ))}
+    </nav>
+  );
+  if (tab === "rf")
+    return (
+      <div className="flex flex-col gap-8">
+        <PageHeader title={t("title")} lead={t("leadRf")} />
+        <p className="bg-warn-soft text-warn self-start rounded-[3px] px-3 py-2 text-sm">
+          {t("localOnly")}
+        </p>
+        {tabs}
+        <RfReview selected={rfKey} locale={lang} />
+      </div>
+    );
   const tx = (x: Partial<Record<Lang, string>>) => faqText(x, locale);
   // the same names as on the public pages (messages Status.*, B7)
   const statusName = (s: string) => (isReviewStatus(s) ? ts(s) : s);
@@ -93,6 +135,7 @@ async function Body({ selected }: { selected?: string }) {
       <p className="bg-warn-soft text-warn self-start rounded-[3px] px-3 py-2 text-sm">
         {t("localOnly")}
       </p>
+      {tabs}
 
       <div className="grid grid-cols-1 gap-8 lg:grid-cols-[24rem_minmax(0,1fr)]">
         <section aria-labelledby="queue" className="flex min-w-0 flex-col">
@@ -164,8 +207,14 @@ async function Body({ selected }: { selected?: string }) {
               </div>
             </header>
 
-            <section aria-labelledby="rv-issues" className="flex flex-col gap-2">
-              <h3 id="rv-issues" className="border-fg border-b-2 pb-2 font-semibold">
+            <section
+              aria-labelledby="rv-issues"
+              className="flex flex-col gap-2"
+            >
+              <h3
+                id="rv-issues"
+                className="border-fg border-b-2 pb-2 font-semibold"
+              >
                 {t("reviewer")}
               </h3>
               {!item.review ? (
@@ -176,7 +225,10 @@ async function Body({ selected }: { selected?: string }) {
               ) : (
                 <ul className="flex flex-col">
                   {item.review.citations.map((c, i) => (
-                    <li key={`c${i}`} className="border-border border-b py-2 text-sm">
+                    <li
+                      key={`c${i}`}
+                      className="border-border border-b py-2 text-sm"
+                    >
                       <Badge tone="danger">{t("quote")}</Badge>{" "}
                       <span lang="ru">{c}</span>
                     </li>
@@ -187,14 +239,19 @@ async function Body({ selected }: { selected?: string }) {
                       className="border-border flex flex-col gap-1 border-b py-2 text-sm"
                     >
                       <span className="flex flex-wrap items-center gap-1.5">
-                        <Badge tone={SEVERITY_TONE[i.severity] ?? "neutral"} dot>
+                        <Badge
+                          tone={SEVERITY_TONE[i.severity] ?? "neutral"}
+                          dot
+                        >
                           {t.has(`severity.${i.severity}` as never)
                             ? t(`severity.${i.severity}` as never)
                             : i.severity}
                         </Badge>
                         <span className="text-muted">{typeName(i.type)}</span>
                         {i.address && (
-                          <code className="text-muted num text-xs">{i.address}</code>
+                          <code className="text-muted num text-xs">
+                            {i.address}
+                          </code>
                         )}
                       </span>
                       <span lang="ru" className="leading-relaxed">
@@ -219,11 +276,17 @@ async function Body({ selected }: { selected?: string }) {
             </section>
 
             <div className="grid grid-cols-1 gap-6 xl:grid-cols-2">
-              <section aria-labelledby="rv-answer" className="flex min-w-0 flex-col gap-3">
-                <h3 id="rv-answer" className="border-fg border-b-2 pb-2 font-semibold">
+              <section
+                aria-labelledby="rv-answer"
+                className="flex min-w-0 flex-col gap-3"
+              >
+                <h3
+                  id="rv-answer"
+                  className="border-fg border-b-2 pb-2 font-semibold"
+                >
                   {t("answer")}
                 </h3>
-                <p className="border-primary border-l-4 pl-3 font-medium leading-snug">
+                <p className="border-primary border-l-4 pl-3 leading-snug font-medium">
                   {tx(item.short_answer)}
                 </p>
                 <div className="flex flex-col gap-2 text-sm leading-relaxed">
@@ -246,8 +309,14 @@ async function Body({ selected }: { selected?: string }) {
                 )}
               </section>
 
-              <section aria-labelledby="rv-norms" className="flex min-w-0 flex-col gap-3">
-                <h3 id="rv-norms" className="border-fg border-b-2 pb-2 font-semibold">
+              <section
+                aria-labelledby="rv-norms"
+                className="flex min-w-0 flex-col gap-3"
+              >
+                <h3
+                  id="rv-norms"
+                  className="border-fg border-b-2 pb-2 font-semibold"
+                >
                   {t("norms")}
                 </h3>
                 <ol className="flex flex-col gap-4">
@@ -256,7 +325,9 @@ async function Body({ selected }: { selected?: string }) {
                     return (
                       <li key={k} className="flex flex-col gap-1.5 text-sm">
                         <span className="flex flex-wrap items-baseline gap-2">
-                          <span className="num text-primary font-semibold">[{k + 1}]</span>
+                          <span className="num text-primary font-semibold">
+                            [{k + 1}]
+                          </span>
                           {a?.article ? (
                             <Link
                               href={`/acts/${a.arlisId}#${normAnchor(a.article, a.part, a.point)}`}
@@ -270,10 +341,15 @@ async function Body({ selected }: { selected?: string }) {
                           )}
                         </span>
                         <span className="text-muted text-xs">{t("quote")}</span>
-                        <blockquote lang="hy" className="border-border-strong border-l-2 pl-3 font-serif">
+                        <blockquote
+                          lang="hy"
+                          className="border-border-strong border-l-2 pl-3 font-serif"
+                        >
                           {n.quote}
                         </blockquote>
-                        <span className="text-muted text-xs">{t("normText")}</span>
+                        <span className="text-muted text-xs">
+                          {t("normText")}
+                        </span>
                         {n.found ? (
                           <p
                             lang="hy"
@@ -352,7 +428,9 @@ async function Body({ selected }: { selected?: string }) {
                     href={`/admin/review?id=${c.id}`}
                     className="text-primary underline-offset-4 hover:underline"
                   >
-                    {statusName(c.action === "reject" ? "rejected" : "lawyer_approved")}
+                    {statusName(
+                      c.action === "reject" ? "rejected" : "lawyer_approved",
+                    )}
                   </Link>{" "}
                   {c.comment}
                 </li>
@@ -368,7 +446,14 @@ async function Body({ selected }: { selected?: string }) {
 async function Page({ searchParams }: { searchParams: Props["searchParams"] }) {
   const sp = await searchParams;
   const id = typeof sp.id === "string" ? sp.id : undefined;
-  return <Body selected={id} />;
+  const rfKey = typeof sp.key === "string" ? sp.key : undefined;
+  return (
+    <Body
+      selected={id}
+      tab={sp.tab === "rf" ? "rf" : "answers"}
+      rfKey={rfKey}
+    />
+  );
 }
 
 /** Lawyer review of editorial answers (step 12.3). Local prototype only: ADMIN_REVIEW=1. */

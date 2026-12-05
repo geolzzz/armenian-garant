@@ -906,7 +906,11 @@
       "amount_term": "amount or term",
       "other": "other",
       "review_failed": "reviewer did not answer"
-    }
+    },
+    "tabs": "What to review",
+    "tab_answers": "Editorial answers",
+    "tab_rf": "Russian counterparts",
+    "leadRf": "The map of Armenian articles to Russian norms: partial matches the model is unsure about come first."
   },
   "Status": {
     "label": "Review status",
@@ -948,5 +952,36 @@
     "askTitle": "How Russian law compares",
     "askArticle": "Article {article}.",
     "askNone": "The cited norms have no counterpart in the Russian acts we cover."
+  },
+  "AdminRf": {
+    "queue": "Counterparts",
+    "waiting": "waiting for review: {n} of {total}",
+    "empty": "The map has not been built yet (scripts/compare/build_concordance.py).",
+    "needsReview": "Needs review",
+    "decided_confirm": "Confirmed",
+    "decided_reject": "No counterpart",
+    "match_full": "full match",
+    "match_partial": "partial match",
+    "match_none": "no match",
+    "confidence": "confidence {n}%",
+    "modelNote": "Model's note",
+    "ra": "Armenian article (version in force)",
+    "rf": "Russian articles proposed by the model",
+    "openAct": "Open in the document",
+    "raMissing": "The article is not in the version in force.",
+    "noMatches": "The model found no corresponding articles.",
+    "asOf": "version of {date}",
+    "rfText": "Article text",
+    "decision": "Decision",
+    "keepLegend": "Which articles really correspond",
+    "name": "Your name",
+    "comment": "Comment",
+    "confirm": "Confirm selected",
+    "reject": "No counterpart",
+    "nameRequired": "Enter your name.",
+    "commentRequired": "Explain in the comment why there is no counterpart.",
+    "saved_confirm": "Counterpart confirmed.",
+    "saved_reject": "Marked: no counterpart.",
+    "saveFailed": "The decision could not be saved."
   }
 }

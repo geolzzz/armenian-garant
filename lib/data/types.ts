@@ -570,4 +570,16 @@ export interface RfConcordance {
   }[];
   note: string;
   review: boolean;
+  /** Set when a lawyer decided on the row (lib/compare/edits.ts). */
+  reviewed?: { action: "confirm" | "reject"; by: string; at: string; comment: string };
+}
+
+/** A lawyer's decision on one row of the RA-RF map (lib/compare/concordance_edits.json). */
+export interface RfConcordanceEdit {
+  action: "confirm" | "reject";
+  /** For "confirm": the Russian articles kept (a subset of the model's matches). */
+  rf_addresses: string[];
+  reviewer: string;
+  comment: string;
+  at: string;
 }
