@@ -1,0 +1,78 @@
+{
+ "act_id": 224415,
+ "model": "z-ai/glm-5.3-flash",
+ "generated_at": "2026-12-03T22:55:01Z",
+ "source_fetched_at": "2026-12-03T14:35:26Z",
+ "status": "auto_verified",
+ "summary": {
+  "hy": "Սույն սահմանադրական օրենքը կարգավորում է ՀՀ Սահմանադրական դատարանի կազմակերպումը և գործունեությունը՝ ի կատարումն Սահմանադրության 167-րդ հոդվածի։ Այն սահմանում է դատարանի նստավայրը, ֆինանսական երաշխիքները, դատավորի կարգավիճակը՝ պահանջներ, անկախություն, անփոփոխելիություն, անձեռնմխելիություն, լիազորությունների դադարեցման հիմքեր, ինչպես նաև դատարանի նախագահի և աշխատակազմի կարգավիճակը։ Օրենքը սահմանում է Սահմանադրական դատարան դիմելու կարգը, վարույթի սկզբունքները, գործերի քննության ընդհանուր կանոնները և դատարանի ակտերի ընդունման ու կատարման կարգը։ Առանձին գլխով սահմանված են գործերի քննության առանձնահատկությունները՝ նորմատիվ ակտերի սահմանադրականության վերաբերյալ գործեր, սահմանադրական մարմինների վեճեր, ընտրությունների և հանրաքվեների հետ կապված վեճեր, պաշտոնանկության եզրակացություններ, կուսակցությունների գործունեության կասեցում և այլն։ Օրենքն ուղղված է դատավորներին, իրավաբաններին, պետական մարմիններին և Սահմանադրական դատարան դիմելու իրավունք ունեցող անձանց։",
+  "ru": "Настоящий конституционный закон регулирует организацию и деятельность Конституционного Суда РА во исполнение статьи 167 Конституции. Он определяет резиденцию суда, финансовые гарантии, статус судьи — требования, независимость, несменяемость, неприкосновенность, основания прекращения полномочий, а также статус председателя и аппарата суда. Закон устанавливает порядок обращения в Конституционный Суд, принципы судопроизводства, общие правила рассмотрения дел и порядок принятия и исполнения актов суда. Отдельная глава закрепляет особенности рассмотрения дел — о конституционности нормативных актов, спорах между конституционными органами, спорах, связанных с выборами и референдумами, заключениях об отрешении Президента, приостановлении деятельности партий и др. Закон адресован судьям, юристам, государственным органам и лицам, имеющим право обращения в Конституционный Суд.",
+  "en": "This constitutional law regulates the organization and activities of the Constitutional Court of the RA pursuant to Article 167 of the Constitution. It defines the Court's seat, financial guarantees, and the status of judges — requirements, independence, irremovability, immunity, grounds for termination of powers — as well as the status of the Court's president and staff. The law establishes the procedure for applying to the Constitutional Court, the principles of proceedings, general rules for hearing cases, and the procedure for adopting and executing the Court's acts. A separate chapter sets out specifics of case consideration — constitutionality of normative acts, disputes between constitutional bodies, disputes related to elections and referendums, conclusions on removal of the President, suspension of party activities, and more. The law is addressed to judges, lawyers, state bodies and persons entitled to apply to the Constitutional Court."
+ },
+ "key_articles": [
+  {
+   "article": "1",
+   "why": {
+    "hy": "Սահմանադրական դատարանի կարգավիճակն ու անկախությունը",
+    "ru": "Статус и независимость Конституционного Суда",
+    "en": "Status and independence of the Constitutional Court"
+   }
+  },
+  {
+   "article": "4",
+   "why": {
+    "hy": "Դատավորին ներկայացվող պահանջներն ու անհամատեղելիությունները",
+    "ru": "Требования к судье и несовместимость",
+    "en": "Requirements for judges and incompatibilities"
+   }
+  },
+  {
+   "article": "12",
+   "why": {
+    "hy": "Դատավորի լիազորությունների դադարման և դադարեցման հիմքերը",
+    "ru": "Основания прекращения и остановки полномочий судьи",
+    "en": "Grounds for termination and suspension of a judge's powers"
+   }
+  },
+  {
+   "article": "23",
+   "why": {
+    "hy": "Սահմանադրական դատարան դիմելու իրավունքը",
+    "ru": "Право обращения в Конституционный Суд",
+    "en": "Right to apply to the Constitutional Court"
+   }
+  },
+  {
+   "article": "28",
+   "why": {
+    "hy": "Գործը քննության ընդունելը",
+    "ru": "Принятие дела к рассмотрению",
+    "en": "Admission of a case for consideration"
+   }
+  },
+  {
+   "article": "61",
+   "why": {
+    "hy": "Սահմանադրական դատարանի ակտերի տեսակները",
+    "ru": "Виды актов Конституционного Суда",
+    "en": "Types of acts of the Constitutional Court"
+   }
+  },
+  {
+   "article": "69",
+   "why": {
+    "hy": "Ֆիզիկական և իրավաբանական անձանց դիմումներով նորմատիվ ակտերի սահմանադրականության քննությունը",
+    "ru": "Рассмотрение конституционности актов по заявлениям физических и юридических лиц",
+    "en": "Review of constitutionality of acts upon applications of individuals and legal entities"
+   }
+  },
+  {
+   "article": "88",
+   "why": {
+    "hy": "Անցումային դրույթները",
+    "ru": "Переходные положения",
+    "en": "Transitional provisions"
+   }
+  }
+ ]
+}

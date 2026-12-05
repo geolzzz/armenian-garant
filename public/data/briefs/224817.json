@@ -1,0 +1,78 @@
+{
+ "act_id": 224817,
+ "model": "z-ai/glm-5.3-flash",
+ "generated_at": "2026-12-03T22:55:06Z",
+ "source_fetched_at": "2026-12-03T14:36:03Z",
+ "status": "auto_verified",
+ "summary": {
+  "hy": "Օրենքը սահմանում է ՀՀ տարածքում գործող բանկերի, օտարերկրյա բանկերի մասնաճյուղերի և ներկայացուցչությունների գրանցման, լիցենզավորման, գործունեության կարգավորման ու դադարման, ինչպես նաև բանկային գործունեության վերահսկողության կարգը։ Այն սահմանում է բանկի և բանկային գործունեության հասկացությունները, բանկերի կազմակերպական-իրավական տեսակները, կառուցվածքն ու կառավարման մարմինները։ Կարգավորվում են բանկային գործունեության լիցենզավորման փուլերը, տնտեսական նորմատիվները, հաշվետվությունն ու վերահսկողությունը, խախտումների համար պատժամիջոցները, ինչպես նաև բանկերի վերակազմակերպումն ու լուծարումը։ Օրենքը վերաբերում է բանկերին, նրանց մասնակիցներին, ղեկավարներին և Կենտրոնական բանկին՝ որպես վերահսկող մարմնի։",
+  "ru": "Закон определяет порядок регистрации, лицензирования, регулирования и прекращения деятельности банков, филиалов и представительств иностранных банков, действующих на территории РА, а также порядок надзора за банковской деятельностью. Он устанавливает понятия банка и банковской деятельности, организационно-правовые виды банков, их структуру и органы управления. Регулируются этапы лицензирования банковской деятельности, экономические нормативы, отчетность и надзор, санкции за нарушения законодательства, а также реорганизация и ликвидация банков. Закон касается банков, их участников, руководителей и Центрального банка как надзорного органа.",
+  "en": "The law defines the procedure for registration, licensing, regulation and termination of banks, branches and representative offices of foreign banks operating in the territory of the RA, as well as the procedure for supervision of banking activities. It establishes the concepts of a bank and banking activity, the organizational-legal types of banks, their structure and governance bodies. It regulates the stages of licensing of banking activity, economic norms, reporting and supervision, sanctions for violations of legislation, as well as reorganization and liquidation of banks. The law concerns banks, their participants, managers and the Central Bank as the supervisory authority."
+ },
+ "key_articles": [
+  {
+   "article": "4",
+   "why": {
+    "hy": "Բանկի և բանկային գործունեության սահմանումը, լիցենզիայի պարտադիր լինելը",
+    "ru": "Определения банка и банковской деятельности, обязательность лицензии",
+    "en": "Definitions of bank and banking activity, mandatory license"
+   }
+  },
+  {
+   "article": "17",
+   "why": {
+    "hy": "Բանկերի կանոնադրական հիմնադրամի պահանջները",
+    "ru": "Требования к уставному капиталу банков",
+    "en": "Requirements for banks' statutory capital"
+   }
+  },
+  {
+   "article": "21",
+   "why": {
+    "hy": "Բանկի կառավարման մարմինների համակարգը",
+    "ru": "Система органов управления банком",
+    "en": "System of bank governance bodies"
+   }
+  },
+  {
+   "article": "23",
+   "why": {
+    "hy": "Բանկային գործունեության լիցենզիան",
+    "ru": "Лицензия на банковскую деятельность",
+    "en": "Banking license"
+   }
+  },
+  {
+   "article": "29",
+   "why": {
+    "hy": "Լիցենզիա ստանալու անհրաժեշտ պայմանները",
+    "ru": "Необходимые условия получения лицензии",
+    "en": "Conditions required for obtaining a license"
+   }
+  },
+  {
+   "article": "44",
+   "why": {
+    "hy": "Բանկերի հիմնական տնտեսական նորմատիվները",
+    "ru": "Основные экономические нормативы банков",
+    "en": "Core economic norms for banks"
+   }
+  },
+  {
+   "article": "61",
+   "why": {
+    "hy": "Խախտումների համար կիրառվող պատժամիջոցները",
+    "ru": "Санкции за нарушения законодательства",
+    "en": "Sanctions for violations of legislation"
+   }
+  },
+  {
+   "article": "75.1",
+   "why": {
+    "hy": "Լուծարվող բանկի պահանջների բավարարման հերթականությունը",
+    "ru": "Очередность удовлетворения требований при ликвидации банка",
+    "en": "Order of satisfaction of claims in bank liquidation"
+   }
+  }
+ ]
+}

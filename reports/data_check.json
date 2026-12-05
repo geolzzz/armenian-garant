@@ -1,0 +1,46 @@
+{
+ "generated_at": "2026-12-05T11:04:14+00:00",
+ "acts": 78,
+ "documents": 137,
+ "network_requests": 79,
+ "articles": {
+  "sample": 200,
+  "same": 200,
+  "changed_by_new_edition": [],
+  "differ_same_edition": [],
+  "missing_on_arlis": []
+ },
+ "outdated": [],
+ "status_diff": [],
+ "not_found": [],
+ "links": {
+  "total": 87517,
+  "kinds": {
+   "within the act": 48577,
+   "another act of the base": 1050,
+   "other": 31,
+   "external (arlis.am and other sites)": 37779,
+   "court decision": 80
+  },
+  "broken": [],
+  "not_rendered": []
+ },
+ "provenance": {
+  "acts": {
+   "files": 137,
+   "missing": []
+  },
+  "translations (AI)": {
+   "files": 33,
+   "missing": []
+  },
+  "court decisions (full text)": {
+   "files": 91,
+   "missing": []
+  },
+  "court decisions (index)": {
+   "files": 5453,
+   "missing": []
+  }
+ }
+}

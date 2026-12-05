@@ -1,0 +1,78 @@
+{
+ "act_id": 230443,
+ "model": "z-ai/glm-5.3-flash",
+ "generated_at": "2026-12-03T22:59:22Z",
+ "source_fetched_at": "2026-12-03T14:35:42Z",
+ "status": "auto_verified",
+ "summary": {
+  "hy": "Օրենքը կարգավորում է ՀՀ-ում տնտեսավարող սուբյեկտների (առևտրային և ոչ առևտրային կազմակերպություններ, հիմնարկներ, մասնաճյուղեր, տեղական ինքնակառավարման մարմիններ, անհատ ձեռնարկատերեր) գործունեության և քաղաքաշինական օբյեկտներում ստուգումների ու ուսումնասիրությունների կազմակերպման և անցկացման միասնական կարգը։ Սահմանում է ստուգումներ իրականացնող պետական մարմիններին, թեմատիկ և համալիր ստուգումների հասկացությունները, ռիսկի վրա հիմնված ստուգումների համակարգը և պլանավորումը։ Ամրագրում է ստուգում իրականացնող անձանց իրավունքները, պարտականություններն ու պատասխանատվությունը, ինչպես նաև տնտեսավարող սուբյեկտի պաշտոնատար անձանց իրավունքներն ու պարտականությունները։ Օրենքը չի տարածվում Կենտրոնական բանկի, Հաշվեքննիչ պալատի, մաքսային և հարկային հսկողության և այլ օրենքով սահմանված ստուգումների վրա։",
+  "ru": "Закон регулирует единый порядок организации и проведения проверок и обследований в РА в отношении хозяйствующих субъектов (коммерческих и некоммерческих организаций, учреждений, филиалов, органов местного самоуправления, индивидуальных предпринимателей) и в строительных объектах. Он определяет государственные органы, уполномоченные проводить проверки, понятия тематических и комплексных проверок, систему проверок на основе рисков и их планирование. Закрепляются права, обязанности и ответственность проверяющих лиц, а также права и обязанности должностных лиц хозяйствующего субъекта. Закон не распространяется на проверки, проводимые Центральным банком, Счетной палатой, таможенный и налоговый контроль и иные проверки, предусмотренные другими законами.",
+  "en": "The law regulates the unified procedure for organizing and conducting inspections and studies in the RA with respect to business entities (commercial and non-commercial organizations, institutions, branches, local self-government bodies, individual entrepreneurs) and at construction sites. It defines the state bodies authorized to conduct inspections, the concepts of thematic and comprehensive inspections, the risk-based inspection system and planning. It establishes the rights, duties and liability of inspectors, as well as the rights and duties of officials of the business entity. The law does not apply to inspections by the Central Bank, the Chamber of Control, customs and tax control and other inspections provided for by other laws."
+ },
+ "key_articles": [
+  {
+   "article": "1",
+   "why": {
+    "hy": "Գործողության ոլորտը, ստուգման և ուսումնասիրության սահմանումները, բացառությունները",
+    "ru": "Сфера действия, определения проверки и обследования, исключения",
+    "en": "Scope, definitions of inspection and study, exclusions"
+   }
+  },
+  {
+   "article": "2",
+   "why": {
+    "hy": "Ստուգումներ իրականացնող պետական մարմինների ցանկը",
+    "ru": "Перечень государственных органов, проводящих проверки",
+    "en": "List of state bodies authorized to inspect"
+   }
+  },
+  {
+   "article": "2.1",
+   "why": {
+    "hy": "Ռիսկի վրա հիմնված համակարգ և պլանավորում",
+    "ru": "Система на основе рисков и планирование",
+    "en": "Risk-based system and planning"
+   }
+  },
+  {
+   "article": "3",
+   "why": {
+    "hy": "Ստուգման նպատակը և անցկացման կարգը",
+    "ru": "Цель и порядок проведения проверки",
+    "en": "Purpose and procedure of inspection"
+   }
+  },
+  {
+   "article": "4",
+   "why": {
+    "hy": "Ստուգման ժամկետները",
+    "ru": "Сроки проверки",
+    "en": "Inspection time limits"
+   }
+  },
+  {
+   "article": "5",
+   "why": {
+    "hy": "Վերստուգումների իրավական հիմքերը",
+    "ru": "Основания для повторных проверок",
+    "en": "Legal grounds for repeat inspections"
+   }
+  },
+  {
+   "article": "9",
+   "why": {
+    "hy": "Տնտեսավարող սուբյեկտի պաշտոնատար անձանց իրավունքները",
+    "ru": "Права должностных лиц хозяйствующего субъекта",
+    "en": "Rights of officials of the business entity"
+   }
+  },
+  {
+   "article": "11",
+   "why": {
+    "hy": "Ստուգողների պատասխանատվությունը և գործողությունների բողոքարկումը",
+    "ru": "Ответственность проверяющих и обжалование их действий",
+    "en": "Liability of inspectors and appeal of their actions"
+   }
+  }
+ ]
+}

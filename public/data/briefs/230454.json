@@ -1,0 +1,78 @@
+{
+ "act_id": 230454,
+ "model": "z-ai/glm-5.3-flash",
+ "generated_at": "2026-12-03T22:59:27Z",
+ "source_fetched_at": "2026-12-03T14:35:33Z",
+ "status": "auto_verified",
+ "summary": {
+  "hy": "Օրենքը սահմանում է ՀՀ հանրային ծառայության սկզբունքները, հանրային պաշտոնների դասակարգումը (քաղաքական, վարչական, ինքնավար, հայեցողական), հանրային ծառայողի իրավունքներն ու պարտականությունները և սոցիալական երաշխիքները։ Կարգավորվում են բարեվարքության համակարգը, վարքագծի կանոնները, նվերների ընդունման սահմանափակումները, շահերի բախումը, ինչպես նաև գույքի, եկամուտների, շահերի և ծախսերի հայտարարագրումը։ Օրենքը տարածվում է հանրային իշխանության մարմինների և հանրային պաշտոններ ու հանրային ծառայության պաշտոններ զբաղեցնող անձանց վրա, իսկ հայտարարագրման մասով՝ նաև հայտարարագիր ներկայացնելու պարտականություն ունեցող անձանց։ Առանձին գլուխներով սահմանվում են էթիկայի հանձնաժողովները, բարեվարքության հարցերով կազմակերպիչը, հակակոռուպցիոն ծրագրերի պատասխանատուն և բարձրագույն դասային աստիճաններ շնորհելու կարգը։",
+  "ru": "Закон определяет принципы публичной службы в РА, классификацию публичных должностей (политические, административные, автономные, дискреционные), основные права и обязанности публичных служащих, а также социальные гарантии. Регулируются система добросовестности, правила поведения, ограничения на принятие подарков, конфликт интересов, а также декларирование имущества, доходов, интересов и расходов. Закон распространяется на органы публичной власти и лиц, занимающих публичные должности и должности публичной службы, а в части декларирования — также на лиц, обязанных представлять декларацию по закону. Отдельные главы посвящены комиссиям по этике, организатору по вопросам добросовестности, ответственному за антикоррупционные программы и порядку присвоения высших классных чинов.",
+  "en": "The law establishes the principles of public service in the RA, the classification of public positions (political, administrative, autonomous, discretionary), the basic rights and duties of public servants, and social guarantees. It regulates the integrity system, codes of conduct, restrictions on accepting gifts, conflicts of interest, and the declaration of property, income, interests and expenses. The law applies to public authority bodies and persons holding public positions and public service positions, and, as regards declarations, also to persons obliged to file declarations under legislation. Separate chapters cover ethics commissions, the integrity officer, the anti-corruption programmes officer, and the procedure for conferring highest class ranks."
+ },
+ "key_articles": [
+  {
+   "article": "3",
+   "why": {
+    "hy": "Հանրային ծառայության, պաշտոնի և ծառայողի հիմնական սահմանումները",
+    "ru": "Основные определения публичной службы, должности и служащего",
+    "en": "Core definitions of public service, position and servant"
+   }
+  },
+  {
+   "article": "4",
+   "why": {
+    "hy": "Հանրային պաշտոնների դասակարգումը",
+    "ru": "Классификация публичных должностей",
+    "en": "Classification of public positions"
+   }
+  },
+  {
+   "article": "15",
+   "why": {
+    "hy": "Հաստիքների առավելագույն քանակը, անվանացանկը և պաշտոնի անձնագիրը",
+    "ru": "Максимальное число штатных единиц, номенклатура и паспорт должности",
+    "en": "Maximum staffing, nomenclature of positions and job description"
+   }
+  },
+  {
+   "article": "18",
+   "why": {
+    "hy": "Հանրային ծառայողի հիմնական իրավունքները",
+    "ru": "Основные права публичного служащего",
+    "en": "Basic rights of a public servant"
+   }
+  },
+  {
+   "article": "19",
+   "why": {
+    "hy": "Հանրային ծառայողի հիմնական պարտականությունները",
+    "ru": "Основные обязанности публичного служащего",
+    "en": "Basic duties of a public servant"
+   }
+  },
+  {
+   "article": "29",
+   "why": {
+    "hy": "Նվերներ ընդունելու սահմանափակումները",
+    "ru": "Ограничения на принятие подарков",
+    "en": "Restrictions on accepting gifts"
+   }
+  },
+  {
+   "article": "33",
+   "why": {
+    "hy": "Շահերի բախման կարգավորումը",
+    "ru": "Регулирование конфликта интересов",
+    "en": "Regulation of conflict of interest"
+   }
+  },
+  {
+   "article": "34",
+   "why": {
+    "hy": "Հայտարարագրման պարտականությունը",
+    "ru": "Обязанность декларирования",
+    "en": "Duty to declare"
+   }
+  }
+ ]
+}

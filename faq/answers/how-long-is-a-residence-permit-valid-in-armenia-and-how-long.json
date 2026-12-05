@@ -1,0 +1,71 @@
+{
+ "id": "how-long-is-a-residence-permit-valid-in-armenia-and-how-long",
+ "tree_path": [
+  "foreigners",
+  "foreigners-other"
+ ],
+ "related": [
+  "how-can-i-get-a-temporary-residence-permit-in-armenia-and-wh",
+  "how-to-get-armenian-citizenship-by-naturalization-and-how-ma",
+  "what-documents-are-needed-to-obtain-a-residence-permit-in-ar",
+  "what-is-the-difference-between-temporary-permanent-and-speci",
+  "what-is-a-permanent-residence-permit-in-armenia-and-how-to-g"
+ ],
+ "question": {
+  "hy": "Քանի՞ տարի է գործում կացության քարտը և որքա՞ն ժամանակ է տևում դրա ձևակերպումը",
+  "ru": "Сколько действует вид на жительство в Армении и сколько времени делается?",
+  "en": "How long is a residence permit valid in Armenia and how long does processing take?"
+ },
+ "topic": "foreigners",
+ "score": 63,
+ "short_answer": {
+  "hy": "Ժամանակավոր կացության քարտը տրվում է մինչև 1 տարի, իսկ մշտական կացության քարտը՝ հինգ տարի ժամկետով: Օրենքները չսահմանում են քարտը ձևավորելու ժամկետը:",
+  "ru": "Временный вид на жительство выдается на срок до одного года, а постоянный — на пять лет: Законы не устанавливают срок изготовления карты:",
+  "en": "A temporary residence card is issued for up to one year, a permanent residence card for five years. The law does not specify a processing time for the card."
+ },
+ "full_answer": {
+  "hy": "ՀՀ Օտարերկրացիների մասին օրենքի 15-րդ հոդվածի 2-րդ մասը սահմանում է, որ ժամանակավոր կացության կարգավիճակը տրվում է մինչև մեկ տարի ժամկետով [[232965:art15:p2]]: 16-րդ հոդվածի 2-րդ մասը սահմանում է, որ մշտական կացության կարգավիճակը տրվում է հինգ տարի ժամկետով [[232965:art16:p2]]: Կացության քարտը համապատասխանում է տրված կարգավիճակի ժամկետին: Դատարկված նորմներում չկա կանոն, որը սահմանի քարտը ձևավորելու կամ տրամադրելու ժամկետը:",
+  "ru": "Согласно ч. 2 ст. 15 Закона об иностранцах, временный вид на жительство выдается на срок до одного года [[232965:art15:p2]]. Ч. 2 ст. 16 устанавливает, что постоянный вид на жительство выдается на пять лет [[232965:art16:p2]]. Карта вида на жительство соответствует сроку данного статуса. В приведенных нормах нет правила, устанавливающего срок изготовления или выдачи карты.",
+  "en": "Under Article 15(2) of the Law on Foreigners, temporary residence status is granted for up to one year [[232965:art15:p2]]. Article 16(2) provides that permanent residence status is granted for five years [[232965:art16:p2]]. The residence card reflects the term of the granted status. The supplied norms do not contain a rule setting a processing or issuance timeframe for the card."
+ },
+ "steps": [],
+ "norms": [
+  {
+   "address": "232965:art15:p2",
+   "quote": "Ժամանակավոր կացության կարգավիճակը տրվում է մինչև մեկ տարի ժամկետով:",
+   "why": {
+    "hy": "Սա սահմանում է ժամանակավոր կացության քարտի գործողության առավելագույն ժամկետը:",
+    "ru": "Это устанавливает максимальный срок действия временного вида на жительство.",
+    "en": "This sets the maximum validity period of a temporary residence card."
+   }
+  },
+  {
+   "address": "232965:art16:p2",
+   "quote": "Հայաստանի Հանրապետության կառավարության որոշմամբ սահմանված կարգով մշտական կացության կարգավիճակը տրվում է հինգ տարի ժամկետով:",
+   "why": {
+    "hy": "Սա սահմանում է մշտական կացության քարտի գործողության ժամկետը:",
+    "ru": "Это устанавливает срок действия постоянного вида на жительство.",
+    "en": "This sets the validity period of a permanent residence card."
+   }
+  }
+ ],
+ "practice": [],
+ "caveats": [
+  {
+   "hy": "Պատասխաննախախնդիր կախված է կացության կարգավիճակի տեսակից (ժամանակավոր կամ մշտական): Տրված նորմները չսահմանում են քարտը ձևավորելու ժամկետը, այն կարող է կարգավորվել այլ օրենսդրական ակտերով կամ ենթաօրենսդրական ակտերով:",
+   "ru": "Ответ зависит от вида вида на жительство (временный или постоянный). Приведенные нормы не устанавливают срок изготовления карты; он может регулироваться иными законодательными или подзаконными актами.",
+   "en": "The answer depends on the type of residence status (temporary or permanent). The given norms do not specify a processing time for the card; it may be regulated by other legislative or sub-legislative acts."
+  }
+ ],
+ "as_of": "2026-12-04",
+ "status": "auto_verified",
+ "fix_reasons": [],
+ "generated_by": "nvidia/nemotron-3-ultra-550b-a55b",
+ "reviewed_by": null,
+ "translation": "ai_unofficial",
+ "checks": {
+  "quotes": true,
+  "footnotes": true,
+  "footnotes_partial": 1
+ }
+}

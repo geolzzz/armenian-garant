@@ -1,0 +1,78 @@
+{
+ "act_id": 230461,
+ "model": "z-ai/glm-5.3-flash",
+ "generated_at": "2026-12-03T23:00:02Z",
+ "source_fetched_at": "2026-12-03T14:35:17Z",
+ "status": "auto_verified",
+ "summary": {
+  "hy": "Հայաստանի Հանրապետության ընտանեկան օրենսգիրքը 2004 թվականի նոյեմբերի 9-ին ընդունված հիմնական օրենսդրական ակտն է, որը կարգավորում է ընտանեկան հարաբերությունները։ Այն սահմանում է ամուսնության կնքման, դադարման և անվավեր ճանաչելու պայմաններն ու կարգը, ամուսինների, ծնողների և զավակների, ինչպես նաև այլ ազգականների միջև անձնական ոչ գույքային և գույքային հարաբերությունները։ Օրենսգիրքը կարգավորում է նաև ամուսնական պայմանագիրը, երեխաների իրավունքները, ծնողական իրավունքներն ու պարտականությունները, ընտանիքի անդամների ալիմենտային պարտավորությունները, ինչպես նաև ծնողական խնամքից զրկված երեխաների խնամքի և դաստիարակության ձևերը։ Օրենսգիրքը վերաբերում է քաղաքացիներին, ընտանիքի անդամներին, խնամակալության և հոգաբարձության մարմիններին և դատարաններին։ Ընտանեկան օրենսդրությունը հիմնված է ընտանիքի ամրապնդման, ամուսինների իրավահավասարության և երեխայի լավագույն շահերի ապահովման սկզբունքների վրա։",
+  "ru": "Семейный кодекс Республики Армения, принятый 9 ноября 2004 года, является основным законодательным актом, регулирующим семейные отношения. Он устанавливает условия и порядок заключения, прекращения и признания недействительным брака, регулирует личные неимущественные и имущественные отношения между членами семьи — супругами, родителями и детьми (усыновителями и усыновленными), а в предусмотренных случаях — между другими родственниками и лицами. Кодекс также регулирует брачный договор, права детей, родительские права и обязанности, алиментные обязательства членов семьи, а также формы устройства на воспитание детей, оставшихся без родительской заботы. Кодекс касается граждан, членов семьи, органов опеки и попечительства и судов. Семейное законодательство основано на принципах укрепления семьи, равенства прав супругов и обеспечения наилучших интересов ребенка.",
+  "en": "The Family Code of the Republic of Armenia, adopted on 9 November 2004, is the principal legislative act regulating family relations. It establishes the conditions and procedure for concluding, terminating and annulling marriage, and regulates personal non-property and property relations between family members — spouses, parents and children (adoptive parents and adopted children), and, in cases provided by law, other relatives and persons. The Code also regulates marriage contracts, children's rights, parental rights and obligations, alimony obligations of family members, and forms of care and upbringing for children left without parental care. The Code applies to citizens, family members, guardianship and trusteeship bodies, and courts. Family legislation is based on the principles of strengthening the family, equality of spouses' rights, and ensuring the best interests of the child."
+ },
+ "key_articles": [
+  {
+   "article": "2",
+   "why": {
+    "hy": "Սահմանում է ընտանեկան օրենսդրությամբ կարգավորվող հարաբերությունների շրջանակը",
+    "ru": "Определяет круг отношений, регулируемых семейным законодательством",
+    "en": "Defines the scope of relations regulated by family legislation"
+   }
+  },
+  {
+   "article": "10",
+   "why": {
+    "hy": "Ամուսնության կնքման պայմանները",
+    "ru": "Условия заключения брака",
+    "en": "Conditions for concluding marriage"
+   }
+  },
+  {
+   "article": "16",
+   "why": {
+    "hy": "Ամուսնալուծության դատական կարգը",
+    "ru": "Судебный порядок расторжения брака",
+    "en": "Judicial procedure for divorce"
+   }
+  },
+  {
+   "article": "26",
+   "why": {
+    "hy": "Ամուսինների ընդհանուր համատեղ սեփականության ռեժիմը",
+    "ru": "Режим общей совместной собственности супругов",
+    "en": "Regime of spouses' common joint property"
+   }
+  },
+  {
+   "article": "27",
+   "why": {
+    "hy": "Ամուսնական պայմանագրի ինստիտուտը",
+    "ru": "Институт брачного договора",
+    "en": "Institute of the marriage contract"
+   }
+  },
+  {
+   "article": "59",
+   "why": {
+    "hy": "Ծնողական իրավունքներից զրկելու հիմքերը",
+    "ru": "Основания лишения родительских прав",
+    "en": "Grounds for deprivation of parental rights"
+   }
+  },
+  {
+   "article": "69",
+   "why": {
+    "hy": "Երեխաների համար դատական կարգով բռնագանձվող ալիմենտի չափը",
+    "ru": "Размер алиментов на детей, взыскиваемых в судебном порядке",
+    "en": "Amount of court-ordered child support"
+   }
+  },
+  {
+   "article": "94",
+   "why": {
+    "hy": "Ալիմենտի բռնագանձման դատարանի վճռով կարգը",
+    "ru": "Порядок взыскания алиментов по решению суда",
+    "en": "Procedure for court-ordered recovery of alimony"
+   }
+  }
+ ]
+}

@@ -1,0 +1,157 @@
+{
+ "id": "how-and-where-do-i-pay-the-state-duty-and-what-receipt-is-ne",
+ "tree_path": [
+  "court",
+  "state-duties"
+ ],
+ "related": [
+  "what-is-the-state-duty-for-an-appeal",
+  "how-much-is-the-state-fee-for-applying-to-an-administrative"
+ ],
+ "question": {
+  "hy": "Ինչպե՞ս և որտե՞ղ վճարել պետական տուրքը, ի՞նչ անդորրագիր է պետք",
+  "ru": "Как и где оплатить госпошлину, какой нужен чек?",
+  "en": "How and where do I pay the state duty and what receipt is needed?"
+ },
+ "topic": "court",
+ "score": 58,
+ "short_answer": {
+  "hy": "Պետական տուրքը վճարվում է հայկական դրամով (արտարժույթով՝ արտերկրյա ծառայությունների և սահմանակետերում մուտքի վիզայի համար) բանկային հաշվարկային փաստաթղթերով (անդորրագրերով), որոնք հաստատված են կառավարության և Կենտրոնական բանկի կողմից։ Վճարման համար հիմնական է հարկ վճարողի հաշվառման համարը (ՏԻՆ) և հանրային ծառայությունների համարանիշը։ Անդորագիրը (հաշվարկային փաստաթղթի բնօրինակը) պետք է նշի տուրքի տեսակ, վճարողի անուն, բանկային հաշվի համար և վճարման ամսաթիվը, և այն մնա տուրքը գանձող մարմնում։ Լիցենզիայի համար տուրքը վճարվում է լիցենզավորող մարմնի տեղեկացմանց հետո 5 աշխատանքային օրվա ընթացքում, իսկ այլ ծառայությունների համար՝ ծառայության մատուցման առաջ։",
+  "ru": "Госпошлина оплачивается в армянских драмах (в иновалюте — за услуги за рубежом и при выдаче въездной визы на пунктах пропуска) через банковские расчетные документы (квитанции), утвержденные Правительством и ЦБ. Для оплаты основны ИНН плательщика и индикатор государственной услуги. Квитанция (оригинал расчетного документа) должна указывать вид пошлины, имя плательщика, номер банковского счета и дату платежа, и остается в органе, взимающем пошлину. За лицензию пошлина платится в течение 5 рабочих дней после уведомления лицензирующего органа, за остальные услуги — до их оказания.",
+  "en": "State duty is paid in Armenian drams (in foreign currency for services abroad and for entry visas at border checkpoints) via bank settlement documents (receipts) approved by the Government and the Central Bank. The taxpayer registration number (TIN) and the public service indicator are primary for identification. The receipt (original settlement document) must indicate the duty type, payer name, bank account number, and payment date, and remains with the collecting body. For licences, duty is paid within 5 working days after notification by the licensing authority; for other services, before service provision."
+ },
+ "full_answer": {
+  "hy": "Պետական տուրքը վճարվում է հայկական դրամով, բացառությամբ այն դեպքերը, երբ ծառայությունները իրականացվում են ՀՀ տարածքից դուրս կամ մուտքի վիզա տրամադրվում է սահմանակետերում — ապա վճարումն կարող է լինել արտարժույթով [[234134:art36:p1]][[234134:art36:p1]]։ Վճարման համար վճարողը պետք է նշի իր հարկ վճարողի հաշվառման համարը (ՏԻՆ), ապա հանրային ծառայությունների համարանիշը, իսկ դրա բացակայության դեպքում՝ լիազոր մարմնի տրամադրած փաստաթղթի պատճենը [[234134:art36:p1:pt1]]։ Եթե վճարողը սխալով այլ անձի տվյալներ է նշել, տուրքը համարվում է վճարված այն անձի համար, իսկ գումարը վերադարձման ենթակա չէ։ Վճարման տիպային ձևեր (անդորագրեր/հաշվարկային փաստաթղթեր) սահմանում է կառավարությունը Կենտրոնական բանկի հետ համաձայնեցնելով [[234134:art36:p1]]։ Վճարման ապահովող փաստաթղթի բնօրինակը պետք է պարունակի տուրքի տեսակ, վճարողի անուն, գումարի փոխանցման բանկային հաշվի համար և վճարման ամսաթիվը, և այն կցվում է համապատասխան գործողության կամ ծառայության ապահովող փաստաթղթերին։ Պետական տուրք վճարողները պարտավոր են վճարել տուրքը ժամանակին և լրիվ, ինչպես նաև ներկայացնել վճարման ապահովող փաստաթղթերը (բացառությամբ լիցենզիայի դեպքերի) [[234134:art5:p1]]։ Լիցենզիայի համար տուրքը վճարվում է լիցենզավորող մարմնի տեղեկացմանց հետո 5 աշխատանքային օրվա ընթացքում [[234129:art23.1:p2]], իսկ լիցենզավորող մարմինը ինքն է ստուգում վճարման fakty-ն էլեկտրոնային համակարգով [[234129:art23.1:p3]]։ Եթե տուրքը չվճարվի՝ հայտը մերժվում է [[234129:art23.1:p4]]։ Այլ ծառայությունների համար տուրքը գանձվում է մինչև ծառայության մատուցումը կամ գործողության իրականացումը [[234134:art32:p1]]։",
+  "ru": "Госпошлина платится в армянских драмах, за исключением случаев, когда услуги оказываются за пределами РА или въездная виза выдается на пунктах пропуска — тогда оплата возможна в иновалюте [[234134:art36:p1]][[234134:art36:p1]]. Плательщик должен указать свой ИНН, затем индикатор госуслуги, а при его отсутствии — копию документа уполномоченного органа [[234134:art36:p1:pt1]]. Если плательщик ошибочно указал данные другого лица, пошлина считается оплаченной за то лицо, а сумма не возвращается. Типовые формы квитанций (банковских расчетных документов) устанавливает Правительство по согласованию с ЦБ [[234134:art36:p1]]. Оригинал документа, подтверждающего оплату, должен содержать вид пошлины, имя плательщика, номер банковского счета и дату платежа, и остается в взимающем органе, прикрепленный к документам, подтверждающим действие или услугу. Плательщики госпошлины обязаны платить её вовремя и полностью, а также предоставлять документы, подтверждающие оплату (кроме случаев лицензирования) [[234134:art5:p1]]. За лицензию пошлина платится в течение 5 рабочих дней после уведомления лицензирующего органа [[234129:art23.1:p2]], при этом лицензирующий орган сам проверяет факт оплаты через электронную систему [[234129:art23.1:p3]]. Если пошлина не оплачена — заявление отклоняется [[234129:art23.1:p4]]. За остальные услуги пошлина взимается до оказания услуги или совершения действия [[234134:art32:p1]].",
+  "en": "State duty is paid in Armenian drams, except for services rendered outside Armenia or entry visas issued at border checkpoints, where payment may be in foreign currency [[234134:art36:p1]][[234134:art36:p1]]. The payer must indicate their taxpayer registration number (TIN), then the public service indicator, or a copy of a document from an authorised body if the indicator is absent [[234134:art36:p1:pt1]]. If the payer mistakenly indicates another person, the duty is deemed paid for that person and the amount is not refundable. Standard forms of receipts (bank settlement documents) are set by the Government in agreement with the Central Bank [[234134:art36:p1]]. The original payment document must state the duty type, payer name, bank account number, and payment date, and remains with the collecting body attached to the act confirming the action or service. Duty payers must pay on time and in full, and present payment confirmation documents (except for licensing cases) [[234134:art5:p1]]. For licences, duty is paid within 5 working days after notification by the licensing authority [[234129:art23.1:p2]], and the licensing authority verifies payment electronically [[234129:art23.1:p3]]. If unpaid, the application is rejected [[234129:art23.1:p4]]. For other services, duty is collected before service provision or action [[234134:art32:p1]]."
+ },
+ "steps": [
+  {
+   "hy": "Ասcertain the exact duty amount and type for the specific service or action (check the Law on State Duty, Art. 19, 34, etc.).",
+   "ru": "Уточните точную сумму и вид пошлины для конкретной услуги или действия (см. Закон о госпошлине, ст. 19, 34 и др.).",
+   "en": "Determine the exact duty amount and type for the specific service or action (refer to the Law on State Duty, Arts. 19, 34, etc.)."
+  },
+  {
+   "hy": "Obtain the standard bank settlement document (receipt) form from a bank or the electronic payment system (forms approved by Government and Central Bank).",
+   "ru": "Получите типовый банковский расчетный документ (квитанцию) в банке или через электронную платежную систему (формы утверждены Правительством и ЦБ).",
+   "en": "Obtain the standard bank settlement document (receipt) form from a bank or the electronic payment system (forms approved by the Government and Central Bank)."
+  },
+  {
+   "hy": "Fill in the form: your TIN (taxpayer registration number), the public service indicator (if any), duty type, amount in AMD (or foreign currency if allowed).",
+   "ru": "Заполните форму: ваш ИНН, индикатор госуслуги (если есть), вид пошлины, сумма в АМД (или в иновалюте, если разрешено).",
+   "en": "Fill in the form: your TIN (taxpayer registration number), the public service indicator (if any), duty type, amount in AMD (or foreign currency if permitted)."
+  },
+  {
+   "hy": "Pay at a bank branch, via online banking, or through the electronic payment system.",
+   "ru": "Оплатите в банке, через интернет-банкинг или электронную платежную систему.",
+   "en": "Pay at a bank branch, via online banking, or through the electronic payment system."
+  },
+  {
+   "hy": "Keep a copy of the paid receipt; the original will be retained by the collecting body attached to the service/action confirmation documents.",
+   "ru": "Сохраните копию оплаченной квитанции; оригинал останется в взимающем органе, прикрепленный к документам, подтверждающим услугу/действие.",
+   "en": "Keep a copy of the paid receipt; the original will be retained by the collecting body attached to the service/action confirmation documents."
+  },
+  {
+   "hy": "For licences: wait for the licensing authority's notification (within 1 working day after decision), then pay within 5 working days; the authority will verify payment electronically — you need not submit the receipt.",
+   "ru": "Для лицензий: дождитесь уведомления лицензирующего органа (в течение 1 рабочего дня после решения), затем оплатите в течение 5 рабочих дней; орган сам проверит оплату электронно — квитанцию предоставлять не нужно.",
+   "en": "For licences: wait for the licensing authority's notification (within 1 working day after decision), then pay within 5 working days; the authority will verify payment electronically — you need not submit a payment document."
+  },
+  {
+   "hy": "For other services: pay before the service is rendered or action performed.",
+   "ru": "Для остальных услуг: оплатите до оказания услуги или совершения действия.",
+   "en": "For other services: pay before the service is rendered or action performed."
+  },
+  {
+   "hy": "If you have an exemption, present the confirming document to the service provider.",
+   "ru": "Если есть льгота, предоставьте подтверждающий документ исполнителю услуги.",
+   "en": "If you have an exemption, present the confirming document to the service provider."
+  }
+ ],
+ "norms": [
+  {
+   "address": "234134:art36:p1",
+   "quote": "Հայաստանի Հանրապետության տարածքից դուրս իրականացվող ծառայությունների կամ գործողությունների, ինչպես նաև Հայաստանի Հանրապետության պետական սահմանի անցման կետերում Հայաստանի Հանրապետության մուտքի վիզայի տրամադրման համար պետական տուրքերը կարող են վճարվել արտարժույթով։",
+   "why": {
+    "hy": "Թույլատրում է արտարժույթով վճարում արտերկրյա ծառայությունների և սահմանակետերում վիզայի համար։",
+    "ru": "Разрешает оплату в иновалюте за услуги за рубежом и при выдаче визы на пунктах пропуска.",
+    "en": "Allows payment in foreign currency for services abroad and for visas at border checkpoints."
+   }
+  },
+  {
+   "address": "234134:art36:p1:pt1",
+   "quote": "վճարումն ըստ պետական տուրք վճարողի նույնականացնելու համար առաջնային է համարվում հարկ վճարողի հաշվառման համարը, այնուհետև հանրային ծառայությունների համարանիշը, իսկ դրա բացակայության դեպքում՝ հանրային ծառայությունների համարանիշի բացակայության վերաբերյալ լիազոր մարմնի տրամադրած տեղեկանքի պատճենը.",
+   "why": {
+    "hy": "Տվարկում է վճարողի տվյալների մուտքագրման հերթականությունը՝ ՏԻՆ, ապա ծառայության համարանիշ, ապա լիազոր մարմնի փաստաթուղթ։",
+    "ru": "Определяет порядок ввода данных плательщика: ИНН, затем индикатор услуги, затем документ уполномоченного органа.",
+    "en": "Specifies the sequence for entering payer data: TIN, then service indicator, then authorised body document."
+   }
+  },
+  {
+   "address": "234134:art5:p1",
+   "quote": "- ժամանակին և լրիվ վճարել սույն օրենքով սահմանված պետական տուրքերը.",
+   "why": {
+    "hy": "Փաստացնում է վճարողի պարտականությունները՝ վճարել ժամանակին, ներկայացնել վճարման ապահովող փաստաթղթերը (բացառությամբ լիցենզիայի դեպքերի)։",
+    "ru": "Устанавливает обязанности плательщика: платить вовремя, предоставлять документы, подтверждающие оплату (кроме случаев лицензирования).",
+    "en": "Establishes payer obligations: pay on time, present payment confirmation documents (except for licensing cases)."
+   }
+  },
+  {
+   "address": "234129:art23.1:p2",
+   "quote": "Հայտատուն սույն հոդվածի 1-ին մասով սահմանված ծառայության մատուցման համար օրենքով սահմանված պետական տուրքը պարտավոր է վճարել ոչ ուշ, քան լիցենզիայի և (կամ) յուրաքանչյուր ներդիրի տրման... տեղեկացման համար սույն հոդվածի 1-ին մասով սահմանված ժամկետին հաջորդող հինգ աշխատանքային օրվա ընթացքում։",
+   "why": {
+    "hy": "Սահմանում է լիցենզիայի համար տուրքի վճարման ժամկետը՝ 5 աշխատանքային օր տեղեկացմանց հետո։",
+    "ru": "Устанавливает срок оплаты пошлины за лицензию — 5 рабочих дней после уведомления.",
+    "en": "Sets the deadline for licence duty payment — 5 working days after notification."
+   }
+  },
+  {
+   "address": "234129:art23.1:p3",
+   "quote": "Հայտատուի կողմից պետական տուրքի վճարումը հավաստող փաստաթուղթ չներկայացվելու դեպքում լիցենզավորող մարմինը... գանձապետական առցանց կառավարման համակարգի կամ պետական վճարումների էլեկտրոնային համակարգի միջոցով հավաստիանում է պետական տուրքի վճարման մասին...",
+   "why": {
+    "hy": "Փաստացնում է, որ լիցենզավորող մարմինը ինքն է ստուգում վճարման fakty-ն էլեկտրոնային համակարգով, և հայտատուն կարող է չներկայացնել վճարման փաստաթուղթ։",
+    "ru": "Устанавливает, что лицензирующий орган сам проверяет факт оплаты через электронную систему, а заявитель может не предоставлять документ об оплате.",
+    "en": "States that the licensing authority verifies payment electronically, and the applicant need not submit a payment document."
+   }
+  },
+  {
+   "address": "234129:art23.1:p4",
+   "quote": "Սույն հոդվածի 2-րդ մասով նախատեսված ժամկետում հայտատուի կողմից պետական տուրքը չվճարելու դեպքում համապատասխան հայտը մերժվում է պետական տուրքը չվճարելու հիմքով։",
+   "why": {
+    "hy": "Սահմանում է վճարման չկատարման հետևանքները՝ հայտի մերժում։",
+    "ru": "Устанавливает последствие неоплаты в срок — отклонение заявления.",
+    "en": "Sets the consequence of non-payment within the deadline — rejection of the application."
+   }
+  },
+  {
+   "address": "234134:art32:p1",
+   "quote": "Պետական տուրքի վճարումը հաստատող փաստաթղթի բնօրինակը... մնում է պետական տուրք գանձող մարմնում` համապատասխան գործողությունների կատարումը կամ ծառայությունների մատուցումը հաստատող գործերին կցված։",
+   "why": {
+    "hy": "Սահմանում է վճարման ապահովող փաստաթղթի բովանդակությունը և այն պահպանումը գանձող մարմնում։",
+    "ru": "Определяет содержание документа, подтверждающего оплату, и его хранение во взимающем органе.",
+    "en": "Specifies the content of the payment confirmation document and its retention by the collecting body."
+   }
+  }
+ ],
+ "practice": [],
+ "caveats": [
+  {
+   "hy": "Տրված կանոնները չբացատրում են բոլոր հնարավոր տուրքի տեսակների համար վճարման ճշգրիտ վայրերը (օրինակ՝ які բանկեր կամ էլեկտրոնային համակարգեր) և չտարածում են տուրքի չափերը։ Տուրքի չափերը և որոշ դեպքերում հատուկ ժամկետները սահմանված են օրենքի 19, 34 և այլ հոդվածներում, որոնք այստեղ չեն տրված։ Արտարժույթով վճարման դեպքում կիրառվող միջին տարեկան փոխարժեքը հրապարակում է Կենտրոնական բանկը, բայց դրա ճշգրիտ հաշվարկման մեխանիզմը այստեղ չի մանրամասնված։ Լիցենզիայի բացի այլ ծառայությունների համար վճարման ապահովող փաստաթուղթը ներկայացնելու կարգը կարող է տարբերակվել՝ կախված ծառայության տրամադրող մարմնից։",
+   "ru": "Данные нормы не раскрывают все возможные места оплаты (например, какие банки или электронные системы) и не устанавливают размеры пошлины. Размеры пошлины и в отдельных случаях специальные сроки заданы в ст. 19, 34 и других статьях закона, которые здесь не приведены. При оплате в иновалюте применяемый среднегодовой курс публикует ЦБ, но точный механизм расчёта здесь не детализирован. Порядок представления документа об оплате для услуг, кроме лицензирования, может варьироваться в зависимости от органа, оказывающего услугу.",
+   "en": "The given norms do not specify all possible payment locations (e.g., which banks or electronic systems) and do not set duty rates. Duty rates and special deadlines in certain cases are set in Articles 19, 34 and others of the Law, which are not provided here. When paying in foreign currency, the average annual exchange rate published by the Central Bank applies, but the exact calculation mechanism is not detailed here. The procedure for presenting payment confirmation for services other than licensing may vary depending on the service provider."
+  }
+ ],
+ "as_of": "2026-12-04",
+ "status": "needs_fix",
+ "fix_reasons": [
+  "norm [3] 234134:art36:p1:pt2: quote",
+  "footnote not supported by its norm: [[234134:art32:p1]] «Վճարման ապահովող փաստաթղթի բնօրինակը պետք է պարունակի տուրքի տեսակ, վճարողի անուն, գումարի փոխանցման բանկային հաշվի համա»"
+ ],
+ "generated_by": "nvidia/nemotron-3-ultra-550b-a55b",
+ "reviewed_by": null,
+ "translation": "ai_unofficial",
+ "checks": {
+  "quotes": true,
+  "footnotes": true,
+  "footnotes_partial": 3
+ }
+}

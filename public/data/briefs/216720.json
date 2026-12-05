@@ -1,0 +1,78 @@
+{
+ "act_id": 216720,
+ "model": "z-ai/glm-5.3-flash",
+ "generated_at": "2026-12-03T22:52:47Z",
+ "source_fetched_at": "2026-12-03T14:42:02Z",
+ "status": "auto_verified",
+ "summary": {
+  "hy": "Օրենքը սահմանում է երեխայի իրավունքները, երեխայի իրավունքների պաշտպանության սկզբունքներն ու երաշխիքները, ինչպես նաև Հայաստանի Հանրապետությունում երեխայի պաշտպանության համակարգը։ Այն վերաբերում է երեխաներին, նրանց ծնողներին և այլ օրինական ներկայացուցիչներին, պետական և տեղական ինքնակառավարման մարմիններին, իրավաբանական և ֆիզիկական անձանց։ Օրենքը կարգավորում է երեխայի հիմնական իրավունքները (առողջ զարգացում, բռնությունից և բուլինգից պաշտպանություն, ընտանիքում ապրելու իրավունք, արդարադատության հասանելիություն), անբարենպաստ պայմաններում և ծայրահեղ իրավիճակներում պաշտպանությունը, ինչպես նաև երեխայի իրավունքների իրականացման մշտադիտարկումը։ Սահմանվում են երեխայի պաշտպանության համակարգի մարմինների՝ սոցիալական պաշտպանության լիազոր մարմնի, Միասնական սոցիալական ծառայության, մարզպետի աշխատակազմի, Երևան քաղաքի և համայնքների ղեկավարների լիազորությունները, պարտադիր համագործակցությունն ու պարտադիր ահազանգումը։ Ամրագրվում է օրենքը խախտելու համար պատասխանատվություն և անցումային դրույթներ։",
+  "ru": "Закон определяет права ребёнка, принципы и гарантии их защиты, а также систему защиты ребёнка в Республике Армения. Он касается детей, их родителей и иных законных представителей, органов государственного и местного самоуправления, юридических и физических лиц. Закон регулирует основные права ребёнка (достойное существование и здоровое развитие, защита от насилия и буллинга, право жить в семье, доступ к правосудию), защиту ребёнка в неблагоприятных условиях и чрезвычайных ситуациях, а также мониторинг реализации прав ребёнка. Устанавливаются полномочия органов системы защиты ребёнка — уполномоченного органа в сфере социальной защиты, Единой социальной службы, аппарата марзпета, особенностей для Еревана и руководителей общин, обязательное сотрудничество и обязательное информирование. Предусмотрены ответственность за нарушение закона и переходные положения.",
+  "en": "The law defines children's rights, the principles and guarantees of their protection, and the child protection system in the Republic of Armenia. It concerns children, their parents and other legal representatives, state and local self-government bodies, and legal and physical persons. The law regulates the child's basic rights (dignified existence and healthy development, protection from violence and bullying, the right to live in a family, access to justice), protection in adverse conditions and emergency situations, and monitoring of the implementation of children's rights. It establishes the powers of bodies within the child protection system — the state authorised body in the field of social protection, the Unified Social Service, the marzpet's staff, specific features for Yerevan and community heads, as well as mandatory cooperation and mandatory reporting. Liability for violation of the law and transitional provisions are provided."
+ },
+ "key_articles": [
+  {
+   "article": "2",
+   "why": {
+    "hy": "Օրենքի կարգավորման առարկան և շրջանակը",
+    "ru": "Предмет и сфера регулирования закона",
+    "en": "Subject and scope of the law"
+   }
+  },
+  {
+   "article": "3",
+   "why": {
+    "hy": "Հիմնական հասկացությունների սահմանումները",
+    "ru": "Определения основных понятий",
+    "en": "Definitions of key concepts"
+   }
+  },
+  {
+   "article": "7",
+   "why": {
+    "hy": "Բռնությունից պաշտպանություն, ֆիզիկական պատժի արգելք և ահազանգման պարտականություն",
+    "ru": "Защита от насилия, запрет телесных наказаний и обязанность информирования",
+    "en": "Protection from violence, ban on corporal punishment and reporting duty"
+   }
+  },
+  {
+   "article": "8",
+   "why": {
+    "hy": "Բուլինգի արգելքը և կանխարգելման մեխանիզմները",
+    "ru": "Запрет буллинга и механизмы профилактики",
+    "en": "Prohibition of bullying and prevention mechanisms"
+   }
+  },
+  {
+   "article": "9",
+   "why": {
+    "hy": "Ընտանիքում ապրելու իրավունք և ընտանիքից բաժանման ռիսկերի կանխարգելում",
+    "ru": "Право жить в семье и профилактика разлучения с семьёй",
+    "en": "Right to live in a family and prevention of family separation"
+   }
+  },
+  {
+   "article": "15",
+   "why": {
+    "hy": "Երեխայի արդարադատության հասանելիության իրավունքը",
+    "ru": "Право ребёнка на доступ к правосудию",
+    "en": "Child's right of access to justice"
+   }
+  },
+  {
+   "article": "24",
+   "why": {
+    "hy": "Սոցիալական պաշտպանության լիազոր մարմնի լիազորությունները",
+    "ru": "Полномочия уполномоченного органа социальной защиты",
+    "en": "Powers of the authorised social protection body"
+   }
+  },
+  {
+   "article": "29",
+   "why": {
+    "hy": "Պարտադիր համագործակցություն և պարտադիր ահազանգում երեխայի պաշտպանության ոլորտում",
+    "ru": "Обязательное сотрудничество и обязательное информирование в сфере защиты ребёнка",
+    "en": "Mandatory cooperation and mandatory reporting in child protection"
+   }
+  }
+ ]
+}

@@ -1,0 +1,78 @@
+{
+ "act_id": 229991,
+ "model": "z-ai/glm-5.3-flash",
+ "generated_at": "2026-12-03T22:58:09Z",
+ "source_fetched_at": "2026-12-03T14:35:14Z",
+ "status": "auto_verified",
+ "summary": {
+  "hy": "Վարչական դատավարության օրենսգիրքը սահմանում է ՀՀ վարչական, վարչական վերաքննիչ դատարաններում և վճռաբեկ դատարանի վարչական պալատում պետական և տեղական ինքնակառավարման մարմինների ու պաշտոնատար անձանց նորմատիվ իրավական և վարչական ակտերի, գործողությունների կամ անգործության դեմ ֆիզիկական և իրավաբանական անձանց դատական պաշտպանության կարգը։ Օրենսգիրքը կարգավորում է նաև հարկային մարմնի կողմից գաղտնի և բանկային գաղտնիք համարվող տեղեկություններ ստանալու, ինչպես նաև առգրավված էլեկտրոնային սարքերի թվային տվյալների զննման թույլտվության վերաբերյալ դիմումների քննությունը և վարչական մարմինների հայցադիմումների քննությունը ֆիզիկական և իրավաբանական անձանց դեմ։ Սահմանվում են վարչական դատավարության սկզբունքները, գործերի ընդդատությունը, մասնակիցները, ներկայացությունը, ապացույցները, դատավարական ժամկետները, դատական ծախսերը և էլեկտրոնային գործի վարումը։ Առանձին բաժիններով կարգավորվում են գործ հարուցելու հիմքը, հայցի տեսակները, հայցադիմումի ընդունումը, գործի նախապատրաստումը, հայցի ապահովումը և դատաքննությունը վարչական դատարանում։",
+  "ru": "Административный процессуальный кодекс РА устанавливает порядок судебной защиты физических и юридических лиц в административном суде, административном апелляционном суде и административной палате Кассационного суда РА против нормативных правовых и административных актов, действий или бездействия органов государственной власти и местного самоуправления и их должностных лиц. Кодекс также регулирует рассмотрение заявлений налогового органа о получении охраняемой законом конфиденциальной информации и сведений, составляющих банковскую тайну, разрешений на осмотр цифровых данных в изъятых электронных устройствах, а также рассмотрение исков административных органов к физическим и юридическим лицам. Определяются принципы административного судопроизводства, подсудность дел, участники, представительство, доказательства, процессуальные сроки, судебные расходы и электронное ведение дела. Отдельные разделы посвящены основаниям возбуждения дела, видам исков, принятию искового заявления, подготовке дела, обеспечению иска и судебному разбирательству в административном суде.",
+  "en": "The Administrative Procedure Code of the RA establishes the procedure for judicial protection of individuals and legal entities before the administrative court, the administrative court of appeals and the administrative chamber of the Cassation Court of the RA against normative legal and administrative acts, actions or inaction of state and local self-government bodies and their officials. The Code also regulates the examination of applications by the tax authority for obtaining legally protected confidential information and bank secrecy information, permissions to inspect digital data in seized electronic devices, as well as the examination of claims by administrative bodies against individuals and legal entities. It defines the principles of administrative proceedings, jurisdiction, participants, representation, evidence, procedural time limits, court costs and electronic case management. Separate sections regulate the grounds for initiating a case, types of claims, acceptance of statements of claim, case preparation, securing of claims and court hearings before the administrative court."
+ },
+ "key_articles": [
+  {
+   "article": "1",
+   "why": {
+    "hy": "Օրենսգրքի գործողության ոլորտը",
+    "ru": "Сфера действия кодекса",
+    "en": "Scope of the Code"
+   }
+  },
+  {
+   "article": "3",
+   "why": {
+    "hy": "Վարչական դատարան դիմելու իրավունքը",
+    "ru": "Право на обращение в административный суд",
+    "en": "Right to apply to the administrative court"
+   }
+  },
+  {
+   "article": "10",
+   "why": {
+    "hy": "Գործերի առարկայական ընդդատությունը",
+    "ru": "Предметная подсудность дел",
+    "en": "Subject-matter jurisdiction"
+   }
+  },
+  {
+   "article": "66",
+   "why": {
+    "hy": "Վիճարկման հայցը",
+    "ru": "Иск об оспаривании",
+    "en": "Claim for annulment"
+   }
+  },
+  {
+   "article": "72",
+   "why": {
+    "hy": "Հայց ներկայացնելու ժամկետները",
+    "ru": "Сроки подачи иска",
+    "en": "Time limits for filing a claim"
+   }
+  },
+  {
+   "article": "73",
+   "why": {
+    "hy": "Հայցադիմումին ներկայացվող պահանջները",
+    "ru": "Требования к исковому заявлению",
+    "en": "Requirements for a statement of claim"
+   }
+  },
+  {
+   "article": "78",
+   "why": {
+    "hy": "Հայցադիմումը վարույթ ընդունելը",
+    "ru": "Принятие искового заявления к производству",
+    "en": "Acceptance of the statement of claim"
+   }
+  },
+  {
+   "article": "29",
+   "why": {
+    "hy": "Ապացուցման բեռը",
+    "ru": "Бремя доказывания",
+    "en": "Burden of proof"
+   }
+  }
+ ]
+}

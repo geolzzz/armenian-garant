@@ -1,0 +1,78 @@
+{
+ "act_id": 218832,
+ "model": "z-ai/glm-5.3-flash",
+ "generated_at": "2026-12-03T22:54:20Z",
+ "source_fetched_at": "2026-12-03T14:35:52Z",
+ "status": "auto_verified",
+ "summary": {
+  "hy": "Օրենքը կարգավորում է սահմանափակ պատասխանատվությամբ ընկերությունների ստեղծման, գործունեության, վերակազմակերպման և լուծարման հետ կապված իրավահարաբերությունները Հայաստանի Հանրապետությունում: Այն սահմանում է ընկերության իրավական վիճակը, մասնակիցների իրավունքներն ու պարտականությունները, կանոնադրական կապիտալի և բաժնեմասերի կարգավորումը, կառավարման մարմինները: Բանկերի, վարկային կազմակերպությունների, ներդրումային ընկերությունների և ապահովագրական ընկերությունների համար գործում են հատուկ օրենքների դրույթները: Օրենքը վերաբերում է ընկերություններին, նրանց հիմնադիրներին և մասնակիցներին:",
+  "ru": "Закон регулирует отношения, возникающие в связи с созданием, деятельностью, реорганизацией и ликвидацией обществ с ограниченной ответственностью в Республике Армения. Он определяет правовое положение общества, права и обязанности участников, регулирование уставного капитала и долей, органы управления. Для банков, кредитных организаций, инвестиционных компаний и страховых компаний действуют положения специальных законов. Закон адресован обществам, их учредителям и участникам.",
+  "en": "The law regulates relations arising from the establishment, operation, reorganization and liquidation of limited liability companies in the Republic of Armenia. It defines the legal status of a company, the rights and obligations of participants, the regulation of charter capital and shares, and governance bodies. Banks, credit organizations, investment companies and insurance companies are governed by provisions of special laws. The law concerns companies, their founders and participants."
+ },
+ "key_articles": [
+  {
+   "article": "3",
+   "why": {
+    "hy": "Ընկերության հասկացության և իրավական վիճակի հիմնական սահմանումը",
+    "ru": "Основное определение понятия общества и его правового положения",
+    "en": "Core definition of a company and its legal status"
+   }
+  },
+  {
+   "article": "5",
+   "why": {
+    "hy": "Ընկերության և մասնակիցների պատասխանատվության սահմանները",
+    "ru": "Пределы ответственности общества и участников",
+    "en": "Scope of liability of the company and its participants"
+   }
+  },
+  {
+   "article": "14",
+   "why": {
+    "hy": "Բաժնեմասի օտարման կարգը՝ գործնական առումով հաճախ կիրառելի",
+    "ru": "Порядок отчуждения доли — практически часто применяемая норма",
+    "en": "Rules for alienation of a share — frequently applied in practice"
+   }
+  },
+  {
+   "article": "24",
+   "why": {
+    "hy": "Շահույթի բաշխման կարգը մասնակիցների միջև",
+    "ru": "Порядок распределения прибыли между участниками",
+    "en": "Procedure for distribution of profit among participants"
+   }
+  },
+  {
+   "article": "28",
+   "why": {
+    "hy": "Կանոնադրական կապիտալի և բաժնեմասերի հիմնական կանոնները",
+    "ru": "Основные правила об уставном капитале и долях",
+    "en": "Basic rules on charter capital and shares"
+   }
+  },
+  {
+   "article": "36",
+   "why": {
+    "hy": "Ընդհանուր ժողովի իրավասությունների շրջանակը",
+    "ru": "Компетенция общего собрания",
+    "en": "Competence of the general meeting"
+   }
+  },
+  {
+   "article": "48",
+   "why": {
+    "hy": "Խոշոր գործարքների հաստատման կարգը",
+    "ru": "Порядок одобрения крупных сделок",
+    "en": "Approval procedure for major transactions"
+   }
+  },
+  {
+   "article": "51",
+   "why": {
+    "hy": "Լուծարման հիմքերն ու կարգը",
+    "ru": "Основания и порядок ликвидации",
+    "en": "Grounds and procedure for liquidation"
+   }
+  }
+ ]
+}

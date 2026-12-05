@@ -1,0 +1,84 @@
+{
+ "id": "what-is-the-deadline-for-appealing-an-administrative-act",
+ "tree_path": [
+  "court",
+  "administrative-court"
+ ],
+ "related": [
+  "how-do-i-apply-to-the-european-court-of-human-rights-regardi",
+  "how-do-i-file-a-claim-with-the-administrative-court"
+ ],
+ "question": {
+  "hy": "Ո՞ր ժամկետում կարող եմ բողոքարկել վարչական ակտը",
+  "ru": "В какой срок можно обжаловать административный акт?",
+  "en": "What is the deadline for appealing an administrative act?"
+ },
+ "topic": "court",
+ "score": 49,
+ "short_answer": {
+  "hy": "Վարչական ակտը կարող է բողոքարկվել 2 ամսվա ընթացքում այն օրից, երբ այն ուժի մեջ է մտել, եթե գրավոր ակտում այլ ժամկետ նշված չէ: Եթե ժամկետը նշված չէ, ապա 1 տարվա ընթացքում: Վարչական մարմնի գործողության դեպքում՝ 1 ամիս, անգործության դեպքում՝ 2 ամիս:",
+  "ru": "Административный акт можно обжаловать в течение 2 месяцев со дня вступления в силу, если в письменном акте не указан иной срок. Если срок не указан, то в течение 1 года. Для действий органа — 1 месяц, для бездействия — 2 месяца.",
+  "en": "An administrative act can be appealed within 2 months from the day it enters into force, unless the written act specifies a different deadline. If no deadline is specified, within 1 year. For administrative body actions — 1 month, for inaction — 2 months."
+ },
+ "full_answer": {
+  "hy": "ՀՀ Օրենքի «Վարչական հիմնարկների և վարչական վարույթի մասին» 71-րդ հոդվածի 1-ին մասի «ա» կետի համաձայն, վարչական բողոքը կարող է բերվել վարչական ակտի ուժի մեջ մտնելու օրվանից 2 ամսվա ընթացքում։ Եթե գրավոր վարչական ակտում դրա բողոքարկման ժամկետը նշված չէ, ապա բողոքարկման ժամկետը կազմում է 1 տարի ակտի ուժի մեջ մտնելու օրվանից։ Վարչական մարմնի գործողության դեպքում բողոքարկման ժամկետը 1 ամիս է գործողությունը կատարած օրվանից, իսկ անգործության դեպքում՝ 2 ամիս անգործությունը ցուցաբերած օրվանից։\n\nԵթե նշված ժամկետները բաց թողնված են, ակտը դառնում է անբողոքարկելի։ Բայց ժամկետը հնարավոր է վերականգնել հարգելի պատճառներով բաց թողնվելու դեպքում։ Հարգելի պատճառ կարող է լինել վարույթի մասնակիցից անկախ պատճառներով ժամկետը բաց թողնելը։ Պատճառները վերացրածուց հետո մասնակիցը կարող է բողոք ներկայացնել 15 օրվա ընթացքում։ Վարչական մարմինը վերականգնում է ժամկետը և քննարկում է բողոքը, եթե հիմնավորվում է, որ ժամկետը բաց թողնված է մասնակիցից անկախ պատճառներով։ Բողոքարկման ժամկետը լրանալուց մեկ տարի անցնելուց հետո մասնակիցը կորցնում է ժամկետը վերականգնելու իրավունքը, բացառությամբ անհաղթահարելի ուժի հետևանքների դեպքերը։",
+  "ru": "Согласно пункту «а» части 1 статьи 71 Закона РА «Об основах администрации и административном производстве», административную жалобу можно подать в течение 2 месяцев со дня вступления административного акта в силу. Если в письменном административном акте не указан срок обжалования, то срок составляет 1 год со дня вступления акта в силу. Для действий административного органа — 1 месяц со дня совершения действия, для бездействия — 2 месяца со дня проявления бездействия.\n\nЕсли указанные сроки упущены, акт становится необратимо обжалуемым. Однако срок можно восстановить по уважительным причинам. Уважительной причиной может быть упущение срока по обстоятельствам, не зависящим от участника производства. После устранения причин участник может подать жалобу в течение 15 дней. Административный орган восстанавливает срок и рассматривает жалобу по существу, если установлено, что срок упущен по не зависящим от жалободателя причинам. Через год после истечения срока обжалования участник теряет право на восстановление срока, за исключением случаев последствий непреодолимой силы.",
+  "en": "According to Article 71(1)(a) of the RA Law on Fundamentals of Administration and Administrative Proceedings, an administrative complaint may be filed within 2 months from the day the administrative act enters into force. If the written administrative act does not specify an appeal deadline, the deadline is 1 year from the day the act enters into force. For administrative body actions — 1 month from the day the action was performed, for inaction — 2 months from the day the inaction was shown.\n\nIf these deadlines are missed, the act becomes unappealable. However, the deadline can be restored for valid reasons. A valid reason may be missing the deadline due to circumstances beyond the participant's control. After removing the causes, the participant may file a complaint within 15 days. The administrative body restores the deadline and examines the complaint on merits if it is established that the deadline was missed for reasons beyond the complainant's control. One year after the appeal deadline expires, the participant loses the right to seek restoration, except for consequences of force majeure."
+ },
+ "steps": [
+  {
+   "hy": "Նշեք վարչական ակտի ուժի մեջ մտնելու օրերը։",
+   "ru": "Определите день вступления административного акта в силу.",
+   "en": "Determine the date the administrative act entered into force."
+  },
+  {
+   "hy": "Ստուգեք, արդյո՜ք գրավոր ակտում նշված է բողոքարկման ժամկետը։",
+   "ru": "Проверьте, указан ли в письменном акте срок обжалования.",
+   "en": "Check whether the written act specifies an appeal deadline."
+  },
+  {
+   "hy": "Եթե ժամկետը նշված չէ, հաշվարկեք 1 տարվա ժամկետը։",
+   "ru": "Если срок не указан, исчисляйте 1-летний срок.",
+   "en": "If no deadline is specified, calculate the 1-year period."
+  },
+  {
+   "hy": "Պատրաստեք վարչական բողոքը և ներկայացրեք այն համապատասխան վարչական մարմին։",
+   "ru": "Подготовьте административную жалобу и подайте ее в соответствующий административный орган.",
+   "en": "Prepare the administrative complaint and submit it to the relevant administrative body."
+  },
+  {
+   "hy": "Եթե ժամկետը բաց թողնված է, 15 օրվա ընթացքում ներկայացրեք բողոք՝ նշելով հարգելի պատճառները և դրանց վկայագրությունները։",
+   "ru": "Если срок упущен, в течение 15 дней подайте жалобу с указанием уважительных причин и доказательств.",
+   "en": "If the deadline was missed, file a complaint within 15 days stating the valid reasons and providing evidence."
+  }
+ ],
+ "norms": [],
+ "practice": [],
+ "caveats": [
+  {
+   "hy": "Թվարկված ժամկետները վերաբերում են վարչական բողոքարկման կարգին: Դատական բողոքարկման (դատավարական) կարգի ժամկետները կարող են տարբերվել: Նորմերը չգլխավորում են վարչական ակտի տեսակի (հատական, նորմատիվ, այլ) տարբերակները, որոնք կարող են ունենալ հատուկ ժամկետներ այլ օրենքներում:",
+   "ru": "Указанные сроки относятся к административному порядку обжалования. Сроки судебного (процессуального) обжалования могут отличаться. Нормы не охватывают виды административных актов (индивидуальные, нормативные, другие), которые могут иметь специальные сроки в других законах.",
+   "en": "The listed deadlines apply to the administrative appeal procedure. Judicial appeal deadlines may differ. The norms do not cover types of administrative acts (individual, normative, others) which may have special deadlines in other laws."
+  }
+ ],
+ "as_of": "2026-12-04",
+ "status": "needs_fix",
+ "fix_reasons": [
+  "norm [1] 230026:art71:p1:a: address",
+  "norm [2] 230026:art71:p1:d: address",
+  "norm [3] 230026:art71:p1:b: address",
+  "norm [4] 230026:art71:p1:c: address",
+  "norm [5] 230026:art71:p2: quote",
+  "no verified norm",
+  "amount or term not found in the cited norms: 1 տարի",
+  "amount or term not found in the cited norms: 1 ամիս",
+  "amount or term not found in the cited norms: 2 ամիս",
+  "amount or term not found in the cited norms: 15 օր",
+  "amount or term not found in the cited norms: 1 ամիս",
+  "amount or term not found in the cited norms: 2 ամիս",
+  "amount or term not found in the cited norms: 15 օր"
+ ],
+ "generated_by": "nvidia/nemotron-3-ultra-550b-a55b",
+ "reviewed_by": null,
+ "translation": "ai_unofficial"
+}
