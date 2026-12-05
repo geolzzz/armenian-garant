@@ -20,6 +20,8 @@ import type {
   FaqQuestion,
   FaqTree,
   Decision,
+  MonitorRun,
+  MonitorSphere,
   DecisionListItem,
   DecisionPositions,
   NormPracticeEntry,
@@ -408,6 +410,22 @@ export const fileSource: DataSource = {
     return (
       (await readJson<ChangesFeed>("changes.json")) ?? { data_date: null, window_days: 0, items: [] }
     );
+  },
+
+  async getMonitoring(): Promise<MonitorRun> {
+    return (
+      (await readJson<MonitorRun>("monitoring", "changes.json")) ?? { from: "", to: "", items: [] }
+    );
+  },
+
+  async getSpheres(): Promise<MonitorSphere[]> {
+    try {
+      const raw = await readRuntimeFile(path.join(process.cwd(), "lib", "monitoring", "topics.json"));
+      return (JSON.parse(raw) as { spheres: MonitorSphere[] }).spheres.map(({ id, title }) => ({ id, title }));
+    } catch (err) {
+      if ((err as NodeJS.ErrnoException).code === "ENOENT") return [];
+      throw err;
+    }
   },
 
   async getTitleIndex(): Promise<TitleIndex> {

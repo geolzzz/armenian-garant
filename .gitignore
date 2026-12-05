@@ -53,3 +53,7 @@ __pycache__/
 
 # review screenshots (sent in chat, not part of the code)
 /screenshots/
+/data/monitoring/
+/data/bot/
+/data/channel_drafts/
+/data/changes/

@@ -4528,18 +4528,18 @@
   ]
  },
  "parse_issues": [],
+ "source_header": [
+  "ՀԱՅԱՍՏԱՆԻ ՀԱՆՐԱՊԵՏՈՒԹՅԱՆ",
+  "Օ Ր Ե Ն Ք Ը",
+  "Ընդունված է 2001 թվականի դեկտեմբերի 4-ին"
+ ],
  "translation_outdated": false,
  "ai_translation": {
   "model": "z-ai/glm-5.3-flash",
-  "translated_at": "2026-12-04T17:26:01Z",
+  "translated_at": "2026-12-05T11:02:07Z",
   "source_fetched_at": "2026-12-03T14:35:47Z",
   "glossary_terms": 430,
   "units": 138,
   "untranslated": []
- },
- "source_header": [
-  "РЕСПУБЛИКИ АРМЕНИЯ",
-  "З А К О Н",
-  "Принят 4 декабря 2001 года"
- ]
+ }
 }

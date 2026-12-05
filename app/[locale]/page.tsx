@@ -9,6 +9,8 @@ import ProfileHome, {
 import { ARTICLE } from "@/components/act/labels";
 import { Link } from "@/i18n/navigation";
 import { PROFILES, type Profile } from "@/lib/client/profile-types";
+import FollowedChanges from "@/components/monitoring/FollowedChanges";
+import { monitorRows } from "@/components/monitoring/rows";
 import { getActList, getChanges } from "@/lib/data";
 import type {
   ActListItem,
@@ -22,10 +24,7 @@ const CODE_TYPES = new Set(["constitution", "code"]);
 const DAY = 86_400_000;
 
 export default async function HomePage() {
-  const [t, locale] = await Promise.all([
-    getTranslations(),
-    getLocale(),
-  ]);
+  const [t, locale] = await Promise.all([getTranslations(), getLocale()]);
   const [all, ru, en, changes] = await Promise.all([
     getActList({ limit: 1000, sort: "title" }),
     getActList({ lang: "ru", limit: 0 }),
@@ -161,6 +160,8 @@ export default async function HomePage() {
         counts={counts}
         article={ARTICLE[locale as Lang]}
       />
+
+      <FollowedChanges rows={(await monitorRows(locale as Lang)).rows} />
 
       {/* Codes as a pile of books */}
       <section aria-labelledby="codes" className="flex flex-col gap-4">

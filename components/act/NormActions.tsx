@@ -13,6 +13,8 @@ import {
   LinkIcon,
   QuoteIcon,
 } from "../ui/icons";
+import { isFollowed, toggleFollow, useFollows } from "@/lib/client/follows";
+import { normKey } from "@/lib/monitoring/match";
 import { ACT_MENTIONS } from "./MentionsPanel";
 import { ACT_PRACTICE } from "./PracticePanel";
 
@@ -79,6 +81,7 @@ export default function NormActions({
   ai?: boolean;
 }) {
   const t = useTranslations("Act");
+  const tm = useTranslations("Monitor");
   const locale = useLocale();
   const [target, setTarget] = useState<HTMLElement | null>(null);
   const [pos, setPos] = useState<{ top: number; left: number } | null>(null);
@@ -199,6 +202,12 @@ export default function NormActions({
 
   const anchor = target?.id ?? "";
   const norm = normFromAnchor(anchor);
+  const follows = useFollows();
+  // Monitoring follows an article of the act as such (base id), across editions (step 14).
+  const followKey = norm?.article
+    ? normKey(act.base ?? actId, norm.article)
+    : null;
+  const followed = followKey ? isFollowed(follows, "norms", followKey) : false;
 
   async function copyLink() {
     await copy(`${location.origin}/${locale}/acts/${actId}#${anchor}`);
@@ -317,6 +326,30 @@ export default function NormActions({
                 </li>
               ))}
             </ul>
+          )}
+          {followKey && (
+            <button
+              type="button"
+              role="menuitemcheckbox"
+              aria-checked={followed}
+              className={item}
+              onClick={() => {
+                toggleFollow("norms", followKey);
+                close(false);
+              }}
+            >
+              <svg
+                viewBox="0 0 24 24"
+                aria-hidden
+                className="size-4 shrink-0"
+                fill={followed ? "currentColor" : "none"}
+                stroke="currentColor"
+                strokeWidth="1.8"
+              >
+                <path d="M6 9a6 6 0 1 1 12 0c0 6 2 7 2 7H4s2-1 2-7Zm4 10a2 2 0 0 0 4 0" />
+              </svg>
+              {followed ? tm("unfollowNorm") : tm("followNorm")}
+            </button>
           )}
           {ai && norm.article && (
             <button

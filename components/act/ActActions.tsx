@@ -4,6 +4,7 @@ import type { TitleSet } from "../titles";
 import { useLocale, useTranslations } from "next-intl";
 import { useState } from "react";
 import { toggleBookmark, useBookmarks } from "@/lib/client/bookmarks";
+import { isFollowed, toggleFollow, useFollows } from "@/lib/client/follows";
 import { useStore, writeStore } from "@/lib/client/local-store";
 import { buttonClass } from "../ui/Button";
 import { cn } from "../ui/cn";
@@ -27,12 +28,15 @@ function setScale(n: number) {
 /** Document actions: copy link, print, PDF (through the print dialog), DOCX, bookmark, text size. */
 export default function ActActions({
   actId,
+  baseId,
   title,
   number,
   lang,
   titles,
 }: {
   actId: number;
+  /** The act as such (base_id): monitoring follows it across editions (step 14). */
+  baseId: number;
   title: string;
   titles?: TitleSet;
   number: string | null;
@@ -42,6 +46,8 @@ export default function ActActions({
   const locale = useLocale();
   const [copied, setCopied] = useState(false);
   const saved = useBookmarks().some((b) => b.id === actId);
+  const tm = useTranslations("Monitor");
+  const followed = isFollowed(useFollows(), "acts", baseId);
   const scale = useStore<number>("lawScale", 2);
 
   async function copyLink() {
@@ -81,7 +87,9 @@ export default function ActActions({
       <button
         type="button"
         aria-pressed={saved}
-        onClick={() => toggleBookmark({ id: actId, title, titles, number, lang })}
+        onClick={() =>
+          toggleBookmark({ id: actId, title, titles, number, lang })
+        }
         className={cn(btn, saved && "border-primary text-primary")}
       >
         <svg
@@ -95,6 +103,24 @@ export default function ActActions({
           <path d="M6 4h12v16l-6-4-6 4V4Z" />
         </svg>
         {saved ? t("bookmarked") : t("bookmark")}
+      </button>
+      <button
+        type="button"
+        aria-pressed={followed}
+        onClick={() => toggleFollow("acts", baseId)}
+        className={cn(btn, followed && "border-primary text-primary")}
+      >
+        <svg
+          viewBox="0 0 24 24"
+          aria-hidden
+          className="size-4"
+          fill={followed ? "currentColor" : "none"}
+          stroke="currentColor"
+          strokeWidth="1.8"
+        >
+          <path d="M6 9a6 6 0 1 1 12 0c0 6 2 7 2 7H4s2-1 2-7Zm4 10a2 2 0 0 0 4 0" />
+        </svg>
+        {followed ? tm("following") : tm("followAct")}
       </button>
       <div
         role="group"

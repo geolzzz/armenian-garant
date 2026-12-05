@@ -171,6 +171,18 @@ export async function getChanges() {
   return source.getChanges();
 }
 
+export async function getMonitoring() {
+  "use cache";
+  cacheLife("hours");
+  return source.getMonitoring();
+}
+
+export async function getSpheres() {
+  "use cache";
+  cacheLife("hours");
+  return source.getSpheres();
+}
+
 /**
  * The translation to show next to an Armenian act: the official one from ARLIS when the working
  * set has it, otherwise the AI translation, otherwise null.

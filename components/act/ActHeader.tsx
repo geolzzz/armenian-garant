@@ -127,7 +127,13 @@ export default function ActHeader({
   const heading =
     act.lang === "hy"
       ? localTitle({ ...titles, hy: act.title }, locale)
-      : { text: displayCase(act.title, act.lang), lang: act.lang, untranslated: false, ai: false, original: undefined };
+      : {
+          text: displayCase(act.title, act.lang),
+          lang: act.lang,
+          untranslated: false,
+          ai: false,
+          original: undefined,
+        };
   const d = (iso?: string | null) => formatDate(locale, iso);
   const ev = act.edition_valid;
   const tabs: [ActTab, string][] = [
@@ -249,6 +255,7 @@ export default function ActHeader({
         <div className="flex flex-wrap items-center gap-2">
           <ActActions
             actId={act.arlis_id}
+            baseId={act.base_id ?? act.arlis_id}
             title={act.title}
             titles={titles ?? undefined}
             number={act.number || null}

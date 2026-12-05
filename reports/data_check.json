@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T17:52:06+00:00",
+ "generated_at": "2026-12-05T11:04:14+00:00",
  "acts": 78,
  "documents": 137,
  "network_requests": 79,
@@ -14,155 +14,15 @@
  "status_diff": [],
  "not_found": [],
  "links": {
-  "total": 87433,
+  "total": 87517,
   "kinds": {
    "within the act": 48577,
    "another act of the base": 1050,
-   "external (arlis.am and other sites)": 37778,
-   "other": 28
+   "other": 31,
+   "external (arlis.am and other sites)": 37779,
+   "court decision": 80
   },
-  "broken": [
-   {
-    "from": 108731,
-    "href": "/hy/acts/232729#art-154.6",
-    "why": "no such article/part in the act"
-   },
-   {
-    "from": 108731,
-    "href": "/hy/acts/232729#art-154.6",
-    "why": "no such article/part in the act"
-   },
-   {
-    "from": 138091,
-    "href": "/hy/acts/108722#art-102-p3",
-    "why": "no such article/part in the act"
-   },
-   {
-    "from": 138091,
-    "href": "/hy/acts/108722#art-14.1",
-    "why": "no such article/part in the act"
-   },
-   {
-    "from": 173468,
-    "href": "/hy/acts/173477#art-3-p36",
-    "why": "no such article/part in the act"
-   },
-   {
-    "from": 173468,
-    "href": "/hy/acts/108722#art-83.5",
-    "why": "no such article/part in the act"
-   },
-   {
-    "from": 174379,
-    "href": "/hy/acts/108722#art-16-p2",
-    "why": "no such article/part in the act"
-   },
-   {
-    "from": 174379,
-    "href": "/hy/acts/108722#art-103-p5",
-    "why": "no such article/part in the act"
-   },
-   {
-    "from": 174379,
-    "href": "/hy/acts/108722#art-16-p3",
-    "why": "no such article/part in the act"
-   },
-   {
-    "from": 224823,
-    "href": "/hy/acts/224805#art-3-p36",
-    "why": "no such article/part in the act"
-   },
-   {
-    "from": 224823,
-    "href": "/hy/acts/143723#art-83.5",
-    "why": "no such article/part in the act"
-   },
-   {
-    "from": 227658,
-    "href": "/hy/acts/230455#art-293.1",
-    "why": "no such article/part in the act"
-   },
-   {
-    "from": 229559,
-    "href": "/hy/acts/145778#art-70",
-    "why": "no such article/part in the act"
-   },
-   {
-    "from": 229991,
-    "href": "/hy/acts/143723#art-102-p3",
-    "why": "no such article/part in the act"
-   },
-   {
-    "from": 229991,
-    "href": "/hy/acts/143723#art-14.1",
-    "why": "no such article/part in the act"
-   },
-   {
-    "from": 230026,
-    "href": "/hy/acts/233594#art-19-p5",
-    "why": "no such article/part in the act"
-   },
-   {
-    "from": 230026,
-    "href": "/hy/acts/233594#art-19-p6",
-    "why": "no such article/part in the act"
-   },
-   {
-    "from": 232726,
-    "href": "/hy/acts/230454#art-29-p10",
-    "why": "no such article/part in the act"
-   },
-   {
-    "from": 232726,
-    "href": "/hy/acts/230455#art-156-p4.1",
-    "why": "no such article/part in the act"
-   },
-   {
-    "from": 232726,
-    "href": "/hy/acts/230455#art-156-p4.1",
-    "why": "no such article/part in the act"
-   },
-   {
-    "from": 232726,
-    "href": "/hy/acts/230455#art-156-p4.1",
-    "why": "no such article/part in the act"
-   },
-   {
-    "from": 232726,
-    "href": "/hy/acts/143723#art-16-p2",
-    "why": "no such article/part in the act"
-   },
-   {
-    "from": 232726,
-    "href": "/hy/acts/143723#art-16-p3",
-    "why": "no such article/part in the act"
-   },
-   {
-    "from": 232726,
-    "href": "/hy/acts/143723#art-103-p5",
-    "why": "no such article/part in the act"
-   },
-   {
-    "from": 232726,
-    "href": "/hy/acts/143723#art-16-p3",
-    "why": "no such article/part in the act"
-   },
-   {
-    "from": 234129,
-    "href": "/hy/acts/225396#art-18.1",
-    "why": "no such article/part in the act"
-   },
-   {
-    "from": 234134,
-    "href": "/hy/acts/232965#art-7-p3",
-    "why": "no such article/part in the act"
-   },
-   {
-    "from": 234134,
-    "href": "/hy/acts/232965#art-7-p3",
-    "why": "no such article/part in the act"
-   }
-  ],
+  "broken": [],
   "not_rendered": []
  },
  "provenance": {
@@ -171,7 +31,7 @@
    "missing": []
   },
   "translations (AI)": {
-   "files": 28,
+   "files": 33,
    "missing": []
   },
   "court decisions (full text)": {

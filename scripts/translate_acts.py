@@ -66,7 +66,40 @@ def requisites(text: str) -> str:
     return text
 
 
+# Letters of subpoints ("ա)", "«բ» ենթակետ", "«ա»-«դ»") as the official ARLIS translations
+# write them. Russian: the alphabet without з, й, ё and the signs (2 474 pairs of an act and its
+# official Russian translation agree up to ժ = л; the rest follows the same order). English: a, b, c.
+HY_LETTERS = "աբգդեզէըթժիլխծկհձղճմյնշոչպջռսվտրցւփքօֆ"
+LABEL_LETTERS = {
+    "ru": dict(zip(HY_LETTERS, "абвгдежиклмнопрстуфхцчшщэюя")),
+    "en": dict(zip(HY_LETTERS, "abcdefghijklmnopqrstuvwxyz")),
+}
+_HY = "\u0561-\u0586"
+QUOTED_LABELS = re.compile(rf"«([{_HY}]{{1,2}}\d*(?:\s*[-–,]\s*[{_HY}]{{1,2}}\d*)*)»")
+LINE_LABEL = re.compile(rf"(^|\n)([{_HY}]{{1,2}}\d*)\)")
+
+
+def label(s: str, lang: str) -> str:
+    """One label: "ա" -> "а", "թ1" -> "к1"; left as it is if a letter has no counterpart."""
+    m = LABEL_LETTERS[lang]
+    return "".join(m.get(c, c) for c in s) if all(c in m or c.isdigit() for c in s) else s
+
+
+def labels(text: str, lang: str) -> str:
+    """Subpoint letters in references and at the start of a line, before the text goes to the model."""
+    text = QUOTED_LABELS.sub(lambda x: "«" + re.sub(rf"[{_HY}]{{1,2}}\d*", lambda y: label(y.group(0), lang), x.group(1)) + "»", text)
+    return LINE_LABEL.sub(lambda x: x.group(1) + label(x.group(2), lang) + ")", text)
+
+
 NUM = re.compile(r"\d+(?:[.,]\d+)*")
+# Letters of a script that must not be in a Russian or English translation: Armenian (a phrase
+# left untranslated) and scripts the models slip into (Arabic, Greek, CJK). Latin stays allowed
+# (act numbers HO-239-N). The same rule as scriptKept in lib/ai/translate-rules.ts.
+FOREIGN = re.compile(r"[\u0531-\u0587\u0370-\u03FF\u0600-\u06FF\u3040-\u30FF\u4E00-\u9FFF]")
+
+
+def script_ok(dst: str) -> bool:
+    return not FOREIGN.search(dst)
 
 
 def numbers_ok(src: str, dst: str) -> bool:
@@ -152,6 +185,16 @@ def set_path(obj, path: str, value: str):
 
 # --- glossary ---------------------------------------------------------------------------------
 
+def usable(t: dict, lang: str) -> bool:
+    """usableFor in lib/ai/translate-rules.ts for hy -> lang: a review reason shuts a term out
+    only of the directions it concerns (en_ai: English, ru_variants: Russian)."""
+    review = t.get("review")
+    if review is None:
+        return not t.get("disputed")
+    return not any(r == "not_in_source" or (r == "en_ai" and lang == "en") or (r == "ru_variants" and lang == "ru")
+                   or r not in ("not_in_source", "en_ai", "ru_variants") for r in review)
+
+
 class Glossary:
     def __init__(self, lang: str):
         self.terms = []
@@ -159,7 +202,7 @@ class Glossary:
             data = json.loads(GLOSSARY.read_text("utf-8"))
             for t in data["terms"]:
                 target = t.get(lang)
-                if target and not ("not_in_source" in t.get("review", [])):
+                if target and usable(t, lang):
                     self.terms.append((stem_re(t["hy"]), t["hy"], target))
         # Longer terms first: "աշխատանքային պայմանագրի լուծում" before "աշխատանքային պայմանագիր".
         self.terms.sort(key=lambda x: -len(x[1]))
@@ -181,16 +224,17 @@ def unit_hash(unit, lang) -> str:
     return hashlib.sha256(json.dumps([llm.MODEL, lang, unit["items"]], ensure_ascii=False).encode()).hexdigest()
 
 
-def translate_batch(units, lang, glossary) -> dict[str, dict]:
+def translate_batch(units, lang, glossary, temperature: float = 0.2) -> dict[str, dict]:
     """{unit key: {path: translated text}} for the units whose translation passed the checks."""
     items = []
     for ui, u in enumerate(units):
         for ii, (_, text) in enumerate(u["items"]):
-            items.append({"id": f"{ui}.{ii}", "text": requisites(text)})
+            items.append({"id": f"{ui}.{ii}", "text": labels(requisites(text), lang)})
     terms = glossary.for_text("\n".join(u["text"] for u in units))
     gl = ("\n\nGlossary (Armenian = " + LANG_NAME[lang] + "):\n" + "\n".join(f"{h} = {t}" for h, t in terms)) if terms else ""
     res = llm.chat_json(SYSTEM.format(lang=LANG_NAME[lang], glossary=gl),
-                        json.dumps({"items": items}, ensure_ascii=False), max_tokens=16000)
+                        json.dumps({"items": items}, ensure_ascii=False), max_tokens=16000,
+                        temperature=temperature)
     got = {}
     for x in (res or {}).get("items", []) if isinstance(res, dict) else []:
         if isinstance(x, dict) and isinstance(x.get("id"), str) and isinstance(x.get("text"), str):
@@ -201,13 +245,31 @@ def translate_batch(units, lang, glossary) -> dict[str, dict]:
         ok = True
         for ii, (path, text) in enumerate(u["items"]):
             t = got.get(f"{ui}.{ii}")
-            if not t or not numbers_ok(requisites(text), t):
+            if not t or not numbers_ok(labels(requisites(text), lang), t) or not script_ok(t):
                 ok = False
                 break
             tr[path] = t
         if ok:
             out[u["key"]] = {"paths": tr, "terms": [h for h, _ in terms if stem_re(h).search(norm_hy(u["text"]))]}
     return out
+
+
+def relabel(act: dict, lang: str) -> None:
+    """Subpoint numbers of the translation in the target alphabet, as in the official translations."""
+    def parts(ps):
+        for p in ps or []:
+            for pt in p.get("points") or []:
+                for sp in pt.get("subpoints") or []:
+                    if sp.get("number"):
+                        sp["number"] = label(sp["number"], lang)
+
+    def walk(nodes):
+        for n in nodes or []:
+            parts(n.get("parts"))
+            walk(n.get("children"))
+
+    parts(act.get("parts"))
+    walk(act.get("structure"))
 
 
 def batches(units):
@@ -239,10 +301,13 @@ def translate_act(act: dict, lang: str, glossary: Glossary, workers: int) -> dic
 
     def run(batch):
         res = translate_batch(batch, lang, glossary)
-        # Units that failed in a batch are tried once more alone.
+        # A unit that failed in a batch is tried alone, then alone at another temperature: replies
+        # are cached by the full request, so only a different request gives a new attempt.
         for u in batch:
             if u["key"] not in res and len(batch) > 1:
                 res.update(translate_batch([u], lang, glossary))
+            if u["key"] not in res:
+                res.update(translate_batch([u], lang, glossary, temperature=0.6))
         return batch, res
 
     failed = []
@@ -264,6 +329,7 @@ def translate_act(act: dict, lang: str, glossary: Glossary, workers: int) -> dic
         terms_used.update(tr.get("terms", []))
         for path, text in tr["paths"].items():
             set_path(out, path, text)
+    relabel(out, lang)
     now = dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
     out.update({
         "lang": lang,

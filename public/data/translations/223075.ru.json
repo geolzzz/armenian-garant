@@ -4270,18 +4270,18 @@
   "unconstitutional": []
  },
  "parse_issues": [],
+ "source_header": [
+  "ՀԱՅԱՍՏԱՆԻ ՀԱՆՐԱՊԵՏՈՒԹՅԱՆ",
+  "Օ Ր Ե Ն Ք Ը",
+  "Ընդունված է 2017 թվականի նոյեմբերի 17-ին"
+ ],
  "translation_outdated": false,
  "ai_translation": {
   "model": "z-ai/glm-5.3-flash",
-  "translated_at": "2026-12-04T16:53:15Z",
+  "translated_at": "2026-12-05T11:05:19Z",
   "source_fetched_at": "2026-12-03T14:35:36Z",
   "glossary_terms": 332,
   "units": 100,
   "untranslated": []
- },
- "source_header": [
-  "РЕСПУБЛИКИ АРМЕНИЯ",
-  "З А К О Н",
-  "Принят 17 ноября 2017 года"
- ]
+ }
 }

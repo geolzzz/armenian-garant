@@ -1,0 +1,25 @@
+{
+  "_note": "Shared by tests/monitoring/match.test.ts (lib/monitoring/match.ts) and tests/monitoring/test_bot.py (bots/telegram): the site and the bot must catch the same changes.",
+  "items": {
+    "civil_amended": {"id": "a1", "kind": "amended", "date": "2026-11-14", "base_id": 29, "act_id": 233594,
+      "articles": [{"number": "15", "change": "amended", "title": ""}, {"number": "17.1", "change": "added", "title": ""}],
+      "spheres": ["contracts", "property"], "importance": 3, "urgent": false},
+    "tax_decision": {"id": "d1", "kind": "decision", "date": "2026-10-01", "decision_id": "x",
+      "cited": [{"base_id": 29, "articles": ["1087"]}, {"base_id": 2000, "articles": ["5"]}],
+      "spheres": ["tax"], "importance": 1, "urgent": false},
+    "new_traffic": {"id": "n1", "kind": "new_act", "date": "2026-09-01", "base_id": 3000, "act_id": 3000,
+      "spheres": ["traffic"], "importance": 2, "urgent": true}
+  },
+  "cases": [
+    {"item": "civil_amended", "follows": {"spheres": [], "acts": [], "norms": []}, "expect": null},
+    {"item": "civil_amended", "follows": {"spheres": ["property"], "acts": [], "norms": []}, "expect": {"by": "sphere", "value": "property"}},
+    {"item": "civil_amended", "follows": {"spheres": ["property"], "acts": [29], "norms": []}, "expect": {"by": "act", "value": "29"}},
+    {"item": "civil_amended", "follows": {"spheres": ["property"], "acts": [29], "norms": ["29:art17.1"]}, "expect": {"by": "norm", "value": "29:art17.1"}},
+    {"item": "civil_amended", "follows": {"spheres": [], "acts": [], "norms": ["29:art16"]}, "expect": null},
+    {"item": "civil_amended", "follows": {"spheres": [], "acts": [233594], "norms": []}, "expect": null},
+    {"item": "tax_decision", "follows": {"spheres": [], "acts": [], "norms": ["29:art1087"]}, "expect": {"by": "norm", "value": "29:art1087"}},
+    {"item": "tax_decision", "follows": {"spheres": [], "acts": [2000], "norms": []}, "expect": {"by": "act", "value": "2000"}},
+    {"item": "tax_decision", "follows": {"spheres": ["labour"], "acts": [], "norms": []}, "expect": null},
+    {"item": "new_traffic", "follows": {"spheres": ["traffic", "tax"], "acts": [], "norms": []}, "expect": {"by": "sphere", "value": "traffic"}}
+  ]
+}

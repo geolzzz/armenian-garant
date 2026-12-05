@@ -476,6 +476,10 @@ export interface DataSource {
   getActBrief(originalId: number): Promise<ActBrief | null>;
   /** Feed of coming and recent changes (public/data/changes.json, scripts/build_changes.py). */
   getChanges(): Promise<ChangesFeed>;
+  /** The newest run of change detection (public/data/monitoring/changes.json, step 14). */
+  getMonitoring(): Promise<MonitorRun>;
+  /** Spheres of monitoring with their titles (lib/monitoring/topics.json). */
+  getSpheres(): Promise<MonitorSphere[]>;
   /** Editions with texts in the store for an act (by its current id), null if none are stored. */
   getEditionHistory(actId: number): Promise<EditionHistory | null>;
   /** An earlier edition rebuilt as an act (historic set), null if it is not in the store. */
@@ -483,6 +487,14 @@ export interface DataSource {
 }
 
 export type ChangeKind = "in_force" | "lost_force" | "amended";
+
+export type { MonitorItem, MonitorRun } from "../monitoring/match";
+import type { MonitorRun } from "../monitoring/match";
+
+export interface MonitorSphere {
+  id: string;
+  title: Record<Lang, string>;
+}
 
 export interface ChangeItem {
   kind: ChangeKind;
