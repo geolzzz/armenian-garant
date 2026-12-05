@@ -4152,7 +4152,7 @@
  "translation_outdated": false,
  "ai_translation": {
   "model": "z-ai/glm-5.3-flash",
-  "translated_at": "2026-12-05T15:46:26Z",
+  "translated_at": "2026-12-05T18:29:03Z",
   "source_fetched_at": "2026-12-03T14:35:46Z",
   "glossary_terms": 390,
   "units": 89,

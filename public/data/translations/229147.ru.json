@@ -2332,7 +2332,7 @@
  "translation_outdated": false,
  "ai_translation": {
   "model": "z-ai/glm-5.3-flash",
-  "translated_at": "2026-12-05T15:59:36Z",
+  "translated_at": "2026-12-05T18:29:07Z",
   "source_fetched_at": "2026-12-03T14:35:34Z",
   "glossary_terms": 275,
   "units": 62,

@@ -7,7 +7,7 @@
  "number": "ՀՕ-22-Ն",
  "type": "law",
  "type_raw": "Օրենք",
- "title": "ЗАКОН РА О ОБЩЕСТВЕННЫХ ОРГАНИЗАЦИЯХ",
+ "title": "РА Закон об общественных объединениях",
  "status": "active",
  "status_raw": "Գործում է (13.10.2023-մինչ օրս)",
  "edition_valid": {
@@ -1552,19 +1552,19 @@
   "unconstitutional": []
  },
  "parse_issues": [],
+ "source_header": [
+  "ՀԱՅԱՍՏԱՆԻ ՀԱՆՐԱՊԵՏՈՒԹՅԱՆ",
+  "Օ Ր Ե Ն Ք Ը",
+  "Ընդունված է 2016 թվականի դեկտեմբերի 16-ին",
+  "ՀԱՍԱՐԱԿԱԿԱՆ ԿԱԶՄԱԿԵՐՊՈՒԹՅՈՒՆՆԵՐԻ ՄԱՍԻՆ"
+ ],
  "translation_outdated": false,
  "ai_translation": {
   "model": "nvidia/nemotron-3-ultra-550b-a55b",
-  "translated_at": "2026-12-04T23:09:06Z",
+  "translated_at": "2026-12-05T18:54:48Z",
   "source_fetched_at": "2026-12-03T14:35:56Z",
   "glossary_terms": 210,
   "units": 42,
   "untranslated": []
- },
- "source_header": [
-  "РЕСПУБЛИКИ АРМЕНИЯ",
-  "З А К О Н",
-  "Принят 16 декабря 2016 года",
-  "ОБЩЕСТВЕННЫХ ОРГАНИЗАЦИЯХ"
- ]
+ }
 }

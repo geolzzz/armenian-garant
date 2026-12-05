@@ -555,7 +555,7 @@
  "translation_outdated": false,
  "ai_translation": {
   "model": "nvidia/nemotron-3-ultra-550b-a55b",
-  "translated_at": "2026-12-05T16:02:31Z",
+  "translated_at": "2026-12-05T18:54:21Z",
   "source_fetched_at": "2026-12-03T14:36:37Z",
   "glossary_terms": 148,
   "units": 15,
