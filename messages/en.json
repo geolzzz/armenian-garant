@@ -912,7 +912,9 @@
     "tabs": "What to review",
     "tab_answers": "Editorial answers",
     "tab_rf": "Russian counterparts",
-    "leadRf": "The map of Armenian articles to Russian norms: partial matches the model is unsure about come first."
+    "leadRf": "The map of Armenian articles to Russian norms: partial matches the model is unsure about come first.",
+    "tab_checklists": "Checklists",
+    "leadChecklists": "Checklists for contract analysis: every item with an RA norm. The analysis uses approved checklists only."
   },
   "Status": {
     "label": "Review status",
@@ -1051,5 +1053,34 @@
     "exportTitle": "Contract risk analysis",
     "norm": "Norm",
     "author": "RA legal system (AI)"
+  },
+  "AdminChecklists": {
+    "list": "Checklists",
+    "empty": "No checklists built yet (scripts/checklists/build.py).",
+    "status_draft": "Draft",
+    "status_approved": "Approved",
+    "status_rejected": "Rejected",
+    "items": "{n} items",
+    "meta": "Sides: {roles}. Built by: {model}. Items removed for an unconfirmed norm: {dropped}.",
+    "kind_essential": "Essential term",
+    "kind_form": "Form",
+    "kind_imperative": "Mandatory norm",
+    "kind_protective": "Protective term",
+    "side": "protects: {role}",
+    "practice": "practice recommendation, not a requirement of law",
+    "normMissing": "Norm not found in the version in force",
+    "normText": "Norm text",
+    "decision": "Decision",
+    "removeLegend": "Remove items before approval (selected: {n})",
+    "name": "Your name",
+    "comment": "Comment",
+    "approve": "Approve",
+    "approveWithout": "Approve without {n} items",
+    "reject": "Reject",
+    "nameRequired": "Enter your name.",
+    "commentRequired": "Explain in the comment why the checklist is rejected.",
+    "saved_approve": "Checklist approved.",
+    "saved_reject": "Checklist rejected.",
+    "saveFailed": "The decision could not be saved."
   }
 }

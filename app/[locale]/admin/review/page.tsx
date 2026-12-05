@@ -7,6 +7,7 @@ import { getLocale, getTranslations } from "next-intl/server";
 import { Suspense } from "react";
 import ReviewForm from "@/components/admin/ReviewForm";
 import RfReview from "@/components/admin/RfReview";
+import ChecklistReview from "@/components/admin/ChecklistReview";
 import ActListSkeleton from "@/components/ActListSkeleton";
 import PageHeader from "@/components/PageHeader";
 import { isReviewStatus, REVIEW_TONE } from "@/components/badges";
@@ -63,10 +64,12 @@ async function Body({
   selected,
   tab,
   rfKey,
+  clType,
 }: {
   selected?: string;
-  tab: "answers" | "rf";
+  tab: "answers" | "rf" | "checklists";
   rfKey?: string;
+  clType?: string;
 }) {
   await connection();
   const host = (await headers()).get("host") ?? "";
@@ -81,10 +84,10 @@ async function Body({
   const lang = locale as Lang;
   const tabs = (
     <nav aria-label={t("tabs")} className="border-border flex gap-1 border-b">
-      {(["answers", "rf"] as const).map((k) => (
+      {(["answers", "rf", "checklists"] as const).map((k) => (
         <Link
           key={k}
-          href={k === "rf" ? "/admin/review?tab=rf" : "/admin/review"}
+          href={k === "answers" ? "/admin/review" : `/admin/review?tab=${k}`}
           aria-current={tab === k ? "page" : undefined}
           className={cn(
             "-mb-px border-b-2 px-3 py-2 text-sm",
@@ -98,6 +101,17 @@ async function Body({
       ))}
     </nav>
   );
+  if (tab === "checklists")
+    return (
+      <div className="flex flex-col gap-8">
+        <PageHeader title={t("title")} lead={t("leadChecklists")} />
+        <p className="bg-warn-soft text-warn self-start rounded-[3px] px-3 py-2 text-sm">
+          {t("localOnly")}
+        </p>
+        {tabs}
+        <ChecklistReview selected={clType} locale={lang} />
+      </div>
+    );
   if (tab === "rf")
     return (
       <div className="flex flex-col gap-8">
@@ -447,11 +461,13 @@ async function Page({ searchParams }: { searchParams: Props["searchParams"] }) {
   const sp = await searchParams;
   const id = typeof sp.id === "string" ? sp.id : undefined;
   const rfKey = typeof sp.key === "string" ? sp.key : undefined;
+  const clType = typeof sp.type === "string" ? sp.type : undefined;
   return (
     <Body
       selected={id}
-      tab={sp.tab === "rf" ? "rf" : "answers"}
+      tab={sp.tab === "rf" || sp.tab === "checklists" ? sp.tab : "answers"}
       rfKey={rfKey}
+      clType={clType}
     />
   );
 }
