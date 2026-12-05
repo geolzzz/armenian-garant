@@ -4,7 +4,10 @@
   "court",
   "state-duties"
  ],
- "related": [],
+ "related": [
+  "what-is-the-state-duty-for-an-appeal",
+  "how-much-is-the-state-fee-for-applying-to-an-administrative"
+ ],
  "question": {
   "hy": "Ինչպե՞ս և որտե՞ղ վճարել պետական տուրքը, ի՞նչ անդորրագիր է պետք",
   "ru": "Как и где оплатить госпошлину, какой нужен чек?",

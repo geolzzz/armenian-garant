@@ -4,7 +4,10 @@
   "labour",
   "employment-contract"
  ],
- "related": [],
+ "related": [
+  "what-must-an-employment-contract-contain-and-how-is-it-concl",
+  "how-is-an-electronic-employment-contract-concluded"
+ ],
  "question": {
   "hy": "Ե՞րբ կարելի է կնքել ժամկետային աշխատանքային պայմանագիր",
   "ru": "В каких случаях можно заключить срочный трудовой договор?",

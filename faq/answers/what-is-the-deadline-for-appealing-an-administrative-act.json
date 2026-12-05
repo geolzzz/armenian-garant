@@ -4,7 +4,10 @@
   "court",
   "administrative-court"
  ],
- "related": [],
+ "related": [
+  "how-do-i-apply-to-the-european-court-of-human-rights-regardi",
+  "how-do-i-file-a-claim-with-the-administrative-court"
+ ],
  "question": {
   "hy": "Ո՞ր ժամկետում կարող եմ բողոքարկել վարչական ակտը",
   "ru": "В какой срок можно обжаловать административный акт?",

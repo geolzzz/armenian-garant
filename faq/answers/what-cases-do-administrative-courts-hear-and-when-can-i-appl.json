@@ -4,7 +4,12 @@
   "court",
   "jurisdiction-specialized-courts"
  ],
- "related": [],
+ "related": [
+  "which-court-handles-my-case-how-do-i-determine-jurisdiction",
+  "what-is-the-role-of-the-court-of-cassation-and-which-decisio",
+  "where-is-the-shengavit-court-located-and-what-cases-does-it",
+  "which-court-handles-bankruptcy-cases-and-where-is-it-located"
+ ],
  "question": {
   "hy": "Ի՞նչ գործեր են քննում վարչական դատարանները և ե՞րբ կարող եմ դիմել այնտեղ",
   "ru": "Какие дела рассматривают административные суды и когда я могу туда обратиться?",

@@ -299,10 +299,33 @@ def _nums(s: str) -> set[str]:
     return out
 
 
+HY_DIGITS = {"մեկ": 1, "երկու": 2, "երեք": 3, "չորս": 4, "հինգ": 5, "վեց": 6, "յոթ": 7, "ութ": 8,
+             "ինը": 9, "տասը": 10, "տասնհինգ": 15, "քսան": 20, "երեսուն": 30, "քառասուն": 40,
+             "հիսուն": 50, "վաթսուն": 60, "իննսուն": 90, "հարյուր": 100}
+HY_SCALE = re.compile(r"(\d+(?:[.,]\d+)?)\s*(հազար|միլիոն|միլիարդ)")
+HY_SCALES = {"հազար": 1_000, "միլիոն": 1_000_000, "միլիարդ": 1_000_000_000}
+
+
+def _have(text: str) -> set[str]:
+    """Numbers of the source texts, also as the Armenian texts write them: "349․1" (Armenian
+    full stop), "1 միլիոն", "հինգ տարի", and the day and year of dates in act labels (28.02.24)."""
+    text = text.replace("\u2024", ".").replace("\u0589", ".")
+    have = _nums(text)
+    for n, scale in HY_SCALE.findall(text):
+        have.add(str(int(round(float(n.replace(",", ".")) * HY_SCALES[scale]))))
+    low = text.lower()
+    for w, v in HY_DIGITS.items():
+        if re.search(rf"(?<![\w]){w}(?![\w])", low):
+            have.add(str(v))
+    for d, _m, y in DMY.findall(text):
+        have |= {str(int(d)), str(int(_m)), y, y if len(y) == 4 else f"20{y}"}
+    return have
+
+
 def numbers_ok(card: dict, text: str) -> list[str]:
     """Numbers of the explanation that are not in the texts. A date written as 28.02.2024 counts
     when its day and year are in the texts (Armenian texts write months as words)."""
-    have = _nums(text)
+    have = _have(text)
     have |= {str(int(x)) for x in have if re.fullmatch(r"\d+", x)}
     bad = []
     for lang in ("hy", "ru", "en"):

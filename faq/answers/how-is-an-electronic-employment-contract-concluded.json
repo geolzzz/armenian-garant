@@ -4,7 +4,10 @@
   "labour",
   "employment-contract"
  ],
- "related": [],
+ "related": [
+  "what-must-an-employment-contract-contain-and-how-is-it-concl",
+  "when-can-a-fixed-term-employment-contract-be-concluded"
+ ],
  "question": {
   "hy": "Ինչպե՞ս է կնքվում էլեկտրոնային աշխատանքային պայմանագիրը",
   "ru": "Как заключается электронный трудовой договор?",

@@ -4,7 +4,10 @@
   "court",
   "filing-lawsuit"
  ],
- "related": [],
+ "related": [
+  "what-is-the-state-duty-for-filing-a-claim-in-court",
+  "can-i-go-to-court-without-a-lawyer-and-what-does-the-law-req"
+ ],
  "question": {
   "hy": "Ինչպե՞ս հայցադիմում ներկայացնել դատարան և ի՞նչ պահանջներ կան դրա ձևի ու բովանդակության նկատմամբ",
   "ru": "Как подать исковое заявление в суд и какие требования к его форме и содержанию?",

@@ -4,7 +4,10 @@
   "family",
   "marriage-registration"
  ],
- "related": [],
+ "related": [
+  "can-marriage-registration-be-done-online",
+  "what-is-the-fee-for-marriage-registration"
+ ],
  "question": {
   "hy": "Ինչպե՞ս է գրանցվում ամուսնությունը և ի՞նչ դիմում է պետք",
   "ru": "Как регистрируется брак и какое заявление нужно подать?",

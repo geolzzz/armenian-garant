@@ -4,7 +4,10 @@
   "debt",
   "enforcement-proceedings"
  ],
- "related": [],
+ "related": [
+  "how-can-i-recover-receivables-from-a-debtor",
+  "how-to-lift-the-seizure-of-a-bank-account-after-paying-the-d"
+ ],
  "question": {
   "hy": "Ինչպե՞ս է աշխատում հարկադիր կատարումն ապահովող ծառայությունը և ի՞նչ գործառույթներ ունի",
   "ru": "Как работает Служба принудительного исполнения и каковы её функции?",

@@ -4,7 +4,11 @@
   "tax",
   "personal-income-tax"
  ],
- "related": [],
+ "related": [
+  "what-is-the-personal-income-tax-rate-and-how-is-salary-tax-c",
+  "how-can-i-get-an-income-tax-refund-and-what-application-is-n",
+  "who-must-file-an-income-declaration-and-in-which-cases"
+ ],
  "question": {
   "hy": "Ինչպե՞ս վերադարձնել եկամտային հարկը հիփոթեքի կամ բնակարան գնելու դեպքում",
   "ru": "Как вернуть подоходный налог при ипотеке или покупке квартиры?",

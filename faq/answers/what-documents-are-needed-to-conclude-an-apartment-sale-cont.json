@@ -4,7 +4,10 @@
   "property",
   "purchase-sale"
  ],
- "related": [],
+ "related": [
+  "can-i-buy-an-apartment-in-instalments-and-what-does-the-law",
+  "how-do-i-check-encumbrances-and-restrictions-on-an-apartment"
+ ],
  "question": {
   "hy": "Ի՞նչ փաստաթղթեր են պետք բնակարանի առուվաճառքի պայմանագիր կնքելու համար",
   "ru": "Какие документы нужны для заключения договора купли-продажи квартиры?",

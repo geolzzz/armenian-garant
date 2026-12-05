@@ -4,7 +4,11 @@
   "court",
   "appeal-cassation"
  ],
- "related": [],
+ "related": [
+  "what-is-the-deadline-for-filing-an-appeal-against-a-court-de",
+  "how-do-i-draft-an-appeal-and-what-are-the-form-requirements",
+  "what-is-the-role-of-the-court-of-cassation-and-which-decisio"
+ ],
  "question": {
   "hy": "Ի՞նչ հիմքերով է վճռաբեկ դատարանը վարույթ ընդունում վճռաբեկ բողոքը",
   "ru": "По каким основаниям кассационный суд принимает кассационную жалобу?",

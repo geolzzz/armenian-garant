@@ -4,7 +4,10 @@
   "labour",
   "employee-documentation"
  ],
- "related": [],
+ "related": [
+  "how-does-an-employer-register-a-new-employee",
+  "what-documents-does-the-employer-keep-in-the-employee-s-pers"
+ ],
  "question": {
   "hy": "Ինչպե՞ս է լրացվում աշխատանքային գրքույկը և ինչպե՞ս ստանալ քաղվածք",
   "ru": "Как заполняется трудовая книжка и как получить выписку из неё",
