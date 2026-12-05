@@ -254,3 +254,37 @@ export const CompareRfSchema = z.object({
   practical: z.array(RfRowSchema).default([]),
 });
 export type CompareRfModel = z.infer<typeof CompareRfSchema>;
+
+// Step 17: contract risk analysis.
+export const RiskDetectSchema = z.object({
+  type: z.string().nullable().default(null),
+  confidence: z.number().default(0),
+});
+
+export const RiskSchema = z.object({
+  findings: z
+    .array(
+      z.object({
+        kind: z.enum([
+          "missing_essential",
+          "imperative",
+          "form",
+          "unfavorable",
+          "missing_protective",
+          "unclear",
+        ]),
+        para: z.number().int().nullable().default(null),
+        clause: z.string().nullable().default(null),
+        checklist: z.string().nullable().default(null),
+        address: z.string().nullable().default(null),
+        quote: z.string().nullable().default(null),
+        practice: z.boolean().default(false),
+        explanation: z.string(),
+        fix: z.string().nullable().default(null),
+      }),
+    )
+    .default([]),
+  summary: z.string().default(""),
+  foreign_law: z.boolean().default(false),
+});
+export type RiskModel = z.infer<typeof RiskSchema>;
