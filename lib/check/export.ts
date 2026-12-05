@@ -253,7 +253,7 @@ const COLOR: Record<RefStatus, RGB> = {
   ok: rgb(0.867, 0.941, 0.882),
 };
 const INK = rgb(0.1, 0.1, 0.12);
-const MUTED = rgb(0.38, 0.38, 0.42);
+export const MUTED = rgb(0.38, 0.38, 0.42);
 const RULE = rgb(0.75, 0.75, 0.78);
 
 const A4 = { w: 595.28, h: 841.89 };
@@ -263,7 +263,7 @@ const NOTE_X = M.left + TEXT_W + 18;
 const NOTE_W = A4.w - NOTE_X - 36;
 
 let fontCache: { regular: Uint8Array; bold: Uint8Array } | null = null;
-async function fonts() {
+export async function fonts() {
   if (!fontCache) {
     const dir = path.join(process.cwd(), "assets", "fonts");
     const [regular, bold] = await Promise.all([
@@ -275,7 +275,7 @@ async function fonts() {
   return fontCache;
 }
 
-class Pdf {
+export class Pdf {
   page!: PDFPage;
   y = 0;
   /** Lowest point taken by margin notes on the current page. */
