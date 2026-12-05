@@ -1,1 +1,102 @@
-{"acts": {}}
+{
+ "_note": "Corrections of the spheres by the editor (step 14.1); applied over the model's answer on every rebuild. chapters: false drops the model's per-chapter spheres.",
+ "acts": {
+  "29": {
+   "spheres": [
+    "contracts",
+    "property",
+    "family",
+    "company"
+   ],
+   "note": "Civil Code: obligations, property, inheritance, legal entities; the model gave no area."
+  },
+  "72865": {
+   "spheres": [
+    "public"
+   ],
+   "note": "Subsoil code regulates the use of natural resources by permits, not real estate.",
+   "chapters": false
+  },
+  "110820": {
+   "spheres": [
+    "public"
+   ],
+   "note": "Procurement is state procurement (area \"public\"), not consumer protection."
+  },
+  "1869": {
+   "spheres": [
+    "public"
+   ],
+   "note": "Electronic communication: regulation of telecom networks and operators, not contracts."
+  },
+  "1547": {
+   "spheres": [
+    "contracts",
+    "data"
+   ],
+   "note": "Electronic documents and signatures."
+  },
+  "30646": {
+   "spheres": [
+    "court",
+    "contracts"
+   ],
+   "note": "Commercial arbitration is dispute resolution."
+  },
+  "25161": {
+   "spheres": [
+    "company"
+   ],
+   "note": "Intellectual property kept with trademarks under \"company\"."
+  },
+  "137752": {
+   "spheres": [
+    "tax",
+    "company"
+   ],
+   "note": "Audit sits with accounting."
+  },
+  "487": {
+   "spheres": [
+    "public",
+    "court"
+   ],
+   "note": "State duty is paid mostly for court and registration actions."
+  },
+  "22555": {
+   "spheres": [
+    "public",
+    "company"
+   ],
+   "note": "Licensing concerns businesses."
+  },
+  "528": {
+   "spheres": [
+    "public",
+    "property"
+   ],
+   "note": "Urban planning: construction permits for real estate."
+  },
+  "1695": {
+   "spheres": [
+    "company",
+    "consumer"
+   ],
+   "note": "Trade and services: businesses and their customers."
+  },
+  "64540": {
+   "spheres": [
+    "labour",
+    "public"
+   ],
+   "note": "State pensions."
+  },
+  "30576": {
+   "spheres": [
+    "court",
+    "company"
+   ],
+   "note": "Bankruptcy of companies and individuals."
+  }
+ }
+}
