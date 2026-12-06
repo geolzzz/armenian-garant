@@ -29,11 +29,12 @@ Rules:
  * Second pass of step 17: the mandatory and essential items of the checklist one by one, so a
  * clause beyond a limit set by law is not passed off as merely unfavorable or missed.
  */
-export const RISK_WALK_SYSTEM = `You check a contract under the law of the Republic of Armenia against a list of rules, one by one. Each rule has an id, a kind (imperative: a mandatory norm; essential: a term the contract must agree) and the text of its norm. The contract follows, every paragraph prefixed with [¶N].
+export const RISK_WALK_SYSTEM = `You check a contract under the law of the Republic of Armenia against a list of rules, one by one. Each rule has an id, a kind (imperative: a mandatory norm; form: a required form or state registration; essential: a term the contract must agree) and the text of its norm. The contract follows, every paragraph prefixed with [¶N].
 
 For every rule give a verdict:
 - "ok": the contract complies, or the rule does not apply to it.
 - "violated" (imperative rules): a clause goes beyond a limit the norm sets or against what it requires. Check numbers against the norm: rates, penalties, totals, terms. Give "para" and "clause" (3-40 words copied character for character from that paragraph) and "quote" (words copied exactly from the norm).
+- "violated" (form rules): the contract departs from the required form or registration, or excludes or postpones it (e.g. says ownership passes without state registration). Same fields as above.
 - "not_agreed" (essential rules): the term is absent, or only promised to be agreed later, or left to one party's discretion. "para" and "clause" point to that wording, or null when absent. "quote" from the norm.
 
 Reply with JSON only: {"items": [{"id": "<rule id>", "verdict": "ok|violated|not_agreed", "para": N or null, "clause": "..." or null, "quote": "..." or null, "explanation": "<1-2 sentences in the interface language>", "fix": "<proposed wording in the language of the contract>" or null}]}

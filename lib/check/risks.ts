@@ -188,9 +188,9 @@ export async function analyzeContract(
     ),
   ].join("\n");
 
-  // the second pass: mandatory and essential items one by one
+  // the second pass: mandatory, form and essential items one by one
   const rules = scopes.filter(
-    (s) => s.item.kind === "imperative" || s.item.kind === "essential",
+    (s) => s.item.kind === "imperative" || s.item.kind === "essential" || s.item.kind === "form",
   );
   const rulesMaterial = [
     `Interface language: ${LANG_NAME[lang]}. The user's role: ${role.title.en}. Contract date: ${input.date}.`,
@@ -440,9 +440,11 @@ function walkFindings(
     const kind =
       v.verdict === "violated" && rule.item.kind === "imperative"
         ? "imperative"
-        : v.verdict === "not_agreed" && rule.item.kind === "essential"
-          ? "missing_essential"
-          : null;
+        : v.verdict === "violated" && rule.item.kind === "form"
+          ? "form"
+          : v.verdict === "not_agreed" && rule.item.kind === "essential"
+            ? "missing_essential"
+            : null;
     if (!kind) continue;
     out.push({
       kind,
