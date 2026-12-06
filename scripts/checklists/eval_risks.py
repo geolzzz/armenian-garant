@@ -38,6 +38,9 @@ def post(url: str, body: bytes, ctype: str, timeout: int = 900) -> tuple[int, di
             return err.code, json.loads(err.read())
         except Exception:
             return err.code, {}
+    except (urllib.error.URLError, TimeoutError, ConnectionError) as err:
+        # the server did not answer in time: a failed case, not a failed run
+        return 0, {"error": f"no answer: {err}"}
 
 
 def detect(server: str, text: str) -> tuple[int, dict]:
