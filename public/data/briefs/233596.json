@@ -1,0 +1,78 @@
+{
+ "act_id": 233596,
+ "model": "z-ai/glm-5.3-flash",
+ "generated_at": "2026-12-04T01:34:51Z",
+ "source_fetched_at": "2026-12-03T14:36:16Z",
+ "status": "auto_verified",
+ "summary": {
+  "hy": "Օրենքը կարգավորում է ՀՀ պատվիրատուների կողմից ապրանքների, աշխատանքների և ծառայությունների ձեռքբերման գործընթացը՝ սահմանելով կողմերի իրավունքներն ու պարտականությունները։ Սահմանվում են գնումների սկզբունքները, մասնակցության իրավունքը և որակավորման չափանիշները, գնման ընթացակարգերը (մրցույթներ, գնանշման հարցում, մեկ անձից գնումներ, էլեկտրոնային աճուրդներ, շրջանակային համաձայնագրեր)։ Կարգավորվում են նաև խորհրդատվական ծառայությունների ձեռքբերումը, գնումների գործընթացի բողոքարկումը և հանրային կազմակերպությունների, ՀՀ կենտրոնական բանկի գնումների առանձնահատկությունները։ Օրենքը վերաբերում է պատվիրատուներին և գնումների մասնակիցներին։",
+  "ru": "Закон регулирует процесс приобретения заказчиками РА товаров, работ и услуг, определяя основные права и обязанности сторон. Устанавливаются принципы закупок, право участия и квалификационные критерии, процедуры закупок (конкурсы, запрос ценовых предложений, закупки у одного лица, электронные аукционы, рамочные соглашения). Также регулируются приобретение консультационных услуг, обжалование процесса закупок и особенности закупок публичных организаций и Центрального банка РА. Закон касается заказчиков и участников закупок.",
+  "en": "The law regulates the process of procurement of goods, works and services by RA contracting authorities, defining the basic rights and obligations of the parties. It establishes procurement principles, the right to participate and qualification criteria, and procurement procedures (tenders, request for quotations, procurement from a single person, electronic auctions, framework agreements). It also covers acquisition of consulting services, appeals in the procurement process, and specifics of procurement by public organizations and the Central Bank of RA. The law concerns contracting authorities and procurement participants."
+ },
+ "key_articles": [
+  {
+   "article": "3",
+   "why": {
+    "hy": "Օրենքի նպատակը, սկզբունքները և գործողության ոլորտը",
+    "ru": "Цель, принципы и сфера действия закона",
+    "en": "Purpose, principles and scope of the law"
+   }
+  },
+  {
+   "article": "6",
+   "why": {
+    "hy": "Մասնակցության իրավունքը և որակավորման չափանիշները",
+    "ru": "Право на участие и квалификационные критерии",
+    "en": "Right to participate and qualification criteria"
+   }
+  },
+  {
+   "article": "18",
+   "why": {
+    "hy": "Գնում կատարելու ընթացակարգերի ցանկը",
+    "ru": "Перечень процедур закупок",
+    "en": "List of procurement procedures"
+   }
+  },
+  {
+   "article": "23",
+   "why": {
+    "hy": "Մեկ անձից գնումներ կատարելու պայմանները",
+    "ru": "Условия закупок у одного лица",
+    "en": "Conditions for procurement from a single person"
+   }
+  },
+  {
+   "article": "34",
+   "why": {
+    "hy": "Հայտերի գնահատման կարգը",
+    "ru": "Порядок оценки заявок",
+    "en": "Procedure for evaluation of bids"
+   }
+  },
+  {
+   "article": "46",
+   "why": {
+    "hy": "Բողոքարկելու իրավունքը",
+    "ru": "Право на обжалование",
+    "en": "Right to appeal"
+   }
+  },
+  {
+   "article": "10",
+   "why": {
+    "hy": "Պայմանագրի կնքման որոշումը և պայմանները",
+    "ru": "Решение о заключении договора и его условия",
+    "en": "Decision to conclude the contract and its terms"
+   }
+  },
+  {
+   "article": "15",
+   "why": {
+    "hy": "Գնման պլանավորումը և ֆինանսավորումը",
+    "ru": "Планирование и финансирование закупок",
+    "en": "Procurement planning and financing"
+   }
+  }
+ ]
+}

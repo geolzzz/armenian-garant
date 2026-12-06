@@ -1,0 +1,78 @@
+{
+ "act_id": 234253,
+ "model": "z-ai/glm-5.3-flash",
+ "generated_at": "2026-12-04T01:39:14Z",
+ "source_fetched_at": "2026-12-03T14:35:19Z",
+ "status": "auto_verified",
+ "summary": {
+  "hy": "Ջրային օրենսգիրքը սահմանում է ՀՀ ջրային ռեսուրսների, ջրային համակարգերի և ՀՏԿ-ների կառավարման, օգտագործման ու պահպանության իրավական հիմքերը։ Կարգավորվում են կառավարման մարմինները, ջրի ազգային քաղաքականությունն ու ծրագրերը, ջրօգտագործման թույլտվությունների և լիցենզիաների տրամադրման կարգը։ Առանձին գլուխներ վերաբերում են ջրամատակարարման և ջրահեռացման ծառայություններին, բաժանորդների շահերի պաշտպանությանը, պետական ջրային համակարգերի օգտագործման իրավունքի փոխանցմանը, անդրսահմանային ջրերին, ջրի որակի ստանդարտներին, վճարներին և ՀՏԿ-ների անվտանգությանը։ Օրենսգիրքն ուղղված է ջրօգտագործողներին, լիցենզավորված անձանց, կառավարման մարմիններին և ջրային ոլորտի այլ մասնակիցներին։",
+  "ru": "Водный кодекс РА устанавливает правовые основы управления, использования и охраны водных ресурсов, водных систем и гидротехнических сооружений (ГТС) в РА. Регулируются органы управления, национальная водная политика и программы, порядок выдачи разрешений на водопользование и лицензий. Отдельные главы посвящены услугам водоснабжения и водоотведения, защите прав абонентов, передаче права использования государственных водных систем, трансграничным водам, стандартам качества воды, платежам и безопасности ГТС. Кодекс адресован водопользователям, лицензиатам, органам управления и другим участникам водной сферы.",
+  "en": "The Water Code of the RA establishes the legal basis for the management, use and protection of water resources, water systems and hydrotechnical structures (HTS) in the RA. It regulates management bodies, national water policy and programs, and the procedure for issuing water use permits and licenses. Separate chapters cover water supply and wastewater removal services, protection of subscribers' interests, transfer of the right to use state-owned water systems, transboundary waters, water quality standards, payments and HTS safety. The Code is addressed to water users, licensees, management bodies and other participants in the water sector."
+ },
+ "key_articles": [
+  {
+   "article": "1",
+   "why": {
+    "hy": "Հիմնական հասկացությունների սահմանումները",
+    "ru": "Определения основных понятий",
+    "en": "Definitions of key concepts"
+   }
+  },
+  {
+   "article": "21",
+   "why": {
+    "hy": "Ջրօգտագործման թույլտվության հասկացությունը",
+    "ru": "Понятие разрешения на водопользование",
+    "en": "Concept of the water use permit"
+   }
+  },
+  {
+   "article": "30",
+   "why": {
+    "hy": "Թույլտվություն ստանալու գործընթացը",
+    "ru": "Процедура получения разрешения",
+    "en": "Procedure for obtaining a permit"
+   }
+  },
+  {
+   "article": "39",
+   "why": {
+    "hy": "Ջրամատակարարման և ջրահեռացման լիցենզիան",
+    "ru": "Лицензия на водоснабжение и водоотведение",
+    "en": "Water supply and wastewater removal license"
+   }
+  },
+  {
+   "article": "50",
+   "why": {
+    "hy": "Ջրային համակարգի հավատարմագրային կառավարումը",
+    "ru": "Доверительное управление водной системой",
+    "en": "Trust management of a water system"
+   }
+  },
+  {
+   "article": "77",
+   "why": {
+    "hy": "Թույլտվության համար վճարները",
+    "ru": "Платежи за разрешение",
+    "en": "Fees for the permit"
+   }
+  },
+  {
+   "article": "79.1",
+   "why": {
+    "hy": "Սակագների սահմանումը և վերանայումը",
+    "ru": "Установление и пересмотр тарифов",
+    "en": "Setting and revising tariffs"
+   }
+  },
+  {
+   "article": "83",
+   "why": {
+    "hy": "ՀՏԿ-ի սեփականատիրոջ պարտականությունները",
+    "ru": "Обязанности собственника ГТС",
+    "en": "Duties of the HTS owner"
+   }
+  }
+ ]
+}

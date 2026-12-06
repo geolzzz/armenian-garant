@@ -1,0 +1,288 @@
+{
+ "type": "services",
+ "title": {
+  "hy": "Ծառայությունների վճարովի մատուցում",
+  "ru": "Возмездное оказание услуг",
+  "en": "Services"
+ },
+ "roles": [
+  {
+   "id": "provider",
+   "title": {
+    "hy": "Կատարող",
+    "ru": "Исполнитель",
+    "en": "Service provider"
+   }
+  },
+  {
+   "id": "client",
+   "title": {
+    "hy": "Պատվիրատու",
+    "ru": "Заказчик",
+    "en": "Client"
+   }
+  }
+ ],
+ "acts": [
+  233594
+ ],
+ "items": [
+  {
+   "kind": "essential",
+   "side": null,
+   "text": {
+    "hy": "Ստուգել, որ պայմանագրում որոշված են մատուցվող ծառայությունները (որ գործողություններ կամ գործունեություն), որոնք կատարողը մատուցում է պատվիրատուի առաջադրանքով, և պատվիրատուի պարտավորությունը վճարել դրանց համար։ Ծառայությունների բովանդակությունը չպետք է թողնված լինի կատարողի հայեցողությանը կամ հետագա համաձայնեցմանը։",
+    "ru": "Проверить, что в договоре определены сами услуги (какие действия или деятельность), которые исполнитель оказывает по заданию заказчика, и обязанность заказчика их оплатить. Содержание услуг не должно быть оставлено на усмотрение исполнителя или на последующее согласование.",
+    "en": "Check that the contract defines the services themselves (which actions or activity) that the provider performs on the client's instructions, and the client's obligation to pay for them. The content of the services must not be left to the provider's discretion or to later agreement."
+   },
+   "address": "233594:art777:p1",
+   "quote": "Ծառայությունների վճարովի մատուցման պայմանագրով` կատարողը պարտավորվում է պատվիրատուի առաջադրանքով ծառայություններ մատուցել",
+   "practice": false,
+   "id": "services-1"
+  },
+  {
+   "kind": "form",
+   "side": null,
+   "text": {
+    "hy": "Հաստատել, որ պայմանագիրը կնքված է գրավոր ձևով:",
+    "ru": "Убедиться, что договор заключен в письменной форме:",
+    "en": "Confirm that the contract is concluded in writing:"
+   },
+   "address": "233594:art777:p2",
+   "quote": "կնքվում է գրավոր",
+   "practice": false,
+   "id": "services-2"
+  },
+  {
+   "kind": "form",
+   "side": null,
+   "text": {
+    "hy": "Հաշվի առնել, որ գրավոր ձևը չպահպանելը արգելում է վկաների վկայակոչումը, բայց թույլատրում է գրավոր ապացույցներ:",
+    "ru": "Учесть, что несоблюдение письменной формы лишает возможности вызывать свидетелей, но допускает письменные доказательства:",
+    "en": "Note that non-compliance with written form precludes witness testimony but allows written evidence:"
+   },
+   "address": "233594:art298:p1",
+   "quote": "կողմերին զրկում է ի հաստատումն գործարքի ու նրա պայմանների` վկաների ցուցմունքներ վկայակոչելու",
+   "practice": false,
+   "id": "services-3"
+  },
+  {
+   "kind": "form",
+   "side": null,
+   "text": {
+    "hy": "Ստուգել, որ տուժանքի պայմանը գրավոր է կնքված:",
+    "ru": "Проверить, что условие о неустойке заключено в письменной форме:",
+    "en": "Check that the penalty clause is in writing:"
+   },
+   "address": "233594:art370:p1",
+   "quote": "Տուժանքի մասին համաձայնությունը պետք է կնքվի գրավոր` անկախ հիմնական պարտավորության ձևից:",
+   "practice": false,
+   "id": "services-4"
+  },
+  {
+   "kind": "form",
+   "side": null,
+   "text": {
+    "hy": "Էլեկտրոնային պայմանագրի դեպքում ապահովել դրա պահպանման և անփոփոխ վերարտադրման հնարավորությունը:",
+    "ru": "При электронном договоре обеспечить возможность его хранения и неизменного воспроизведения:",
+    "en": "For electronic contracts, ensure the possibility of storage and unchanged reproduction:"
+   },
+   "address": "233594:art450:p3.2:pt2",
+   "quote": "ապահովվի պայմանագիրը կնքող անձի կողմից տվյալ պայմանագիրը (ներառյալ՝ դրա ընդհանուր պայմանները (հոդված 443)) պահպանելու և անփոփոխ կերպով վերարտադրելու հնարավորությունը",
+   "practice": false,
+   "id": "services-5"
+  },
+  {
+   "kind": "imperative",
+   "side": null,
+   "text": {
+    "hy": "Ստուգել, որ տուժանքի տարեկան չափը չգերազանցի կենտրոնական բանկի տոկադրույքի քառապատիկը, իսկ ընդհանուր տուժանքները՝ պարտքի հիմնական գումարը։",
+    "ru": "Проверить, что годовой размер пени не превышает учетную ставку ЦБ в четыре раза, а сумма всех пени — основную сумму долга.",
+    "en": "Check that the annual penalty rate does not exceed four times the Central Bank's refinancing rate, and total penalties do not exceed the principal debt."
+   },
+   "address": "233594:art372:p1",
+   "quote": "Պայմանագրով որոշված տուժանքի տարեկան առավելագույն չափը չի կարող գերազանցել Հայաստանի Հանրապետության կենտրոնական բանկի",
+   "practice": false,
+   "id": "services-6"
+  },
+  {
+   "kind": "imperative",
+   "side": null,
+   "text": {
+    "hy": "Ստուգել, որ պայմանագրում չկա տուժանքի չափերի սահմանափակումները խախտող պայման, քանի որ այն համարվում է վoid։",
+    "ru": "Проверить, что в договоре нет условия, нарушающего лимиты пени, так как такое соглашение ничтожно.",
+    "en": "Check that the contract contains no term violating the penalty limits, as such an agreement is void."
+   },
+   "address": "233594:art372:p2",
+   "quote": "Սույն հոդվածի 1-ին կետով սահմանված պայմանը խախտող համաձայնությունն առ ոչինչ է:",
+   "practice": false,
+   "id": "services-7"
+  },
+  {
+   "kind": "imperative",
+   "side": null,
+   "text": {
+    "hy": "Հիշել, որ տուժանքը չի վճարվում, եթե ծառայությունը չկատարած պատճառը ոչ պատասխանատվության ենթակա է:",
+    "ru": "Помнить, что неустойка не взыскивается, если неисполнение не влечет ответственности исполнителя:",
+    "en": "Remember that penalty is not recoverable if the provider is not liable for non-performance:"
+   },
+   "address": "233594:art369:p3",
+   "quote": "Պարտատերն իրավունք չունի պահանջել վճարելու տուժանք, եթե պարտապանը պատասխանատվություն չի կրում պարտավորությունը չկատարելու կամ անպատշաճ կատարելու համար:",
+   "practice": false,
+   "id": "services-8"
+  },
+  {
+   "kind": "imperative",
+   "side": null,
+   "text": {
+    "hy": "Տեղեկանալ, որ օրինական տուժանքը կիրառվում է նույնիսկ պայմանագրում չնախատեսված լինելու դեպքում:",
+    "ru": "Учесть, что законная неустойка применяется даже если она не предусмотрена договором:",
+    "en": "Note that statutory penalty applies even if not provided for in the contract:"
+   },
+   "address": "233594:art371:p1",
+   "quote": "Պարտատերն իրավունք ունի պահանջել վճարելու օրենքով սահմանված տուժանքը (օրինական տուժանքը), անկախ այն բանից, կողմերի համաձայնությամբ նախատեսվա՞ծ է այն վճարելու պարտականություն, թե՞ ոչ:",
+   "practice": false,
+   "id": "services-9"
+  },
+  {
+   "kind": "imperative",
+   "side": null,
+   "text": {
+    "hy": "Խնդրով՝ դատարանը կարող է պակասեցնել ակնհայտ անհամաչափ տուժանքը:",
+    "ru": "По просьбе суд может уменьшить явно несоразмерную неустойку:",
+    "en": "Upon request, the court may reduce a clearly disproportionate penalty:"
+   },
+   "address": "233594:art372:p3",
+   "quote": "Դատարանը կամ ֆինանսական համակարգի հաշտարարը պարտապանի պահանջով պակասեցնում է վճարման ենթակա կամ վճարված պայմանագրով որոշված տուժանքի չափը, եթե տուժանքն ակնհայտորեն անհամաչափ է պարտավորության խախտման հետևանքներին, և՝",
+   "practice": false,
+   "id": "services-10"
+  },
+  {
+   "kind": "protective",
+   "side": "provider",
+   "text": {
+    "hy": "Ստուգել, որ պատվիրատուի մեղքով անհնար해진 կատարման դեպքում ծառայությունները վճարվում են լրիվ:",
+    "ru": "Проверить, что при невозможности исполнения по вине заказчика услуги оплачиваются в полном объеме:",
+    "en": "Verify that services are paid in full if performance becomes impossible due to the client's fault:"
+   },
+   "address": "233594:art779:p2",
+   "quote": "ծառայությունները վճարվում են լրիվ ծավալով",
+   "practice": false,
+   "id": "services-11"
+  },
+  {
+   "kind": "protective",
+   "side": "provider",
+   "text": {
+    "hy": "Ստուգել, որ անհնար해진 կատարման դեպքում՝ անհիմնադատ հանգամանքներով, պատվիրատուն հատուցում է կատարողի իրական ծախսերը:",
+    "ru": "Проверить, что при невозможности исполнения по обстоятельствам, за которые никто не отвечает, заказчик возмещает реальные расходы исполнителя:",
+    "en": "Check that the client reimburses the provider's actual expenses if performance is impossible due to circumstances beyond control:"
+   },
+   "address": "233594:art779:p3",
+   "quote": "պատվիրատուն կատարողին հատուցում է նրա կատարած փաստացի ծախսերը",
+   "practice": false,
+   "id": "services-12"
+  },
+  {
+   "kind": "protective",
+   "side": "provider",
+   "text": {
+    "hy": "Ստուգել, որ պատվիրատուի միակողմանի հրաժարման դեպքում կատարողի իրական ծախսերը վճարվում են:",
+    "ru": "Проверить, что при одностороннем отказе заказчика оплачиваются реальные расходы исполнителя:",
+    "en": "Ensure the provider's actual expenses are paid if the client unilaterally terminates:"
+   },
+   "address": "233594:art780:p1",
+   "quote": "կատարողի փաստացի կատարած ծախսերը վճարելու պայմանով",
+   "practice": false,
+   "id": "services-13"
+  },
+  {
+   "kind": "protective",
+   "side": "client",
+   "text": {
+    "hy": "Ստուգել, որ կատարողի միակողմանի հրաժարման դեպքում պատվիրատուի վնասները լրիվ հատուցվում են:",
+    "ru": "Проверить, что при одностороннем отказе исполнителя убытки заказчика возмещаются в полном объеме:",
+    "en": "Ensure the client's damages are fully compensated if the provider unilaterally terminates:"
+   },
+   "address": "233594:art780:p2",
+   "quote": "պատվիրատուի վնասները լրիվ հատուցելու պայմանով",
+   "practice": false,
+   "id": "services-14"
+  },
+  {
+   "kind": "protective",
+   "side": "provider",
+   "text": {
+    "hy": "Ստուգել, որ պայմանագրում կան վաղադիր վճարման համար տրամադրված տուգանքներ:",
+    "ru": "Проверить, что в договоре предусмотрены штрафы за просрочку платежа:",
+    "en": "Check that the contract includes penalties for late payment:"
+   },
+   "address": null,
+   "quote": null,
+   "practice": true,
+   "id": "services-15"
+  },
+  {
+   "kind": "protective",
+   "side": "client",
+   "text": {
+    "hy": "Ստուգել, որ պայմանագրում սահմանված է ծառայությունների ընդունման և ստուգման կարգը:",
+    "ru": "Проверить, что в договоре установлен порядок приемки и проверки услуг:",
+    "en": "Verify that the contract defines the acceptance and inspection procedure for services:"
+   },
+   "address": null,
+   "quote": null,
+   "practice": true,
+   "id": "services-16"
+  },
+  {
+   "kind": "protective",
+   "side": null,
+   "text": {
+    "hy": "Ստուգել, որ պայմանագրում նշված են վարչական իրավասություն և կիրառելի իրավունքը:",
+    "ru": "Проверить, что в договоре указаны юрисдикция и применимое право:",
+    "en": "Confirm that the contract specifies jurisdiction and governing law:"
+   },
+   "address": null,
+   "quote": null,
+   "practice": true,
+   "id": "services-17"
+  },
+  {
+   "kind": "protective",
+   "side": "provider",
+   "text": {
+    "hy": "Ստուգել, որ պայմանագրում կան անհիմնադատ հանգամանքների (force majeure) կլաուզուլաներ:",
+    "ru": "Проверить, что в договоре есть положения о форс-мажоре:",
+    "en": "Check that the contract includes force majeure provisions:"
+   },
+   "address": null,
+   "quote": null,
+   "practice": true,
+   "id": "services-18"
+  },
+  {
+   "kind": "protective",
+   "side": "client",
+   "text": {
+    "hy": "Ստուգել, որ պայմանագրում կան պատասխանատվության սահմանափակումներ:",
+    "ru": "Проверить, что в договоре предусмотрены ограничения ответственности:",
+    "en": "Verify that the contract contains liability limitations:"
+   },
+   "address": null,
+   "quote": null,
+   "practice": true,
+   "id": "services-19"
+  }
+ ],
+ "dropped": 2,
+ "dropped_reasons": [
+  "citation: quote"
+ ],
+ "status": "draft",
+ "reviewed_by": null,
+ "reviewed_at": null,
+ "review_comment": null,
+ "generated_by": "nvidia/nemotron-3-ultra-550b-a55b",
+ "generated_at": "2026-12-05T22:43:45Z"
+}

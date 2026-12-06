@@ -1,0 +1,31 @@
+{
+ "id": "how-to-check-company-or-sole-proprietor-data-in-the-state-re",
+ "tree_path": [
+  "company",
+  "registry-modifications-liquidation"
+ ],
+ "related": [
+  "how-to-close-a-sole-proprietorship-in-armenia-and-can-it-be",
+  "how-do-i-suspend-a-sole-proprietorship-and-what-does-it-mean"
+ ],
+ "question": {
+  "hy": "Ինչպե՞ս ստուգել գրանցված ընկերության կամ անհատ ձեռնարկատիրոջ տվյալները պետական ռեեստրում և ստանալ քաղվածք",
+  "ru": "Как проверить данные компании или ИП в государственном реестре и получить выписку?",
+  "en": "How to check company or sole proprietor data in the state register and obtain an extract?"
+ },
+ "topic": "company",
+ "score": 69,
+ "short_answer": null,
+ "full_answer": null,
+ "steps": [],
+ "norms": [],
+ "practice": [],
+ "caveats": [],
+ "as_of": "2026-12-05",
+ "status": "needs_fix",
+ "fix_reasons": [
+  "no norms found in the base for this question"
+ ],
+ "generated_by": "nvidia/nemotron-3-ultra-550b-a55b",
+ "reviewed_by": null
+}

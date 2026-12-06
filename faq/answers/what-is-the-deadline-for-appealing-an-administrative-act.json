@@ -1,0 +1,45 @@
+{
+ "id": "what-is-the-deadline-for-appealing-an-administrative-act",
+ "tree_path": [
+  "court",
+  "administrative-court"
+ ],
+ "related": [
+  "how-do-i-apply-to-the-european-court-of-human-rights-regardi",
+  "how-do-i-file-a-claim-with-the-administrative-court"
+ ],
+ "question": {
+  "hy": "Ո՞ր ժամկետում կարող եմ բողոքարկել վարչական ակտը",
+  "ru": "В какой срок можно обжаловать административный акт?",
+  "en": "What is the deadline for appealing an administrative act?"
+ },
+ "topic": "court",
+ "score": 49,
+ "short_answer": {
+  "hy": "",
+  "ru": "",
+  "en": ""
+ },
+ "full_answer": {
+  "hy": "",
+  "ru": "",
+  "en": ""
+ },
+ "steps": [],
+ "norms": [],
+ "practice": [],
+ "caveats": [],
+ "checks": {
+  "quotes": true,
+  "footnotes": false,
+  "footnotes_partial": 0
+ },
+ "as_of": "2026-12-05",
+ "status": "needs_fix",
+ "fix_reasons": [
+  "no verified norm"
+ ],
+ "generated_by": "nvidia/nemotron-3-ultra-550b-a55b",
+ "reviewed_by": null,
+ "translation": "ai_unofficial"
+}

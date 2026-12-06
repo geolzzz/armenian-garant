@@ -1,0 +1,78 @@
+{
+ "act_id": 218999,
+ "model": "z-ai/glm-5.3-flash",
+ "generated_at": "2026-12-03T22:53:59Z",
+ "source_fetched_at": "2026-12-03T14:35:57Z",
+ "status": "auto_verified",
+ "summary": {
+  "hy": "Օրենքը, ՀՀ քաղաքացիական օրենսգրքին համապատասխան, սահմանում է հիմնադրամների իրավական կարգավիճակը և կարգավորում դրանց ստեղծման, գործունեության, վերակազմակերպման և լուծարման հարաբերությունները։ Այն տարածվում է ՀՀ-ում ստեղծված և ստեղծվող հիմնադրամների վրա, մինչդեռ առանձին տեսակների (ավանդների երաշխավորման, ֆինանսական համակարգի հաշտարարի, առողջության համընդհանուր ապահովագրության հիմնադրամների և այլն) առանձնահատկությունները սահմանվում են այլ օրենքներով։ Հիմնադրամը սահմանվում է որպես անդամություն չունեցող ոչ առևտրային կազմակերպություն՝ հանրօգուտ նպատակներով։ Օրենքը կարգավորում է հիմնադրման և պետական գրանցման կարգը, հիմնադրամի իրավունքներն ու պարտականությունները, մարմինների (հոգաբարձուների խորհուրդ, կառավարիչ) կազմակերպումը, վերակազմակերպումն ու լուծարումը, ինչպես նաև հաշվառումը, հաշվետվությունները և անձեռնմխելի կապիտալի ինստիտուտը։",
+  "ru": "Закон в соответствии с Гражданским кодексом РА определяет правовой статус фондов и регулирует отношения, возникающие при их создании, деятельности, реорганизации и ликвидации. Он распространяется на созданные и создаваемые в РА фонды, при этом особенности отдельных видов фондов (фонд гарантирования возмещения банковских вкладов, офис финансового омбудсмена, фонд всеобщего медицинского страхования и др.) устанавливаются иными законами. Фонд определяется как некоммерческая организация без членства, преследующая общественно полезные цели. Закон регулирует порядок учреждения и государственной регистрации, права и обязанности фонда, организацию его органов (совет попечителей, управляющий), реорганизацию и ликвидацию, а также учет, отчетность и институт неприкосновенного капитала.",
+  "en": "The law, in line with the Civil Code of the RA, defines the legal status of foundations and regulates relations arising in their establishment, operation, reorganization and liquidation. It applies to foundations created and being created in the RA, while specifics of certain types (deposit guarantee fund, Financial System Mediator office, universal health insurance fund, etc.) are set by other laws. A foundation is defined as a non-membership non-profit organization pursuing public benefit purposes. The law regulates the procedure for founding and state registration, the rights and obligations of foundations, the organization of their bodies (board of trustees, manager), reorganization and liquidation, as well as accounting, reporting and the institution of endowment capital."
+ },
+ "key_articles": [
+  {
+   "article": "1",
+   "why": {
+    "hy": "Օրենքի կիրառման շրջանակը և բացառությունները",
+    "ru": "Сфера применения закона и исключения",
+    "en": "Scope of the law and its exceptions"
+   }
+  },
+  {
+   "article": "3",
+   "why": {
+    "hy": "Հիմնադրամի սահմանումը և իրավական կարգավիճակը",
+    "ru": "Определение фонда и его правовой статус",
+    "en": "Definition of a foundation and its legal status"
+   }
+  },
+  {
+   "article": "9",
+   "why": {
+    "hy": "Հիմնադրամի ստեղծման կարգը",
+    "ru": "Порядок создания фонда",
+    "en": "Procedure for establishing a foundation"
+   }
+  },
+  {
+   "article": "15",
+   "why": {
+    "hy": "Կանոնադրության պահանջները",
+    "ru": "Требования к уставу",
+    "en": "Requirements for the charter"
+   }
+  },
+  {
+   "article": "16",
+   "why": {
+    "hy": "Պետական գրանցման կարգը",
+    "ru": "Порядок государственной регистрации",
+    "en": "State registration procedure"
+   }
+  },
+  {
+   "article": "19",
+   "why": {
+    "hy": "Ձեռնարկատիրական գործունեության թույլատրելիությունը",
+    "ru": "Допустимость предпринимательской деятельности",
+    "en": "Permissibility of entrepreneurial activity"
+   }
+  },
+  {
+   "article": "22",
+   "why": {
+    "hy": "Հոգաբարձուների խորհրդի կարգավիճակը",
+    "ru": "Статус совета попечителей",
+    "en": "Status of the board of trustees"
+   }
+  },
+  {
+   "article": "39.1",
+   "why": {
+    "hy": "Անձեռնմխելի կապիտալի ինստիտուտը",
+    "ru": "Институт неприкосновенного капитала",
+    "en": "Institution of endowment capital"
+   }
+  }
+ ]
+}

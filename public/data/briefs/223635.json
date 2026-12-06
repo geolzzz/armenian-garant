@@ -1,0 +1,70 @@
+{
+ "act_id": 223635,
+ "model": "z-ai/glm-5.3-flash",
+ "generated_at": "2026-12-03T22:54:41Z",
+ "source_fetched_at": "2026-12-03T14:36:25Z",
+ "status": "auto_verified",
+ "summary": {
+  "hy": "Օրենքը կարգավորում է բազմաբնակարան շենքերի ընդհանուր բաժնային սեփականության կառավարման հարաբերությունները։ Այն սահմանում է շինությունների սեփականատերերի իրավունքներն ու պարտականությունները, որոշումների ընդունման կարգը (ժողով, հարցում, իրազեկում), ինչպես նաև կառավարման ձևերը՝ համատիրություն, լիազորագրային կառավարիչ, հավատարմագրային կառավարիչ։ Օրենքը վերաբերում է սեփականատերերին, կառավարման մարմիններին, լիազոր մարմնին, մարզպետներին, տեղական ինքնակառավարման մարմիններին և կառուցապատողներին։ Կարգավորվում են նաև կառավարման տարեկան բյուջեն, պատասխանատվությունը և էլեկտրոնային հարթակի կիրառումը։",
+  "ru": "Закон регулирует отношения по управлению общим долевым имуществом многоквартирных домов. Он определяет права и обязанности собственников помещений, порядок принятия решений (собрание, опрос, информирование), а также формы управления — товарищество, договорного и доверительного управляющего. Закон распространяется на собственников, органы управления домом, уполномоченный орган, марзпетов, органы местного самоуправления и застройщиков. Также регулируются годовой бюджет управления, ответственность органа управления и применение электронной платформы.",
+  "en": "The law regulates relations concerning the management of common shared property of apartment buildings. It defines the rights and obligations of owners of premises, the procedures for decision-making (meeting, poll, notification), and the forms of management — homeownership association, authorized manager and trust manager. The law applies to owners, building management bodies, the authorized state body, marzpets, local self-government bodies and developers. It also covers the annual management budget, liability of the management body and use of an electronic platform."
+ },
+ "key_articles": [
+  {
+   "article": "6",
+   "why": {
+    "hy": "Ընդհանուր բաժնային սեփականության կազմը",
+    "ru": "Состав общего долевого имущества",
+    "en": "Composition of common shared property"
+   }
+  },
+  {
+   "article": "12",
+   "why": {
+    "hy": "Ժողովի միջոցով որոշումների ընդունման կարգը",
+    "ru": "Порядок принятия решений собранием",
+    "en": "Decision-making by meeting"
+   }
+  },
+  {
+   "article": "15.1",
+   "why": {
+    "hy": "Սեփականատերերից գանձվող վճարների կարգը",
+    "ru": "Порядок взимания платежей с собственников",
+    "en": "Procedure for mandatory payments by owners"
+   }
+  },
+  {
+   "article": "17",
+   "why": {
+    "hy": "Կառավարման մարմինների ձևերը",
+    "ru": "Формы органов управления",
+    "en": "Forms of management bodies"
+   }
+  },
+  {
+   "article": "22",
+   "why": {
+    "hy": "Կառավարման մարմնի լիազորությունները",
+    "ru": "Полномочия органа управления",
+    "en": "Powers of the management body"
+   }
+  },
+  {
+   "article": "29",
+   "why": {
+    "hy": "Կառավարման տարեկան բյուջեն",
+    "ru": "Годовой бюджет управления",
+    "en": "Annual management budget"
+   }
+  },
+  {
+   "article": "26",
+   "why": {
+    "hy": "Կառավարման մարմնի լիազորությունների դադարումը",
+    "ru": "Прекращение полномочий органа управления",
+    "en": "Termination of management body powers"
+   }
+  }
+ ]
+}

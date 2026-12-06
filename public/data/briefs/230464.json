@@ -1,0 +1,78 @@
+{
+ "act_id": 230464,
+ "model": "z-ai/glm-5.3-flash",
+ "generated_at": "2026-12-03T23:00:04Z",
+ "source_fetched_at": "2026-12-03T14:35:25Z",
+ "status": "auto_verified",
+ "summary": {
+  "hy": "ՀՀ Ընտրական օրենսգիրքը (սահմանադրական օրենք) սահմանում է Ազգային ժողովի, համայնքների ավագանիների և համայնքների ղեկավարների ընտրությունների անցկացման կարգը։ Ամրագրում է ընտրությունների հիմունքները՝ ընդհանուր, հավասար, ազատ, ուղղակի ընտրական իրավունք և գաղտնի քվեարկություն, ինչպես նաև ընտրողների ցուցակների, ընտրական տեղամասերի և նախընտրական քարոզչության կարգը։ Կարգավորում է ընտրությունների ֆինանսավորումը, դիտորդների և լիազոր ներկայացուցիչների կարգավիճակը, ընտրական հանձնաժողովների համակարգն ու կազմավորումը։ Մանրամասն սահմանում է քվեարկության կազմակերպումը, քվեարկության արդյունքներն ամփոփելու կարգը և Ազգային ժողովի ընտրությունների առանձնահատկությունները։ Օրենսգիրքը վերաբերում է ընտրողներին, թեկնածուներին, կուսակցություններին, ընտրական հանձնաժողովներին և դիտորդներին։",
+  "ru": "Избирательный кодекс РА (конституционный закон) устанавливает порядок проведения выборов Национального собрания, советов старейшин и руководителей общин. Закрепляет основы выборов — всеобщее, равное, свободное, прямое избирательное право и тайное голосование, а также порядок ведения списков избирателей, образования избирательных участков и предвыборной агитации. Регулирует финансирование выборов, статус наблюдателей и доверенных лиц, систему и формирование избирательных комиссий. Подробно определяет организацию голосования, порядок подведения итогов голосования и особенности выборов в Национальное собрание. Кодекс касается избирателей, кандидатов, партий, избирательных комиссий и наблюдателей.",
+  "en": "The Electoral Code of the RA (constitutional law) establishes the procedure for elections to the National Assembly, community councils of elders and community heads. It enshrines the foundations of elections — universal, equal, free and direct suffrage and secret ballot — as well as the rules for voter lists, polling stations and pre-election campaigning. It regulates election financing, the status of observers and proxies, and the system and formation of electoral commissions. It details the organization of voting, the procedure for summing up voting results and the specifics of National Assembly elections. The Code concerns voters, candidates, parties, electoral commissions and observers."
+ },
+ "key_articles": [
+  {
+   "article": "1",
+   "why": {
+    "hy": "Ընտրությունների հիմունքները",
+    "ru": "Основы выборов",
+    "en": "Foundations of elections"
+   }
+  },
+  {
+   "article": "2",
+   "why": {
+    "hy": "Ընդհանուր ընտրական իրավունքը և դրա սահմանափակումները",
+    "ru": "Всеобщее избирательное право и его ограничения",
+    "en": "Universal suffrage and its limitations"
+   }
+  },
+  {
+   "article": "9",
+   "why": {
+    "hy": "Ընտրողների ռեգիստրը և ցուցակների կազմումը",
+    "ru": "Реестр избирателей и составление списков",
+    "en": "Voter register and compilation of lists"
+   }
+  },
+  {
+   "article": "25",
+   "why": {
+    "hy": "Ընտրական գրավը",
+    "ru": "Избирательный залог",
+    "en": "Electoral deposit"
+   }
+  },
+  {
+   "article": "36",
+   "why": {
+    "hy": "Ընտրական հանձնաժողովների համակարգը և կարգավիճակը",
+    "ru": "Система и статус избирательных комиссий",
+    "en": "System and status of electoral commissions"
+   }
+  },
+  {
+   "article": "48",
+   "why": {
+    "hy": "Հանձնաժողովների որոշումների բողոքարկումը և արդյունքների անվավեր ճանաչումը",
+    "ru": "Обжалование решений комиссий и признание результатов недействительными",
+    "en": "Appeal of commission decisions and invalidation of results"
+   }
+  },
+  {
+   "article": "67",
+   "why": {
+    "hy": "Քվեարկության կարգը",
+    "ru": "Порядок голосования",
+    "en": "Voting procedure"
+   }
+  },
+  {
+   "article": "68",
+   "why": {
+    "hy": "Քվեարկության արդյունքներն ամփոփելու կարգը",
+    "ru": "Порядок подведения итогов голосования",
+    "en": "Summing up voting results"
+   }
+  }
+ ]
+}

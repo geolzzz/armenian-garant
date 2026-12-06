@@ -1,0 +1,78 @@
+{
+ "act_id": 225571,
+ "model": "z-ai/glm-5.3-flash",
+ "generated_at": "2026-12-03T22:56:00Z",
+ "source_fetched_at": "2026-12-03T14:35:42Z",
+ "status": "auto_verified",
+ "summary": {
+  "hy": "Օրենքը կարգավորում է քաղաքացիների զինվորական ծառայությանը նախապատրաստության, զինվորական ծառայության և պահեստազորային պատրաստության կազմակերպումն ու իրականացումը ՀՀ պաշտպանությանը մասնակցելու սահմանադրական պարտականության շրջանակում։ Սահմանում է զինվորական ծառայության տեսակները (պարտադիր, պայմանագրային, պահեստազորային, զորահավաքային), զինծառայողի կարգավիճակը, զինվորական կոչումների շնորհման կարգը։ Կարգավորում է նաև զորակոչը, տարկետումները, պայմանագրային ծառայության պայմանագրերը, արձակուրդները և ծառայությունից արձակելը։ Առանձին բաժին է նվիրված զինծառայողների դրամական և սոցիալական ապահովությանը, նրանց ընտանիքների անդամների ու հավասարեցված անձանց երաշխիքներին։ Օրենքը տարածվում է նաև ազգային անվտանգության և պետական պահպանության մարմինների որոշ զինծառայողների վրա։",
+  "ru": "Закон регулирует подготовку граждан к военной службе, организацию и прохождение военной службы и подготовку запаса в рамках конституционной обязанности участия в обороне РА. Устанавливает виды военной службы (обязательная, контрактная, резервная, мобилизационная), статус военнослужащего, порядок присвоения воинских званий. Также регулирует призыв, отсрочки, контракты о контрактной службе, отпуска и увольнение со службы. Отдельный раздел посвящен денежному и социальному обеспечению военнослужащих, гарантиям для членов их семей и приравненных лиц. Закон распространяется также на некоторых военнослужащих органов национальной безопасности и государственной охраны.",
+  "en": "The law regulates citizens' preparation for military service, the organization and performance of military service, and reserve training within the framework of the constitutional duty to participate in the defense of the RA. It establishes the types of military service (compulsory, contractual, reserve, mobilization), the status of a serviceman, and the procedure for conferring military ranks. It also regulates conscription, deferments, service contracts, leaves, and discharge from service. A separate section covers the monetary and social security of servicemen and guarantees for their family members and persons equated to servicemen. The law also applies to certain servicemen of the national security and state protection bodies."
+ },
+ "key_articles": [
+  {
+   "article": "1",
+   "why": {
+    "hy": "Օրենքի կարգավորման առարկան",
+    "ru": "Предмет регулирования закона",
+    "en": "Subject of the law's regulation"
+   }
+  },
+  {
+   "article": "5",
+   "why": {
+    "hy": "Զինվորական ծառայության տեսակներն ու ժամկետները",
+    "ru": "Виды и сроки военной службы",
+    "en": "Types and terms of military service"
+   }
+  },
+  {
+   "article": "6",
+   "why": {
+    "hy": "Ծառայության սկիզբն ու ավարտը",
+    "ru": "Начало и окончание службы",
+    "en": "Start and end of service"
+   }
+  },
+  {
+   "article": "21",
+   "why": {
+    "hy": "Պարտադիր ծառայությունից ազատվելու հիմքերը",
+    "ru": "Основания освобождения от обязательной службы",
+    "en": "Grounds for exemption from compulsory service"
+   }
+  },
+  {
+   "article": "22",
+   "why": {
+    "hy": "Զորակոչից տարկետման հիմքերը",
+    "ru": "Основания отсрочки от призыва",
+    "en": "Grounds for deferment from conscription"
+   }
+  },
+  {
+   "article": "31",
+   "why": {
+    "hy": "Պայմանագրային ծառայության պայմանագիրը",
+    "ru": "Контракт о контрактной службе",
+    "en": "Contract for contractual military service"
+   }
+  },
+  {
+   "article": "54",
+   "why": {
+    "hy": "Պայմանագրային զինծառայողին արձակելու հիմքերը",
+    "ru": "Основания увольнения контрактника",
+    "en": "Grounds for discharge of a contract serviceman"
+   }
+  },
+  {
+   "article": "61",
+   "why": {
+    "hy": "Զինծառայողների դրամական ապահովությունը",
+    "ru": "Денежное обеспечение военнослужащих",
+    "en": "Monetary allowance of servicemen"
+   }
+  }
+ ]
+}

@@ -1,0 +1,78 @@
+{
+ "act_id": 232726,
+ "model": "z-ai/glm-5.3-flash",
+ "generated_at": "2026-12-03T23:01:12Z",
+ "source_fetched_at": "2026-12-03T14:35:15Z",
+ "status": "auto_verified",
+ "summary": {
+  "hy": "Վարչական իրավախախտումների վերաբերյալ ՀՀ օրենսգիրքը սահմանում է վարչական իրավախախտման հասկացությունը, վարչական պատասխանատվության հիմքերն ու պայմանները, ինչպես նաև վարչական տույժերի տեսակներն ու նշանակման կարգը։ Այն վերաբերում է քաղաքացիներին, պաշտոնատար անձանց, անչափահասներին, զինծառայողներին և օտարերկրյա քաղաքացիներին։ Օրենսգիրքը պարունակում է նաև առանձին ոլորտների (ընտրական իրավունք, աշխատանքային օրենսդրություն, հեղինակային իրավունք և այլն) խախտումների կազմերը։ Որոշ հոդվածներ ուժը կորցրած են ճանաչված։",
+  "ru": "Кодекс РА об административных правонарушениях определяет понятие административного правонарушения, основания и условия административной ответственности, а также виды административных взысканий и порядок их назначения. Он касается граждан, должностных лиц, несовершеннолетних, военнослужащих и иностранных граждан. Кодекс также содержит составы правонарушений в отдельных сферах (избирательное право, трудовое законодательство, авторское право и др.). Ряд статей признан утратившим силу.",
+  "en": "The RA Code on Administrative Offences defines the concept of an administrative offence, the grounds and conditions of administrative liability, as well as the types of administrative penalties and the procedure for their imposition. It applies to citizens, officials, minors, servicemen and foreign citizens. The Code also contains offence provisions for specific areas (electoral law, labour legislation, copyright and others). A number of articles have lost force."
+ },
+ "key_articles": [
+  {
+   "article": "8",
+   "why": {
+    "hy": "Պատասխանատվության վերաբերյալ օրենսդրության գործողությունը և հետադարձ ուժը",
+    "ru": "Действие законодательства об ответственности и обратная сила",
+    "en": "Operation of liability legislation and retroactive effect"
+   }
+  },
+  {
+   "article": "9",
+   "why": {
+    "hy": "Վարչական իրավախախտման սահմանումը",
+    "ru": "Определение административного правонарушения",
+    "en": "Definition of administrative offence"
+   }
+  },
+  {
+   "article": "12",
+   "why": {
+    "hy": "Վարչական պատասխանատվության տարիքը",
+    "ru": "Возраст наступления административной ответственности",
+    "en": "Age of administrative liability"
+   }
+  },
+  {
+   "article": "14",
+   "why": {
+    "hy": "Պաշտոնատար անձանց պատասխանատվությունը",
+    "ru": "Ответственность должностных лиц",
+    "en": "Liability of officials"
+   }
+  },
+  {
+   "article": "15",
+   "why": {
+    "hy": "Զինծառայողների և կարգապահական կանոնագրքերի գործողության տակ գտնվող անձանց պատասխանատվությունը",
+    "ru": "Ответственность военнослужащих и лиц, на которых распространяются дисциплинарные уставы",
+    "en": "Liability of servicemen and persons under disciplinary charters"
+   }
+  },
+  {
+   "article": "23",
+   "why": {
+    "hy": "Վարչական տույժերի տեսակները",
+    "ru": "Виды административных взысканий",
+    "en": "Types of administrative penalties"
+   }
+  },
+  {
+   "article": "32",
+   "why": {
+    "hy": "Տույժ նշանակելու ընդհանուր կանոնները",
+    "ru": "Общие правила назначения взыскания",
+    "en": "General rules for imposing penalties"
+   }
+  },
+  {
+   "article": "33",
+   "why": {
+    "hy": "Պատասխանատվությունը մեղմացնող հանգամանքները",
+    "ru": "Смягчающие обстоятельства",
+    "en": "Mitigating circumstances"
+   }
+  }
+ ]
+}

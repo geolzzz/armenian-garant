@@ -1,0 +1,70 @@
+{
+ "act_id": 143723,
+ "model": "z-ai/glm-5.3-flash",
+ "generated_at": "2026-12-03T22:50:40Z",
+ "source_fetched_at": "2026-12-03T14:35:01Z",
+ "status": "auto_verified",
+ "summary": {
+  "hy": "Հայաստանի Հանրապետության Սահմանադրությունը 2015 թ. սահմանադրական փոփոխություններով շարադրված նոր խմբագրությամբ հիմնական օրենքն է, որը սահմանում է պետական կարգի հիմունքները, մարդու և քաղաքացու հիմնական իրավունքներն ու ազատությունները, իրավական նորմերի աստիճանակարգությունը։ Այն կարգավորում է օրենսդիր, գործադիր և դատական իշխանությունների բաժանման ու հավասարակշռման համակարգը՝ Ազգային ժողովի, Հանրապետության նախագահի և Կառավարության կարգավիճակն ու լիազորությունները։ Սահմանադրությունն ունի բարձրագույն իրավաբանական ուժ և վերաբերում է ՀՀ բոլոր մարմիններին, կազմակերպություններին և քաղաքացիներին։",
+  "ru": "Конституция Республики Армения в новой редакции, принятой конституционными изменениями 2015 года, является основным законом, устанавливающим основы государственного строя, основные права и свободы человека и гражданина, иерархию правовых норм. Она регулирует систему разделения и уравновешивания законодательной, исполнительной и судебной властей, статус и полномочия Национального Собрания, Президента Республики и Правительства. Конституция имеет высшую юридическую силу и распространяется на все органы, организации и граждан РА.",
+  "en": "The Constitution of the Republic of Armenia, in the new wording adopted through the 2015 constitutional amendments, is the fundamental law establishing the foundations of the state system, the basic rights and freedoms of the individual and citizen, and the hierarchy of legal norms. It regulates the system of separation and balance of legislative, executive and judicial powers, the status and powers of the National Assembly, the President of the Republic and the Government. The Constitution has supreme legal force and applies to all bodies, organizations and citizens of the RA."
+ },
+ "key_articles": [
+  {
+   "article": "5",
+   "why": {
+    "hy": "Իրավական նորմերի աստիճանակարգությունը և միջազգային պայմանագրերի գերակայությունը",
+    "ru": "Иерархия правовых норм и приоритет международных договоров",
+    "en": "Hierarchy of legal norms and primacy of international treaties"
+   }
+  },
+  {
+   "article": "10",
+   "why": {
+    "hy": "Սեփականության երաշխիքները",
+    "ru": "Гарантии права собственности",
+    "en": "Guarantees of property rights"
+   }
+  },
+  {
+   "article": "60",
+   "why": {
+    "hy": "Սեփականության իրավունքի սահմանադրական երաշխիքը",
+    "ru": "Конституционная гарантия права собственности",
+    "en": "Constitutional guarantee of the right to property"
+   }
+  },
+  {
+   "article": "61",
+   "why": {
+    "hy": "Դատական պաշտպանության իրավունքը",
+    "ru": "Право на судебную защиту",
+    "en": "Right to judicial protection"
+   }
+  },
+  {
+   "article": "78",
+   "why": {
+    "hy": "Համաչափության սկզբունքը իրավունքների սահմանափակման գնահատման համար",
+    "ru": "Принцип соразмерности для оценки ограничения прав",
+    "en": "Proportionality principle for assessing restrictions of rights"
+   }
+  },
+  {
+   "article": "110",
+   "why": {
+    "hy": "Պետական բյուջեի ընդունումը",
+    "ru": "Принятие государственного бюджета",
+    "en": "Adoption of the state budget"
+   }
+  },
+  {
+   "article": "116",
+   "why": {
+    "hy": "Միջազգային պայմանագրերի վավերացումը",
+    "ru": "Ратификация международных договоров",
+    "en": "Ratification of international treaties"
+   }
+  }
+ ]
+}

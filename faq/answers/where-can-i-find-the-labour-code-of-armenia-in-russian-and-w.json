@@ -1,0 +1,30 @@
+{
+ "id": "where-can-i-find-the-labour-code-of-armenia-in-russian-and-w",
+ "tree_path": [
+  "labour",
+  "general-provisions"
+ ],
+ "related": [
+  "what-are-an-employee-s-rights-and-duties"
+ ],
+ "question": {
+  "hy": "Որտե՞ղ գտնեմ Հայաստանի աշխատանքային օրենսգիրքը ռուսերեն և ի՞նչ փոփոխություններ կան",
+  "ru": "Где найти Трудовой кодекс Армении на русском языке и какие есть изменения",
+  "en": "Where can I find the Labour Code of Armenia in Russian and what are the recent changes?"
+ },
+ "topic": "labour",
+ "score": 66,
+ "short_answer": null,
+ "full_answer": null,
+ "steps": [],
+ "norms": [],
+ "practice": [],
+ "caveats": [],
+ "as_of": "2026-12-05",
+ "status": "needs_fix",
+ "fix_reasons": [
+  "no norms found in the base for this question"
+ ],
+ "generated_by": "nvidia/nemotron-3-ultra-550b-a55b",
+ "reviewed_by": null
+}

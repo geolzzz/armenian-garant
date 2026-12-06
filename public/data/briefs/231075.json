@@ -1,0 +1,78 @@
+{
+ "act_id": 231075,
+ "model": "z-ai/glm-5.3-flash",
+ "generated_at": "2026-12-03T23:00:32Z",
+ "source_fetched_at": "2026-12-03T14:35:32Z",
+ "status": "auto_verified",
+ "summary": {
+  "hy": "Օրենքը սահմանում է ՀՀ Կառավարության կազմը, կառուցվածքը և գործունեության կարգը՝ Սահմանադրության 147-րդ հոդվածին համապատասխան, ինչպես նաև Կառավարության անդամների գործունեության երաշխիքները: Կառավարությունը կազմված է վարչապետից, երկու փոխվարչապետից և նախարարներից, իսկ նախարարություններին վերապահված ոլորտները սահմանվում են օրենքի հավելվածում: Կարգավորվում են Կառավարության կազմավորման կարգը, անդամների լիազորությունների ստանձնումը, կազմում փոփոխությունները և հրաժարականը: Առանձին գլուխներով սահմանված են վարչապետի, փոխվարչապետի և նախարարի իրավասությունները, Կառավարության նիստերն ու որոշումները, ինչպես նաև անդամի պաշտոնի անհամատեղելիությունը և գործունեության երաշխիքները: Օրենքն ունի եզրափակիչ և անցումային դրույթներ:",
+  "ru": "Закон определяет состав, структуру и порядок деятельности Правительства РА в соответствии со статьей 147 Конституции, а также гарантии деятельности членов Правительства. Правительство состоит из премьер-министра, двух вице-премьеров и министров; сферы деятельности министерств определены приложением к закону. Регулируются порядок формирования Правительства, вступление членов в должность, изменения в составе и отставка Правительства. Отдельные главы посвящены полномочиям премьер-министра, вице-премьера и министра, заседаниям и решениям Правительства, а также несовместимости должности члена Правительства и гарантиям его деятельности. Закон содержит заключительные и переходные положения.",
+  "en": "The law defines the composition, structure and procedure of activity of the Government of the RA in accordance with Article 147 of the Constitution, as well as guarantees of activity of Government members. The Government consists of the Prime Minister, two Deputy Prime Ministers and ministers; the spheres assigned to ministries are set out in an appendix to the law. It regulates the procedure for forming the Government, assumption of office by members, changes in composition and resignation of the Government. Separate chapters cover the powers of the Prime Minister, Deputy Prime Minister and minister, Government sessions and decisions, as well as incompatibility of the office of a Government member and guarantees of activity. The law contains final and transitional provisions."
+ },
+ "key_articles": [
+  {
+   "article": "2",
+   "why": {
+    "hy": "Կառավարության կազմը և նախարարությունների կառուցվածքը",
+    "ru": "Состав Правительства и структура министерств",
+    "en": "Composition of the Government and structure of ministries"
+   }
+  },
+  {
+   "article": "3",
+   "why": {
+    "hy": "Կառավարության կազմավորման կարգը, ժամկետները և նշանակման ընթացակարգը",
+    "ru": "Порядок и сроки формирования Правительства, процедура назначения",
+    "en": "Procedure and time limits for forming the Government and appointment process"
+   }
+  },
+  {
+   "article": "5",
+   "why": {
+    "hy": "Կառավարության կազմում փոփոխությունների կատարման կարգը",
+    "ru": "Порядок внесения изменений в состав Правительства",
+    "en": "Procedure for changes in the composition of the Government"
+   }
+  },
+  {
+   "article": "6",
+   "why": {
+    "hy": "Կառավարության հրաժարականի հիմքերն ու կարգը",
+    "ru": "Основания и порядок отставки Правительства",
+    "en": "Grounds and procedure for resignation of the Government"
+   }
+  },
+  {
+   "article": "7",
+   "why": {
+    "hy": "Վարչապետի իրավասությունները",
+    "ru": "Полномочия премьер-министра",
+    "en": "Powers of the Prime Minister"
+   }
+  },
+  {
+   "article": "9",
+   "why": {
+    "hy": "Նախարարի իրավասությունները",
+    "ru": "Полномочия министра",
+    "en": "Powers of the minister"
+   }
+  },
+  {
+   "article": "11",
+   "why": {
+    "hy": "Կառավարության որոշումների ընդունման կարգը",
+    "ru": "Порядок принятия решений Правительства",
+    "en": "Procedure for adopting Government decisions"
+   }
+  },
+  {
+   "article": "14",
+   "why": {
+    "hy": "Կառավարության անդամի պաշտոնի անհամատեղելիության պահանջները",
+    "ru": "Требования о несовместимости должности члена Правительства",
+    "en": "Incompatibility requirements for the office of a Government member"
+   }
+  }
+ ]
+}
