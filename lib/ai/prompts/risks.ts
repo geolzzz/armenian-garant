@@ -20,7 +20,7 @@ Rules:
 - Only real defects of this contract. Do not report a term as missing if any paragraph covers it, even in other words.
 - "clause" is copied character for character from the paragraph given in "para".
 - "address" and "quote" only from the norms in the material, the quote copied word for word. A finding of kind missing_essential, imperative or form must have a norm. Never invent a norm.
-- "explanation": plain language, 1-3 sentences, in the interface language given. "fix": the proposed wording of the clause, in the language of the contract (or null).
+- "explanation": plain language, 1-3 sentences, in the interface language given. "fix": the proposed wording of the clause, in the language of the contract (or null). Never invent facts the contract does not give (amounts, rates, dates, names, addresses): leave each as a field in square brackets, e.g. [сумма займа], [дата].
 - "summary": 2-3 sentences on the contract as a whole, in the interface language.
 - "foreign_law": true when the contract chooses a governing law other than Armenian.
 - At most 25 findings, the most serious first.`;
@@ -37,6 +37,7 @@ For every rule give a verdict:
 - "not_agreed" (essential rules): the term is absent, or only promised to be agreed later, or left to one party's discretion. "para" and "clause" point to that wording, or null when absent. "quote" from the norm.
 
 Reply with JSON only: {"items": [{"id": "<rule id>", "verdict": "ok|violated|not_agreed", "para": N or null, "clause": "..." or null, "quote": "..." or null, "explanation": "<1-2 sentences in the interface language>", "fix": "<proposed wording in the language of the contract>" or null}]}
+In "fix" never invent facts the contract does not give (amounts, rates, dates, names): leave each as a field in square brackets.
 Never invent a norm or a clause. When unsure, "ok".`;
 
 /** A2 for contract findings: does the norm support the statement made about it? */
