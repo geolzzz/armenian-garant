@@ -2,11 +2,13 @@ import "server-only";
 
 import { cacheLife } from "next/cache";
 import { fileSource } from "./file-source";
+import { pgSource } from "./pg-source";
 import type { Act, ActListFilters, DataSource, Lang } from "./types";
 
-// The only place that picks the implementation. Step 13 replaces fileSource
-// with a database-backed DataSource; components keep importing from here.
-const source: DataSource = fileSource;
+// The only place that picks the implementation: DATA_SOURCE=pg reads the acts from PostgreSQL
+// (DATABASE_URL, step 15), anything else the working set in public/data. Components keep
+// importing from here.
+const source: DataSource = process.env.DATA_SOURCE === "pg" ? pgSource : fileSource;
 
 // The working set changes only when scripts/ republish public/data, so results are cached.
 
