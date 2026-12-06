@@ -264,6 +264,7 @@ export async function analyzeContract(
 
   // ---- checks
   let dropped = 0;
+  const why = { clause: 0, norm: 0, claim: 0 };
   const kept: RiskFinding[] = [];
   const seen = new Set<string>();
   for (const f of raw.slice(0, MAX_FINDINGS * 2)) {
@@ -286,6 +287,7 @@ export async function analyzeContract(
       f.kind === "unclear";
     if (needsClause && !pos) {
       dropped++;
+      why.clause++;
       continue;
     }
     const finding: RiskFinding = {
@@ -323,6 +325,7 @@ export async function analyzeContract(
       finding.editionDiffers = cited.editionDiffers;
     } else if (LAW_KINDS.includes(f.kind)) {
       dropped++;
+      why.norm++;
       continue;
     } else finding.practice = true;
     const key = `${finding.kind}|${finding.para}|${finding.address ?? finding.checklistItem ?? finding.explanation.slice(0, 40)}`;
@@ -358,6 +361,8 @@ export async function analyzeContract(
     else Object.assign(f, { address: null, normQuote: null, practice: true });
   }
   dropped += rejected.size;
+  why.claim = rejected.size;
+  if (dropped) console.error(`[risks] dropped: clause ${why.clause}, norm ${why.norm}, claim ${why.claim}`);
   const findings = kept
     .filter((f) => !rejected.has(f))
     .sort(
