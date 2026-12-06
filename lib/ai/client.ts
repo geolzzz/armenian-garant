@@ -164,9 +164,29 @@ export function aiTargets(): Target[] {
   return out;
 }
 
-/** Models that have a key. */
+/** Models that timed out, dropped the connection or failed on their side: label -> until (ms). */
+const downUntil = new Map<string, number>();
+const DOWN_MS = 5 * 60 * 1000;
+
+/** A model failed on its side: for a few minutes the other models are asked first. */
+export function markDown(label: string): void {
+  downUntil.set(label, Date.now() + DOWN_MS);
+}
+
+/** A model answered: it is first in its place again. */
+export function markUp(label: string): void {
+  downUntil.delete(label);
+}
+
+/**
+ * Models that have a key, in the configured order, except that a model which failed in the last
+ * few minutes goes last: it stays a last resort and is not skipped.
+ */
 export function readyTargets(): Target[] {
-  return aiTargets().filter((t) => Boolean(t.apiKey));
+  const now = Date.now();
+  const ready = aiTargets().filter((t) => Boolean(t.apiKey));
+  const down = (t: Target) => (downUntil.get(t.label) ?? 0) > now;
+  return [...ready.filter((t) => !down(t)), ...ready.filter(down)];
 }
 
 /**

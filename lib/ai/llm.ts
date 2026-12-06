@@ -6,7 +6,7 @@ import Anthropic from "@anthropic-ai/sdk";
 import { betaZodOutputFormat } from "@anthropic-ai/sdk/helpers/beta/zod";
 import { zodOutputFormat } from "@anthropic-ai/sdk/helpers/zod";
 import type { z } from "zod";
-import { fallbackParams, type Target } from "./client";
+import { fallbackParams, markDown, markUp, type Target } from "./client";
 import {
   jsonInstruction,
   parseModelJson,
@@ -230,6 +230,22 @@ interface ChunkChoice {
 
 /** Reads the event stream; yields the visible content (reasoning is skipped) as it grows. */
 async function* chat<T>(
+  t: Target,
+  r: StructuredRequest<T>,
+): AsyncGenerator<string, { text: string; finish: string | null }> {
+  try {
+    const out = yield* chatOnce(t, r);
+    markUp(t.label);
+    return out;
+  } catch (err) {
+    // the model's side failed (timeout, connection, 429, 5xx), not the caller's abort or our request
+    const ours = err instanceof ApiError && err.status !== 429 && err.status < 500;
+    if (!r.signal?.aborted && !ours) markDown(t.label);
+    throw err;
+  }
+}
+
+async function* chatOnce<T>(
   t: Target,
   r: StructuredRequest<T>,
 ): AsyncGenerator<string, { text: string; finish: string | null }> {
