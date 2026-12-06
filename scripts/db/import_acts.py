@@ -6,7 +6,9 @@
     python3 -m scripts.db.import_acts --verify            compare the database with the files
 
 Safe to run again: an act whose file has the same sha256 as the stored one is not touched; a
-changed act is replaced whole (row, units, editions, relations) in one transaction.
+changed act is replaced whole (row, units, editions, relations) in one transaction; then the
+current edition of each act is recomputed (refresh_current(), db/migrations/0002) and the search
+vectors of the new units are filled by scripts/db/index_search.ts.
 The database comes from DATABASE_URL (scripts/db/conn.py).
 """
 
@@ -133,6 +135,8 @@ def units(act: dict) -> tuple[list[tuple], int]:
     walk(act.get("structure") or [])
     for p in act.get("parts") or []:
         add(None, None, "body", None, str(p.get("number") or ""), None, None, None, part_text(p), None)
+    for i, x in enumerate(act.get("annexes") or [], 1):
+        add(None, None, "annex", None, str(i), None, None, x.get("title"), x.get("text") or "", None)
     return rows, repeats
 
 
@@ -261,6 +265,11 @@ def main() -> None:
                 rate = done / max(time.time() - t0, 1)
                 print(f"{done}/{len(paths)} acts, loaded {total['loaded']}, unchanged {total['skipped']}, "
                       f"failed {len(total['failed'])}, {rate:.0f}/s", flush=True)
+    if total["loaded"]:
+        with connect() as conn:
+            changed = conn.execute("SELECT refresh_current()").fetchone()[0]
+            conn.commit()
+        print(f"current editions recomputed: {changed} acts changed")
     print(f"done in {time.time() - t0:.0f} s: loaded {total['loaded']}, unchanged {total['skipped']}, "
           f"failed {len(total['failed'])}, repeated unit numbers {total['repeats']}")
     for f in total["failed"][:30]:

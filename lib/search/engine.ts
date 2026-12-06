@@ -157,7 +157,7 @@ const yearOf = (a: ActSummary) => {
 };
 
 /** Splits text into plain and highlighted pieces for the words whose stems are wanted. */
-function mark(
+export function mark(
   text: string,
   wanted: Set<string>,
   words: Set<string>,
@@ -179,7 +179,7 @@ function mark(
 }
 
 /** About `size` characters of text around the first match, cut at word boundaries. */
-function snippetOf(
+export function snippetOf(
   text: string,
   wanted: Set<string>,
   words: Set<string>,
@@ -224,7 +224,7 @@ const SYN_GROUPS: string[][][] = (synonymsFile.groups as string[][]).map((g) =>
 );
 
 /** Splits a query into concept slots; a slot covered by a synonym phrase gets all its alternatives. */
-function slotsOf(queryTerms: string[]): Slot[] {
+export function slotsOf(queryTerms: string[]): Slot[] {
   const slots: Slot[] = [];
   let i = 0;
   while (i < queryTerms.length) {
@@ -342,6 +342,11 @@ export class SearchEngine {
         number: a.number,
       }));
     this.actsIx.addAll(actDocs);
+  }
+
+  /** Base acts of the working set (base_id, or the id of an act without editions). */
+  baseIds(): number[] {
+    return [...new Set([...this.acts.values()].map((a) => a.base_id ?? a.arlis_id))];
   }
 
   get size() {

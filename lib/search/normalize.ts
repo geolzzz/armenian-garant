@@ -1,6 +1,11 @@
 // Text normalisation and stemming shared by the index and the queries (server only: the
 // Snowball stemmers are large). Armenian uses our own suffix rules, tuned on legal texts.
-import snowball from "snowball-stemmers";
+import snowballDefault, * as snowballModule from "snowball-stemmers";
+
+// The bundler gives the default export; plain Node with tsx (scripts/db/index_search.mts) gives
+// the CommonJS module itself.
+const snowball =
+  snowballDefault ?? (snowballModule as unknown as typeof snowballDefault);
 
 const ru = snowball.newStemmer("russian");
 const en = snowball.newStemmer("english");

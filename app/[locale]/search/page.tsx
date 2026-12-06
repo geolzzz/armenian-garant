@@ -22,7 +22,7 @@ import { Link } from "@/i18n/navigation";
 import { aiConfigured } from "@/lib/ai/client";
 import { getTitleIndex, getActFacets } from "@/lib/data";
 import type { ActListItem, ActSummary, Lang } from "@/lib/data/types";
-import { getSearchEngine, type SearchParams } from "@/lib/search";
+import { getSearchEngine, search, type SearchParams } from "@/lib/search";
 import { queryStringOf, searchParamsFrom } from "@/lib/search/params";
 
 type Props = PageProps<"/[locale]/search">;
@@ -62,7 +62,7 @@ async function Results({
     getSearchEngine(),
     getActFacets(),
   ]);
-  const res = params.q ? engine.search(params) : null;
+  const res = params.q ? await search(params) : null;
   const [practice, faq] = params.q
     ? await Promise.all([
         searchPractice({ q: params.q }),

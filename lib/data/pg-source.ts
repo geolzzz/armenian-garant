@@ -51,7 +51,8 @@ export const pgSource: DataSource = {
   async getActList(filters: ActListFilters = {}): Promise<ActListResult> {
     const lang = filters.lang ?? "hy";
     const titleIndex = await fileSource.getTitleIndex();
-    const where = ["a.lang = $1"];
+    // one row per act: its current edition (db/migrations/0002, refresh_current)
+    const where = ["a.lang = $1", "a.is_current"];
     const args: unknown[] = [lang];
     const arg = (v: unknown) => {
       args.push(v);
@@ -70,7 +71,7 @@ export const pgSource: DataSource = {
         .map(([id]) => Number(id));
       const p = arg(likePattern(q));
       where.push(
-        `(lower(a.number) LIKE ${p} OR EXISTS (SELECT 1 FROM acts s WHERE s.original_id = a.original_id AND lower(s.title) LIKE ${p})` +
+        `(lower(a.number) LIKE ${p} OR EXISTS (SELECT 1 FROM acts s WHERE s.original_id = a.original_id AND s.is_current AND lower(s.title) LIKE ${p})` +
           (aiIds.length ? ` OR a.original_id = ANY(${arg(aiIds)}::int[])` : "") +
           ")",
       );
@@ -95,7 +96,7 @@ export const pgSource: DataSource = {
     const siblings = originals.length
       ? (
           await db().query<{ original_id: number; lang: Lang; title: string }>(
-            "SELECT original_id, lang, title FROM acts WHERE original_id = ANY($1::int[])",
+            "SELECT original_id, lang, title FROM acts WHERE original_id = ANY($1::int[]) AND is_current",
             [originals],
           )
         ).rows
@@ -120,10 +121,10 @@ export const pgSource: DataSource = {
 
   async getActFacets(lang: Lang = "hy"): Promise<ActFacets> {
     const [types, statuses, organs, years] = await Promise.all([
-      db().query<{ v: string }>("SELECT DISTINCT type AS v FROM acts WHERE lang = $1 AND type IS NOT NULL ORDER BY 1", [lang]),
-      db().query<{ v: string }>("SELECT DISTINCT status AS v FROM acts WHERE lang = $1 AND status IS NOT NULL ORDER BY 1", [lang]),
-      db().query<{ v: string }>("SELECT DISTINCT organ AS v FROM acts WHERE lang = $1 AND organ IS NOT NULL AND organ <> '' ORDER BY 1", [lang]),
-      db().query<{ min: number | null; max: number | null }>("SELECT min(year) AS min, max(year) AS max FROM acts WHERE lang = $1", [lang]),
+      db().query<{ v: string }>("SELECT DISTINCT type AS v FROM acts WHERE lang = $1 AND is_current AND type IS NOT NULL ORDER BY 1", [lang]),
+      db().query<{ v: string }>("SELECT DISTINCT status AS v FROM acts WHERE lang = $1 AND is_current AND status IS NOT NULL ORDER BY 1", [lang]),
+      db().query<{ v: string }>("SELECT DISTINCT organ AS v FROM acts WHERE lang = $1 AND is_current AND organ IS NOT NULL AND organ <> '' ORDER BY 1", [lang]),
+      db().query<{ min: number | null; max: number | null }>("SELECT min(year) AS min, max(year) AS max FROM acts WHERE lang = $1 AND is_current", [lang]),
     ]);
     const y = years.rows[0];
     return {
