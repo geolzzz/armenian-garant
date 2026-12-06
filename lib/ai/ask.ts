@@ -4,7 +4,7 @@ import "server-only";
 // the model for a structured answer (streamed, so the text shows while it is written), check
 // every citation, retry once with a wider search if nothing survives the check.
 import { citation as citeNorm, type CiteAct } from "../cite";
-import { dataSource } from "../data";
+import { dataSource, workingSet } from "../data";
 import type { Act, Lang } from "../data/types";
 import { normAnchor } from "../search/citation";
 import { styleOf } from "../xref/context";
@@ -166,7 +166,7 @@ async function present(
 }
 
 async function baseDate(): Promise<string> {
-  const list = await dataSource.getActList({ lang: "hy", limit: 100_000 });
+  const list = await workingSet.getActList({ lang: "hy", limit: 100_000 });
   return list.items
     .reduce((m, a) => (a.fetched_at > m ? a.fetched_at : m), "")
     .slice(0, 10);

@@ -253,3 +253,10 @@ export type * from "./types";
  * cached functions above.
  */
 export const dataSource: DataSource = source;
+
+/**
+ * The working set (public/data), whatever DATA_SOURCE says. The in-memory search index, the
+ * backlinks and the AI lawyer's context are built from every act at once, which fits the working
+ * set only; they move to PostgreSQL full-text search in step 15, stage 3.
+ */
+export const workingSet: DataSource = fileSource;

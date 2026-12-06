@@ -111,6 +111,7 @@
   "Acts": {
     "title": "Legal acts",
     "lead": "The prototype's working set: the main codes and laws.",
+    "leadFull": "The whole ARLIS base: codes, laws, government decisions and acts of other bodies.",
     "empty": "No acts have been loaded yet.",
     "noMatch": "No acts match the filters.",
     "filters": "Filters",

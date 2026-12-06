@@ -3,7 +3,7 @@ import "server-only";
 // Retrieval for the AI lawyer: the question's keyword queries run through the search index of
 // step 04, results are merged (reciprocal rank fusion), mapped to the Armenian original of each
 // article, and limited to acts in force. The model then reads these articles and nothing else.
-import { dataSource } from "../data";
+import { dataSource, workingSet } from "../data";
 import type { Act, Lang, StructureNode } from "../data/types";
 import { getSearchEngine } from "../search";
 import { parseCitation } from "../search/citation";
@@ -71,7 +71,7 @@ export async function retrieve(
 
   // A mode's main acts are also searched on their own, so their articles always take part.
   if (preferred.size) {
-    const list = await dataSource.getActList({ lang: "hy", limit: 100_000 });
+    const list = await workingSet.getActList({ lang: "hy", limit: 100_000 });
     const ids = list.items
       .filter((a) => preferred.has(a.base_id ?? a.arlis_id))
       .map((a) => a.arlis_id);
@@ -87,7 +87,7 @@ export async function retrieve(
   if (cit.article && cit.codeBase) {
     const lists = await Promise.all(
       (["hy"] as Lang[]).map((lang) =>
-        dataSource.getActList({ lang, limit: 100_000 }),
+        workingSet.getActList({ lang, limit: 100_000 }),
       ),
     );
     const hy = lists[0].items.find(

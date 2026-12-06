@@ -1,6 +1,6 @@
 import "server-only";
 
-import { dataSource } from "@/lib/data";
+import { workingSet as dataSource } from "@/lib/data";
 import type { Lang } from "@/lib/data/types";
 import { SearchEngine } from "./engine";
 

@@ -164,6 +164,11 @@ export function aiTargets(): Target[] {
   return out;
 }
 
+/** Models that have a key, in the configured order. */
+function keyedTargets(): Target[] {
+  return aiTargets().filter((t) => Boolean(t.apiKey));
+}
+
 /** Models that timed out, dropped the connection or failed on their side: label -> until (ms). */
 const downUntil = new Map<string, number>();
 const DOWN_MS = 5 * 60 * 1000;
@@ -183,8 +188,10 @@ export function markUp(label: string): void {
  * few minutes goes last: it stays a last resort and is not skipped.
  */
 export function readyTargets(): Target[] {
+  const ready = keyedTargets();
+  // no clock read unless a model failed: pages call this while they are prerendered
+  if (!downUntil.size) return ready;
   const now = Date.now();
-  const ready = aiTargets().filter((t) => Boolean(t.apiKey));
   const down = (t: Target) => (downUntil.get(t.label) ?? 0) > now;
   return [...ready.filter((t) => !down(t)), ...ready.filter(down)];
 }
@@ -194,7 +201,7 @@ export function readyTargets(): Target[] {
  * values. null when at least one model has a key.
  */
 export function aiSetupProblem(): string | null {
-  if (readyTargets().length) return null;
+  if (keyedTargets().length) return null;
   const targets = aiTargets();
   if (!targets.length)
     return "AI_MODELS lists no usable model (unknown endpoint or invalid JSON)";

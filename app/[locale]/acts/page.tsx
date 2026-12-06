@@ -78,7 +78,10 @@ export default async function ActsPage({
   const t = await getTranslations("Acts");
   return (
     <>
-      <PageHeader title={t("title")} lead={t("lead")} />
+      <PageHeader
+        title={t("title")}
+        lead={t(process.env.DATA_SOURCE === "pg" ? "leadFull" : "lead")}
+      />
       <Suspense fallback={<ActsFallback />}>
         <ActsContent searchParams={searchParams} />
       </Suspense>

@@ -4,7 +4,7 @@ import "server-only";
 // same recognizer that builds the links in the text (find.ts + resolve.ts), and each link that
 // lands on an article of a working-set act is recorded under that act's base id and article.
 // Built once per process (a few seconds for the prototype's ~140 acts), warmed up at start.
-import { dataSource, getRefIndex } from "../data";
+import { workingSet as dataSource, getRefIndex } from "../data";
 import type { Act, Lang, Part, StructureNode } from "../data/types";
 import { buildXrefContext, collectAnchors, workingSetOf } from "./context";
 import { linkRefs } from "./resolve";
