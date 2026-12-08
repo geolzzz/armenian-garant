@@ -2,7 +2,7 @@
 Procedure codes in Armenian, Russian and English.
 
 For every answer the script checks, independently of the server's own check, that each shown
-citation exists in public/data and that its quote is verbatim in that norm's text, and whether
+citation exists in public/data (or, for acts outside the working set, in data/processed) and that its quote is verbatim in that norm's text, and whether
 an expected article is among the citations. Writes docs/ask-eval.md.
 
     python scripts/ask_eval.py [--base http://localhost:3000] [--only gk-1,tk-2]
@@ -23,6 +23,8 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 ACTS = ROOT / "public" / "data" / "acts"
+# the whole base (step 15): citations of acts outside the working set are checked there
+ALL_ACTS = ROOT / "data" / "processed" / "acts"
 QUESTIONS = Path(__file__).with_name("ask_eval_questions.json")
 REPORT = ROOT / "docs" / "ask-eval.md"
 ADDRESS = re.compile(r"^(\d+):art([\w.-]+)(?::p([\w.-]+))?(?::pt([\w.-]+))?$")
@@ -33,6 +35,8 @@ _acts: dict[int, dict] = {}
 def act(aid: int) -> dict | None:
     if aid not in _acts:
         p = ACTS / f"{aid}.json"
+        if not p.exists():
+            p = ALL_ACTS / f"{aid}.json"
         _acts[aid] = json.loads(p.read_text("utf-8")) if p.exists() else None
     return _acts[aid]
 
@@ -123,8 +127,10 @@ def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--base", default="http://localhost:3000")
     ap.add_argument("--only", default="")
+    ap.add_argument("--questions", type=Path, default=QUESTIONS)
+    ap.add_argument("--report", type=Path, default=REPORT)
     args = ap.parse_args()
-    qs = json.loads(QUESTIONS.read_text("utf-8"))
+    qs = json.loads(args.questions.read_text("utf-8"))
     if args.only:
         keep = set(args.only.split(","))
         qs = [x for x in qs if x["id"] in keep]
@@ -172,8 +178,8 @@ def main() -> int:
             f'| {r["id"]} | {r["code"]} | {r["lang"]} | {r["q"]} | {", ".join(e.split(":")[1] for e in r["expect"])} '
             f'| {", ".join(r["cites"]) or r["status"]} | {r.get("rejected", 0)} | {"да" if r["hit"] else "нет"} | {r.get("model") or "—"} | {r["took"]:.0f} |'
         )
-    REPORT.write_text("\n".join(lines) + "\n", "utf-8")
-    print(f"hits {hits}/{len(rows)}, unverified shown {bad}; report: {REPORT}", file=sys.stderr)
+    args.report.write_text("\n".join(lines) + "\n", "utf-8")
+    print(f"hits {hits}/{len(rows)}, unverified shown {bad}; report: {args.report}", file=sys.stderr)
     return 0 if bad == 0 else 1
 
 

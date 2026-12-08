@@ -6,6 +6,7 @@ import "server-only";
 import { dataSource, workingSet } from "../data";
 import type { Act, Lang, StructureNode } from "../data/types";
 import { getSearchEngine } from "../search";
+import { pgRankArticles } from "../search/pg";
 import { parseCitation } from "../search/citation";
 import { articleForModel, articlePlain, findArticle, inForce } from "./norms";
 
@@ -23,15 +24,23 @@ const ARTICLE_CHARS = 8000;
 const TRANSLATION_CHARS = 5000;
 
 const g = globalThis as { __acts?: Map<number, Promise<Act | null>> };
+// With the whole base any act can be read: keep the most recently used ones only.
+const ACTS_KEPT = 300;
+// Articles of the rest of the base weigh a little less than the working set's main codes and laws.
+const BASE_WEIGHT = 0.8;
 
 /** Acts read once per process (a code is several megabytes of JSON). */
 export function loadAct(id: number): Promise<Act | null> {
   g.__acts ??= new Map();
-  let p = g.__acts.get(id);
-  if (!p) {
+  const cache = g.__acts;
+  let p = cache.get(id);
+  if (p) {
+    cache.delete(id); // re-inserted below: the Map keeps insertion order, newest last
+  } else {
     p = dataSource.getAct(id);
-    g.__acts.set(id, p);
+    if (cache.size >= ACTS_KEPT) cache.delete(cache.keys().next().value!);
   }
+  cache.set(id, p);
   return p;
 }
 
@@ -68,6 +77,32 @@ export async function retrieve(
       engine
         .rankArticles(q, { prefer: "hy", limit: PER_QUERY, actId })
         .forEach((h, i) => add(h.actId, h.anchor, i));
+
+  // The rest of the ARLIS base (DATA_SOURCE=pg, step 15): the same queries in PostgreSQL, for
+  // current acts outside the working set (or the scope's acts that are outside it).
+  if (process.env.DATA_SOURCE === "pg") {
+    const outside = (opts.scope ?? []).filter((id) => !engine.summary(id));
+    if (!opts.scope?.length || outside.length) {
+      const lists = await Promise.all(
+        queries.map((q) =>
+          pgRankArticles(q, {
+            limit: PER_QUERY,
+            excludeBases: engine.baseIds(),
+            actIds: outside.length ? outside : undefined,
+          }).catch((err) => {
+            console.error("[ask] base retrieval:", err instanceof Error ? err.message : err);
+            return [];
+          }),
+        ),
+      );
+      for (const list of lists)
+        list.forEach((h, i) => {
+          const w = BASE_WEIGHT * (preferred.has(h.baseId) ? 2 : 1);
+          const key = `${h.actId}:art${h.article}`;
+          score.set(key, (score.get(key) ?? 0) + w / (RRF_K + i));
+        });
+    }
+  }
 
   // A mode's main acts are also searched on their own, so their articles always take part.
   if (preferred.size) {

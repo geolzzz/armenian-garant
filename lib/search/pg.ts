@@ -218,6 +218,43 @@ export async function pgSearchText(
   return { groups, total, groupCounts, widened };
 }
 
+/**
+ * Articles of current Armenian acts in force ranked for keywords, any word may match: the
+ * retrieval step of the AI lawyer over the rest of the base (lib/ai/context.ts), as
+ * engine.rankArticles is for the working set. `actIds`: only these acts; otherwise acts outside
+ * `excludeBases`.
+ */
+export async function pgRankArticles(
+  q: string,
+  opts: { limit: number; excludeBases: number[]; actIds?: number[] },
+): Promise<{ actId: number; baseId: number; article: string; score: number }[]> {
+  const query = tsqueryOf(q, "or");
+  if (!query) return [];
+  const args: unknown[] = [query.query, opts.limit];
+  const where = [
+    "u.tsv @@ $1::tsquery",
+    "u.kind = 'article'",
+    "a.is_current",
+    "a.lang = 'hy'",
+    "a.status = 'active'",
+    // an amending act's text lives on in the consolidated edition it changed: cite that one
+    "NOT a.is_amending",
+  ];
+  if (opts.actIds?.length) where.push(`a.arlis_id = ANY($${args.push(opts.actIds)}::int[])`);
+  else if (opts.excludeBases.length)
+    where.push(`NOT (COALESCE(a.base_id, a.arlis_id) = ANY($${args.push(opts.excludeBases)}::int[]))`);
+  const { rows } = await db().query<{ actId: number; baseId: number; article: string; score: number }>(
+    `SELECT u.arlis_id AS "actId", COALESCE(a.base_id, a.arlis_id) AS "baseId", u.article,
+            ts_rank('{0.33, 0, 0, 1}'::float4[], u.tsv, $1::tsquery, 1)
+              * CASE WHEN a.type IN ('code', 'constitution', 'law') THEN 1.2 ELSE 1 END AS score
+     FROM units u JOIN acts a USING (arlis_id)
+     WHERE ${where.join(" AND ")}
+     ORDER BY score DESC LIMIT $2`,
+    args,
+  );
+  return rows;
+}
+
 /** Current Armenian acts whose title contains every stem of the words, laws first. */
 export async function pgActsByTitle(
   words: string,

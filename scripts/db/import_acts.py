@@ -268,8 +268,9 @@ def main() -> None:
     if total["loaded"]:
         with connect() as conn:
             changed = conn.execute("SELECT refresh_current()").fetchone()[0]
+            amending = conn.execute("SELECT refresh_amending()").fetchone()[0]
             conn.commit()
-        print(f"current editions recomputed: {changed} acts changed")
+        print(f"current editions recomputed: {changed} acts changed; amending flag changed on {amending}")
     print(f"done in {time.time() - t0:.0f} s: loaded {total['loaded']}, unchanged {total['skipped']}, "
           f"failed {len(total['failed'])}, repeated unit numbers {total['repeats']}")
     for f in total["failed"][:30]:
