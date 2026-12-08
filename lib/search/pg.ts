@@ -44,7 +44,7 @@ export function tsqueryOf(
   words: string,
   combine: "and" | "or" | "phrase",
   titlesOnly = false,
-): { query: string; wanted: Set<string> } | null {
+): { query: string; wanted: Set<string>; parts: string[] } | null {
   const slots = slotsOf(terms(words));
   if (!slots.length) return null;
   const wanted = new Set<string>();
@@ -64,7 +64,7 @@ export function tsqueryOf(
     return forms.length > 1 ? `(${forms.join(" | ")})` : forms[0];
   });
   const op = combine === "and" ? " & " : combine === "or" ? " | " : " <-> ";
-  return { query: parts.join(op), wanted };
+  return { query: parts.join(op), wanted, parts };
 }
 
 interface Row {
@@ -229,8 +229,13 @@ export async function pgRankArticles(
   opts: { limit: number; excludeBases: number[]; actIds?: number[] },
 ): Promise<{ actId: number; baseId: number; article: string; score: number }[]> {
   const query = tsqueryOf(q, "or");
-  if (!query) return [];
-  const args: unknown[] = [query.query, opts.limit];
+  const titled = tsqueryOf(q, "or", true);
+  if (!query || !titled) return [];
+  // An OR query alone lets one frequent word ("ուժ", "մեջ") rank long articles high. Each article
+  // also gets the share of the query's words it holds (cov) and the share found in its title
+  // (tcov): an article titled with the question's words is usually the one asked about.
+  const n = query.parts.length;
+  const args: unknown[] = [query.query, opts.limit, query.parts, titled.parts, n];
   const where = [
     "u.tsv @@ $1::tsquery",
     "u.kind = 'article'",
@@ -244,11 +249,17 @@ export async function pgRankArticles(
   else if (opts.excludeBases.length)
     where.push(`NOT (COALESCE(a.base_id, a.arlis_id) = ANY($${args.push(opts.excludeBases)}::int[]))`);
   const { rows } = await db().query<{ actId: number; baseId: number; article: string; score: number }>(
-    `SELECT u.arlis_id AS "actId", COALESCE(a.base_id, a.arlis_id) AS "baseId", u.article,
-            ts_rank('{0.33, 0, 0, 1}'::float4[], u.tsv, $1::tsquery, 1)
-              * CASE WHEN a.type IN ('code', 'constitution', 'law') THEN 1.2 ELSE 1 END AS score
-     FROM units u JOIN acts a USING (arlis_id)
-     WHERE ${where.join(" AND ")}
+    `SELECT "actId", "baseId", article,
+            r * (0.25 + cov / $5) ^ 2 * (1 + 2 * tcov / $5)
+              * CASE WHEN type IN ('code', 'constitution', 'law') THEN 1.2 ELSE 1 END AS score
+     FROM (
+       SELECT u.arlis_id AS "actId", COALESCE(a.base_id, a.arlis_id) AS "baseId", u.article, a.type,
+              ts_rank('{0.33, 0, 0, 1}'::float4[], u.tsv, $1::tsquery, 1) AS r,
+              (SELECT count(*) FROM unnest($3::tsquery[]) s WHERE u.tsv @@ s)::float8 AS cov,
+              (SELECT count(*) FROM unnest($4::tsquery[]) s WHERE u.tsv @@ s)::float8 AS tcov
+       FROM units u JOIN acts a USING (arlis_id)
+       WHERE ${where.join(" AND ")}
+     ) x
      ORDER BY score DESC LIMIT $2`,
     args,
   );

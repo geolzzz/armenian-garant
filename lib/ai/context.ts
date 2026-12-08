@@ -28,6 +28,10 @@ const g = globalThis as { __acts?: Map<number, Promise<Act | null>> };
 const ACTS_KEPT = 300;
 // Articles of the rest of the base weigh a little less than the working set's main codes and laws.
 const BASE_WEIGHT = 0.8;
+// The working set also matches Russian and English queries (it has translations), the rest of the
+// base only Armenian ones, so on fused scores the working set fills every slot. A share of the
+// sources is kept for the best articles from the rest of the base.
+const BASE_SLOTS = 0.3;
 
 /** Acts read once per process (a code is several megabytes of JSON). */
 export function loadAct(id: number): Promise<Act | null> {
@@ -71,6 +75,7 @@ export async function retrieve(
     score.set(key, (score.get(key) ?? 0) + weight / (RRF_K + rank));
   };
 
+  const baseScore = new Map<string, number>();
   const scopes = opts.scope?.length ? opts.scope : [undefined];
   for (const q of queries)
     for (const actId of scopes)
@@ -100,6 +105,7 @@ export async function retrieve(
           const w = BASE_WEIGHT * (preferred.has(h.baseId) ? 2 : 1);
           const key = `${h.actId}:art${h.article}`;
           score.set(key, (score.get(key) ?? 0) + w / (RRF_K + i));
+          baseScore.set(key, (baseScore.get(key) ?? 0) + w / (RRF_K + i));
         });
     }
   }
@@ -136,9 +142,17 @@ export async function retrieve(
     add(Number(id), `art-${art}`, 0, 20);
   }
 
-  const ranked = [...score.entries()].sort((a, b) => b[1] - a[1]);
+  const byScore = (m: Map<string, number>) =>
+    [...m.entries()].sort((a, b) => b[1] - a[1]).map(([k]) => k);
+  let ranked = byScore(score);
+  if (baseScore.size) {
+    const keep = Math.round(opts.limit * BASE_SLOTS);
+    const head = ranked.slice(0, opts.limit - keep);
+    const extra = byScore(baseScore).filter((k) => !head.includes(k)).slice(0, keep);
+    ranked = [...new Set([...head, ...extra, ...ranked])];
+  }
   const out: Source[] = [];
-  for (const [address] of ranked) {
+  for (const address of ranked) {
     if (out.length >= opts.limit) break;
     const [idPart, artPart] = address.split(":art");
     const act = await loadAct(Number(idPart));
