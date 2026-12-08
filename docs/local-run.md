@@ -58,7 +58,7 @@ npm start
 
 ```
 NVIDIA_API_KEY=ваш_ключ
-AI_MODELS=[{"endpoint":"nvidia","model":"z-ai/glm-5.3-flash","extra":{"reasoning_effort":"low"}},{"endpoint":"nvidia","model":"nvidia/nemotron-3-ultra-550b-a55b"}]
+AI_MODELS=[{"endpoint":"nvidia","model":"nvidia/nemotron-3.5-super-vl-120b-a12b","extra":{"chat_template_kwargs":{"enable_thinking":false}}},{"endpoint":"nvidia","model":"nvidia/nemotron-3-ultra-550b-a55b"}]
 ```
 
 После изменения `.env.local` перезапустите `npm start`, пересобирать не нужно. Ответ ИИ-юриста занимает от 20 секунд до 2 минут.

@@ -35,18 +35,20 @@ Claude API (нативный структурный вывод) и любой Op
 модель, которая справилась. Расширенный повторный поиск — одна попытка, первой моделью, давшей
 читаемый ответ. В ответе сохраняется, какая модель его написала (`answer.model`).
 
-Проверенная настройка (NVIDIA): GLM-5.3-flash с `reasoning_effort: low` (с `medium` на 30 статьях
-он рассуждает 1,5 мин и не успевает ответить), за ним Nemotron Ultra:
+Проверенная настройка (NVIDIA, 08.12.2026): Nemotron 3.5 Super с выключенным рассуждением
+(`enable_thinking: false`; с рассуждением он тратит весь лимит токенов и не отвечает), за ним
+Nemotron Ultra. GLM-5.3-flash (прежняя основная модель) с 05.12.2026 не отвечает. Результаты —
+в `docs/ask-eval-base.md`:
 
 ```bash
-AI_MODELS='[{"endpoint":"nvidia","model":"z-ai/glm-5.3-flash","extra":{"reasoning_effort":"low"}},{"endpoint":"nvidia","model":"nvidia/nemotron-3-ultra-550b-a55b"}]'
+AI_MODELS='[{"endpoint":"nvidia","model":"nvidia/nemotron-3.5-super-vl-120b-a12b","extra":{"chat_template_kwargs":{"enable_thinking":false}}},{"endpoint":"nvidia","model":"nvidia/nemotron-3-ultra-550b-a55b"}]'
 ```
 
 Короткая форма:
 
 ```bash
 NVIDIA_API_KEY=…   GEMINI_API_KEY=…
-AI_MODELS="nvidia:z-ai/glm-5.3-flash, nvidia:nvidia/nemotron-3-ultra-550b-a55b, gemini:gemini-2.5-flash"
+AI_MODELS="nvidia:nvidia/nemotron-3-ultra-550b-a55b, gemini:gemini-2.5-flash"
 ```
 
 | Endpoint | Адрес | Ключ |
@@ -77,6 +79,9 @@ AI_MODELS="nvidia:z-ai/glm-5.3-flash, nvidia:nvidia/nemotron-3-ultra-550b-a55b, 
 `nvidia/nemotron-3.5-super-vl-120b-a12b` вставляет в армянские слова латиницу и деванагари и
 зацикливается на переформулировке; `minimaxai/minimax-m3.1-flash` медленный (130 с) и ошибся в сроке;
 `moonshotai/kimi-k3.1-pro` вернул пустой ответ, `mistralai/mistral-large-4-1t-a52b` не ответил за 3 мин.
+Повтор 08.12.2026: Super с `enable_thinking: false` на 30 вопросах дал 26/30 при медиане 56 с
+(Ultra — 25/30 при медиане 210 с); цитаты сверяются с базой дословно, неточные отбрасываются.
+Размещённый `deepseek-ai/deepseek-v4.1-flash` снят NVIDIA (410 Gone); его образ NIM требует GPU.
 
 Ограничение: 20 вопросов за 10 минут с одного адреса (`ASK_PER_10MIN`, `0` — без ограничения).
 Отзывы «полезно / неточно» пишутся в `data/feedback/YYYY-MM.jsonl` (не коммитится), история
