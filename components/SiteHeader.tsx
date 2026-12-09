@@ -1,6 +1,7 @@
 import { getTranslations } from "next-intl/server";
 import { Suspense } from "react";
 import { Link } from "@/i18n/navigation";
+import AccountButton from "./account/AccountButton";
 import HeaderMenus from "./HeaderMenus";
 import HeaderSearch from "./HeaderSearch";
 import LocaleSwitcher from "./LocaleSwitcher";
@@ -54,6 +55,9 @@ export default async function SiteHeader() {
             <HeaderSearch />
           </Suspense>
           <HeaderMenus />
+          <Suspense>
+            <AccountButton />
+          </Suspense>
           <Suspense>
             <LocaleSwitcher className="hidden sm:flex" />
           </Suspense>

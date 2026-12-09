@@ -1,21 +1,18 @@
 import type { NextRequest } from "next/server";
+import { auditReview, reviewerFor } from "@/lib/auth/review-access";
 import {
-  adminReviewEnabled,
   saveDecision,
   type ReviewAction,
 } from "@/lib/data/review";
 
-// The lawyer's decision on an editorial answer (step 12.3). Prototype only: no authorisation,
-// so it answers only when ADMIN_REVIEW=1 and the request comes from this machine.
+// The lawyer's decision on an editorial answer (step 12.3).
+// Editors and admins only (lib/auth/review-access.ts); the decision is recorded under their account.
 const ACTIONS: ReviewAction[] = ["approve", "fix", "reject"];
-const LOCAL = /^(localhost|127\.0\.0\.1|\[::1\])(:\d+)?$/;
 
 const clip = (v: unknown, n: number) =>
   typeof v === "string" ? v.trim().slice(0, n) : "";
 
 export async function POST(request: NextRequest) {
-  if (!adminReviewEnabled() || !LOCAL.test(request.headers.get("host") ?? ""))
-    return new Response("Not found", { status: 404 });
   let body: Record<string, unknown>;
   try {
     body = await request.json();
@@ -23,7 +20,9 @@ export async function POST(request: NextRequest) {
     return Response.json({ ok: false }, { status: 400 });
   }
   const action = ACTIONS.find((a) => a === body.action);
-  const reviewer = clip(body.reviewer, 80);
+  const who = await reviewerFor(request, clip(body.reviewer, 80));
+  if ("error" in who) return who.error;
+  const reviewer = who.reviewer;
   const comment = clip(body.comment, 4000);
   if (!action || !reviewer || (action === "reject" && !comment))
     return Response.json({ ok: false }, { status: 400 });
@@ -40,5 +39,6 @@ export async function POST(request: NextRequest) {
     full: clip(body.full, 20000) || undefined,
   });
   if (!saved) return Response.json({ ok: false }, { status: 404 });
+  await auditReview(who.user, `review:${action}`, clip(body.id, 80));
   return Response.json({ ok: true, status: saved.status });
 }

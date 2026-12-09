@@ -3,6 +3,7 @@
 import { useTranslations } from "next-intl";
 import { useRouter } from "next/navigation";
 import { useEffect, useState } from "react";
+import { useAccount } from "@/lib/client/account";
 import Button from "@/components/ui/Button";
 import { Field, Input } from "@/components/ui/Field";
 import type { Lang } from "@/lib/data/types";
@@ -17,6 +18,12 @@ export default function ChangeReviewForm({ id }: { id: string; locale: Lang }) {
   const t = useTranslations("AdminChanges");
   const router = useRouter();
   const [name, setName] = useState("");
+  // with accounts the decision is recorded under the editor's address
+  const account = useAccount();
+  useEffect(() => {
+    // eslint-disable-next-line react-hooks/set-state-in-effect -- the account is known only in the browser
+    if (account.user) setName(account.user.email);
+  }, [account.user]);
   const [comment, setComment] = useState("");
   const [busy, setBusy] = useState(false);
   const [message, setMessage] = useState<{ ok: boolean; text: string } | null>(null);
@@ -55,7 +62,8 @@ export default function ChangeReviewForm({ id }: { id: string; locale: Lang }) {
       <h3 className="font-semibold">{t("decision")}</h3>
       <p className="text-muted text-sm">{t("checkHint")}</p>
       <Field label={t("name")} htmlFor="chr-name" className="max-w-xs">
-        <Input id="chr-name" value={name} onChange={(e) => setName(e.target.value)} autoComplete="name" />
+        <Input id="chr-name" value={name}
+          readOnly={Boolean(account.user)} onChange={(e) => setName(e.target.value)} autoComplete="name" />
       </Field>
       <Field label={t("comment")} htmlFor="chr-comment">
         <textarea id="chr-comment" rows={3} value={comment} onChange={(e) => setComment(e.target.value)} className={AREA} />

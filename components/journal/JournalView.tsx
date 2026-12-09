@@ -4,6 +4,7 @@ import { useLocale, useTranslations } from "next-intl";
 import { formatDateTime } from "@/components/format";
 import { useState } from "react";
 import { Link } from "@/i18n/navigation";
+import { useAccount } from "@/lib/client/account";
 import { removeBookmark, useBookmarks } from "@/lib/client/bookmarks";
 import {
   clearJournal,
@@ -24,6 +25,7 @@ const hrefOf = (e: JournalEntry) =>
 /** The work journal (documents and queries, newest first) and the bookmarks, kept in this browser. */
 export default function JournalView({ initial }: { initial: Tab }) {
   const t = useTranslations("Journal");
+  const account = useAccount();
   const locale = useLocale() as "hy" | "ru" | "en";
   const [tab, setTab] = useState<Tab>(TABS.includes(initial) ? initial : "all");
   const journal = useJournal();
@@ -138,7 +140,7 @@ export default function JournalView({ initial }: { initial: Tab }) {
           </button>
         </>
       )}
-      <p className="text-muted text-xs">{t("privacy")}</p>
+      <p className="text-muted text-xs">{t(account.user ? "privacyAccount" : "privacy")}</p>
     </div>
   );
 }

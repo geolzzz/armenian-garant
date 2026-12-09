@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { addressShort } from "@/lib/cite";
-import { headers } from "next/headers";
-import { notFound } from "next/navigation";
+import { notFound, redirect } from "next/navigation";
+import { reviewAccess } from "@/lib/auth/review-access";
 import { connection } from "next/server";
 import { getLocale, getTranslations } from "next-intl/server";
 import { Suspense } from "react";
@@ -17,7 +17,6 @@ import { Link } from "@/i18n/navigation";
 import { getArticle } from "@/lib/data";
 import type { ArticleResult, Lang } from "@/lib/data/types";
 import {
-  adminReviewEnabled,
   getReviewItem,
   getReviewQueue,
   getReviewStats,
@@ -29,7 +28,6 @@ import { cn } from "@/components/ui/cn";
 
 type Props = PageProps<"/[locale]/admin/review">;
 
-const LOCAL = /^(localhost|127\.0\.0\.1|\[::1\])(:\d+)?$/;
 
 export async function generateMetadata(): Promise<Metadata> {
   const t = await getTranslations("Admin");
@@ -73,8 +71,12 @@ async function Body({
   clType?: string;
 }) {
   await connection();
-  const host = (await headers()).get("host") ?? "";
-  if (!adminReviewEnabled() || !LOCAL.test(host)) notFound();
+  const access = await reviewAccess();
+  if (!access.ok) {
+    if (access.reason === "login")
+      redirect(`/${await getLocale()}/login?next=${encodeURIComponent(`/${await getLocale()}/admin/review`)}`);
+    notFound();
+  }
 
   const [t, ts, locale, queue] = await Promise.all([
     getTranslations("Admin"),
@@ -484,7 +486,7 @@ async function Page({ searchParams }: { searchParams: Props["searchParams"] }) {
   );
 }
 
-/** Lawyer review of editorial answers (step 12.3). Local prototype only: ADMIN_REVIEW=1. */
+/** Lawyer review of editorial answers (step 12.3). Editors and admins only (lib/auth/review-access.ts). */
 export default function AdminReviewPage(props: Props) {
   return (
     <Suspense fallback={<ActListSkeleton />}>

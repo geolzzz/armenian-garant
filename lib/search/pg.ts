@@ -1,6 +1,6 @@
 import "server-only";
 
-import { Pool } from "pg";
+import { db } from "@/lib/db";
 import type { ActSummary, Lang } from "@/lib/data/types";
 import { terms } from "./normalize";
 import { normAnchor, normalizeActNumber, type Citation } from "./citation";
@@ -24,15 +24,6 @@ import {
  * language of the query). Only current editions are searched.
  */
 
-let pool: Pool | null = null;
-function db(): Pool {
-  pool ??= new Pool({
-    connectionString: process.env.DATABASE_URL,
-    max: Number(process.env.DATABASE_POOL_MAX ?? 10),
-    idleTimeoutMillis: 30_000,
-  });
-  return pool;
-}
 
 const CANDIDATES = 600; // ranked hits read per query; groups and snippets come from them
 const LAW_TYPES = ["constitution", "code", "law"];

@@ -15,6 +15,7 @@ import SiteFooter from "@/components/SiteFooter";
 import SiteHeader from "@/components/SiteHeader";
 import ThemeScript from "@/components/ThemeScript";
 import HelpButton from "@/components/HelpButton";
+import AccountSync from "@/components/account/AccountSync";
 import SelectionTranslateGate from "@/components/translate/SelectionTranslateGate";
 import { routing } from "@/i18n/routing";
 import "../globals.css";
@@ -94,6 +95,7 @@ export default async function LocaleLayout({
           </main>
           <SiteFooter />
           <HelpButton />
+          <AccountSync />
           <Suspense fallback={null}>
             <SelectionTranslateGate />
           </Suspense>

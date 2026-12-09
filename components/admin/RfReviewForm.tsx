@@ -3,6 +3,7 @@
 import { useTranslations } from "next-intl";
 import { useRouter } from "next/navigation";
 import { useEffect, useState } from "react";
+import { useAccount } from "@/lib/client/account";
 import Button from "@/components/ui/Button";
 import { Field, Input } from "@/components/ui/Field";
 
@@ -24,6 +25,12 @@ export default function RfReviewForm({
   const t = useTranslations("AdminRf");
   const router = useRouter();
   const [name, setName] = useState("");
+  // with accounts the decision is recorded under the editor's address
+  const account = useAccount();
+  useEffect(() => {
+    // eslint-disable-next-line react-hooks/set-state-in-effect -- the account is known only in the browser
+    if (account.user) setName(account.user.email);
+  }, [account.user]);
   const [comment, setComment] = useState("");
   const [keep, setKeep] = useState<string[]>(kept);
   const [busy, setBusy] = useState(false);
@@ -101,6 +108,7 @@ export default function RfReviewForm({
         <Input
           id="rfr-name"
           value={name}
+          readOnly={Boolean(account.user)}
           onChange={(e) => setName(e.target.value)}
           autoComplete="name"
         />

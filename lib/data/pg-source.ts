@@ -1,6 +1,6 @@
 import "server-only";
 
-import { Pool } from "pg";
+import { db } from "@/lib/db";
 import { applyRfEdits } from "../compare/edits";
 import { addressWithin, formatAddress, parseAddress } from "./address";
 import { fileSource, readRfEdits } from "./file-source";
@@ -34,15 +34,6 @@ import type {
  * this.getAct() read the act from the database too.
  */
 
-let pool: Pool | null = null;
-function db(): Pool {
-  pool ??= new Pool({
-    connectionString: process.env.DATABASE_URL,
-    max: Number(process.env.DATABASE_POOL_MAX ?? 10),
-    idleTimeoutMillis: 30_000,
-  });
-  return pool;
-}
 
 const LANGS: Lang[] = ["hy", "ru", "en"];
 const DECISION_ID = /^(cass|cc)-\d{1,6}$/;

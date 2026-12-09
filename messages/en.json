@@ -608,7 +608,8 @@
     "remove": "Remove",
     "clear": "Clear the list",
     "clearConfirm": "Clear the list?",
-    "privacy": "The journal is kept only in this browser and is not sent to the server."
+    "privacy": "The journal is kept only in this browser and is not sent to the server.",
+    "privacyAccount": "The journal is kept in your account and opens on your other devices."
   },
   "Changes": {
     "title": "Changes in legislation",
@@ -1165,5 +1166,33 @@
     "saved_approve": "Approved.",
     "saved_reject": "Rejected.",
     "saveFailed": "Could not save. Try again."
+  },
+  "Account": {
+    "login": "Log in",
+    "logout": "Log out",
+    "account": "Account",
+    "loginTitle": "Log in",
+    "loginLead": "Enter your e-mail and we will send you a login link. No password needed.",
+    "emailLabel": "E-mail",
+    "send": "Send link",
+    "sent": "Check {email}: the login link is valid for {minutes} minutes. If there is no message, look in the spam folder.",
+    "errorEmail": "Check the e-mail address.",
+    "errorLimit": "Too many attempts. Try again in a few minutes.",
+    "errorFailed": "The link could not be sent. Try again later.",
+    "unavailable": "Login is not enabled on this server yet.",
+    "verifyTitle": "Log in to the site",
+    "verifyLead": "Press the button to log in.",
+    "verifyButton": "Log in",
+    "verifyExpired": "The link has expired or was already used. Get a new one.",
+    "verifyAgain": "Get a new link",
+    "signedInAs": "You are logged in as {email}.",
+    "roleUser": "User",
+    "roleEditor": "Editor",
+    "roleAdmin": "Administrator",
+    "review": "Review of editorial answers",
+    "syncFailed": "Changes were not saved to the account — for now they are only in this browser.",
+    "syncedNote": "Once you log in, bookmarks, the work journal, follows and marks in documents are kept in the account and open on any device. Documents uploaded for checking stay in the browser only.",
+    "mailSubject": "Your login link",
+    "mailBody": "To log in to the site, open the link. It is valid for {minutes} minutes and works once. If you did not ask to log in, just delete this message."
   }
 }

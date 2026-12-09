@@ -3,6 +3,7 @@
 import { useTranslations } from "next-intl";
 import { useRouter } from "next/navigation";
 import { useEffect, useState } from "react";
+import { useAccount } from "@/lib/client/account";
 import { isReviewStatus, type ReviewStatus } from "@/components/badges";
 import Button from "@/components/ui/Button";
 import { Field, Input, Select } from "@/components/ui/Field";
@@ -34,6 +35,12 @@ export default function ReviewForm({
   const ts = useTranslations("Status");
   const router = useRouter();
   const [name, setName] = useState("");
+  // with accounts the decision is recorded under the editor's address
+  const account = useAccount();
+  useEffect(() => {
+    // eslint-disable-next-line react-hooks/set-state-in-effect -- the account is known only in the browser
+    if (account.user) setName(account.user.email);
+  }, [account.user]);
   const [comment, setComment] = useState("");
   const [lang, setLang] = useState<Lang>(locale);
   const [editShort, setEditShort] = useState(short[locale] ?? "");
@@ -109,6 +116,7 @@ export default function ReviewForm({
         <Input
           id="rv-name"
           value={name}
+          readOnly={Boolean(account.user)}
           autoComplete="name"
           onChange={(e) => setName(e.target.value)}
         />
