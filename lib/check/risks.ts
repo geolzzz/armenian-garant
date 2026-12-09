@@ -65,7 +65,7 @@ export async function detectType(
   const list = types
     .map((c) => `- ${c.type}: ${c.title.en} (${c.title.ru})`)
     .join("\n");
-  for (const t of readyTargets()) {
+  for (const t of readyTargets("risks")) {
     try {
       const res = await llm(t).json({
         system: RISK_DETECT_SYSTEM,
@@ -414,7 +414,7 @@ async function walkRules(
   signal?: AbortSignal,
 ): Promise<RiskWalk | null> {
   if (!rules.length) return null;
-  for (const t of readyTargets()) {
+  for (const t of readyTargets("risks")) {
     try {
       const res = await llm(t).json({
         system: RISK_WALK_SYSTEM,
@@ -471,7 +471,7 @@ async function callModel(
   lang: Lang,
   signal?: AbortSignal,
 ): Promise<RiskModel | null> {
-  for (const t of readyTargets()) {
+  for (const t of readyTargets("risks")) {
     try {
       for (let attempt = 0; attempt < 2; attempt++) {
         const res = await llm(t).json({

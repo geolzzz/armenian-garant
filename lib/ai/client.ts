@@ -136,9 +136,14 @@ function modelEntries(raw: string): ModelEntry[] {
     });
 }
 
-/** The models to try, in order. Entries with an unknown endpoint are skipped (and logged). */
-export function aiTargets(): Target[] {
-  const list = modelEntries(process.env.AI_MODELS ?? "");
+/**
+ * The models to try, in order. Entries with an unknown endpoint are skipped (and logged).
+ * A feature may have its own chain, AI_MODELS_<FEATURE> (e.g. AI_MODELS_RISKS), in the same
+ * format; without it the feature uses AI_MODELS.
+ */
+export function aiTargets(feature?: string): Target[] {
+  const own = feature ? process.env[`AI_MODELS_${feature.toUpperCase()}`]?.trim() : "";
+  const list = modelEntries(own || process.env.AI_MODELS || "");
   if (!list.length) return [defaultTarget()];
   const out: Target[] = [];
   for (const { endpoint: name, model, extra } of list) {
@@ -165,8 +170,8 @@ export function aiTargets(): Target[] {
 }
 
 /** Models that have a key, in the configured order. */
-function keyedTargets(): Target[] {
-  return aiTargets().filter((t) => Boolean(t.apiKey));
+function keyedTargets(feature?: string): Target[] {
+  return aiTargets(feature).filter((t) => Boolean(t.apiKey));
 }
 
 /** Models that timed out, dropped the connection or failed on their side: label -> until (ms). */
@@ -187,8 +192,8 @@ export function markUp(label: string): void {
  * Models that have a key, in the configured order, except that a model which failed in the last
  * few minutes goes last: it stays a last resort and is not skipped.
  */
-export function readyTargets(): Target[] {
-  const ready = keyedTargets();
+export function readyTargets(feature?: string): Target[] {
+  const ready = keyedTargets(feature);
   // no clock read unless a model failed: pages call this while they are prerendered
   if (!downUntil.size) return ready;
   const now = Date.now();

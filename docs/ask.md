@@ -59,6 +59,10 @@ AI_MODELS="nvidia:nvidia/nemotron-3-ultra-550b-a55b, gemini:gemini-2.5-flash"
 | `anthropic` | `https://api.anthropic.com` | `AI_API_KEY` |
 | `default` | `AI_BASE_URL` / `AI_PROVIDER` | `AI_API_KEY` |
 
+Своя цепочка для отдельной функции: `AI_MODELS_<ФУНКЦИЯ>` в том же формате, иначе берётся
+`AI_MODELS`. Сейчас так настраивается анализ рисков договора (`AI_MODELS_RISKS`): на нём Super
+пропускает часть дефектов, лучше GLM-5.3-flash, когда он доступен.
+
 Если модели нужны свои поля запроса, `AI_MODELS` задаётся JSON-массивом:
 `[{"endpoint":"nvidia","model":"…","extra":{"chat_template_kwargs":{"enable_thinking":false}}}]`.
 
