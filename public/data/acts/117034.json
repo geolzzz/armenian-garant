@@ -1,0 +1,66 @@
+{
+ "arlis_id": 117034,
+ "lang": "en",
+ "original_id": 229131,
+ "translations": {
+  "hy": 98338,
+  "ru": 114851
+ },
+ "translation_official": null,
+ "number": "HO-49-N",
+ "type": "law",
+ "type_raw": "Law",
+ "title": "LAW OF THE REPUBLIC OF ARMENIA ON PROTECTION OF PERSONAL DATA",
+ "status": "active",
+ "status_raw": "Active",
+ "dates": {
+  "adopted": "2015-05-18",
+  "signed": "2015-06-13",
+  "ratified": null,
+  "in_force": "2015-07-01",
+  "lost_force": null
+ },
+ "doc_kind": "original",
+ "official_publication": false,
+ "base_id": 98338,
+ "latest_in_source": true,
+ "organs": {
+  "enacted_by": "National Assembly",
+  "signed_by": "President of the Republic of Armenia",
+  "ratified_by": null,
+  "place": "Yerevan"
+ },
+ "publication": null,
+ "special_note": null,
+ "source_url": "https://www.arlis.am/en/acts/117034",
+ "pdf_url": "https://pdf.arlis.am/117034",
+ "files": [
+  {
+   "url": "https://www.arlis.am/Annexes/4/Law_Personal_data_protection_EN.pdf",
+   "title": "ON PROTECTION OF PERSONAL DATA"
+  }
+ ],
+ "data_source": "opendata.am arlis-db dump (2023-04-14)",
+ "fetched_at": "2023-04-14T09:49:11Z",
+ "preamble": [],
+ "structure": [],
+ "parts": [],
+ "annexes": [],
+ "editions": [],
+ "relations": {
+  "amended_by": [],
+  "amends": [],
+  "related": [],
+  "precedents": [],
+  "clarifications": [],
+  "unconstitutional": []
+ },
+ "translation_of": 98338,
+ "translation_outdated": true,
+ "source_header": [
+  "REPUBLIC OF ARMENIA",
+  "LAW",
+  "Adopted on 18 May 2015",
+  "ON PROTECTION OF PERSONAL DATA"
+ ]
+}

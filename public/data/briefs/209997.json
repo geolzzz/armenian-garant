@@ -1,0 +1,78 @@
+{
+ "act_id": 209997,
+ "model": "z-ai/glm-5.3-flash",
+ "generated_at": "2026-12-03T22:51:50Z",
+ "source_fetched_at": "2026-12-03T14:36:05Z",
+ "status": "auto_verified",
+ "summary": {
+  "hy": "Օրենքը կարգավորում է վարկային կազմակերպությունների՝ այդ թվում վարկային միությունների, խնայողական միությունների, լիզինգային և ֆակտորինգային կազմակերպությունների լիցենզավորման, գործունեության կարգավորման և վերահսկողության կարգը, ինչպես նաև բանկերի գործունեության տեսակի փոփոխման կարգը։ Սահմանում է վարկային կազմակերպության և նրա գործունեության տեսակների բնորոշումները, տիպերի (խմբերի) դասակարգումը։ Կարգավորում է պետական գրանցումը, լիցենզիան, կանոնադրական կապիտալը, կառավարման մարմինները, նշանակալից մասնակցությունը և տնտեսական նորմատիվները։ Վերահսկողությունն իրականացնում է ՀՀ կենտրոնական բանկը։ Օրենքը չի տարածվում բանկերի, ապահովագրական ընկերությունների և այլ ֆինանսական կազմակերպությունների վրա, որոնք կարգավորվում են այլ օրենքներով։",
+  "ru": "Закон регулирует порядок лицензирования, регулирования деятельности и надзора за кредитными организациями, включая кредитные союзы, сберегательные союзы, лизинговые и факторинговые организации, а также порядок изменения вида деятельности банков. Определяет понятия кредитной организации и видов её деятельности, классификацию по типам (группам). Урегулированы государственная регистрация, лицензия, уставный капитал, органы управления, значительное участие и экономические нормативы. Надзор осуществляет Центральный банк РА. Закон не распространяется на банки, страховые компании и иные финансовые организации, регулируемые другими законами.",
+  "en": "The law regulates the licensing, regulation and supervision of credit organizations, including credit unions, savings unions, leasing and factoring organizations, as well as the procedure for changing the type of activity of banks. It defines the concepts of a credit organization and its types of activity and classifies them into types (groups). It covers state registration, licensing, charter capital, governance bodies, significant participation and economic norms. Supervision is carried out by the Central Bank of the RA. The law does not apply to banks, insurance companies and other financial organizations regulated by other laws."
+ },
+ "key_articles": [
+  {
+   "article": "1",
+   "why": {
+    "hy": "",
+    "ru": "",
+    "en": ""
+   }
+  },
+  {
+   "article": "3",
+   "why": {
+    "hy": "",
+    "ru": "",
+    "en": ""
+   }
+  },
+  {
+   "article": "5",
+   "why": {
+    "hy": "",
+    "ru": "",
+    "en": ""
+   }
+  },
+  {
+   "article": "5.1",
+   "why": {
+    "hy": "",
+    "ru": "",
+    "en": ""
+   }
+  },
+  {
+   "article": "8",
+   "why": {
+    "hy": "",
+    "ru": "",
+    "en": ""
+   }
+  },
+  {
+   "article": "10",
+   "why": {
+    "hy": "",
+    "ru": "",
+    "en": ""
+   }
+  },
+  {
+   "article": "12",
+   "why": {
+    "hy": "",
+    "ru": "",
+    "en": ""
+   }
+  },
+  {
+   "article": "19",
+   "why": {
+    "hy": "",
+    "ru": "",
+    "en": ""
+   }
+  }
+ ]
+}

@@ -1,0 +1,31 @@
+{
+ "id": "which-court-handles-my-case-how-do-i-determine-jurisdiction",
+ "tree_path": [
+  "court",
+  "jurisdiction-specialized-courts"
+ ],
+ "related": [
+  "what-is-the-role-of-the-court-of-cassation-and-which-decisio",
+  "what-cases-do-administrative-courts-hear-and-when-can-i-appl"
+ ],
+ "question": {
+  "hy": "Ո՞ր դատարանն է իմ գործը քննում՝ ինչպե՞ս իմանալ իմ տարածքային դատարանը",
+  "ru": "Какой суд рассматривает моё дело — как определить подсудность?",
+  "en": "Which court handles my case — how do I determine jurisdiction?"
+ },
+ "topic": "court",
+ "score": 70,
+ "short_answer": null,
+ "full_answer": null,
+ "steps": [],
+ "norms": [],
+ "practice": [],
+ "caveats": [],
+ "as_of": "2026-12-05",
+ "status": "needs_fix",
+ "fix_reasons": [
+  "no norms found in the base for this question"
+ ],
+ "generated_by": "nvidia/nemotron-3-ultra-550b-a55b",
+ "reviewed_by": null
+}

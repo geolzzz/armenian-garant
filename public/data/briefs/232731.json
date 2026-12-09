@@ -1,0 +1,78 @@
+{
+ "act_id": 232731,
+ "model": "z-ai/glm-5.3-flash",
+ "generated_at": "2026-12-03T23:01:41Z",
+ "source_fetched_at": "2026-12-03T14:36:23Z",
+ "status": "auto_verified",
+ "summary": {
+  "hy": "Օրենքը սահմանում է ՀՀ-ում գույքի նկատմամբ իրավունքների և սահմանափակումների պետական գրանցման, ինչպես նաև գույքի և դրա նկատմամբ իրավունքների վերաբերյալ տեղեկատվության տրամադրման իրավական հիմքերը: Կարգավորվում են անշարժ գույքի պետական միասնական կադաստրի վարումը, գրանցման համակարգը և լիազոր մարմինը (անշարժ գույքի պետական ռեգիստրը), գրանցման վարույթը, տեղեկատվության տրամադրումը, ինչպես նաև պայմանագրերի կողմերի ստորագրությունների իսկության ճանաչումը: Առանձին դրույթներ վերաբերում են հիփոթեքի, կառուցվող և ավարտված շինությունների, բազմաբնակարան շենքերի ընդհանուր գույքի, ամուսինների ընդհանուր սեփականության գրանցման առանձնահատկություններին: Օրենքը նաև կարգավորում է շարժական գույքի կադաստրի վարումը և շարժական գույքի գրավի ու լիզինգի պայմանագրով վարձակալության իրավունքի գրանցումը, ինչպես նաև գրանցման և տեղեկատվության ծառայությունների վճարովիությունն ու ժամկետները: Վերաբերում է գույքի նկատմամբ իրավունքներ ձեռք բերող անձանց, գրանցում իրականացնող մարմնին և համակարգի պաշտոնատար անձանց:",
+  "ru": "Закон определяет правовые основы государственной регистрации прав на имущество и ограничений прав, а также предоставления информации об имуществе и правах на него в РА. Регулируются ведение единого государственного кадастра недвижимого имущества, система регистрации и уполномоченный орган (государственный регистр недвижимости), процедура регистрации, предоставление информации, а также признание подлинности подписей сторон договоров. Отдельные положения касаются особенностей регистрации ипотеки, строящихся и завершённых строений, общего имущества собственников многоквартирных домов, общей собственности супругов. Закон также регулирует ведение кадастра движимого имущества и регистрацию права залога движимого имущества и права аренды по договору лизинга, а также платность и сроки услуг по регистрации и предоставлению информации. Он касается лиц, приобретающих права на имущество, регистрирующего органа и должностных лиц системы.",
+  "en": "The law establishes the legal grounds for state registration of rights to property and restrictions on rights, as well as the provision of information on property and rights thereto, in the RA. It regulates the maintenance of the unified state cadastre of immovable property, the registration system and the authorized body (the state register of immovable property), the registration procedure, provision of information, and recognition of the authenticity of signatures of contract parties. Separate provisions address the specifics of registering mortgages, buildings under construction and completed buildings, common property of owners of apartment buildings, and spouses' joint ownership. The law also regulates the maintenance of the movable property cadastre and registration of the right of pledge over movable property and the right of lease under a leasing agreement, as well as the paid nature and time limits of registration and information services. It concerns persons acquiring rights to property, the registering body, and officials of the system."
+ },
+ "key_articles": [
+  {
+   "article": "1",
+   "why": {
+    "hy": "Օրենքի գործողության ոլորտը և այլ օրենքների հետ կապը",
+    "ru": "Сфера действия закона и его соотношение с другими законами",
+    "en": "Scope of the law and its relation to other laws"
+   }
+  },
+  {
+   "article": "8",
+   "why": {
+    "hy": "Պետական գրանցման հիմքերը",
+    "ru": "Основания государственной регистрации",
+    "en": "Grounds for state registration"
+   }
+  },
+  {
+   "article": "18",
+   "why": {
+    "hy": "Օրենքի հիման վրա ծագող և առանց գրանցման ուժ ունեցող իրավունքները",
+    "ru": "Права, возникающие в силу закона и действующие без регистрации",
+    "en": "Rights arising by law and effective without registration"
+   }
+  },
+  {
+   "article": "24",
+   "why": {
+    "hy": "Գրանցման վարույթի հարուցումը",
+    "ru": "Возбуждение процедуры регистрации",
+    "en": "Initiation of the registration procedure"
+   }
+  },
+  {
+   "article": "30",
+   "why": {
+    "hy": "Գրանցման մերժման հիմքերը և կարգը",
+    "ru": "Основания и порядок отказа в регистрации",
+    "en": "Grounds and procedure for refusal of registration"
+   }
+  },
+  {
+   "article": "39",
+   "why": {
+    "hy": "Հիփոթեքի գրանցման առանձնահատկությունները",
+    "ru": "Особенности регистрации ипотеки",
+    "en": "Specifics of mortgage registration"
+   }
+  },
+  {
+   "article": "48",
+   "why": {
+    "hy": "Ստորագրությունների իսկության ճանաչման կարգը",
+    "ru": "Порядок признания подлинности подписей",
+    "en": "Procedure for recognizing authenticity of signatures"
+   }
+  },
+  {
+   "article": "74",
+   "why": {
+    "hy": "Գրանցման և տեղեկատվության ժամկետները",
+    "ru": "Сроки регистрации и предоставления информации",
+    "en": "Time limits for registration and information"
+   }
+  }
+ ]
+}

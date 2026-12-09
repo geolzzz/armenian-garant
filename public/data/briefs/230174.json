@@ -1,0 +1,78 @@
+{
+ "act_id": 230174,
+ "model": "z-ai/glm-5.3-flash",
+ "generated_at": "2026-12-03T22:59:32Z",
+ "source_fetched_at": "2026-12-03T14:35:21Z",
+ "status": "auto_verified",
+ "summary": {
+  "hy": "ՀՀ ընդերքի մասին օրենսգիրքը սահմանում է ՀՀ տարածքում ընդերքօգտագործման սկզբունքներն ու կարգը, այդ թվում՝ ընդերքօգտագործման թափոնների կառավարման և վերամշակման, բնության և շրջակա միջավայրի պաշտպանության, աշխատանքների անվտանգության և պետության ու անձանց իրավունքների պաշտպանության հարաբերությունները։ Կարգավորվում են ընդերքօգտագործման իրավունքի տրամադրումը (մրցութային կարգով ներառյալ), լեռնահատկացումը, երկրաբանական ուսումնասիրությունները, օգտակար հանածոյի արդյունահանման թույլտվություններն ու պայմանագրերը, վճարները և պետական վերահսկողությունը։ Նավթի և բնական գազի, ռադիոակտիվ հումքի, ստորերկրյա քաղցրահամ ջրերի և քաղաքաշինության ոլորտի ընդերքօգտագործումը կարգավորվում է առանձին օրենքներով։ Օրենսգիրքը վերաբերում է ընդերքօգտագործողներին՝ իրավաբան և ֆիզիկական անձանց, ինչպես նաև լիազոր պետական մարմիններին։",
+  "ru": "Кодекс РА о недрах устанавливает принципы и порядок пользования недрами на территории РА, включая отношения, связанные с управлением и переработкой отходов недропользования, защитой природы и окружающей среды от вредных воздействий, безопасностью работ, а также защитой прав и законных интересов государства и лиц при недропользовании. Регулируются предоставление права недропользования (в том числе на конкурсной основе), горный отвод, геологические исследования, разрешения и договоры на добычу полезных ископаемых, платежи и государственный надзор. Особенности геологического изучения и добычи нефти и природного газа, радиоактивного сырья, подземных пресных вод, а также недропользования в сфере градостроительства определяются отдельными законами. Кодекс касается недропользователей — юридических и физических лиц, а также уполномоченных государственных органов.",
+  "en": "The RA Subsoil Code establishes the principles and procedure for subsoil use in the territory of the RA, including relations concerning the management and processing of subsoil-use waste, protection of nature and the environment from harmful impacts, safety of works, and protection of the rights and legitimate interests of the state and persons during subsoil use. It regulates the granting of subsoil use rights (including through competitive procedures), mining allotments, geological studies, permits and contracts for mineral extraction, payments, and state supervision. Features of geological study and extraction of oil and natural gas, radioactive raw materials, underground fresh water, and subsoil use in urban development are governed by separate laws. The Code applies to subsoil users — legal and physical persons — as well as authorized state bodies."
+ },
+ "key_articles": [
+  {
+   "article": "1",
+   "why": {
+    "hy": "Օրենսգրքի կարգավորման առարկան և բացառությունները",
+    "ru": "Предмет регулирования Кодекса и исключения",
+    "en": "Subject matter of the Code and its exclusions"
+   }
+  },
+  {
+   "article": "19",
+   "why": {
+    "hy": "Ընդերքօգտագործման ձևերը",
+    "ru": "Формы недропользования",
+    "en": "Forms of subsoil use"
+   }
+  },
+  {
+   "article": "20.1",
+   "why": {
+    "hy": "Ընդերքօգտագործման իրավունքի տրամադրումը մրցութային կարգով",
+    "ru": "Предоставление права недропользования на конкурсной основе",
+    "en": "Granting subsoil use rights through competitive procedure"
+   }
+  },
+  {
+   "article": "22",
+   "why": {
+    "hy": "Ընդերքօգտագործման իրավունքի փոխանցումը",
+    "ru": "Передача права недропользования",
+    "en": "Transfer of subsoil use rights"
+   }
+  },
+  {
+   "article": "27",
+   "why": {
+    "hy": "Ընդերքօգտագործման իրավունքի տրամադրման ժամկետները",
+    "ru": "Сроки предоставления права недропользования",
+    "en": "Terms for granting subsoil use rights"
+   }
+  },
+  {
+   "article": "54",
+   "why": {
+    "hy": "Օգտակար հանածոյի արդյունահանման պայմանագրի կնքումը",
+    "ru": "Заключение договора на добычу полезного ископаемого",
+    "en": "Conclusion of a mineral extraction contract"
+   }
+  },
+  {
+   "article": "59",
+   "why": {
+    "hy": "Արդյունահանման իրավունք ստացած անձի իրավունքներն ու պարտականությունները",
+    "ru": "Права и обязанности лица, получившего право добычи",
+    "en": "Rights and obligations of the holder of extraction rights"
+   }
+  },
+  {
+   "article": "61",
+   "why": {
+    "hy": "Ընդերքօգտագործման վճարների տեսակները",
+    "ru": "Виды платежей за недропользование",
+    "en": "Types of subsoil use payments"
+   }
+  }
+ ]
+}

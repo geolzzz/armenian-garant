@@ -1,0 +1,78 @@
+{
+ "act_id": 228532,
+ "model": "z-ai/glm-5.3-flash",
+ "generated_at": "2026-12-03T22:57:34Z",
+ "source_fetched_at": "2026-12-03T14:35:38Z",
+ "status": "auto_verified",
+ "summary": {
+  "hy": "Օրենքը կարգավորում է Կոռուպցիայի կանխարգելման հանձնաժողովի՝ որպես ինքնավար պետական մարմնի կազմավորման և գործունեության կարգը, անկախության երաշխիքները, գործառույթներն ու լիազորությունները։ Սահմանում է Հանձնաժողովի անդամներին ներկայացվող պահանջները, նշանակման կարգը, անհամատեղելիությունը և լիազորությունների դադարման հիմքերը։ Կարգավորում է հայտարարագրերի ստուգումն ու վերլուծությունը, բարեվարքության ուսումնասիրությունները, անհամատեղելիության և շահերի բախման վերաբերյալ վարույթները, ազդարարման վարույթը, ինչպես նաև կուսակցությունների տարեկան հաշվետվությունների ստուգումը։ Օրենքը վերաբերում է Հանձնաժողովին, պետական և տեղական ինքնակառավարման մարմիններին, պաշտոնատար անձանց և քաղաքացիներին՝ որպես դիմումների և ազդարարումների ներկայացնողների։",
+  "ru": "Закон регулирует порядок формирования и деятельности Комиссии по предотвращению коррупции как автономного государственного органа, гарантии её независимости, функции и полномочия. Он устанавливает требования к членам Комиссии, порядок их назначения, несовместимость и основания прекращения полномочий. Закон также регулирует проверку и анализ деклараций, исследования добросовестности, производства по вопросам несовместимости и конфликта интересов, процедуру информирования о коррупции, а также проверку годовых отчётов партий. Закон касается Комиссии, государственных и органов местного самоуправления РА, должностных лиц и граждан как заявителей и информаторов.",
+  "en": "The law regulates the formation and operation of the Corruption Prevention Commission as an autonomous state body, its guarantees of independence, functions and powers. It sets requirements for Commission members, the procedure for their appointment, incompatibility rules and grounds for termination of powers. The law also governs the verification and analysis of declarations, integrity checks, proceedings on incompatibility and conflicts of interest, the whistleblowing procedure, and the verification of political parties' annual reports. It concerns the Commission, state and local self-government bodies of the RA, officials, and citizens as applicants and whistleblowers."
+ },
+ "key_articles": [
+  {
+   "article": "23",
+   "why": {
+    "hy": "Հանձնաժողովի գործառույթների ցանկը",
+    "ru": "Перечень функций Комиссии",
+    "en": "List of Commission functions"
+   }
+  },
+  {
+   "article": "24",
+   "why": {
+    "hy": "Հանձնաժողովի լիազորությունները",
+    "ru": "Полномочия Комиссии",
+    "en": "Powers of the Commission"
+   }
+  },
+  {
+   "article": "25",
+   "why": {
+    "hy": "Հայտարարագրերի ստուգման և վերլուծության կարգը",
+    "ru": "Порядок проверки и анализа деклараций",
+    "en": "Procedure for checking and analysing declarations"
+   }
+  },
+  {
+   "article": "27",
+   "why": {
+    "hy": "Անհամատեղելիության և շահերի բախման վարույթների հարուցման հիմքերը",
+    "ru": "Основания возбуждения производств о несовместимости и конфликте интересов",
+    "en": "Grounds for initiating proceedings on incompatibility and conflicts of interest"
+   }
+  },
+  {
+   "article": "33",
+   "why": {
+    "hy": "Վարույթի արդյունքում ընդունվող եզրակացությունները",
+    "ru": "Заключения, принимаемые по итогам производства",
+    "en": "Conclusions adopted following proceedings"
+   }
+  },
+  {
+   "article": "34",
+   "why": {
+    "hy": "Եզրակացությունների բողոքարկման կարգը",
+    "ru": "Порядок обжалования заключений",
+    "en": "Procedure for appealing conclusions"
+   }
+  },
+  {
+   "article": "41",
+   "why": {
+    "hy": "Ազդարարման վարույթը",
+    "ru": "Процедура информирования (вистлблоуинга)",
+    "en": "Whistleblowing procedure"
+   }
+  },
+  {
+   "article": "40.1",
+   "why": {
+    "hy": "Կուսակցությունների տարեկան հաշվետվությունների ստուգումը",
+    "ru": "Проверка годовых отчётов партий",
+    "en": "Verification of parties' annual reports"
+   }
+  }
+ ]
+}

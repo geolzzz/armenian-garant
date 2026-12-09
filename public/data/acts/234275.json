@@ -1,0 +1,1705 @@
+{
+ "arlis_id": 234275,
+ "lang": "en",
+ "original_id": 230043,
+ "translations": {
+  "hy": 230043
+ },
+ "translation_official": null,
+ "number": "HO-243-N",
+ "type": "law",
+ "type_raw": "Law",
+ "title": "LAW OF THE REPUBLIC OF ARMENIA ON STATE PENSIONS",
+ "status": "active",
+ "status_raw": "Active (01.01.2011-till now)",
+ "edition_valid": {
+  "from": "2011-01-01",
+  "to": null
+ },
+ "dates": {
+  "adopted": null,
+  "signed": "2010-12-30",
+  "ratified": null,
+  "in_force": "2011-01-01",
+  "lost_force": null
+ },
+ "doc_kind": "original",
+ "official_publication": false,
+ "base_id": 64540,
+ "latest_in_source": true,
+ "organs": {
+  "enacted_by": null,
+  "signed_by": null,
+  "ratified_by": null,
+  "place": null
+ },
+ "publication": "Published on a joint site 02.12.2026",
+ "special_note": null,
+ "source_url": "https://www.arlis.am/en/acts/234275",
+ "pdf_url": "https://pdf.arlis.am/234275",
+ "files": [
+  {
+   "url": "https://www.arlis.am/acts/files/367706/890b47c196e9a74d1552a58ebf4f05e18830ecc3e61686bcd12fcdf1da49e7f8",
+   "title": null
+  }
+ ],
+ "data_source": "arlis.am",
+ "fetched_at": "2026-12-03T14:36:30Z",
+ "preamble": [],
+ "structure": [
+  {
+   "kind": "chapter",
+   "number": "1",
+   "title": "GENERAL PROVISIONS",
+   "children": [
+    {
+     "kind": "article",
+     "number": "1",
+     "title": "Pension system of the Republic of Armenia",
+     "parts": [
+      {
+       "number": "1",
+       "text": "The pension system of the Republic of Armenia shall include:\n(1) state pension provision;\n(2) funded component;\n(3) voluntary pension component."
+      },
+      {
+       "number": "2",
+       "text": "Relations pertaining to state pension provision, the mandatory funded pension component and the voluntary funded pension component shall be regulated by the laws of the Republic of Armenia."
+      },
+      {
+       "number": "3",
+       "text": "State pension provision (hereinafter also referred to as “the state pension system”) shall provide persons with a state pension at the expense of the State Budget funds in the cases and manner prescribed by law."
+      },
+      {
+       "number": "4",
+       "text": "The funded component shall provide persons with a funded pension upon reaching the age conferring the right to an old-age labour pension, at the expense of the funded contributions prescribed by law and the income generated from the investment thereof."
+      },
+      {
+       "number": "5",
+       "text": "The voluntary pension component shall provide persons with an additional pension (income) upon reaching the age conferring the right to an old-age labour pension, at the expense of the voluntary pension contributions prescribed by law and the income generated from the investment thereof or insurance contributions."
+      }
+     ],
+     "notes": [
+      "(Article 1 edited, amended by HO-77-N of 21 June 2014)"
+     ]
+    },
+    {
+     "kind": "article",
+     "number": "2",
+     "title": "Subject matter of the Law",
+     "parts": [
+      {
+       "number": "1",
+       "text": "This Law shall regulate relations pertaining to the administration and financing of state pension provision and shall prescribe the types of state pensions, as well as the conditions and procedure for calculating (re-calculating), assigning and paying pensions."
+      },
+      {
+       "number": "2",
+       "text": "Other conditions for state pension provision may be prescribed by the law of the Republic of Armenia for separate groups of citizens."
+      }
+     ]
+    },
+    {
+     "kind": "article",
+     "number": "3",
+     "title": "Legal regulation of state pension provision",
+     "parts": [
+      {
+       "number": "1",
+       "text": "State pension provision relations shall be regulated by the Constitution, international treaties of the Republic of Armenia in the field of pension provision (hereinafter referred to as “an international treaty of the Republic of Armenia”), this Law, other laws and other legal acts."
+      },
+      {
+       "number": "2",
+       "text": "Where an international treaty of the Republic of Armenia provides for norms other than those prescribed by this Law, the norms of the international treaty shall apply."
+      }
+     ],
+     "notes": [
+      "(Article 3 amended by HO-290-N of 23 March 2018, amended, supplemented by HO-113-N of 4 May 2022)"
+     ]
+    },
+    {
+     "kind": "article",
+     "number": "4",
+     "title": "Principles of state pension policy",
+     "parts": [
+      {
+       "number": "1",
+       "text": "The principles of state pension policy shall be:\n(1) ensuring the exercise of the right to a pension, irrespective of nationality, race, sex, language, religion, political or other views, social origin, property or other status;\n(2) ensuring the financial sustainability and development of the state pension system;\n(3) ensuring social solidarity and social justice;\n(4) ensuring a minimum amount of state pension comparable to the minimum consumer budget."
+      }
+     ]
+    },
+    {
+     "kind": "article",
+     "number": "5",
+     "title": "Authorised state administration body in the field of pensions",
+     "parts": [
+      {
+       "number": "1",
+       "text": "The authorised state administration body in the field of pensions (hereinafter also referred to as \"the authorised body\") shall be designated by the Government."
+      }
+     ],
+     "notes": [
+      "(Article 5 amended by HO-290-N of 23 March 2018)"
+     ]
+    },
+    {
+     "kind": "article",
+     "number": "6",
+     "title": "Funds for payment of pensions",
+     "parts": [
+      {
+       "number": "1",
+       "text": "The pensions prescribed by this Law shall be paid from the funds of the State Budget of the Republic of Armenia."
+      }
+     ]
+    },
+    {
+     "kind": "article",
+     "number": "7",
+     "title": "Right to a pension and right to receive a pension",
+     "parts": [
+      {
+       "number": "1",
+       "text": "Where the conditions prescribed by this Law are met, a citizen of the Republic of Armenia, a dual citizen of the Republic of Armenia, a foreign citizen, a stateless person or a person holding the status of refugee shall have the right to a pension, unless otherwise prescribed by this Law or international treaties of the Republic of Armenia.\nA foreign citizen or a stateless person shall have the right to a pension and the right to receive a pension during the period of having the right to reside in the Republic of Armenia and residing therein (being registered at the address of the place of residence in the Republic of Armenia in the State Population Register of the Republic of Armenia). A foreign citizen who does not have the status of refugee in the Republic of Armenia shall have the right to a pension, if he or she does not receive a pension from the State the citizen whereof he or she is.\nA dual citizen of the Republic of Armenia shall have the right to a pension during the period of being registered at the address of the place of residence in the Republic of Armenia in the State Population Register of the Republic of Armenia."
+      },
+      {
+       "number": "2",
+       "text": "A person having the right to a pension under this Law shall have the right to receive a pension, if he or she has applied, as prescribed by law, to the relevant sub-division of the body authorised to assign pension (hereinafter referred to as “the pension-assigning sub-division”), and a pension has been assigned to him or her (hereinafter referred to as “a pensioner”)."
+      },
+      {
+       "number": "3",
+       "text": "A person having the right to different pensions financed from the State Budget shall have the right to receive one pension, at his or her choice."
+      },
+      {
+       "number": "4",
+       "text": "(part repealed by HO-100-N of 19 March 2012)"
+      }
+     ],
+     "notes": [
+      "(Article 7 edited, amended by HO-100-N of 19 March 2012, supplemented by HO-113-N of 4 May 2022, amended by HO-380-N of 22 November 2023)"
+     ]
+    },
+    {
+     "kind": "article",
+     "number": "8",
+     "title": "Types of pensions",
+     "parts": [
+      {
+       "number": "1",
+       "text": "The following types of pensions shall be prescribed by this Law:",
+       "numbered": false
+      },
+      {
+       "number": "1",
+       "text": "labour pensions:\n(1) old-age;\n(2) under preferential conditions;\n(3) long-service;\n(4) disability;\n(5) survivor’s;\n(6) partial;"
+      },
+      {
+       "number": "2",
+       "text": "military pensions:\n(1) long-service;\n(2) disability;\n(3) survivor’s;"
+      },
+      {
+       "number": "3",
+       "text": "(part repealed by HO-156-N of 12 December 2013)"
+      }
+     ],
+     "notes": [
+      "(Article 8 amended by HO-156-N of 12 December 2013)"
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "chapter",
+   "number": "2",
+   "title": "LABOUR PENSIONS",
+   "children": [
+    {
+     "kind": "article",
+     "number": "9",
+     "title": "Conditions and period for assigning old-age labour pension",
+     "parts": [
+      {
+       "number": "1",
+       "text": "An old-age labour pension shall be assigned to a person who has attained the age of 63, where he or she has at least 10 calendar years of employment record. The periods specified in part 2 of Article 29 of this Law shall not be included in the 10 calendar years of employment record prescribed by this part."
+      },
+      {
+       "number": "2",
+       "text": "(part repealed by HO-113-N of 4 May 2022)"
+      },
+      {
+       "number": "3",
+       "text": "An old-age pension shall be assigned one year earlier than the age conferring the right to an old-age labour pension, if the person has at least 35 years of employment record and is not employed."
+      },
+      {
+       "number": "4",
+       "text": "A person having the right to an old-age labour pension may apply for the assignment of a pension at any time, at his or her discretion."
+      },
+      {
+       "number": "5",
+       "text": "An old-age labour pension shall be assigned for life, but not longer than the termination of the right to receive the pension as prescribed by law."
+      }
+     ],
+     "notes": [
+      "(Article 9 supplemented by HO-1-N of 21 December 2015, HO-112-N of 1 July 2019, edited, amended by HO-113-N of 4 May 2022)"
+     ]
+    },
+    {
+     "kind": "article",
+     "number": "10",
+     "title": "Conditions and period for assigning labour pension under preferential conditions",
+     "parts": [
+      {
+       "number": "1",
+       "text": "A pension under preferential conditions shall be assigned to a person who has attained the age of 55:\n(1) if he or she has at least 25 calendar years of employment record, has worked for at least 15 calendar years under particularly harmful, particularly arduous conditions (List No. 1), has worked for at least 7 calendar years and 6 calendar months under particularly harmful, particularly arduous conditions before 1 January 2014, and during that period has performed, throughout the full working day, work entitling him or her to a pension under preferential conditions;\n(2) if he or she has at least 25 calendar years of employment record, at least 15 calendar years of which have been spent working in positions entitling him or her to a pension under preferential conditions (List No. 3), and during that period has performed, throughout the full working day, work entitling him or her to a pension under preferential conditions.\nWomen shall be assigned a pension before attaining the pensionable age prescribed by this part according to the following scale:\nDate of birth | Age | Year of retirement\n1 January 1960-30 June 1960 | 54,5 | 2014\n1 July 1960-31 December 1960 | 55 | 2015"
+      },
+      {
+       "number": "2",
+       "text": "A pension under preferential conditions shall be assigned to a person who has attained the age of 59:\n(1) if he or she has at least 25 calendar years of employment record, has worked for at least 20 calendar years under harmful, arduous conditions (List No. 2), has worked for at least 10 calendar years under harmful, arduous conditions before 1 January 2014, and during that period has performed, throughout the full working day, work entitling him or her to a pension under preferential conditions;\n(2) if he or she has at least 25 calendar years of employment record, at least 20 calendar years of which have been spent working in positions entitling him or her to a pension under preferential conditions (List No. 4), and during that period has performed, throughout the full working day, work entitling him or her to a pension under preferential conditions."
+      },
+      {
+       "number": "3",
+       "text": "A pension under preferential conditions shall be assigned to a person who has attained the age of 45 and has at least 20 calendar years of employment record, suffering from pituitary dwarfism (dwarfism)."
+      },
+      {
+       "number": "4",
+       "text": "A pension under preferential conditions shall be assigned until the person attains the age conferring the right to an old-age labour pension, but not longer than the termination of the right to receive the pension as prescribed by law."
+      },
+      {
+       "number": "5",
+       "text": "Lists No 1 and No 2 of productions, types of jobs, occupations, positions and indicators conferring the right to a pension under preferential conditions, as well as Lists No 3 and No 4 of positions, prescribed by parts 1 and 2 of this Article, shall be approved by the Government."
+      }
+     ],
+     "notes": [
+      "(Article 10 edited, amended by HO-120-N of 11 December 2013, amended by HO-290-N of 23 March 2018, amended, supplemented by HO-113-N of 4 May 2022)"
+     ]
+    },
+    {
+     "kind": "article",
+     "number": "11",
+     "title": "Conditions and period for assigning long-service labour pension",
+     "parts": [
+      {
+       "number": "1",
+       "text": "A long-service labour pension shall be assigned to the following persons of civil aviation:\n(1) members of the flight command, flight instruction and flight personnel, flight operators and flight attendants, if they have attained the age of 45 and have worked for at least 25 calendar years, at least 20 of which constitute long-service record, and in the event of being released from flight duties due to health condition, if they have worked for at least 20 calendar years, at least 15 of which constitute long-service record;\n(2) an employee holding a certificate of air traffic control service controller (dispatcher), if he or she has attained the age of 50 and has worked for at least 25 calendar years, at least 15 calendar years of which he or she has directly performed air traffic control work, and a person released from direct air traffic control work due to health condition, if he or she has attained the age of 50 and has worked for at least 25 calendar years, at least 10 calendar years of which he or she has directly performed air traffic control work;\n(3) an employee of the engineering and technical service, if he or she has attained the age of 55 and has at least 25 calendar years of employment record, at least 20 calendar years of which he or she has performed work conferring the right to a long-service pension."
+      },
+      {
+       "number": "2",
+       "text": "A long-service labour pension shall be assigned until attaining the age conferring the right to an old-age labour pension, but not longer than the termination of the right to receive the pension as prescribed by law."
+      },
+      {
+       "number": "3",
+       "text": "The list of positions conferring the right to a long-service pension prescribed by this Article shall be prescribed by the Government."
+      }
+     ],
+     "notes": [
+      "(Article 11 edited, amended, supplemented by HO-100-N of 19 March 2012, amended by HO-290-N of 23 March 2018, supplemented by HO-113-N of 4 May 2022)"
+     ]
+    },
+    {
+     "kind": "article",
+     "number": "12",
+     "title": "Conditions and period for assigning disability labour pension",
+     "parts": [
+      {
+       "number": "1",
+       "text": "A disability labour pension shall be assigned to a person with a disability by the Commission for Evaluation of Functionality of a Person, provided that, at the time of establishing the disability or applying for the assignment of a pension, the person had the following employment record:\nAge group | Employment record, in calendar years\nup to 23 | 2 years\nfrom 23 to 26 | 3 years\nfrom 26 to 29 | 4 years\nfrom 29 to 32 | 5 years\nfrom 32 to 35 | 6 years\nfrom 35 to 38 | 7 years\nfrom 38 to 41 | 8 years\nfrom 41 to 44 | 9 years\nover 44 | 10 years\nThe periods specified in part 2 of Article 29 of this Law shall not be included in the employment record prescribed by this part."
+      },
+      {
+       "number": "2",
+       "text": "A disability labour pension shall be assigned to a person with a disability resulting from an occupational injury or occupational disease, irrespective of the duration of the employment record."
+      },
+      {
+       "number": "3",
+       "text": "A disability pension shall be assigned for the entire period of disability, but not longer than the termination of the right to receive the pension as prescribed by law."
+      },
+      {
+       "number": "4",
+       "text": "The provisions of this Article shall not extend to persons entitled to receive compensation (being beneficiaries) pursuant to the Law of the Republic of Armenia \"On compensation for damage caused to life or health of military servicepersons while defending the Republic of Armenia\", where such persons have been recognised as persons with disability on the ground of the event of the compensation. Following the termination of payment of the amount of compensation assigned on the ground specified in this part pursuant to the Law of the Republic of Armenia \"On compensation for damage caused to life or health of military servicepersons while defending the Republic of Armenia\", the persons specified to in this part shall acquire the right to the pension prescribed by this Article.\n(Law HO-527-N of 8 December 2022 has a transitional provision)"
+      }
+     ],
+     "notes": [
+      "(Article 12 edited, amended by HO-100-N of 19 March 2012, supplemented by HO-1-N of 21 December 2015, HO-113-N of 4 May 2022, amended by HO-527-N of 8 December 2022)"
+     ]
+    },
+    {
+     "kind": "article",
+     "number": "13",
+     "title": "Conditions and period for assigning survivor's labour pension",
+     "parts": [
+      {
+       "number": "1",
+       "text": "A survivor's labour pension shall be assigned to the following family members of the deceased breadwinner:\n(1) a child under the age of 18;\n(2) a brother, sister, and grandchild under the age of 18, if their parents have a third-degree limitation of the capacity to engage in employment activities;\n(3) a child aged 18 and above with a disability, if the cause of the disability is an illness from childhood, the child was recognised as a person with disability before reaching the age of 18, and has a third-degree limitation of the capacity to engage in employment activities;\n(4) parents, spouse who, as of the date of the breadwinner's death, have reached the age conferring the right to an old-age pension or have been recognised as persons with disability, if they do not work;\n(5) a spouse or a person recognised as a guardian as prescribed by law, irrespective of age, if such person is engaged in the care of a child, brother, sister, or grandchild of the deceased (fallen) breadwinner under the age of 14 who is entitled to a pension under this Article, is registered at the same place of residence (address) with such person according to the data available in the State Population Register of the Republic of Armenia and does not work;\n(5.1) another capable adult member of the family, irrespective of age, if such person is engaged in the care of a child under the age of 14 of the deceased (fallen) breadwinner, who is entitled to a pension under this Article and has lost both parents or the sole parent, is registered at the same place of residence (address) with such child according to the data available in the State Population Register of the Republic of Armenia, and does not work;\n(6) (point repealed by HO-120-N of 11 December 2013)\nA pension in the event of loss of the breadwinner shall be assigned to the persons specified in points 1, 3, and 4 of part 1 of this Article irrespective of whether they were dependent on the deceased breadwinner.\nA pension in the event of loss of the breadwinner shall be assigned to a student enrolled in full-time (daytime) education, in the case of higher education — with a full course load at an educational institution (including a military educational institution) until graduation from the educational institution, but until he or she attains the age of 26.\nA pension in the event of loss of the breadwinner shall be assigned to the persons specified in point 2 of part 1 of this Article if according to the data available in the State Population Register of the Republic of Armenia, as of the date of the breadwinner's death, they were jointly registered with the breadwinner at the same place of residence (address).\nThe person specified in points 5 and 5.1 of this part shall have the right to receive a pension in the event of loss of the breadwinner for the period during which such person is registered at the same place of residence (address) in the State Population Register of the Republic of Armenia with the child, brother, sister, or grandchild of the deceased (fallen) breadwinner under the age of 14."
+      },
+      {
+       "number": "2",
+       "text": "A minor receiving a pension in the event of loss of the breadwinner shall retain such right also in the event of adoption."
+      },
+      {
+       "number": "3",
+       "text": "An adoptive parent shall have the right to a pension in the event of loss of the breadwinner on an equal basis with a biological parent, while an adopted child shall have such right on an equal basis with a biological child. An adopted child receiving a pension in the event of loss of the breadwinner shall, upon the death of the adoptive parent, have the right to choose a pension."
+      },
+      {
+       "number": "4",
+       "text": "A stepfather and stepmother shall have the right to a pension in the event of loss of the breadwinner on an equal basis with a biological father and biological mother, respectively, if they cared for the deceased stepson or stepdaughter for at least 5 years when the latter was a minor.\nA stepson and stepdaughter shall have the right to a pension in the event of loss of the breadwinner on an equal basis with a biological son and biological daughter, respectively."
+      },
+      {
+       "number": "5",
+       "text": "The family members of a person declared dead, specified in this Article, shall also have the right to a pension in the event of loss of the breadwinner. When assigning a pension in the event of loss of the breadwinner to the family members of a person declared dead, the date of death of such person shall be deemed to be the date of death indicated in the civil judgment of the court having entered into legal force, and if the civil judgment of the court does not indicate the date of death of the person, the date of the entry into legal force of the civil judgment of the court declaring the person dead shall be deemed to be the date of death."
+      },
+      {
+       "number": "6",
+       "text": "(part repealed by HO-100-N of 19 March 2012)"
+      },
+      {
+       "number": "6.1",
+       "text": "The family members of a person who has gone missing under the conditions and circumstances arising as a result of military operations, specified in part 1 of this Article, shall also have the right to a pension in the event of loss of the breadwinner, if the missing person has been declared absent by a civil judgment of the court."
+      },
+      {
+       "number": "6.2",
+       "text": "In the case specified in part 6.1 of this Article, the date on which the person went missing shall be deemed to be the date of disappearance indicated in the civil judgment of the court having entered into legal force, and if the civil judgment of the court does not indicate the date on which the person went missing, the date of the entry into legal force of the civil judgment of the court declaring the person absent shall be deemed to be the date on which the person went missing."
+      },
+      {
+       "number": "7",
+       "text": "A survivor's labour pension shall be assigned, if, as of the date of death, the breadwinner had the employment record specified in part 1 of Article 12 of this Law, according to the age groups."
+      },
+      {
+       "number": "8",
+       "text": "In the event of death of a person with disability, a survivor's labour pension shall be assigned to the members of his or her family, if, as of the date on which the breadwinner's disability was established, the breadwinner had the employment record specified in Article 12 of this Law, according to the age groups.\nA labour pension shall be assigned to the family members of a person who died as a result of a work-related injury or occupational disease, entitled to a survivor's pension, irrespective of the duration of the employment record of the deceased person."
+      },
+      {
+       "number": "9",
+       "text": "A survivor's pension shall be assigned for the entire period during which the person is entitled to the pension, but not longer than the termination of the right to receive the pension as prescribed by law."
+      },
+      {
+       "number": "10",
+       "text": "The provisions of this Article shall not extend to persons entitled to compensation (beneficiaries) pursuant to the Law of the Republic of Armenia \"On compensation for damage caused to life or health of military servicepersons while defending the Republic of Armenia\", if the death (killing) of the breadwinner is considered a compensable event. Upon termination of payment of the compensation amount assigned on the ground specified in this part pursuant to the Law of the Republic of Armenia \"On compensation for damage caused to life or health of military servicepersons while defending the Republic of Armenia\", the persons specified in this part shall acquire the right to a pension as prescribed by this Article.\n(Law HO-527-N of 8 December 2022 contains a transitional provision)"
+      }
+     ],
+     "notes": [
+      "(Article 13 edited, supplemented, amended by HO-100-N of 19 March 2012, amended, supplemented by HO-120-N of 11 December 2013, supplemented by HO-1-N of 21 December 2015, amended by HO-217-N of 16 April 2020, supplemented by HO-113-N of 4 May 2022, amended by HO-527-N of 8 December 2022, supplemented by HO-88-N of 4 March 2026, HO-302-N of 11 September 2025)"
+     ]
+    },
+    {
+     "kind": "article",
+     "number": "14",
+     "title": "Conditions and period for assigning partial pension",
+     "parts": [
+      {
+       "number": "1",
+       "text": "A partial pension shall be assigned to:\n(1) certain categories of employees in the fields of education and culture, if they have attained the age of 55 and have at least 25 calendar years of employment record, of which at least 12 calendar years constitute professional employment record;\n(2) certain categories of actors of theatrical and theatre-performance organisations, if they have attained the age of 50 and have at least 25 calendar years of employment record, of which at least 12 calendar years constitute professional employment record;\n(3) the persons specified in points 1 and 2 of this part who, prior to the entry into force of this Law, were registered as prescribed by legislation for the assignment of a partial pension (had at least 12 calendar years of professional employment record) and have attained the age conferring the right to a partial pension prescribed by this Article."
+      },
+      {
+       "number": "2",
+       "text": "The partial pension shall be calculated in proportion to the professional employment record."
+      },
+      {
+       "number": "3",
+       "text": "The periods worked before 1 August 2003 in the professions and positions specified in the list prescribed by the Government shall be recorded in the professional employment record conferring the right to a partial pension."
+      },
+      {
+       "number": "4",
+       "text": "The partial pension shall be assigned until the person attains the age conferring the right to an old-age employment pension, but not longer than the termination of the right to receive the pension as prescribed by law."
+      }
+     ],
+     "notes": [
+      "(Article 14 amended by HO-290-N of 23 March 2018, HO-112-N of 1 July 2019, supplemented by HO-113-N of 4 May 2022)"
+     ]
+    },
+    {
+     "kind": "article",
+     "number": "15",
+     "title": "Procedure for calculating the amount of employment pension",
+     "parts": [
+      {
+       "number": "1",
+       "text": "The amount of employment pension shall be the sum of the basic pension amount and the employment component of the pension.\nThe employment component of the pension shall be the product of the number of years of employment record, the value of one year of employment record, and the pensioner's personal coefficient.\nWhere the employment record is up to (inclusive) 10 years, the employment pension shall be calculated according to the formula P = B + (N x V) x C, and where the employment record exceeds 10 years, according to the formula P = B + (10 x V x (N - 10) x V1) x C, where:\nP is the monthly amount of the pension,\nB is the basic pension amount,\nN is the number of years of employment record,\nV is the value of one year of employment record of up to (inclusive) 10 years,\nV1 is the value of one year of employment record exceeding 10 years,\nC is the pensioner's personal coefficient."
+      },
+      {
+       "number": "2",
+       "text": "The pensioner's personal coefficient shall be defined:\n(1) 0.1 for each year of employment record of up to (inclusive) 10 years;\n(2) 0.01 for each year of employment record of 11 to 40 years (inclusive);\n(3) 0.02 for each year of employment record exceeding 40 years.\nThe pensioner's personal coefficient shall be calculated as follows:\n(a) where the employment record is up to (inclusive) 10 years, according to the formula C = 0.1 x N;\n(b) where the employment record is 11 to 40 years (inclusive), according to the formula C = 1 + 0.01xճ (N - 10);\n(c) where the employment record exceeds 40 years, according to the formula C = 1.3 + 0.02 x (N - 40).\nThe pensioner's personal coefficient may not exceed 2."
+      },
+      {
+       "number": "3",
+       "text": "When calculating the amount of employment pension for persons born on or after 1 January 1974, the employment record shall include the periods up to 1 January 2014 of employment and other activities not prohibited by the legislation of the Republic of Armenia, except for the case of calculating the pensioner's personal coefficient."
+      },
+      {
+       "number": "4",
+       "text": "(part repealed by HO-120-N of 11 December 2013)"
+      },
+      {
+       "number": "5",
+       "text": "The amount of the survivor's labour pension shall be calculated for each family member entitled to such pension as follows: 50 per cent of the employment component of the calculated (presumptive) pension of the deceased breadwinner shall be added to the basic pension amount.\nFor each child under the age of 18 who has lost both parents, the amount of the survivor's labour pension shall be calculated as follows: 50 per cent of the employment component of the calculated (presumptive) pension of each deceased parent shall be added to the five-fold of the basic pension amount.\nFor a child aged 18 to 26 who has lost both parents and is enrolled in full-time (daytime) education in the case of higher education, with a full course load, the amount of the survivor's labour pension shall be calculated as prescribed by the second paragraph of this part."
+      },
+      {
+       "number": "6",
+       "text": "The amount of the employment pension calculated as prescribed by this Article may not be less than the minimum pension amount prescribed by the Government."
+      }
+     ],
+     "notes": [
+      "(Article 15 amended by HO-82-N of 19 June 2013, edited, amended by HO-120-N of 11 December 2013, supplemented by HO-7-N of 28 March 2019, amended by HO-217-N of 16 April 2020, supplemented by HO-302-N of 11 September 2025)"
+     ]
+    },
+    {
+     "kind": "article",
+     "number": "16",
+     "title": "Basic pension amount and value of one year of employment record for calculating the amount of employment pension",
+     "parts": [
+      {
+       "number": "1",
+       "text": "The basic pension amount and the value of one year of employment record for calculating the amount of employment pension shall be prescribed by the Government."
+      },
+      {
+       "number": "2",
+       "text": "The basic pension amount and the value of one year of employment record for calculating the amount of employment pension may not be less than the amounts of the basic pension and the value of one year of employment record previously prescribed."
+      }
+     ],
+     "notes": [
+      "(title amended by HO-197-N of 1 December 2014)",
+      "(Article 16 amended by HO-197-N of 1 December 2014, HO-290-N of 23 March 2018)"
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "chapter",
+   "number": "3",
+   "title": "MILITARY PENSIONS",
+   "children": [
+    {
+     "kind": "article",
+     "number": "17",
+     "title": "Right to a military pension",
+     "parts": [
+      {
+       "number": "1",
+       "text": "The following persons shall have the right to a military pension:\n(1) personnel of the command and non-command (officer, non-commissioned officer, and private) ranks serving in the systems of the Ministry of Defence, the Police, the republican executive bodies for national security, the State Protection Service, and the Rescue Service of the Republic of Armenia, as well as in the systems of the Defence, Police, Rescue Service, and National Security Service of Nagorno-Karabakh (hereinafter also referred to as “the relevant bodies”);\n(2) a conscript called up for training musters and a participant of combat operations for the defence of the Republic of Armenia;\n(3) a penitentiary service officer, probation service officer, and judicial acts compulsory enforcement officer of the Ministry of Justice of the Republic of Armenia, as well as a penitentiary service officer, probation service officer, and judicial acts compulsory enforcement officer of Nagorno-Karabakh."
+      }
+     ],
+     "notes": [
+      "(Article 17 supplemented by HO-617-N of 23 December 2022, HO-380-N of 22 November 2023, HO-426-N of 22 December 2023)"
+     ]
+    },
+    {
+     "kind": "article",
+     "number": "18",
+     "title": "Conditions and period for assigning military pension for long service",
+     "parts": [
+      {
+       "number": "1",
+       "text": "A military pension for long service shall be assigned to a person who has served in the relevant bodies, as well as in the penitentiary, probation, and compulsory enforcement services, in accordance with the procedure and for the periods prescribed by the laws regulating service therein (hereinafter referred to as “the military serviceperson”), who:\n(1) as of the day of dismissal from military service (hereinafter also referred to as “military service”) as prescribed, has at least 20 calendar years of military service record;\n(2) as of the day of dismissal from military service upon reaching the age limit or upon expiry of the contract (where the age limit has been reached), has at least 25 calendar years of employment record, of which at least 12 calendar years and 6 calendar months constitute military service record;\n(3) as of the day of dismissal from military service due to staff reductions or health condition, is at least 45 years old and has at least 25 calendar years of employment record, of which at least 12 calendar years and 6 calendar months constitute military service record."
+      },
+      {
+       "number": "2",
+       "text": "A pension shall be assigned to a military serviceperson upon dismissal from military service as prescribed."
+      },
+      {
+       "number": "3",
+       "text": "A military pension for long service shall be assigned for life, but not longer than the termination of the right to receive the pension as prescribed by law."
+      }
+     ],
+     "notes": [
+      "(Article 18 supplemented by HO-112-N of 1 July 2019, HO-426-N of 22 December 2023)"
+     ]
+    },
+    {
+     "kind": "article",
+     "number": "19",
+     "title": "Procedure for calculating the amount of military pension for long service",
+     "parts": [
+      {
+       "number": "1",
+       "text": "A military pension for long service shall be calculated according to the formula P = B x MPC + MN x MV, where:\nP is the monthly amount of the pension,\nB is the basic pension amount,\nMN is the number of years of military service record,\nMV is the value of one year of military service record,\nMPC is the coefficient prescribed by the Law of the Republic of Armenia “On remuneration for persons holding state positions and state service positions” for the last position held by the military serviceperson (hereinafter referred to as “the military serviceperson’s personal coefficient”)."
+      },
+      {
+       "number": "2",
+       "text": "The basic pension amount and the value of one year of military service record for calculating the amount of military pension shall be prescribed by the Government. The basic pension amount and the value of one year of military service record for calculating the amount of military pension may not be less than the previously prescribed amounts of the basic pension and the value of one year of military service record for calculating the amount of military pension."
+      },
+      {
+       "number": "3",
+       "text": "The amount of a military pension calculated in as prescribed by this Article may not be less than the minimum pension amount prescribed by the Government"
+      }
+     ],
+     "notes": [
+      "(Article 19 amended by HO-202-N of 13 November 2012, edited by HO-121-N of 11 December 2013, HO-197-N of 1 December 2014, amended by HO-290-N of 23 March 2018, supplemented by HO-7-N of 28 March 2019)"
+     ]
+    },
+    {
+     "kind": "article",
+     "number": "20",
+     "title": "Conditions and period for assigning military pension for disability",
+     "parts": [
+      {
+       "number": "1",
+       "text": "A military pension for disability shall be assigned to a military serviceperson recognised as a person with disability by the Commission for Evaluation of Functionality of a Person, if the competent state body has established (determined) a causal link between the disability (disease or injury) and military service during the military service or after the military serviceperson is dismissed from military service as prescribed."
+      },
+      {
+       "number": "2",
+       "text": "A military pension for disability shall be assigned irrespective of the duration of military service."
+      },
+      {
+       "number": "3",
+       "text": "A military pension for disability shall be assigned for the entire period of disability, but not longer than until the termination of the right to receive the pension as prescribed by law."
+      },
+      {
+       "number": "4",
+       "text": "The provisions of this Article shall not extend to persons entitled to compensation (beneficiaries) pursuant to the Law of the Republic of Armenia \"On compensation for damage caused to life or health of military servicepersons while defending the Republic of Armenia\", if they have been recognised as persons with disability on the ground of a compensable event. Upon termination of payment of the compensation amount assigned on the ground specified in this part pursuant to the Law of the Republic of Armenia \"On compensation for damage caused to life or health of military servicepersons while defending the Republic of Armenia\", the persons specified in this part shall acquire the right to the pension prescribed by this Article.\n(Law HO-77-N of 22 January 2020 contains a transitional provision)\n(Law HO-527-N of 8 December 2022 contains a transitional provision)"
+      }
+     ],
+     "notes": [
+      "(Article 20 supplemented by HO-100-N of 19 March 2012, edited by HO-1-N of 21 December 2015, supplemented by HO-247-N of 15 December 2016, amended by HO-77-N of 22 January 2020, supplemented, edited by HO-113-N of 4 May 2022, amended by HO-527-N of 8 December 2022)",
+      "(provision declared as contradicting the Constitution by Decision SDVo-1475 of 12 July 2019 has been brought into compliance with the Constitution by the amendment of Article 1 of Law HO-77-N of 22 January 2020)"
+     ]
+    },
+    {
+     "kind": "article",
+     "number": "21",
+     "title": "Procedure for calculating the amount of military pension for disability",
+     "parts": [
+      {
+       "number": "1",
+       "text": "The amount of the military pension for disability shall be calculated as follows:\n(1) for a person with disability profoundly limited in functioning — in the amount of 70 percent of the military pension for long service calculated for a military serviceperson with 20 years of military service record who, as of the date of dismissal from military service as prescribed, held the same military service position and had the same military rank;\n(2) for a person with disability severely limited in functioning — in the amount of 60 percent of the military pension for long service calculated for a military serviceperson with 20 years of military service record who, as of the date of dismissal from military as prescribed, held the same military service position and had the same military rank;\n(3) for a person with disability moderately limited in functioning — in the amount of 40 percent of the military pension for long service calculated for a military serviceperson with 20 years of military service record who, as of the date of dismissal from military service as prescribed, held the same military service position and had the same military rank."
+      },
+      {
+       "number": "2",
+       "text": "The amount of the military pension for disability of a military serviceperson of the rank and file performing compulsory fixed-term military service (according to the degree of functional limitation), which may not be less than the minimum pension amount, shall be prescribed by the Government."
+      },
+      {
+       "number": "3",
+       "text": "The amount of the military pension for disability calculated as prescribed by part 1 of this Article may not be less than the amount of the military pension for disability of a military serviceperson of the rank and file performing compulsory fixed-term military service."
+      },
+      {
+       "number": "4",
+       "text": "When calculating the military pension for disability of a participant of combat operations for the defence of the Republic of Armenia (where no amount of remuneration has been prescribed for such participant), the personal coefficient of a military serviceperson holding the military rank of “Senior Sergeant” of the rank and file performing contractual service and having 20 years of military service record shall be taken as the basis.\n(Law HO-527-N of 8 December 2022 contains a transitional provision)"
+      }
+     ],
+     "notes": [
+      "(Article 21 amended by HO-202-N of 13 November 2012, edited by HO-121-N of 11 December 2013, amended by HO-290-N of 23 March 2018, HO-7-N of 28 March 2019, supplemented, amended by HO-113-N of 4 May 2022, amended by HO-527-N of 8 December 2022)"
+     ]
+    },
+    {
+     "kind": "article",
+     "number": "22",
+     "title": "Conditions and period for assigning survivor’s military pension",
+     "parts": [
+      {
+       "number": "1",
+       "text": "A survivor’s military pension shall be assigned to the family members of a fallen (deceased) military serviceperson, specified in Article 13 of this Law, irrespective of the cause of the fall (death) of the military serviceperson, the period having elapsed, or the duration of service."
+      },
+      {
+       "number": "2",
+       "text": "The provisions of this Article shall also extend to:\n(1) family members of a military serviceperson who was discharged from military service as prescribed and who died, irrespective of the period having elapsed, where the cause of death is an injury sustained or a disease acquired during military service;\n(2) family members of military servicepersons who went missing while performing their official duties, as well as military servicepersons who have been declared deceased."
+      },
+      {
+       "number": "3",
+       "text": "A survivor’s military pension shall also be assigned to the family members of a former military serviceperson who was discharged from military service as prescribed and acquired the right to pension, but did not apply for the assignment of pension and died within six months after being discharged from military service as prescribed."
+      },
+      {
+       "number": "4",
+       "text": "The provisions of this Article shall not extend to persons entitled to compensation (being beneficiaries) pursuant to the Law of the Republic of Armenia \"On compensation for damage caused to life or health of military servicepersons while defending the Republic of Armenia\", where the fall (death) of the breadwinner is considered a compensable event. After the payment of the compensation amount assigned on the grounds specified in this part pursuant to the Law of the Republic of Armenia \"On compensation for damage caused to life or health of military servicepersons while defending the Republic of Armenia\" is terminated, the persons specified in this part shall acquire the right to the pension prescribed by this Article."
+      },
+      {
+       "number": "5",
+       "text": "A survivor’s military pension shall be assigned for the entire period of having the right to the pension, but not longer than until the termination of the right to receive the pension as prescribed by law.\n(Law HO-527-N of 8 December 2022 contains a transitional provision)"
+      }
+     ],
+     "notes": [
+      "(Article 22 supplemented by HO-247-N of 15 December 2016, edited, supplemented by HO-113-N of 4 May 2022, amended by HO-527-N of 8 December 2022)"
+     ]
+    },
+    {
+     "kind": "article",
+     "number": "23",
+     "title": "Procedure for calculating the amount of survivor’s military pension",
+     "parts": [
+      {
+       "number": "1",
+       "text": "The amount of the survivor’s military pension shall be calculated as follows:\n(1) for each child and each child under the age of 26 enrolled in full-time (daytime) education, in the case of higher education, with a full course load, in respect of the deceased breadwinner:\na. where the deceased breadwinner had 20 or more years of military service record — in the amount of 60 percent of the military pension for long service calculated by the military service record actually completed;\nb. where the deceased breadwinner had less than 20 years of military service record — in the amount of 60 percent of the military pension for long service calculated for a military serviceperson who held the same military service position as the deceased breadwinner held in his or her last military service position, held the same military rank, and had 20 years of military service record;\n(2) for each child who has lost both parents and each child under the age of 26 enrolled in full-time (daytime) education, in the case of higher education, with a full course load, in respect of the deceased breadwinner:\na. where the deceased breadwinner had 20 or more years of military service record — in the amount of 80 percent of the military pension for long service calculated by the military service record actually completed;\nb. where the deceased breadwinner had less than 20 years of military service record — in the amount of 80 percent of the military pension for long service calculated for a military serviceperson who held the same military service position as the deceased breadwinner held in his or her last military service position, held the same military rank, and had 20 years of military service record;\n(3) for each other member of the family specified in Article 13 of this Law, in respect of the deceased breadwinner:\na. where the deceased breadwinner had 20 or more years of military service record — in the amount of 40 percent of the military pension for long service calculated by the military service record actually completed;\nb. where the deceased breadwinner had less than 20 years of military service record — in the amount of 40 percent of the military pension for long service calculated for a military serviceperson who held the same military service position as the deceased breadwinner held in his or her last military service position, held the same military rank, and had 20 years of military service record."
+      },
+      {
+       "number": "2",
+       "text": "The amount of the survivor’s military pension for a family member of a deceased (fallen) military serviceperson of the rank and file performing compulsory fixed-term military service (including a child who has lost both parents and a child enrolled in full-time (daytime) education, in the case of higher education, with a full course load) shall be prescribed by the Government, in an amount not less than the minimum pension."
+      },
+      {
+       "number": "3",
+       "text": "The amount of the survivor’s military pension calculated as prescribed by parts 1 and 2 of this Article may not be less than the amount of the survivor’s military pension for a family member of a deceased (fallen) military serviceperson of the rank and file performing compulsory fixed-term military service."
+      },
+      {
+       "number": "4",
+       "text": "When calculating the amount of the survivor’s military pension for a family member of a participant of combat operations for the defence of the Republic of Armenia (where no amount of remuneration had been prescribed for such participant), the personal coefficient of a military serviceperson holding the military rank of “Senior Sergeant” of the rank and file of contractual service and having 20 years of military service record shall be taken as the basis."
+      },
+      {
+       "number": "5",
+       "text": "The amount of the survivor’s military pension for a child who has lost both parents and a child under the age of 26 enrolled in full-time (daytime) education, in the case of higher education, with a full course load may not be less than the five-fold of the amount of the basic pension prescribed for calculating the amount of the military pension under this Law."
+      }
+     ],
+     "notes": [
+      "(Article 23 supplemented by HO-100-N of 19 March 2012, amended by HO 202-N of 13 November 2012, edited by HO-121-N of 11 December 2013, amended by HO-290-N of 23 March 2018, HO-7-N of 28 March 2019, edited, supplemented, amended by HO-113-N of 4 May 2022, supplemented by HO-302-N of 11 September 2025)"
+     ]
+    },
+    {
+     "kind": "article",
+     "number": "24",
+     "title": "Procedure for determining the monetary satisfaction for calculating the amount of military pension",
+     "parts": [],
+     "notes": [
+      "(Article repealed by HO-121-N of 11 December 2013)"
+     ],
+     "status": "repealed"
+    }
+   ]
+  },
+  {
+   "kind": "chapter",
+   "number": "4",
+   "title": "SOCIAL PENSIONS",
+   "children": [
+    {
+     "kind": "article",
+     "number": "25",
+     "title": "Conditions and period for assigning old-age social pension",
+     "parts": [],
+     "notes": [
+      "(Article repealed by HO-156-N of 12 December 2013)"
+     ],
+     "status": "repealed"
+    },
+    {
+     "kind": "article",
+     "number": "26",
+     "title": "Conditions and period for assigning social disability pension",
+     "parts": [],
+     "notes": [
+      "(Article repealed by HO-156-N of 12 December 2013)"
+     ],
+     "status": "repealed"
+    },
+    {
+     "kind": "article",
+     "number": "27",
+     "title": "Conditions and period for assigning survivor’s social pension",
+     "parts": [],
+     "notes": [
+      "(Article repealed by HO-156-N of 12 December 2013)"
+     ],
+     "status": "repealed"
+    },
+    {
+     "kind": "article",
+     "number": "28",
+     "title": "Procedure for calculating the amount of social pension",
+     "parts": [],
+     "notes": [
+      "(Article repealed by HO-156-N of 12 December 2013)"
+     ],
+     "status": "repealed"
+    }
+   ],
+   "intro": [
+    "(Chapter repealed by HO-156-N of 12 December 2013)"
+   ]
+  },
+  {
+   "kind": "chapter",
+   "number": "5",
+   "title": "PERIODS INCLUDED IN EMPLOYMENT RECORD AND PROCEDURE FOR CALCULATING EMPLOYMENT RECORD",
+   "children": [
+    {
+     "kind": "article",
+     "number": "29",
+     "title": "Periods included in employment record",
+     "parts": [
+      {
+       "number": "1",
+       "text": "When assigning a pension, the following periods shall be included in the employment record:\n(1) periods of public service in the Republic of Armenia, of being in employment relations with employers (performing paid work), of being in employment relations with an international organisation (performing official duties), of receiving income from work performed, services provided under civil-law contracts after 1 January 2013, and of other activities, as well as periods of employment and other activities in the territory of the USSR;\n(2) periods of being an individual entrepreneur, holding office as a notary public, and paying patent tax during the period from 1 January 2018 to 31 December 2019 (patent fee before 1 January 2018), except for periods during which the individual entrepreneur was deemed to be exclusively a micro-entrepreneurship entity (a family entrepreneurship entity before 31 December 2019) or benefited from the tax privileges prescribed by the Law of the Republic of Armenia “On exempting activities carried out in border settlements from taxes” or the Law of the Republic of Armenia “On tax privileges for self-employed persons”;\n(3) the period of military service prescribed by points 1 and 2 of part 1 of Article 31 of this Law (except for the period of study at an educational institution);\n(4) the entire period during which a person with disability, having a third-degree limitation of the ability to engage in work due to an occupational injury or occupational disease, has had such disability, until he or she reaches the age conferring the right to old-age pension;\n(5) periods of employment and other activities, military service acquired in the territory of Nagorno-Karabakh, specified in points 1-4 of this part, as prescribed by the Government."
+      },
+      {
+       "number": "2",
+       "text": "Where the employment record necessary for assigning pension, prescribed by part 1 of Article 9 of this Law for entitlement to old-age employment pension, or in the case of a disability pension — the employment record prescribed by Article 12 of this Law is available, the following periods of other activities preceding the age conferring the right to old-age pension shall also be included in the employment record:\n(1) the period of receiving unemployment allowance;\n(2) the period during which one of the parents (adoptive parents or guardians) has cared for a child with disability until the child reaches the age of 18;\n(2.1) the period during which a person recognised as a guardian has cared for a person with disability profoundly limited in functioning, for a period not exceeding ten years;\n(3) the period during which one of the parents (adoptive parents) has cared for a child until each child reaches the age of 2, for a period not exceeding six years;\n(4) (point repealed by HO-113-N of 4 May 2022)\n(5) the period of co-residing with a spouse who has left for diplomatic service in an entity of the diplomatic service of the Republic of Armenia operating in a foreign state, for a period not exceeding five years;\n(6) the period of full-time (daytime) study at educational institutions, except for general education institutions, for a period not exceeding six years;\n(7) periods during which a person who was subjected to repression or criminal prosecution and was subsequently acquitted as prescribed by law was held under detention, served a sentence in places of confinement or exile, calculated in the three-fold of the actual period, commencing from the age of 14;\n(8) periods calculated as prescribed by point 1 of part 2 and sub-points “d” and “f” of point 3 of part 2 of Article 31 of this Law."
+      },
+      {
+       "number": "3",
+       "text": "Before 1 January 2013, periods of public service in the Republic of Armenia, of being in employment relations with employers (performing paid work), of being an individual entrepreneur, holding office as a notary public, paying a patent fee, or being the owner of agricultural land shall be included in the employment record, if:\n(1) the person was subject to compulsory pension social insurance and received a salary;\n(2) the person was subject to compulsory pension social insurance and paid compulsory social security contributions, and before 1 January 2008 — compulsory social insurance contributions (hereinafter referred to as “social contribution”)."
+      },
+      {
+       "number": "4",
+       "text": "After 1 January 2013, periods of public service in the Republic of Armenia, of being in employment relations with employers (performing paid work), performing work under civil-law contracts (except for performing volunteer work as prescribed by the Law “On volunteer work”), providing services, being an individual entrepreneur, holding office as a notary public, and paying patent tax during the period from 1 January 2018 to 31 December 2019 (patent fee before 1 January 2018) shall be included in the employment record, if according to the data included in the information database prescribed by this Law:\n(1) the person received a salary (income);\n(2) the person paid income tax."
+      },
+      {
+       "number": "4.1",
+       "text": "After 1 January 2018, periods of being an individual entrepreneur or holding office as a notary public in the Republic of Armenia shall be included in the employment record, if according to the data included in the information database prescribed by this Law the person paid profit tax."
+      },
+      {
+       "number": "4.2",
+       "text": "The period of performing volunteer work as prescribed by the Law “On volunteer work” shall not be included in the employment record, irrespective of whether the person received income (financial or property resources, compensation for additional expenses arising from volunteer work, or reimbursement of expenses incurred when performing volunteer work outside the place of residence (city or village)) or paid income tax."
+      },
+      {
+       "number": "5",
+       "text": "Periods of temporary incapacity for work and periods of targeted leave prescribed by the Labour Code of the Republic of Armenia shall be included in the employment record irrespective of whether the person received salary (paid social contribution or income tax or profit tax)."
+      },
+      {
+       "number": "6",
+       "text": "Periods of military service prescribed by points 1 and 2 of part 1 of Article 31 of this Law shall be included in the employment record irrespective of whether the person was subject to compulsory pension social insurance and paid social contribution."
+      },
+      {
+       "number": "7",
+       "text": "Periods of being in employment relations with an international organisation (performing official duties) shall be included in the employment record when assigning a pension, if in the cases prescribed by an international treaty of the Republic of Armenia the pension contribution payable to the State Budget of the Republic of Armenia, prescribed by Annex 1 constituting an integral part of this Law, has been made for the person.\n(Law HO-527-N of 8 December 2022 contains a transitional provision)"
+      }
+     ],
+     "notes": [
+      "(Article 29 supplemented by HO-100-N of 19 March 2012, HO-1-N of 21 December 2015, amended, edited, supplemented by HO-221-N of 16 December 2016, supplemented by HO-218-N of 17 November 2017, amended, edited, supplemented by HO-287-N of 21 December 2017, amended by HO-290-N of 23 March 2018, HO-112-N of 1 July 2019, amended, edited by HO-77-N of 25 June 2019, amended, edited, supplemented by HO-113-N of 4 May 2022, amended by HO-527-N of 8 December 2022, supplemented by HO-216-N of 14 June 2023, HO-380-N of 22 November 2023)",
+      "(The amendment to point 1 of Article 1 of Law HO-77-N of 25 June 2019 may not be implemented in point 1 of part 1 of Article 29 due to the absence of the words specified in the point, which were deleted by Article 3 of the preceding amending Law — HO-112-N of 1 July 2019)"
+     ]
+    },
+    {
+     "kind": "article",
+     "number": "30",
+     "title": "Specifics of calculating employment record",
+     "parts": [
+      {
+       "number": "1",
+       "text": "When assigning an employment pension for long service to members of the flight command, flight instructor, and flight personnel of civil aviation, the following shall be included in the employment record:\n(1) each 20 hours of flight performed on piston-engine aircraft shall be calculated as one month of employment record;\n(2) each 12 hours of flight performed on jet aircraft, helicopters, in special-purpose aviation (sanitary flights, aerial chemical operations, aerial photography, patrolling, atmospheric sounding, and other types of operations), by members of the flight command, flight instructor, and flight personnel serving in positions involving escorting aircraft of other states, as well as each 12 hours of flight performed during studies at higher and secondary education institutions for the training and advanced qualification of aviation flight personnel, shall be calculated as one month of employment record;\n(3) one year of work in the flight personnel of aircraft in emergency-rescue (search-and-rescue) units shall be calculated as one and a half years of employment record;\n(4) one year of service in positions of flight personnel of educational and sports aviation organisations of DOSAAF shall be calculated as one and a half years of employment record, if the flight training plan has been completed, and as two years of employment record, if complex or advanced flight manoeuvres have been performed;\n(5) one year of service of parachutists and rescuers shall be calculated as one and a half years of employment record, if the annual quota for parachuting from piston-engine aircraft, helicopters, airship and aerostats, and for landing from helicopters hovering at a height of not less than ten metres using special lowering devices, has been fulfilled, and as two years of employment record, if the annual quota for parachuting from jet aircraft and helicopters has been fulfilled."
+      },
+      {
+       "number": "2",
+       "text": "The employment record for long service of flight engineers and flight attendants shall be calculated by dividing the actual flight hours by the flight hours specified in points 1 and 2 of part 1 of this Article (20 and 12, respectively)."
+      },
+      {
+       "number": "3",
+       "text": "If the conditions granting the right to the preferential calculation of the periods of service prescribed by points 4 and 5 of part 1 of this Article have not been met, one year of service shall be calculated as one year of employment record."
+      },
+      {
+       "number": "4",
+       "text": "Periods of service in positions of flight command, flight instructor, and flight personnel shall also include periods of employment in positions of flight and flight-test personnel of the armed forces.\nPeriods of service in positions of flight command, flight instructor, and flight personnel shall also be included, as prescribed by this Article, in the period of employment in the air traffic control service.\nPeriods of service in positions of flight command, flight instructor, and flight personnel, and periods of employment in the air traffic control service shall also be included, as prescribed by this Article, in the period of employment in the engineering and technical service.\nEach calendar year worked or served after an employment pension for long service has been assigned shall be calculated as one year of employment service."
+      },
+      {
+       "number": "5",
+       "text": "The employment record conferring the right to pension under preferential conditions under List No. 2 shall also include the period of employment under particularly harmful and particularly arduous conditions conferring the right to pension under preferential conditions under List No. 1."
+      },
+      {
+       "number": "6",
+       "text": "Periods of receiving income from work performed and services provided under civil-law contracts, commencing from 1 January 2013, shall be included in the employment record, where payments have been made in an amount equal to the amount of income tax payable by an employed person receiving minimum monthly salary prescribed by the legislation of the Republic of Armenia. Where income tax has been paid in an amount less than the prescribed amount, the employment record shall be reduced proportionately."
+      },
+      {
+       "number": "7",
+       "text": "When calculating the presumed employment pension of a deceased breadwinner, periods of other activities, as well as the employment record for long service calculated on the basis of flight hours shall also be included in his or her employment record."
+      },
+      {
+       "number": "8",
+       "text": "Periods during which a person was subjected to repression shall be calculated at the three-fold of the actual period in the employment record of a person who became a person with a Group I or Group II disability, commencing from the age of 14, irrespective of whether the employment record of employment service required for assigning a pension is available."
+      },
+      {
+       "number": "9",
+       "text": "The periods included in the employment record on preferential terms, as well as the conditions and procedure for calculating such periods shall be prescribed by the Government."
+      }
+     ],
+     "notes": [
+      "(Article 30 amended, supplemented by HO-100-N of 19 March 2012, supplemented by HO-120-N of 11 December 2013, amended by HO-1-N of 21 December 2015, HO-221-N of 16 December 2016, HO-290-N of 23 March 2018)"
+     ]
+    },
+    {
+     "kind": "article",
+     "number": "31",
+     "title": "Periods included in the military service record and peculiarities of calculating them",
+     "parts": [
+      {
+       "number": "1",
+       "text": "To assign a long-service military pension to military servicepersons, the following shall be included, on a calendar basis, in the military service record required:\n(1) periods of military service in positions of commanding and non-commanding (officer, non-commissioned officer, and rank and file) personnel in the systems of the respective bodies, periods of service as a penitentiary service officer, probation service officer, and compulsory enforcement officer, as well as periods of study at educational institutions of the respective bodies, irrespective of whether the person held a military or special rank;\n(2) periods of military service in the Armed Forces of the USSR, in the systems of the State Security Committee of the USSR and the Ministry of Internal Affairs of the USSR, as well as periods of study at educational institutions thereof, irrespective of whether the person held a military or special rank;\n(3) periods during which military servicepersons who were convicted or subjected to criminal prosecution were held in detention, in places of confinement, or exile, where a judgment of acquittal was rendered in their case or the criminal prosecution was terminated on any of the rehabilitating grounds provided for by the Criminal Procedure Code."
+      },
+      {
+       "number": "2",
+       "text": "Where the employment record of military service required for assigning a long-service military pension is available, the following shall be included in the military service record:\n(1) in three-fold:\na. periods of participation in combat operations as part of the armed forces;\nb. periods of participation in combat operations in the defence of the Republic of Armenia or military service outside the territory of the Republic of Armenia when performing a special combat assignment;\nc. periods of participation of military servicepersons, from 26 April 1986 to 31 December 1987, in operations for eliminating the consequences of the accident at the Chernobyl Nuclear Power Plant;\nd. the period specified in point 3 of part 1 of this Article;\ne. periods of continuous medical treatment of military servicepersons who acquired an illness or sustained an injury while conducting combat operations or performing a special assignment;\nf. periods of military service in the territories of other countries where combat operations took place (except for military servicepersons who were discharged from military service or recalled from such states in connection with acts discrediting the rank of a military serviceperson), as well as periods of continuous medical treatment in medical institutions in those countries in connection with an illness acquired or injury sustained therein;\ng. other periods prescribed by the Government;\n(2) in the two-fold:\na. periods of service of pilots in aviation units of the armed forces, provided that the annual flight quotas have been fulfilled;\nb. period of captivity, provided that the military serviceperson did not voluntarily render himself or herself captive and did not commit a crime against the Republic of Armenia while in captivity;\nc. period from 1 January 1961 to 31 December 1982 during which military specialists (except for pilots) were assigned to countries the armed forces whereof were conducting combat operations or providing military assistance to other countries (irrespective of whether the military servicepersons concerned participated in such combat operations);\nd. period of military service, commencing from 1 January 1976, in high-mountainous areas located at an altitude of 2,500 metres or more above sea level and, commencing from 11 August 1997, at an altitude of 2,000 metres or more above sea level;\nd.1. commencing from 1 January 2016, for military servicepersons of the Armed Forces and other troops of the Republic of Armenia who acquire the right to long-service military pension, periods of performing combat duty on the line of contact with the enemy;\ne. other periods prescribed by the Government;\n(3) in the one-and-a-half-fold:\na. period of service of parachutists, where the annual flight quotas established by the respective bodies have been fulfilled, and period of service of sappers;\nb. period of service of women military servicepersons in special units, according to the list of positions established by the respective bodies;\nc. period of military service in locations where a state of emergency has been declared;\nd. period of military service in the Armed Forces of the Republic of Armenia from 1 February 1992 to 1 May 1994;\ne. period of military service, commencing from 1 April 1973, in mountainous areas located at an altitude of 1,500 metres or more above sea level and, commencing from 30 November 1998, at an altitude of 1,700 to 2,000 metres above sea level;\nf. period of participation of military servicepersons, from 1 January 1988 to 1 December 1990, in operations for eliminating the consequences of the accident at the Chernobyl Nuclear Power Plant;\ng. period of military service in the “A” Unit of the authorised state administration body in the field of national security;\nh. other periods prescribed by the Government;\n(4) one month of other types of activity as one month of military service:\na. the employment record of members of the flight and engineering and technical personnel of the USSR DOSAAF and civil aviation systems prior to joining military service;\nb. period of study at the second and third levels of higher education at higher education institutions of the Republic of Armenia under an order of the Ministry of Defence of the Republic of Armenia, for officers who were called up to the Armed Forces of the Republic of Armenia, received an officer rank, and served in an officer position for at least 5 years;\n(5) one year of other types of activity as 6 months of military service:\na. period of study with a full course load at higher education institutions prior to joining military service, for military servicepersons of the officer personnel called up from the reserve, for a period not exceeding 5 years;\nb. period of study at higher education institutions of the Republic of Armenia under an order of the Ministry of Defence of the Republic of Armenia, for military servicepersons who were called up to the Armed Forces of the Republic of Armenia, received an officer rank, and served in an officer position for at least 5 years."
+      },
+      {
+       "number": "3",
+       "text": "Persons who participated in the defence of the Republic of Armenia shall be granted the status of participant of combat operations as prescribed by the Government."
+      },
+      {
+       "number": "4",
+       "text": "The rules for calculating the military service record shall be prescribed by the Government.\n(Law HO-527-N of 8 December 2022 contains a transitional provision)"
+      }
+     ],
+     "notes": [
+      "(Article 31 supplemented by HO-176-N of 17 December 2015, amended by HO-290-N of 23 March 2018, supplemented by HO-112-N of 1 July 2019, amended by HO-230-N of 9 June 2022, HO-527-N of 8 December 2022, HO 380-N of 22 November 2023, supplemented by HO-426-N of 22 December 2023, amended by HO-302-N of 11 September 2025)"
+     ]
+    },
+    {
+     "kind": "article",
+     "number": "32",
+     "title": "Documents confirming the employment record and procedure for crediting employment record",
+     "parts": [
+      {
+       "number": "1",
+       "text": "For the period preceding 1 January 1992, the main document confirming the employment record shall be the employment record book or another document prescribed by the Government."
+      },
+      {
+       "number": "1.1",
+       "text": "For the period from 1 January 1992 to 1 January 2013, the main documents confirming the employment record shall be:\n(1) the employment record book or another document prescribed by the Government; and\n(2) the document confirming the payment of social contributions or receipt of remuneration, except for cases prescribed by the Government."
+      },
+      {
+       "number": "1.2",
+       "text": "The requisites of documents confirming the payment of social contributions and receipt of remuneration shall be prescribed by the Government."
+      },
+      {
+       "number": "2",
+       "text": "The employment record for the period after 1 January 2013 shall be confirmed on the basis of the data included in the information database prescribed by this Law."
+      },
+      {
+       "number": "3",
+       "text": "In the absence of an employment record book, corresponding records therein, or other documents prescribed by the Government confirming the employment record, the employment record shall be confirmed by an archival statement of information, and in the absence thereof — through judicial procedure.\nWhere necessary, the authorised body shall obtain archival information confirming the employment record from the state archive by means of a request, where the data necessary for making such request have been submitted attached to the application. The list of data necessary for making the request and the procedure for submitting them shall be prescribed by the Government."
+      },
+      {
+       "number": "4",
+       "text": "No more than one year of employment record may be credited for one calendar year, except for the cases prescribed by this Law."
+      },
+      {
+       "number": "5",
+       "text": "Where, as a result of wars, military operations, natural disasters, accidents, catastrophes and other emergencies, it is impossible to obtain documents confirming the employment record, the Government shall establish commissions for determining the employment record, which shall include representatives authorised by the executive power, employers, trade unions or employees."
+      },
+      {
+       "number": "6",
+       "text": "The rules for calculating the employment record, including the employment record acquired in the territory of Nagorno-Karabakh, as well as the employment record entitling a person to labour pension in accordance with an international treaty of the Republic of Armenia shall be prescribed by the Government."
+      }
+     ],
+     "notes": [
+      "(Article 32 supplemented by HO-1-N of 21 December 2015, HO-221-N of 16 December 2016, amended by HO-290-N of 23 March 2018, edited, supplemented by HO-113-N of 4 May 2022, supplemented by HO-380-N of 22 November 2023)"
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "chapter",
+   "number": "6",
+   "title": "ASSIGNMENT AND PAYMENT OF PENSIONS",
+   "children": [
+    {
+     "kind": "article",
+     "number": "33",
+     "title": "Assignment of pension",
+     "parts": [
+      {
+       "number": "1",
+       "text": "A pension shall be assigned by the pension-assigning sub-division on the basis of a written application submitted by the person entitled to a pension or, in the case of a minor or a person under guardianship, by his or her legal representative, namely, parent, adoptive parent or guardian, according to the data available in the State Population Register of the Republic of Armenia on the registered address in the Republic of Armenia of the person entitled to a pension, except for a person studying at a military education institution. The person entitled to a pension or his or her legal representative shall submit the application for assigning pension in person, except for the case specified in part 4.1 of Article 36 of this Law.\nA person entitled to a pension, who has attained the age of 14, may personally submit the application for assigning pension and the necessary documents, except for the case specified in part 4.1 of Article 36 of this Law.\nThe procedure for assigning a survivor's pension to a person studying at a military education institution, assigning a pension to a person profoundly limited in functioning, who is recognised as a person with disability, and assigning a pension to a person receiving treatment in a psychiatric institution shall be prescribed by the Government."
+      },
+      {
+       "number": "2",
+       "text": "The date of applying for assigning pension shall be deemed to be the date of submission of the application to the pension-assigning sub-division. The documents prescribed by law, necessary for assigning a pension shall be attached to the application."
+      },
+      {
+       "number": "3",
+       "text": "If a document confirming the payment of social contributions or receipt of remuneration is not attached to the application, the pension-assigning sub-division shall, as prescribed by the Government, verify the payment of social contributions on the basis of the data contained in the database of the State Pension System."
+      },
+      {
+       "number": "4",
+       "text": "Within ten working days after accepting the application, the pension-assigning sub-division shall, based on the submitted documents and the data contained in the database of the State Pension System, adopt one of the following decisions:\n(1) on assigning a pension;\n(2) on assigning a pension and informing the person of the need to submit an additional document for re-calculating the pension;\n(3) on refusing to assign a pension."
+      },
+      {
+       "number": "5",
+       "text": "In the cases specified in points 1 and 2 of part 4 of this Article, the pension-assigning sub-division shall, as prescribed by the Government, create an electronic pension file."
+      },
+      {
+       "number": "6",
+       "text": "The decision specified in point 2 of part 4 of this Article shall be adopted, where the submitted documents and available information are sufficient for assigning a pension to the person, but there is a period not credited to the employment record."
+      },
+      {
+       "number": "7",
+       "text": "A decision on refusing to assign a pension shall be adopted, where:\n(1) the person is not entitled to a pension;\n(2) according to the data available in the State Population Register of the Republic of Armenia, the person entitled to a pension is not registered at an address of residence in the Republic of Armenia;\n(3) the submitted documents and the data contained in the database of the State Pension System are insufficient for assigning a pension to the person;\n(4) the person is entitled to a pension financed from the State Budget of the Republic of Armenia and prescribed by this Law or other laws."
+      },
+      {
+       "number": "8",
+       "text": "Where the pension-assigning sub-division refuses to assign a pension or adopts a decision on assigning a pension to the person and the need to submit an additional document, it shall duly notify the person who has applied for assignment of the pension thereof within five working days, specifying the reasons for the refusal and the procedure for appealing the decision, and in the case specified in point 4 of part 7 of this Article, also the right of the person to change the type of the pension and the procedure for exercise thereof."
+      },
+      {
+       "number": "9",
+       "text": "The list of bodies authorised to assign pensions, as well as the procedure for applying for assigning pension, assigning (re-calculating) a pension, changing the type of pension, paying a pension, and maintaining a pension file (documents) shall be prescribed by the Government."
+      },
+      {
+       "number": "9.1",
+       "text": "The procedure for applying for assigning pension, assigning (re-calculating) a pension, changing the type of pension, paying a pension, and maintaining a pension file (documents) in accordance with an international treaty of the Republic of Armenia shall be prescribed by the Government."
+      },
+      {
+       "number": "9.2",
+       "text": "The peculiarities of the procedure for applying for assigning pension, assigning (re-calculating) a pension, changing the type of pension, paying a pension, and maintaining a pension file (documents) for a person having the status of refugee shall be prescribed by the Government."
+      },
+      {
+       "number": "10",
+       "text": "The list of documents necessary for assigning a pension shall be prescribed by the Government.\n(Law HO-527-N of 8 December 2022 contains a transitional provision)"
+      }
+     ],
+     "notes": [
+      "(Article 33 edited by HO-100-N of 19 March 2012, supplemented by HO-82-N of 19 June 2013, HO-1-N of 21 December 2015, supplemented, amended by HO-221-N of 16 December 2016, HO-200-N of 15 November 2017, amended by HO-290-N of 23 March 2018, HO-7-N of 28 March 2019, supplemented by HO-113-N of 4 May 2022, amended by HO-527-N of 8 December 2022, supplemented by HO-380-N of 22 November 2023)"
+     ]
+    },
+    {
+     "kind": "article",
+     "number": "34",
+     "title": "Periods for assigning pension",
+     "parts": [
+      {
+       "number": "1",
+       "text": "A pension shall be assigned:\n(1) from the day of acquiring the right to a pension (including attaining the age entitling a person to a pension), where the application for assigning pension has been submitted within three months after that day;\n(2) from the day of being recognised as a person with disability by the Commission for Evaluation of Functionality of Person, where the application for assigning pension has been submitted within three months after that day;\n(3) from the day of death (or, in the case prescribed by this Law, disappearance) of the breadwinner, but no earlier than the day of acquisition of the right to a survivor's pension, where the application for assigning pension has been submitted within six months after the day of the death (or, in the case prescribed by this Law, disappearance) of the breadwinner;\n(4) from the day of discharge from military service, where the military serviceperson discharged from military service as prescribed has applied within six months after that day;\n(5) from the day of termination of the right to receive a pension, where, as of the day of termination of the right to receive a pension, the person is entitled to another type of pension and has submitted an application for assigning such type of pension within six months after the day of termination of his or her right to receive the pension."
+      },
+      {
+       "number": "2",
+       "text": "In case of applying after the periods specified in part 1 of this Article, the pension shall be assigned from the day of application.\n(Law HO-112-N of 1 July 2019 contains a transitional provision)\n(Law HO-527-N of 8 December 2022 contains a transitional provision)"
+      }
+     ],
+     "notes": [
+      "(Article 34 edited, supplemented by HO-100-N of 19 March 2012, HO-112-N of 1 July 2019, amended by HO-527-N of 8 December 2022)"
+     ]
+    },
+    {
+     "kind": "article",
+     "number": "35",
+     "title": "Payment of pensions",
+     "parts": [
+      {
+       "number": "1",
+       "text": "The pension for each month shall be paid during the respective month through the procedure and in the manner prescribed by the Government of the Republic of Armenia."
+      },
+      {
+       "number": "2",
+       "text": "The pension shall be paid through an organisation that has concluded an agreement with the authorised body for providing pension payment services or through another organisation authorised by the Government.\nThe model form of the agreement for providing pension payment services shall be prescribed by the Government."
+      },
+      {
+       "number": "3",
+       "text": "Expenses for payment of pensions shall be covered from the funds earmarked for that purpose in the State Budget."
+      },
+      {
+       "number": "4",
+       "text": "(part repealed by HO-483-N of 17 December 2025)"
+      },
+      {
+       "number": "5",
+       "text": "(part repealed by HO-483-N of 17 December 2025)"
+      },
+      {
+       "number": "6",
+       "text": "A pensioner receiving pension in non-cash form (in the case of a minor pensioner or a pensioner under guardianship — the legal representative of the pensioner, namely, the parent, adoptive parent or guardian) shall, in order to continue the payment of the pension, be obliged to appear at the bank at least once a year and sign a declaration confirming his or her presence in the Republic of Armenia, no later than the last working day of the twelfth month following the month in which he or she last appeared at the bank."
+      },
+      {
+       "number": "6.1",
+       "text": "The presence in the Republic of Armenia of a pensioner receiving pension in non-cash form may also be confirmed by the bank without the appearance of the pensioner at the bank, as prescribed by the Government, or by the pension-assigning sub-division on the basis of any written application relating to the pension submitted personally by the pensioner."
+      },
+      {
+       "number": "6.2",
+       "text": "The amount of pension paid for the months following the month of the death of the pensioner death shall be subject to refund to the State Budget of the Republic of Armenia."
+      },
+      {
+       "number": "7",
+       "text": "Where the degree of limitation of functionality changes, the pension shall be paid in the new amount from the 1st of the month following the month in which such circumstance arose."
+      },
+      {
+       "number": "8",
+       "text": "(part repealed by HO-100-N of 19 March 2012)"
+      },
+      {
+       "number": "9",
+       "text": "The pension shall also be paid on the basis of a power of attorney issued by the pensioner (in the case of a minor pensioner or a pensioner under guardianship — by his or her legal representative, namely, the parent, adoptive parent or guardian) and certified through notarial procedure, where the written application for payment of the pension under the power of attorney and the power of attorney are submitted to the pension-assigning sub-division. A pension shall not be paid under a power of attorney issued by way of re-authorisation."
+      },
+      {
+       "number": "10",
+       "text": "The pension of a pensioner studying at a military education institution, serving a sentence in a penitentiary institution or receiving treatment in a psychiatric institution shall also be paid (the right to receive a pension shall be restored, and payment of the pension shall be resumed) on the basis of a power of attorney certified by the head of the respective institution."
+      },
+      {
+       "number": "11",
+       "text": "A pension may be paid under a power of attorney continuously for a period not exceeding twelve months, starting from the month in which the pension is paid under the power of attorney, but not longer than until the expiry of the power of attorney."
+      },
+      {
+       "number": "12",
+       "text": "After the twelfth month following the month in which the power of attorney was issued, the pension shall not be paid under that power of attorney."
+      },
+      {
+       "number": "13",
+       "text": "Payment of a pension under a power of attorney shall not be resumed, except for the case when the pensioner is serving a sentence in a penitentiary institution or receiving treatment in a psychiatric institution, or studying at a military education institution."
+      },
+      {
+       "number": "14",
+       "text": "Payment of a pension under a power of attorney shall be terminated (the pension shall not be paid under the power of attorney):\n(1) upon expiry of the periods specified in parts 11 and 12 of this Article;\n(2) upon written application by the pensioner."
+      },
+      {
+       "number": "15",
+       "text": "The peculiarities of payment of pension in accordance with an international treaty of the Republic of Armenia shall be prescribed by the Government.\n(Law HO-527-N of 7 December 2022 contains a transitional provision)\n(Law HO-527-N of 8 December 2022 contains a transitional provision)"
+      }
+     ],
+     "notes": [
+      "(Article 35 supplemented, amended, edited by HO-100-N of 19 March 2012, edited, supplemented by HO-82-N of 19 June 2013, edited by HO-120-N of 11 December 2013, amended by HO-156-N of 12 December 2013, supplemented by HO-1-N of 21 December 2015, amended by HO-221-N of 16 December 2016, supplemented by HO-200-N of 15 November 2017, amended by HO-239-N of 6 December 2017, HO-290-N of 23 March 2018, supplemented by HO-109-N of 4 March 2020, edited, supplemented by HO-322-N of 18 June 2020, supplemented by HO-113-N of 4 May 2022, amended, edited, supplemented by HO-504-N of 7 December 2022, amended by HO-527-N of 8 December 2022, edited, amended by HO-483-N of 17 December 2025)"
+     ]
+    },
+    {
+     "kind": "article",
+     "number": "36",
+     "title": "Payment of unpaid pension amounts",
+     "parts": [
+      {
+       "number": "1",
+       "text": "The unpaid pension amount shall be paid together with the pension amount for each subsequent month until terminating the payment of the pension as prescribed by this Law.\nWhere the payment of the pension has been terminated, the unpaid pension amount shall be paid for period in the one year preceding the month in which the application is submitted or the information serving as a ground for resuming the payment of the pension (restoring the right to receive a pension) is received, during which period the person was entitled to receive a pension.\nThe pension amount unpaid due to the death of the pensioner shall be paid in non-cash form for the period in the one year preceding the month of the death of the pensioner during which period the pensioner was entitled to receive a pension. The pension amount unpaid due to the death of the pensioner shall be paid to a minor child of the deceased aged 14 and older, through the procedure and in the manner prescribed by the Government of the Republic of Armenia."
+      },
+      {
+       "number": "2",
+       "text": "Pension amounts unpaid through the fault of the pension-assigning sub-division shall be paid for the entire period that has elapsed during which the person was entitled to a pension."
+      },
+      {
+       "number": "3",
+       "text": "In the event of the death of a pensioner, the unpaid pension amount shall be paid to the spouse or minor child aged 14 and older of the deceased, irrespective of whether as of the day of the death of the pensioner he or she was registered at the same place of residence (address) as the pensioner, and to another family member, if, according to the data available in the State Population Register of the Republic of Armenia, such family member was registered at the same place of residence (address) as the pensioner as of the day of the death of the pensioner. In the event of the death of a minor pensioner or a pensioner under guardianship, the unpaid pension amount shall also be paid to his or her legal representative, namely, the parent, adoptive parent or guardian.\nThe amount shall be paid, if the application and necessary documents are submitted to the pension-assigning sub-division within six months after the death of the pensioner. In case of failure to apply within the six-month period, the pension amount unpaid due to the death of the pensioner shall be subject to inheritance."
+      },
+      {
+       "number": "4",
+       "text": "In case of resuming the payment of the pension, the unpaid pension amount (including the pension amount for the month of application) shall be paid as a lump sum within the time limit prescribed by the legislation of the Republic of Armenia. In case the payment of the pension has been terminated, the unpaid pension amount shall not be paid under a power of attorney, except for the cases where the person (pensioner) is serving a sentence in a penitentiary institution, receiving treatment in a psychiatric institution, is called up for compulsory fixed-term military service, termination of his or her right to receive a pension, or of sending the pension file of a person leaving (having left) for permanent residence to states that have concluded an international treaty with the Republic of Armenia in the field of pension security."
+      },
+      {
+       "number": "4.1",
+       "text": "In the case the payment of the pension to a person with disability due to (in a causal relationship with) an injury sustained as a result of participation in combat operations for the defence of the Republic of Armenia or while performing combat duty or a special assignment, or while performing official duties, the unpaid amount of the military pension shall also be paid under a power of attorney, if the pensioner is receiving inpatient treatment (in an inpatient setting) in a foreign state (including inpatient diagnostic examinations and rehabilitation treatment). In this case, the unpaid pension amount shall be paid for the entire period during which the person was entitled to receive a pension (irrespective of the requirement of part 1 of this Article), but not longer than until the completion of the inpatient treatment (in an inpatient setting)."
+      },
+      {
+       "number": "5",
+       "text": "In case of terminating the payment of the pension, the list of documents necessary for payment of the unpaid pension amount shall be prescribed by the Government."
+      },
+      {
+       "number": "6",
+       "text": "After terminating the right to receive a pension, the unpaid pension amount shall be paid in non-cash form on the basis of an application submitted by the former pensioner or another person entitled by law to receive such amount (except for the case when the unpaid pension amount is paid to a minor child aged 14 and older).\n(Law HO-527-N of 8 December 2022 contains a transitional provision)"
+      }
+     ],
+     "notes": [
+      "(Article 36 edited by HO-100-N of 19 March 2012, edited, amended by HO 82-N of 19 June 2013, supplemented by HO-120-N of 11 December 2013, amended by HO-1-N of 21 December 2015, amended, supplemented by HO-221-N of 16 December 2016, HO-200-N of 15 November 2017, amended by HO-238-N of 23 March 2018, HO-7-N of 28 March 2019, supplemented, edited by HO-322-N of 18 June 2020, supplemented by HO-113-N of 4 May 2022, amended by HO-527-N of 8 December 2022, HO-483-N of 17 December 2025)",
+      "(provision declared as contradicting the Constitution by Decision SDVo-1167 of 14 October 2014 has been brought into compliance with the Constitution by the amendment of Article 10 of Law HO-1-N of 21 December 2015)"
+     ]
+    },
+    {
+     "kind": "article",
+     "number": "37",
+     "title": "Changing the type of pension",
+     "parts": [
+      {
+       "number": "1",
+       "text": "The type of pension shall be changed upon the application of the pensioner, from the 1st of the month following the month of submitting the application and necessary documents. The type of pension shall be changed if the pensioner is entitled to the type of pension for which he or she has applied."
+      },
+      {
+       "number": "2",
+       "text": "From the 1st of the month following the month in which a pensioner entitled to an old-age pension under privileged conditions, a partial pension or a long-service employment pension attains the age entitling him or her to an old-age pension, the type of his or her pension shall be changed to old-age employment pension, irrespective of whether the pensioner has applied."
+      },
+      {
+       "number": "3",
+       "text": "An old-age employment pension may not be changed to an old-age pension under privileged conditions, a partial pension or a long-service employment pension."
+      },
+      {
+       "number": "4",
+       "text": "When changing the type of pension, the employment record calculated as prescribed by the legislation of the Republic of Armenia on the basis of the documents available in the pension file shall be credited identically."
+      },
+      {
+       "number": "5",
+       "text": "Where the type of pension is changed, the amount of the pension shall be calculated as prescribed by this Law."
+      }
+     ],
+     "notes": [
+      "(Article 37 edited by HO-100-N of 19 March 2012, supplemented by HO-1-N of 21 December 2015)"
+     ]
+    },
+    {
+     "kind": "article",
+     "number": "38",
+     "title": "Re-calculation of pension",
+     "parts": [
+      {
+       "number": "1",
+       "text": "An employment pension shall be re-calculated, if:\n(1) the amount of the basic pension or the value of one year of employment record used for calculating the amount of the employment pension has changed, from the 1st of the respective month;\n(2) on or after the 12th month calculated from the month in which the written application for assigning old-age or disability pension (re-calculating the pension) was submitted, the pensioner has submitted an application to include in the employment record the period worked after the assignment of the pension (after re-calculation of the pension based on the written application of the pensioner), from the 1st of the month following the month in which the application was submitted;\n(3) the pensioner has submitted additional documents on his or her own employment or other activity during the period preceding the assignment of the pension, or on the employment or other activity of the deceased breadwinner during the period preceding the age entitling to an old-age pension, from the 1st of the month following the month in which the application and necessary documents are submitted;\n(4) a pensioner entitled to a disability pension, prior to attaining the age entitling to an old-age pension, has submitted, on or after the 12th month calculated from the month in which the written application for assigning pension (re-calculating the pension) was submitted, a document on a period of other activity, from the 1st of the month following the month in which the application and that document are submitted."
+      },
+      {
+       "number": "2",
+       "text": "(part repealed by HO-156-N of 12 December 2013)"
+      },
+      {
+       "number": "3",
+       "text": "A military pension shall be re-calculated, if:\n(1) the amount of the basic pension or the value of one year of military service record used for calculating the amount of the military pension has changed, from the 1st of the respective month;\n(2) the right to receive a pension has been restored as prescribed by point 6 of part 3 of Article 41 of this Law, taking into account the military service record of the military serviceperson as of the day of discharge from the last military service, the personal coefficient of the military serviceperson, the amount of the basic pension and the value of one year of military service record used for calculating the amount of the military pension, from the day of restoration of the right to receive a pension."
+      },
+      {
+       "number": "3.1",
+       "text": "A military pension shall also be re-calculated upon discharge from mobilisation military service or contractual military service in military units designated by an order of the Minister of Defence of the Republic of Armenia or from a training assembly in accordance with point 5 of part 1 of Article 41 of this Law, taking into account the military service record of the military serviceperson as of the day of discharge from mobilisation military service or contractual military service in military units designated by an order of the Minister of Defence of the Republic of Armenia or from the training assembly, as well as his or her personal coefficient, if it is not lower than the personal coefficient applied in calculating the military pension of the military serviceperson. Pursuant to this part, the military pension shall be re-calculated from the 1st day of the month following the day of discharge, after the person submits a written application within one month after the day of discharge from mobilisation military service or contractual military service in military units designated by an order of the Minister of Defence of the Republic of Armenia or from the training musters and submits documents on the period of involvement in mobilisation military service or contractual military service in military units designated by an order of the Minister of Defence of the Republic of Armenia or being called up for training musters and on discharge from mobilisation military service or contractual military service in military units designated by an order of the Minister of Defence of the Republic of Armenia or from the training musters, and where the application is submitted after the expiry of that period, from the 1st of the month following the month in which the application and the necessary documents specified in this part are submitted."
+      },
+      {
+       "number": "4",
+       "text": "A pension shall also be re-calculated:\n(1) where the degree of limitation of functionality changes, from the 1st of the month following the month in which the new degree of limitation of functionality is established;\n(2) where the other parent of a child entitled to receive a survivor's pension or of a child studying in full-time (daytime) education, in the case of higher education, with a full course load dies, from the day of his or her death, if the application and necessary documents are submitted within 6 months after that day, and where the application is submitted after that period, from the 1st of the month following the month of application."
+      },
+      {
+       "number": "5",
+       "text": "The amount of the pension shall also be re-calculated, where a false (unreliable) document (information) is discovered in the pension file, as a result of which the amount of the pension is reduced, or where a document (information) is discovered in the pension file in case of consideration whereof the amount of the pension increases. In this case, the amounts of pension overpaid by mistake (in violation of the law of the Republic of Armenia) shall be calculated from the day from which the amount of the pension was calculated (re-calculated) on the basis of the false (unreliable) document, taking into account part 7 of Article 43 of this Law. The underpaid pension amount shall be calculated from the day on which that document (information) was submitted to the pension-assigning sub-division (included in the pension file), taking into account part 2 of Article 36 of this Law.\n(Law HO-527-N of 8 December 2022 contains a transitional provision)"
+      }
+     ],
+     "notes": [
+      "(Article 38 edited by HO-100-N of 19 March 2012, amended by HO-202-N of 13 November 2012, HO-64-N of 20 June 2013, amended, edited by HO-82-N of 19 June 2013, amended by HO-156-N of 12 December 2013, edited by HO-121-N of 11 December 2013, HO-32-N of 19 May 2014, amended by HO-197-N of 1 December 2014, HO-1-N of 21 December 2015, supplemented by HO-221-N of 16 December 2016, amended by HO-384-N of 11 September 2018, HO-112-N of 1 July 2019, amended, supplemented by HO-113-N of 4 May 2022, amended by HO-527-N of 8 December 2022, supplemented by HO-372-N of 31 October 2024, HO-302-N of 11 September 2025)"
+     ]
+    },
+    {
+     "kind": "article",
+     "number": "39",
+     "title": "Assignment and payment of pension to a person residing in institutions or organisations providing round-the-clock full care",
+     "parts": [
+      {
+       "number": "1",
+       "text": "Within five working days after admitting a person to institutions or organisations providing round-the-clock full care, prescribed by the Government of the Republic of Armenia (hereinafter referred to as “the social protection institution”), the head of the organisation shall notify the pension-assigning sub-division serving the relevant administrative territory thereof in writing, indicating the first name, surname, father’s name and address of the place of residence of that person. If the person is entitled to a pension, but has not been assigned a pension, the head of the organisation shall, within ten working days, prepare the documents prescribed by law, necessary for assigning a pension to that person, and submit them to the pension-assigning sub-division."
+      },
+      {
+       "number": "2",
+       "text": "A child living in a social protection institution shall be paid 50 percent of the survivor’s pension. Until the child reaches the age of 18 or leaves the social protection institution as prescribed, those amounts shall be recorded each month in the electronic pension file and shall be paid as a lump sum within one month following the day on which the child attains the age of 18 or leaves the social protection institution as prescribed."
+      },
+      {
+       "number": "3",
+       "text": "A pensioner living in a social protection institution shall be paid the labour component of the pension assigned, whereas persons receiving a military pension, living in such institution, shall be paid 50 percent of the pension assigned."
+      },
+      {
+       "number": "4",
+       "text": "The pension of a pensioner living in a social protection institution shall be assigned and paid as prescribed by the Government."
+      }
+     ],
+     "notes": [
+      "(title amended by HO-100-N of 19 March 2012, HO-483-N of 17 December 2025)",
+      "(Article 39 amended, supplemented by HO-100-N of 19 March 2012, amended by HO-1-N of 21 December 2015, HO-290-N of 23 March 2018, amended, edited by HO-483-N of 17 December 2025)"
+     ]
+    },
+    {
+     "kind": "article",
+     "number": "40",
+     "title": "Assignment and payment of pension to a person serving sentence in a penitentiary institution",
+     "parts": [
+      {
+       "number": "1",
+       "text": "A person serving a sentence in a penitentiary institution shall apply in writing to the head of the penitentiary institution for assigning, paying a pension to him or her or for a functional evaluation.\nBased on the written application of the person serving the sentence, the head of the penitentiary institution shall, within ten working days, prepare the documents prescribed by law, necessary for assigning and paying a pension to the person or for conducting a functional evaluation and submit them to the pension-assigning sub-division or to the Commission for Evaluation of Functionality of a Person."
+      },
+      {
+       "number": "2",
+       "text": "The peculiarities of assigning, paying a pension to a person serving a sentence in a penitentiary institution, as well as to a detained person, and the procedure for subjecting them to a medical and social examination shall be prescribed by the Government.\n(Law HO-527-N of 8 December 2022 contains a transitional provision)"
+      }
+     ],
+     "notes": [
+      "(Article 40 supplemented by HO-221 of 16 December 2016, amended by HO-290-N of 23 March 2018, HO-322-N of 18 June 2020, HO-527-N of 8 December 2022)"
+     ]
+    },
+    {
+     "kind": "article",
+     "number": "41",
+     "title": "Termination and restoration of the right to receive a pension, suspension and resumption of paying pension",
+     "parts": [
+      {
+       "number": "1",
+       "text": "The right to receive a pension shall be terminated:\n(1) in case of death of the pensioner, as well as declaring him or her deceased or missing;\n(2) in case of expiry of the period of disability;\n(3) in case of expiry of the prescribed period for the pension assigned in case of a compensation amount pursuant to the Law of the Republic of Armenia \"On compensation for damage caused to life or health of military servicepersons while defending the Republic of Armenia\" (being a beneficiary) on the basis of loss of the breadwinner or the fall (death) of the breadwinner (upon whose death the survivor’s pension was assigned), or in case of loss of the right to such pension;\n(4) in case of employment of the pensioner after a pension has been granted as prescribed by part 3 of Article 9, points 4, 5 and 5.1 of part 1 of Article 13 and Article 22 of this Law to the persons specified in those points;\n(4.1) in case a person engaged in caring for a child, brother, sister or grandchild under 14 of the deceased (fallen) breadwinner after a pension has been assigned as prescribed by points 5 and 5.1 of part 1 of Article 13 and Article 22 of this Law to the persons specified in those points, cancelling the joint registration with them at the address of the place of residence (address) in the Republic of Armenia;\n(5) in cases of joining military service in the relevant bodies after a military pension has been assigned under this Law, except for cases of being engaged in mobilisation military service or contractual military service in military units designated by an order of the Minister of Defence of the Republic of Armenia, or being called up for training musters, as well as upon being appointed to the position of a penitentiary service officer, probation service officer, judicial acts compulsory enforcement officer, prosecutor, officer of the Investigative Committee, officer of the Anti-Corruption Committee, or judge;\n(6) in case of expiry or termination of the period of the right of a foreign citizen or stateless person to reside in the Republic of Armenia, or of cancelling the registration at the place of residence (address) in the Republic of Armenia;\n(7) in case of termination of citizenship of the Republic of Armenia;\n(8) in case a dual citizen of the Republic of Armenia establishing permanent or predominant residence in a foreign state (in case of registering in the State Population Register of the Republic of Armenia at the address of his or her place of residence in a foreign state), as well as of cancelling the registration at the place of residence (address) in the Republic of Armenia;\n(9) in case a foreign citizen is assigned a pension in another state or a citizen of the Republic of Armenia or a dual citizen of the Republic of Armenia is assigned a pension in a state having concluded an international treaty with the Republic of Armenia in the field of pension security, unless otherwise provided for by that international treaty;\n(10) in case of loss of the right to a pension or discovery of forged (unreliable) documents in the pension file;\n(11) in case of sending the pension files of persons leaving for (having left for) permanent residence to states having concluded an international treaty with the Republic of Armenia in the field of pension security, unless otherwise provided for by that international treaty;\n(12) (point repealed by HO-200-N of 15 November 2017)\n(13) (point repealed by HO-156-N of 12 December 2013)\n(14) upon submission of a declaration by the pensioner on terminating his or her right to receive a pension, certified through notarial procedure, to the pension-assigning sub-division;\n(15) in case a pension has been erroneously assigned to a person (in violation of the law of the Republic of Armenia).\nIn the cases specified in this part, the right to receive a pension shall be terminated on the 1st of the month following the month in which such circumstances arise, except for cases prescribed by law.\nIn the case specified in point 2 of this part, as well as in the case a person has acquired the right to receive survivor’s pension on the ground prescribed by points 2, 3 or 4 of part 1 of Article 13 of this Law as a result of being recognised as a person with disability or having parents or children with disability, the right to receive a pension shall be terminated from the day of expiry of the period of disability.\nThe right to receive a survivor’s pension of a person studying at an educational institution through full-time (daytime) education, in the case of higher education, with a full course load shall be terminated on 1 July of the given year."
+      },
+      {
+       "number": "2",
+       "text": "Payment of pension shall be terminated:\n(1) in case of termination of the right to receive a pension;\n(2) in case of not paying a pension to the pensioner (or to the person legally entitled to receive the pension on behalf of the pensioner) for twelve consecutive months;\n(2.1) where the pension is paid by power of attorney (an application for payment of the pension by power of attorney has been submitted), in case of expiry of the validity period of the power of attorney or payment of the pension by power of attorney for twelve consecutive months, or upon expiry of the twelve-month period following the month in which the power of attorney was issued;\n(2.2) in case a minor pensioner or a pensioner under guardianship is absent from the Republic of Armenia for twelve consecutive months (in case the pension is paid to the legal representative, parent, adoptive parent or guardian of the pensioner);\n(3) in case the declaration prescribed by part 6 of Article 35 of this Law is not signed (failure to appear at the bank or the presence in the Republic of Armenia is not confirmed by the bank).\nPayment of pension shall be terminated from the day the right to receive a pension is terminated, and in the cases specified in points 2, 2.1, 2.2 and 3 of this part, on the 1st of the month following the month in which such circumstances arise."
+      },
+      {
+       "number": "3",
+       "text": "The right to receive a pension shall be restored:\n(1) from the day of submission of a civil judgment of the court having entered into legal force on abolishing the court judgment declaring the pensioner deceased or missing, and in case of submitting a written application, from the day of termination of the right to receive a pension;\n(2) from the day of termination of payment of the survivor’s pension to a person having attained the age of 18, if a statement of information from the educational institution on studies is submitted within 6 months from that day, and where the statement of information is submitted after that period, from the day of applying in writing;\n(3) where the right to receive a pension assigned as prescribed by part 3 of Article 9 of this Law has been terminated on the ground specified in point 4 of part 1 of this Article:\na. in case of applying in writing and submitting the necessary documents within three months after the month in which the age giving the right to old-age pension is attained, in case of applying in writing and submitting the necessary documents — on the 1st of the month following the month in which the age giving the right to a pension is attained, and in case of applying after that period — on the 1st of the month following the month of applying in writing;\nb. in case of applying in writing and submitting the necessary document within one month after dismissal from job — on the 1st of the month following the month of dismissal, and in case of applying after the expiry of that period — on the 1st of the month following the month of applying in writing and submitting the necessary documents;\n(3.1) where the right to receive a pension assigned as prescribed by points 4, 5 and 5.1 of part 1 of Article 13 of this Law and Article 22 to the persons specified in those points has been terminated on the ground specified in point 4 of part 1 of this Article, in case of applying in writing and submitting a necessary document within three months after the month of dismissal from job — on the 1st of the month following the month of dismissal, and in case of applying in writing after the expiry of that period — from the 1st of the month following the month of applying in writing;\n(3.2) in case the right to receive a pension has been terminated on the ground specified in point 4.1 of this Article, within three months from the month the person cancels the registration jointly with the child, brother, sister or grandchild under the age of 14 of the deceased (fallen) breadwinner at the address of the place of residence (address) in the Republic of Armenia, in case of registering again jointly with them at the address of the place of residence in the Republic of Armenia and applying in writing — from the day of termination of the right to receive a pension, and in case of registration after the specified period — on the 1st of the month following the month applying in writing;\n(4) in case of being recognised again as a person with a disability within three months after the expiry of the period of disability — from the day of termination, and in case of being recognised as a person with a disability within twelve months after the expiry of the period of disability — from the day of being recognised as a person with a disability, on the basis of a statement of information received from the Commission for Evaluation of Functionality of a Person confirming the disability of the person;\n(5) in case of submission — within three months after the month of expiry of the validity of the right of a foreign citizen or stateless person to reside in the Republic of Armenia — the document confirming the acquisition of the right to reside again — on the 1st of the month following the month of acquisition of the right to reside, and in case of submitting the document that period — on the 1st of the month following the month of applying in writing;\n(5.1) in case of registering again — within three months after the month of cancelling the registration of a foreign citizen or stateless person from the place of residence (address) in the Republic of Armenia — at an address of place of residence in the Republic of Armenia and applying in writing — on the 1st of the month following the month of registration, and in case of registration after that period — on the 1st of the month following the month of applying in writing;\n(6) in case of applying and submitting the necessary document within one month after the day of discharge from military service in the relevant bodies, as well as dismissal from the position of penitentiary service officer, probation service officer, judicial acts compulsory enforcement officer, prosecutor, officer of the Investigative Committee, officer of the Anti-Corruption Committee, or judge after the right to receive a pension has been terminated on the ground prescribed by point 5 of part 1 of this Article — from the 1st of the month following the discharge or dismissal, and in case of applying after the expiry of that period — on the 1st of the month following the month of applying in writing and submitting the necessary document;\n(6.1) in case a dual citizen of the Republic of Armenia is registered again — within three months after the right to receive a pension has been terminated on the ground prescribed by point 8 of part 1 of this Article — at an address of place of residence in the Republic of Armenia and applies in writing — on the 1st of the month following the month of registration, and in case of registration after that period — on the 1st of the month following the month of applying in writing;\n(6.2) in case the right to receive a pension has been terminated on the ground of payment of a compensation amount pursuant to the Law of the Republic of Armenia \"On compensation for damage caused to life or health of military servicepersons while defending the Republic of Armenia\" (being a beneficiary) — from the day of termination of payment of the compensation amount, if the statement of information thereof and the written application are submitted within six months after that day, and in case of applying after that period — from the day of applying in writing;\n(7) in case of being recognised as a person with disability twelve months after the expiry of the period of disability — from the day of being recognised as a person with disability, if the application is submitted within three months after being recognised as a person with disability, and in case of applying after that period — from the day of applying.\nIn case the right to receive a pension is restored, the right to the respective pension shall not be reviewed. In this case the amount of the pension shall be calculated taking into account the basic pension amount, the value of one year of work record prescribed for calculating the amount of the work pension and the personal coefficient of the pensioner, and in the case of a military pension — the personal coefficient of the military serviceperson, the basic pension amount prescribed for calculating the amount of the military pension and the value of one year of military service record.\n(8) (point repealed by HO-200-N of 15 November 2017)"
+      },
+      {
+       "number": "3.1",
+       "text": "In case of being recognised again as a person with disability within three months after the expiry of the period for establishing disability, when restoring the right to receive a pension, the pension for the period following the day of termination of the right to receive a pension shall be paid in the amount of the pension calculated for the new degree of limitation of functionality."
+      },
+      {
+       "number": "3.2",
+       "text": "After termination of the right to receive a pension, except for the cases prescribed by part 3 of this Article, the right to receive a pension shall not be restored; in this case a pension shall be assigned to the person on the basis of the written application and the documents available in the pension file or submitted along with the application."
+      },
+      {
+       "number": "3.3",
+       "text": "When assigning a pension on the basis of the pension file (application) received from a state having concluded an international treaty with the Republic of Armenia in the field of pension security after the termination of the right to receive a pension, the right to a pension shall not be reviewed, and the work record available in the pension file and calculated as prescribed by the legislation in force before the transfer of the pension file from the Republic of Armenia to that state (or before termination of the right to receive a pension) shall be preserved identically, unless more favourable conditions for calculating the work record are prescribed by legislation. In this case, if the amount of the pension calculated as prescribed by this Law is less than the amount of the pension paid in the Republic of Armenia before the transfer of the pension file (or termination of the right to receive a pension), the pension shall be paid in the former amount. The provisions of this part shall not extend to the cases when the right to receive a pension has been terminated on the ground of discovering forged (unreliable) documents in the pension file."
+      },
+      {
+       "number": "4",
+       "text": "Payment of pension shall be resumed:\n(1) where the right to receive a pension is restored on the basis of points 1-3 and 5-7 of part 3 of this Article or the payment of pension has been terminated on the basis of points 2, 2.1 and 2.2 of part 2 of this Article — from the 1st of the month following the month of application (receipt of the necessary documents and information), where the pensioner, and in the case of a minor pensioner under the age of 14 or a pensioner under guardianship (if the pensioner is in the Republic of Armenia) his or her legal representative (parent, adoptive parent or guardian) submits the written application and other necessary documents in person;\n(2) where the right to receive a pension is restored on the basis of point 4 of part 3 of this Article — from the 1st of the month following the month of receiving an extract confirming the disability of the person from the Commission for Evaluation of Functionality of a Person;\n(3) where the payment of pension has been terminated on the basis of point 3 of part 2 of this Article — from the 1st of the month following the month in which information is received from the bank on the signing of the declaration prescribed by part 6 of Article 35 of this Law (appearing at the bank or confirmation by the bank of the presence of the person in the Republic of Armenia), if such information is received within 12 months from the month of termination of the payment of pension, or from the 1st of the month following the month in which the person applies as prescribed by point 1 of this part (the necessary documents and information are received).\nIn the case prescribed by this part, the pension shall be paid as prescribed by Article 36 of this Law."
+      },
+      {
+       "number": "5",
+       "text": "The right to receive a pension shall be restored, and the payment of pension shall be resumed, if according to the data available in the State Population Register of the Republic of Armenia, the pensioner is registered at an address of place of residence in the Republic of Armenia, except for a person studying at a military education institution. The peculiarities of restoring the right to receive a pension and resuming the payment of the survivor’s pension to a person studying at an educational institution, as well as the peculiarities of restoring the right to receive a pension and resuming the payment of pension of a person who is in a penitentiary institution or is treated in a psychiatric institution shall be prescribed by the Government.\n(Law HO-112-N of 1 July 2019 contains a transitional provision)\n(Law HO-161-N of 24 March 2021 contains a transitional provision)\n(Law HO-504-N of 7 December 2022 contains a transitional provision)\n(Law HO-527-N of 8 December 2022 contains a transitional provision)"
+      }
+     ],
+     "notes": [
+      "(Article 41 amended, supplemented, edited by HO-100-N of 19 March 2012, supplemented, amended by HO-82-N of 19 June 2013, amended by HO-120-N of 11 December 2013, HO-156-N of 12 December 2013, HO-32-N of 19 May 2014, HO-121-N of 11 December 2013, supplemented, amended by HO-197-N of 1 December 2014, HO-1-N of 21 December 2015, supplemented by HO-221-N of 16 December 2016, amended, supplemented by HO-200-N of 15 November 2017, amended by HO-238-N of 23 March 2018, supplemented, amended by HO-290-N of 23 March 2018, HO-112-N of 1 July 2019, HO-322-N of 18 June 2020, amended by HO-161-N of 24 March 2021, supplemented, edited, amended by HO-113-N of 4 May 2022, amended by HO-504-N of 7 December 2022, amended, supplemented by HO-527-N of 8 December 2022, supplemented by HO-426-N of 22 December 2023, HO-372-N of 31 October 2024, HO-302-N of 11 September 2025)",
+      "(the provision declared as contradicting the Constitution by Decision SDVo-1325 of 29 November 2016 has been brought into compliance with the Constitution by the amendment of Article 4 of Law HO-200-N of 15 November 2017)"
+     ]
+    },
+    {
+     "kind": "article",
+     "number": "42",
+     "title": "Payment of pension in case of changing the place of residence",
+     "parts": [
+      {
+       "number": "1",
+       "text": "In case of changing the place of residence, the pension-assigning sub-division of the new place of residence of the pensioner shall pay the pension after receiving his or her pension file from the former place of residence. The payment of pension shall be resumed from the day of terminating the payment of pension at the former place of residence of the pensioner."
+      },
+      {
+       "number": "2",
+       "text": "(part repealed by HO-100-N of 19 March 2012)"
+      },
+      {
+       "number": "3",
+       "text": "(part repealed by HO-100-N of 19 March 2012)"
+      }
+     ],
+     "notes": [
+      "(Article 42 amended by HO-100-N of 19 March 2012)"
+     ]
+    },
+    {
+     "kind": "article",
+     "number": "43",
+     "title": "Making deductions from pension, and forfeiting the overpaid amount of pension",
+     "parts": [
+      {
+       "number": "1",
+       "text": "Deductions may be made from the pension:\n(1) on the basis of criminal judgments, civil judgments having entered into legal force, but in an amount not exceeding 30 percent of the assigned pension;\n(2) on the basis of a decision of the pension-assigning sub-division on recovering amounts overpaid to the pensioner as a result of submitting documents containing incorrect information, as well as failure by the pensioner to perform the obligations prescribed by Article 50 of this Law or as a result of an erroneous payment (in violation of the law of the Republic of Armenia), and the written consent of the pensioner, but in an amount not exceeding 15 percent of the assigned pension, if the amount of the overpaid pension does not exceed the two-fold of the amount of the pension for the month following the month in which the decision was rendered."
+      },
+      {
+       "number": "2",
+       "text": "The amounts of deductions made from the pension shall be calculated from the monthly amount paid to the pensioner."
+      },
+      {
+       "number": "3",
+       "text": "The total amount of deductions made from the pension must not exceed 30 percent of the pension. The amounts of deductions made from the pension shall be changed proportionally in case of change of the amount of the pension."
+      },
+      {
+       "number": "4",
+       "text": "Amounts of pension overpaid erroneously (in violation of the law of the Republic of Armenia) may also be restored to the State Budget of the Republic of Armenia on the basis of a schedule agreed upon with the pension-assigning sub-division by:\n(1) the employee of the pension-assigning sub-division through whose fault (as a result of an action or omission whereof) the overpaid pension amounts were paid;\n(2) the pensioner, his or her legal representative, the person entitled by law to receive the pension on their behalf, or another person."
+      },
+      {
+       "number": "5",
+       "text": "Amounts of pension overpaid to the pensioner erroneously (in violation of the law of the Republic of Armenia) may be recovered pursuant to part 4 of this Article, if, within 1 year (12 months) following the month in which the erroneous payment of the pension (in violation of the law of the Republic of Armenia) was discovered, the person submits a written application (consent) for returning the overpaid pension amount. The procedure for drawing up a schedule on the basis of a written application (consent) shall be established by the authorised body."
+      },
+      {
+       "number": "6",
+       "text": "Except for the cases specified in point 2 of part 1 and part 4 of this Article, amounts of pension overpaid to the pensioner erroneously (in violation of the law of the Republic of Armenia) shall be forfeited through judicial procedure, as prescribed by the law of the Republic of Armenia, on the basis of a claim filed by the authorised body."
+      },
+      {
+       "number": "7",
+       "text": "Pursuant to point 2 of part 1 and parts 4 and 6 of this Article, the amounts paid erroneously (in violation of the law of the Republic of Armenia) to the pensioner during the 3 years (36 months) preceding the month in which the error (violation) was discovered shall be charged (restored to the State Budget of the Republic of Armenia, forfeited). The 3-year (36-month) period specified in this part shall not apply, and the amounts of pension overpaid erroneously (in violation of the law of the Republic of Armenia) shall be charged back in full, where the pension amount was paid:\n(1) for the months following the month of the death of the pensioner or, in cases provided for by an international treaty of the Republic of Armenia, the month in which a pension was assigned to the pensioner in a state that is a member (participant) of that treaty; or\n(2) as a result of commission of an act prohibited by the Criminal Code of the Republic of Armenia, which is confirmed by a judgment of the court having entered into legal force."
+      },
+      {
+       "number": "8",
+       "text": "In the cases specified in point 1 of part 1 of this Article, deductions from the pension shall be ensured (the deduction shall be made) only by the pension-assigning sub-division."
+      }
+     ],
+     "notes": [
+      "(title supplemented by HO-82-N of 19 June 2013)",
+      "(Article 43 supplemented, amended by HO-100-N of 19 March 2012, supplemented, edited, amended by HO-82-N of 19 June 2013, edited, supplemented by HO-221-N of 16 December 2016, amended, supplemented by HO-113-N of 4 May 2022)"
+     ]
+    },
+    {
+     "kind": "article",
+     "number": "43.1",
+     "title": "Calculating the amount of pension amounts erroneously paid (in violation of the Law of the Republic of Armenia) to the pensioner",
+     "parts": [
+      {
+       "number": "1",
+       "text": "When calculating the amount of pension overpaid erroneously (in violation of the law of the Republic of Armenia) as a result of failure to terminate the right to receive a pension as prescribed by this Law, if during the period for which the pension amount was overpaid the pensioner is entitled to another pension financed from the State Budget or is entitled to an old-age, disability or survivor’s allowance (hereinafter referred to as “allowance”) under the Law of the Republic of Armenia “On state allowances”, it shall be deemed that the pensioner submitted an application for assigning another pension or allowance on the day on which the right to receive the pension should have been terminated (but not earlier than the day on which the right to receive another pension or allowance was acquired). In this case, the amount of the other pension or allowance calculated for the period from the day of submission of the application for assigning the pension until the day on which the right to receive the pension was actually terminated shall be deemed to be a pension amount unpaid due to the fault of the pension-assigning sub-division and shall be offset against the overpaid pension amounts."
+      }
+     ],
+     "notes": [
+      "(Article 43.1 supplemented by HO-221-N of 16 December 2016, edited by HO-112-N of 1 July 2019)"
+     ]
+    },
+    {
+     "kind": "article",
+     "number": "44",
+     "title": "Payment of funeral allowance in case of death of the pensioner",
+     "parts": [
+      {
+       "number": "1",
+       "text": "In case of death of a pensioner or in case of death of a person entitled to a disability pension who, within three months after the expiry of the period for the repeat evaluation of his or her functionality, failed to undergo the repeat evaluation and died, or who underwent the repeat evaluation or applied for re-evaluation within that period but died before a decision on the evaluation of his or her functionality was rendered, a funeral allowance shall be assigned and paid to the person who performed the funeral of that person."
+      },
+      {
+       "number": "2",
+       "text": "In case of death of a person who was recognised as a person with disability upon the primary evaluation of functionality and was entitled to a disability pension but had not applied for assigning disability pension, a funeral allowance shall be assigned and paid to the person who performed the funeral, where the person with disability died within three months after the day on which the decision on the evaluation of his or her functionality was rendered."
+      },
+      {
+       "number": "3",
+       "text": "In case of death of a former military serviceperson who was recognised as a person with disability discharged from service as prescribed and having acquired the right to a pension, but not having applied for assigning a pension and died within six months after being discharged from service as prescribed or being recognised as a person with disability, a funeral allowance shall be assigned and paid to the person who performed the funeral of the former military serviceperson."
+      },
+      {
+       "number": "4",
+       "text": "In case of death of a pensioner living in a social protection institution, a funeral allowance shall not be paid, if the funeral is performed by that institution."
+      },
+      {
+       "number": "5",
+       "text": "A funeral allowance shall be assigned, if the funeral was performed in the Republic of Armenia or the pensioner died in the Republic of Armenia. The funeral allowance shall be assigned in case of submitting the written application and necessary documents to the pension-assigning sub-division within six months after the death of the person.\nThe funeral allowance shall be paid in non-cash form, no later than the deadline prescribed for the payment of pensions for the month following the month of its assignment.\nThe amount of the funeral allowance not paid due to the fault of the pension-assigning sub-division shall be paid without temporal limitation."
+      },
+      {
+       "number": "6",
+       "text": "The procedure for assigning and paying a funeral allowance, the list of documents necessary for its payment, and the amount of the funeral allowance shall be prescribed by the Government."
+      },
+      {
+       "number": "7",
+       "text": "The prescribed amount of the funeral allowance may not be less than the previous amount.\n(Law HO-527-N of 8 December 2022 contains a transitional provision)"
+      }
+     ],
+     "notes": [
+      "(Article 44 supplemented, edited by HO-100-N of 19 March 2012, amended by HO-82-N of 19 June 2013, supplemented by HO-1-N of 21 December 2015, edited by HO-200-N of 15 November 2017, amended by HO-290-N of 23 March 2018, edited by HO-7-N of 28 March 2019, supplemented by HO-112-N of 1 July 2019, amended by HO-322-N of 18 June 2020, edited, amended by HO-527-N of 8 December 2022, amended by HO-483-N of 17 December 2025)"
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "chapter",
+   "number": "7",
+   "title": "DATABASE IN THE STATE PENSION SYSTEM",
+   "children": [
+    {
+     "kind": "article",
+     "number": "45",
+     "title": "Purpose of establishing the database of the State Pension System",
+     "parts": [
+      {
+       "number": "1",
+       "text": "The purpose of establishing the database of the State Pension System (hereinafter referred to as “the Database”) shall be to ensure the exercise of the right of a person to pension provision."
+      }
+     ]
+    },
+    {
+     "kind": "article",
+     "number": "46",
+     "title": "Data included in the Database",
+     "parts": [
+      {
+       "number": "1",
+       "text": "The Database shall include:\n(1) the following data on individuals, as well as pensioners:\na. surname, name, father’s name, day, month and year of birth, and, in case of the death of the person — the day, month and year of death;\nb. the series and number of the passport of citizen of the Republic of Armenia (in case of persons under the age of 16 — the series and number of the birth certificate), the series and number of the document confirming the right of foreign citizens and stateless persons to reside in the Republic of Armenia, and the series and number of the convention travel document of a person holding the status of refugee;\nc. the public services number or the number of the statement of information on not obtaining a public services number, and the taxpayer identification number (if available);\nd. sex;\ne. address of the place of residence;\nf. citizenship;\ng. data on periods of other activities prescribed by law that are included in the work record;\nh. the amounts of paid temporary incapacity and maternity allowances, and the day, month and year of payment of such amounts;\n(2) in the case of a hired employee, also:\na. the day, month and year of hiring and dismissal from employment;\nb. data of documents serving as a ground for the arising of employment relations (contract, order, etc.), profession (position), and data on periods of employment activities granting the right to a pension under preferential conditions;\nc. the taxpayer identification number, full name, address of the location or address of the place of state registration, day, month and year of registration in the State Register, and the registration number of the employer (employers);\nd. the amount of income constituting the object of income tax calculation, and the amount of calculated and paid income tax, by employers and months;\n(3) in the case of an individual entrepreneur, also:\na. the day, month and year of state registration, the registration number in the State Register, and the day, month and year of termination of entrepreneurial activity;\nb. the day, month and year of temporary suspension of entrepreneurial activity (temporary submission of the state registration certificate to the tax authority) and resumption of entrepreneurial activity (receipt of the state registration certificate from the tax authority);\nc. the amount of income deemed profit tax base (object of income tax calculation before 1 January 2018) (if any), the amount of calculated and paid profit tax (income tax before 1 January 2018), and the day, month and year of payment of the tax;\n(4) in the case of a notary public, also:\na. the day, month and year of appointment to and dismissal from office;\nb. the amount of paid profit tax (income tax before 1 January 2018), and the day, month and year of payment of the tax;\n(5) in the case of persons receiving income from works performed and services provided under civil-law contracts, also the period of receiving income, the amount of income deemed an object of income tax calculation, the amount of calculated and paid income tax, and the day, month and year of payment of the tax;\n(6) in the case of persons paying patent tax during the period from 1 January 2018 to 31 December 2019 (patent fee before 1 January 2018), also the day, month and year of registration with the tax authority, and the periods of payment of patent tax (patent fee)."
+      },
+      {
+       "number": "2",
+       "text": "The Database shall also include the day, month and year of assignment of the pension, the amount of the pension, as well as data on pensioners prescribed by the Government."
+      }
+     ],
+     "notes": [
+      "(Article 46 amended by HO-100-N of 19 March 2012, HO-210-N of 1 December 2014, amended, supplemented by HO-1-N of 21 December 2015, edited, amended by HO-287-N of 21 December 2017, amended by HO-290-N of 23 March 2018, edited by HO-77-N of 25 June 2019)"
+     ]
+    },
+    {
+     "kind": "article",
+     "number": "47",
+     "title": "Formation and maintenance of the Database",
+     "parts": [
+      {
+       "number": "1",
+       "text": "The Database shall be formed from the data received from the tax authority, state administration and other bodies, as well as from the data submitted by persons to the pension-assigning sub-division for the assignment of a pension."
+      },
+      {
+       "number": "1.1",
+       "text": "The Database shall also formed from the data prescribed by the Government received from the authorised body in the field of migration and citizenship on a person holding the status of refugee."
+      },
+      {
+       "number": "2",
+       "text": "The Database shall be maintained by the authorised body."
+      },
+      {
+       "number": "3",
+       "text": "The procedure for forming and maintaining the Database, receiving the data prescribed by part 1 of Article 46 of this Law from the tax authority, as well as receiving data from state administration and other bodies shall be prescribed by the Government."
+      },
+      {
+       "number": "4",
+       "text": "The data included in the Database shall be protected by law."
+      }
+     ],
+     "notes": [
+      "(Article 47 amended by HO-290-N of 23 March 2018, supplemented by HO-380-N of 22 November 2023)"
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "chapter",
+   "number": "8",
+   "title": "POWERS OF THE AUTHORISED BODY AND THE UNIFIED SOCIAL SERVICE, RIGHTS AND RESPONSIBILITIES OF ORGANISATIONS AND CITIZENS, AND PROCEDURE FOR RESOLVING DISPUTES ON PENSIONS",
+   "children": [
+    {
+     "kind": "article",
+     "number": "48",
+     "title": "Powers of the authorised body",
+     "parts": [
+      {
+       "number": "1",
+       "text": "The authorised body shall:\n(1) draw up and implement a unified policy on state pension provision;\n(2) oversee the lawfulness of the application of legislation on state pension provision;\n(3) exercise methodological guidance over the assignment, calculation (re-calculation), and payment of pensions;\n(4) draw up relevant state programmes for the development of the pension system of the Republic of Armenia and ensure their implementation;\n(5) (point repealed by HO-290-N of 23 March 2018)\n(6) (point repealed by HO-290-N of 23 March 2018)\n(7) (point repealed by HO-290-N of 23 March 2018)\n(8) within the scope of its powers, examine violations of the pension legislation;\n(9) (point repealed by HO-290-N of 23 March 2018)\n(10) (point repealed by HO-290-N of 23 March 2018)\n(11) (point repealed by HO-290-N of 23 March 2018)\n(12) prescribe the form of the pension certificate;\n(13) (point repealed by HO-290-N of 23 March 2018)\n(14) (point repealed by HO-290-N of 23 March 2018)\n(15) (point repealed by HO-290-N of 23 March 2018)\n(16) perform other functions arising from the provisions of this Law and other legal acts."
+      },
+      {
+       "number": "2",
+       "text": "The procedure for maintaining the Database, providing data from the Database to employers, natural persons and state bodies and organisations, submitting proposals for modifying the data included in the Database, and verifying the reliability of the documents necessary for assigning and paying pensions and the data necessary for forming the Database shall be prescribed by the Government."
+      }
+     ],
+     "notes": [
+      "(Article 48 amended by HO-200-N of 15 November 2017, amended, edited by HO-290-N of 23 March 2018)"
+     ]
+    },
+    {
+     "kind": "article",
+     "number": "48.1",
+     "title": "The Social Security Service",
+     "parts": [],
+     "notes": [
+      "(Article repealed by HO-72-N of 3 February 2021)"
+     ],
+     "status": "repealed"
+    },
+    {
+     "kind": "article",
+     "number": "48.2",
+     "title": "Powers of the Unified Social Service",
+     "parts": [
+      {
+       "number": "1",
+       "text": "The Unified Social Service shall:\n(1) request from employers, state bodies and organisations, and natural persons documents necessary for assigning and paying pensions and, in cases prescribed by the Government, verify their reliability;\n(2) receive from the tax authority, state administration and other bodies data necessary for forming the information database, and verify their reliability in case and in the manner prescribed by the Government,;\n(3) submit proposals to the tax authority, state administration and other bodies for verifying the reliability of the data included in the information database and modifying such data;\n(4) assign and re-calculate pensions as prescribed by law, ensure the payment of pensions, or reject applications for assigning a pension, restoring the right to receive a pension, resuming the payment of a pension, and re-calculating an assigned pension;\n(5) maintain the information database, and provide data from that database to employers, natural persons, state bodies and organisations;\n(6) provide advice to persons applying with matters relating to pension provision, and in cases prescribed by law, assist them in obtaining the required documents;\n(7) exercise other powers provided for by laws and other legal acts."
+      }
+     ],
+     "notes": [
+      "(Article 48.2 supplemented by HO-418-N of 24 October 2024)"
+     ]
+    },
+    {
+     "kind": "article",
+     "number": "49",
+     "title": "Rights and responsibilities of natural and legal persons and organisations",
+     "parts": [
+      {
+       "number": "1",
+       "text": "Natural and legal persons and organisations shall have the right to:\n(1) receive advice and methodological clarifications from the authorised body on the operation of the state pension system, and submit applications on matters of pension provision to the authorised body;\n(2) receive from the authorised body data concerning them included in the Database and submit proposals to the authorised body for modifying such data, as prescribed by the Government;\n(3) apply to the authorised body for assigning pension thereto, re-calculating the pension, changing the type of pension, restoring the right to receive a pension (resuming the payment of pension)."
+      },
+      {
+       "number": "2",
+       "text": "Natural and legal persons and organisations shall submit reliable data and necessary documents for assigning a pension, re-calculating the pension, changing the type of pension, and resuming the payment of the pension."
+      },
+      {
+       "number": "3",
+       "text": "Documents necessary for assigning a pension, issued by competent authorities of foreign states, shall be valid in the Republic of Armenia in case of consular legalisation is available, unless otherwise provided by international treaties of the Republic of Armenia."
+      }
+     ],
+     "notes": [
+      "(Article 49 amended by HO-290-N of 23 March 2018)"
+     ]
+    },
+    {
+     "kind": "article",
+     "number": "50",
+     "title": "Responsibilities of the pensioner",
+     "parts": [
+      {
+       "number": "1",
+       "text": "The pensioner shall be obliged to:\n(1) submit reliable data concerning him or her to the pension-assigning sub-division;\n(2) notify the pension-assigning sub-division of circumstances the existence whereof may result in a change in the amount of the pension or termination of its payment."
+      },
+      {
+       "number": "2",
+       "text": "Pension amounts overpaid to the pensioner as a result of failure to fulfil the responsibilities prescribed by this Article shall be charged back as prescribed by this Law."
+      }
+     ],
+     "notes": [
+      "(Article 50 edited by HO-100-N of 19 March 2012, amended by HO-112-N of 1 July 2019)"
+     ]
+    },
+    {
+     "kind": "article",
+     "number": "51",
+     "title": "Appealing decisions on pensions",
+     "parts": [
+      {
+       "number": "1",
+       "text": "Decisions of the pension-assigning sub-division on pensions may be appealed by way of superiority or through judicial procedure."
+      }
+     ]
+    },
+    {
+     "kind": "article",
+     "number": "52",
+     "title": "Liability for violating the legislation on pension provision",
+     "parts": [
+      {
+       "number": "1",
+       "text": "The liability for violating the legislation on pension provision shall be prescribed by law."
+      }
+     ]
+    },
+    {
+     "kind": "article",
+     "number": "53",
+     "title": "Departmental regulatory legal acts on the application of the Law",
+     "parts": [
+      {
+       "number": "1",
+       "text": "Departmental regulatory legal acts on the application of this Law shall be adopted by the authorised state administration body in the field of pensions, within the scope of its competence."
+      }
+     ]
+    }
+   ],
+   "intro": [
+    "(title supplemented by HO-418-N of 24 October 2024)"
+   ]
+  },
+  {
+   "kind": "chapter",
+   "number": "9",
+   "title": "FINAL AND TRANSITIONAL PROVISIONS",
+   "children": [
+    {
+     "kind": "article",
+     "number": "54",
+     "title": "Final part",
+     "parts": [
+      {
+       "number": "1",
+       "text": "This Law shall enter into force on 1 January 2011."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "6",
+   "title": "of Article 30, Chapter 7, point 6 of Article 48 and point 2 of part 1 of Article 49 of this Law shall enter into force on 1 January 2013.",
+   "children": [
+    {
+     "kind": "article",
+     "number": "55",
+     "title": "Transitional provisions",
+     "parts": [
+      {
+       "number": "1",
+       "text": "In case of submitting additional documents for the re-calculation of a pension assigned prior to the entry into force of this Law under Law of the Republic of Armenia HO-519 of 19 November 2002 “On state pensions”, the pension shall be re-calculated as prescribed by this Law. In this case, the periods of employment under particularly arduous, particularly hazardous conditions, the periods of flight hours of civil aviation employees, the period confirmed by testimony, the period of childcare, and the period of full-time (daytime) study at educational institutions, included in the employment record calculated as prescribed by legislation and recorded in the pension file, shall be retained identically.\nA pension assigned prior to the entry into force of this Law under Law of the Republic of Armenia HO-258 of 27 October 1998 “On social security of military servicepersons and their family members” shall be re-calculated as prescribed by this Law. If the amount of the re-calculated pension is less than the amount of the pension assigned prior to the entry into force of this Law (excluding supplements), the pension shall be paid at the former amount.\nFor persons who, prior to the entry into force of this Law, simultaneously received a pension under Law of the Republic of Armenia HO-519 of 19 November 2002 “On state pensions” and under Law of the Republic of Armenia HO-258 of 27 October 1998 “On social security of military servicepersons and their family members”, the right to receive two pensions shall be preserved until the monetary assistance prescribed by Article 34.1 of the Law of the Republic of Armenia “On social security of military servicepersons and their family members” is assigned."
+      },
+      {
+       "number": "2",
+       "text": "The data in the individual (personalised) registration database formed on the basis of Law of the Republic of Armenia HO-519 of 19 November 2002 “On state pensions” shall be completed (including the data for 2012 are submitted to the authorised body), and such data, as well as the data included in the information database for registration of pensioners shall be included in the database of the State Pension System as prescribed by the Government."
+      },
+      {
+       "number": "3",
+       "text": "The funeral allowance shall be paid to the person who performed the funeral of a pensioner receiving military pension, who died before 1 November 2010, in the amount of the fifteen-fold of the amount of the pension of the deceased (including supplements to the pension), and in case of the death of the persons specified in parts 2 and 3 of Article 44 of this Law — in the amount of AMD 435,000."
+      },
+      {
+       "number": "4",
+       "text": "Starting from 1 January 2014, a supplement shall be granted to the disability labour pension calculated as prescribed by Article 15 of this Law (including taking into account part 6 of Article 15 of the Law):\n(1) for a profound degree of limitation of functionality — in the amount of 40 percent of the basic pension amount prescribed for calculating the amount of the labour pension;\n(2) for a severe degree of limitation of functionality — in the amount of 20 percent of the basic pension amount prescribed for calculating the amount of the labour pension."
+      },
+      {
+       "number": "5",
+       "text": "In calculating the amount of pension sums overpaid erroneously (in violation of the law of the Republic of Armenia) to a pensioner (in the case of a minor pensioner or a pensioner under guardianship — to the legal representative of the pensioner — the parent, adoptive parent or guardian), the sums paid prior to 1 January 2017 shall not be included, except where the pension sum was paid:\n(1) for the months following the month of the death of the pensioner or for the months following the month in which a pension was assigned to the pensioner in a state having concluded an international treaty with the Republic of Armenia in the field of pension security; or\n(2) as a result of an act provided for by the Criminal Code of the Republic of Armenia, which has been confirmed by a judgment of the court having entered into legal force."
+      },
+      {
+       "number": "6",
+       "text": "Deductions made on the basis of point 2 of part 1 of Article 43 of this Law for the purpose of recovering to the State Budget of the Republic of Armenia pension sums overpaid erroneously (in violation of the law of the Republic of Armenia) prior to 1 January 2017 shall be discontinued from 1 January 2017."
+      },
+      {
+       "number": "7",
+       "text": "Pension sums overpaid erroneously (in violation of the law of the Republic of Armenia) prior to 1 January 2017 and actually recovered to the State Budget of the Republic of Armenia as of 1 January 2017 shall not be refunded."
+      },
+      {
+       "number": "8",
+       "text": "If the right to receive a pension was terminated before 1 October 2017 on the ground of failure to pay the pension for five consecutive years:\n(1) the right to receive a pension shall be restored, payment of the pension shall resume on the basis of an application, from the 1st of the month following the month of application, where the pensioner or, in the case of a minor pensioner under the age of 14 or a pensioner under guardianship (if the pensioner is in the Republic of Armenia) — his or her legal representative (parent, adoptive parent or guardian) personally submits the written application and the other necessary documents;\n(2) in case the right to receive a pension is restored, the unpaid pension amount shall be paid for the period within the one year period preceding the month of submission of the application during which the pensioner was entitled to receive the pension, but not for longer than the termination of the right to receive the pension on the ground of failure to pay the pension for five consecutive years;\n(3) in case of the death of the person, no funeral allowance shall be assigned (paid) to the person who performed the funeral, and the pension amount unpaid due to the death shall be calculated for the period within the one year preceding the month of the death of the pensioner during which the pensioner was entitled to receive the pension, but not for longer than the termination of the right to receive the pension on the ground of failure to pay the pension for five consecutive years. In this case, the unpaid pension amount shall be paid taking into account part 3 of Article 36 of the Law."
+      },
+      {
+       "number": "9",
+       "text": "A pension shall be paid in non-cash form or in cash, on the basis of the application of the pensioner, where the pension was assigned:\n(1) in the cities of Yerevan, Gyumri and Vanadzor — before 1 January 2021;\n(2) in other cities (except for the cities specified in point 1 of this part) — before 1 July 2021;\n(3) in villages with 1 000 and more residents — before 1 July 2022;\n(4) in villages with up to 1 000 residents — before 1 July 2023."
+      },
+      {
+       "number": "10",
+       "text": "The list of villages, according to the number of residents, shall be approved by the Government."
+      },
+      {
+       "number": "11",
+       "text": "Where, after the time limits specified in part 9 of this Article, an application for resuming payment of a pension, restoring the right to receive a pension, re-calculating a pension, or changing the type of pension is submitted, the pension shall be paid in non-cash form, taking into account the exceptions provided for by part 1 of Article 35 of this Law and part 12 of this Article."
+      },
+      {
+       "number": "12",
+       "text": "A pension assigned before the time limits specified in part 9 of this Article shall be paid in cash until the method of payment is changed on the basis of an application (including the application specified in part 11 of this Article). If the application specified in this part is not submitted, payment of the pension shall continue in non-cash form, via a bank selected as prescribed by the Government:\n(1) in the cities of Yerevan, Gyumri and Vanadzor — from 1 July 2021;\n(2) in other cities (except for the cities specified in point 1 of this part) — from 1 January 2022;\n(3) in villages with 1 000 and more residents — from 1 January 2023;\n(4) in villages with up to 1 000 residents — from 1 January 2024."
+      },
+      {
+       "number": "13",
+       "text": "The survivor’s pension of a person simultaneously entitled to receive a survivor's pension and a compensation (being a beneficiary) pursuant to the Law of the Republic of Armenia “On compensation for damage caused to life or health of military servicepersons while defending the Republic of Armenia” on the ground of the fall (death) of the same breadwinner as of 1 May 2022 shall not be re-calculated, and the right to receive a pension shall not be restored in case the right to receive the pension terminates upon any ground."
+      },
+      {
+       "number": "14",
+       "text": "The provisions of this Law on persons having sustained injury and their family members shall also extend to persons having sustained mutilation before 31 December 2023 and their family members."
+      },
+      {
+       "number": "15",
+       "text": "Statements of information (extracts from administrative acts) issued to a person on having been recognised as a persons with disability before 31 December 2023 shall be a ground for assigning a pension, terminating the right to receive a pension, restoring the right to receive a pension, and assigning a funeral allowance under this Law. In this case:\n(1) the status of a person “person with Group I disability” shall be equalled to the status of a “person with disability profoundly limited in functioning” established by a decision of the Commission for Evaluation of Functionality of a Person;\n(2) the status of a person “person with Group II disability” shall be equalled to the status of a “person with disability severely limited in functioning” established by a decision of the Commission for Evaluation of Functionality of a Person;\n(3) the status of a person “person with Group III disability” shall be equalled to the status of a “person with disability moderately limited in functioning” established by a decision of the Commission for Evaluation of Functionality of a person;\n(4) the provisions of this Law on repeat evaluation of disability shall be applicable to re-examination."
+      },
+      {
+       "number": "16",
+       "text": "The provisions of this Law on students in full-time education with a full course load in the case of higher education, at the second and third levels of higher education, shall also extend to students receiving higher education through full-time education, as well as students in master's and postgraduate programmes, until the time limits prescribed by the Law of the Republic of Armenia \"On higher education and science\" and the secondary regulatory legal acts arising therefrom.\n(Law HO-322-N of 18 June 2020 contains a transitional provision)\n(Law HO-504-N of 7 December 2022 contains a transitional provision)\n(Law HO-527-N of 8 December 2022 contains a transitional provision)\nPresident of the Republic of Armenia | S. Sargsyan\n30 December 2010 Yerevan HO-243-N\nAnnex 1 to the Law of the Republic of Armenia “On state pensions”\nPENSION CONTRIBUTION OF CITIZENS OF THE REPUBLIC OF ARMENIA EMPLOYED BY AN INTERNATIONAL ORGANISATION"
+      },
+      {
+       "number": "1",
+       "text": "This Annex shall prescribe the relations pertaining to the calculation and payment of the pension contribution payable, in the cases provided for by an international treaty, for citizens of the Republic of Armenia who are in employment relations with an international organisation (performing official duties), the scope of payers, the rate, and the procedure for its calculation and payment."
+      },
+      {
+       "number": "2",
+       "text": "The following main concepts shall be used in this Annex:\n(1) salary — according to the Law of the Republic of Armenia “On funded pensions”;\n(2) authorised body — a state administration body authorised by the Government;\n(3) international organisation —an international organisation which makes, in the cases provided for by an international treaty, the pension contribution prescribed by this Annex for a citizen of the Republic of Armenia who is in employment relations with that international organisation (performing official duties);\n(4) employee — a citizen of the Republic of Armenia who is in employment relations with an international organisation (performing official duties), for whom the international organisation makes, in the cases provided for by an international treaty, the pension contribution prescribed by this Annex."
+      },
+      {
+       "number": "3",
+       "text": "The pension contribution shall be a payment calculated for the employee with respect to the salary calculated (payable) for the reporting month, in the manner, amount and within the time limits prescribed by this Annex, and paid to the State Budget of the Republic of Armenia."
+      },
+      {
+       "number": "4",
+       "text": "The pension contribution for the employee shall be paid by the international organisation."
+      },
+      {
+       "number": "5",
+       "text": "The salary calculated (payable) for the employee for the reporting month shall constitute the object of calculation of the pension contribution."
+      },
+      {
+       "number": "6",
+       "text": "The pension contribution shall be calculated at a rate of 23 percent with regard to object of calculation of the pension contribution."
+      },
+      {
+       "number": "7",
+       "text": "The pension contribution calculated as prescribed by this Annex shall be paid to the State Budget of the Republic of Armenia (transferred to the unified account prescribed by the Tax Code of the Republic of Armenia) by the 20th of the month following the month in which the salary was calculated, inclusive. No penalties and fines shall be calculated for the failure to pay the pension contribution within the prescribed time limit or for late payment thereof, or for late submission or failure to submit the personalised calculation reports for employees of international organisations within the prescribed time limit. The date of crediting the amount to the central treasury account of the Republic of Armenia shall be deemed to be the moment of payment of the pension contribution to the State Budget of the Republic of Armenia.\n(point 7 edited by HO-113-N of 4 May 2022)"
+      },
+      {
+       "number": "8",
+       "text": "The pension contribution shall be calculated in the currency in which the salary is paid in the international organisation and shall be paid to the State Budget of the Republic of Armenia in Armenian drams.\n(point 8 edited by HO-112-N of 1 July 2019)"
+      },
+      {
+       "number": "9",
+       "text": "For each reporting month, by the 10th of the month following that month, inclusive, the authorised body shall receive the following information from the international organisation:\n(1) the personal data of the employee of the international organisation (name, surname, passport details, public services number), the day, month and year on which the employment relations commenced during the reporting month (including appointment to a position or transfer to another position), the position held, and, where such relations terminate, the day, month and year of termination;\n(2) personalised data on the salary paid (calculated) to the employee of the international organisation for the reporting month and the calculated pension contribution, subject to completion in the monthly summary calculation report."
+      },
+      {
+       "number": "10",
+       "text": "The authorised body shall, as necessary, obtain from the international organisation also information on changes to information previously received from the international organisation. No penalties shall be calculated on an additional pension contribution liability arising as a result of new information received for the same reporting period, and the additional liability shall be transferred to the State Budget of the Republic of Armenia by the 20th of the month following the month in which the new information was received, inclusive."
+      },
+      {
+       "number": "11",
+       "text": "Overpaid pension contributions generated as a result of information received on the same reporting month shall be taken into account when paying subsequent pension contributions. The authorised body shall notify the international organisation of the overpaid pension contributions."
+      },
+      {
+       "number": "12",
+       "text": "Pension contribution liabilities shall be accounted for as prescribed by the legislation of the Republic of Armenia for carrying out the accounting of income tax and social contributions."
+      },
+      {
+       "number": "13",
+       "text": "The peculiarities and time limits for submitting registration applications and personalised calculation reports for employees of international organisations (including the completion of data therein) shall be prescribed by the Government.\nTranslation published on a joint site 2 December 2026."
+      }
+     ],
+     "notes": [
+      "(Article 55 supplemented by HO-120-N of 11 December 2013, amended by HO-197-N of 1 December 2014, supplemented by HO-221-N of 16 December 2016, HO-200-N of 15 November 2017, amended by HO-238-N of 23 March 2018, HO-290-N of 23 March 2018, supplemented by HO-7-N of 28 March 2019, HO-322-N of 18 June 2020, HO-113-N of 4 May 2022, amended by HO-504-N of 7 December 2022, amended, supplemented by HO-527-N of 8 December 2022, supplemented by HO-302-N of 11 September 2025)",
+      "(point 2 amended by HO-290-N of 23 March 2018)",
+      "(point 9 supplemented by HO-112-N of 1 July 2019)",
+      "(point 13 supplemented by HO-113-N of 4 May 2022)",
+      "(Annex supplemented by HO-218-N of 17 November 2017, amended by HO-290-N of 23 March 2018, edited, supplemented by HO-112-N of 1 July 2019, HO-113-N of 4 May 2022)"
+     ]
+    }
+   ],
+   "intro": [
+    "2. As of the day of the entry into force of this Law, Law of the Republic of Armenia HO-519 of 19 November 2002 “On state pensions” shall be repealed, with the exception of Chapter 9 thereof, which shall be repealed on 1 January 2013."
+   ]
+  }
+ ],
+ "parts": [],
+ "annexes": [],
+ "editions": [],
+ "relations": {
+  "amended_by": [],
+  "amends": [],
+  "related": [],
+  "precedents": [],
+  "clarifications": [],
+  "unconstitutional": []
+ },
+ "parse_issues": [],
+ "source_header": [
+  "OFFICIAL TRANSLATION",
+  "LAW",
+  "OF THE REPUBLIC OF ARMENIA",
+  "Adopted on 22 December 2010",
+  "ON STATE PENSIONS"
+ ]
+}

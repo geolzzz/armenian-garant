@@ -1,0 +1,78 @@
+{
+ "act_id": 232943,
+ "model": "z-ai/glm-5.3-flash",
+ "generated_at": "2026-12-04T01:30:28Z",
+ "source_fetched_at": "2026-12-03T14:35:25Z",
+ "status": "auto_verified",
+ "summary": {
+  "hy": "ՀՀ քրեակատարողական օրենսգիրքը սահմանում է պատիժների կատարման և քրեաիրավական ներգործության այլ միջոցների կիրառման կարգն ու պայմանները, դատապարտյալների իրավական վիճակը, իրավունքներն ու պարտականությունները։ Օրենսգրքի նպատակներն են դատապարտյալի վերասոցիալականացումը, իրավահպատակ վարքագծի ձևավորումը և նոր հանցագործությունների կանխումը։ Այն վերաբերում է դատապարտյալներին, պատիժ կատարող հիմնարկներին և մարմիններին, ինչպես նաև վերահսկողություն իրականացնող դատարաններին, դատախազությանը և հասարակական կազմակերպություններին։ Հատուկ մասը կարգավորում է ազատությունից զրկելու հետ չկապված պատիժների (տուգանք, հանրային աշխատանքներ, ազատության սահմանափակում և այլն) և ազատազրկման, ցմահ ազատազրկման կատարման կարգը, քրեակատարողական հիմնարկների կանոնակարգը և անվտանգային գոտիները։",
+  "ru": "Уголовно-исполнительный кодекс РА устанавливает порядок и условия исполнения наказаний и применения иных мер уголовно-правового воздействия, правовое положение осужденных, их права и обязанности. Целями кодекса являются ресоциализация осужденного, формирование правопослушного поведения и предупреждение новых преступлений. Кодекс касается осужденных, учреждений и органов, исполняющих наказания, а также судов, прокуратуры и общественных организаций, осуществляющих контроль и надзор. Особенная часть регулирует исполнение наказаний, не связанных с лишением свободы (штраф, общественные работы, ограничение свободы и др.), а также лишение свободы и пожизненное лишение свободы, режим исправительных учреждений и виды зон безопасности.",
+  "en": "The Penitentiary Code of the RA establishes the procedure and conditions for serving sentences and applying other measures of criminal-law influence, as well as the legal status, rights and duties of convicts. The aims of the Code are the resocialization of the convict, the formation of law-abiding behavior and the prevention of new crimes. It concerns convicts, institutions and bodies executing sentences, as well as courts, the prosecution and public organizations exercising oversight. The special part regulates the execution of sentences not involving deprivation of liberty (fine, community service, restriction of liberty, etc.), as well as imprisonment and life imprisonment, the regime of penitentiary institutions and types of security zones."
+ },
+ "key_articles": [
+  {
+   "article": "2",
+   "why": {
+    "hy": "Օրենսդրության նպատակներն ու խնդիրները",
+    "ru": "Цели и задачи законодательства",
+    "en": "Aims and objectives of the legislation"
+   }
+  },
+  {
+   "article": "4",
+   "why": {
+    "hy": "Պատիժների կատարման հիմքը՝ դատարանի օրինական ուժի մեջ մտած ակտը",
+    "ru": "Основание исполнения наказаний — вступивший в силу судебный акт",
+    "en": "Basis for executing sentences — a final court act"
+   }
+  },
+  {
+   "article": "10",
+   "why": {
+    "hy": "Դատապարտյալի հիմնական իրավունքները",
+    "ru": "Основные права осужденного",
+    "en": "Basic rights of the convict"
+   }
+  },
+  {
+   "article": "11",
+   "why": {
+    "hy": "Դատապարտյալի հիմնական պարտականությունները",
+    "ru": "Основные обязанности осужденного",
+    "en": "Basic duties of the convict"
+   }
+  },
+  {
+   "article": "13",
+   "why": {
+    "hy": "Պատիժ կատարող հիմնարկներն ու մարմինները",
+    "ru": "Учреждения и органы, исполняющие наказания",
+    "en": "Institutions and bodies executing sentences"
+   }
+  },
+  {
+   "article": "16",
+   "why": {
+    "hy": "Դատախազական հսկողությունը",
+    "ru": "Прокурорский надзор",
+    "en": "Prosecutorial supervision"
+   }
+  },
+  {
+   "article": "57",
+   "why": {
+    "hy": "Քրեակատարողական հիմնարկները և անվտանգային գոտիների տեսակները",
+    "ru": "Исправительные учреждения и виды зон безопасности",
+    "en": "Penitentiary institutions and types of security zones"
+   }
+  },
+  {
+   "article": "70",
+   "why": {
+    "hy": "Քրեակատարողական հիմնարկների կանոնակարգը",
+    "ru": "Режим исправительных учреждений",
+    "en": "Regime of penitentiary institutions"
+   }
+  }
+ ]
+}

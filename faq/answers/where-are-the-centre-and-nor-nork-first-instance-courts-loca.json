@@ -1,0 +1,69 @@
+{
+ "id": "where-are-the-centre-and-nor-nork-first-instance-courts-loca",
+ "tree_path": [
+  "court",
+  "court-structure-locations"
+ ],
+ "related": [
+  "which-court-handles-bankruptcy-cases-and-where-is-it-located",
+  "where-are-the-regional-courts-located-kotayk-lori-shirak-syu",
+  "where-is-the-shengavit-court-located-and-what-cases-does-it"
+ ],
+ "question": {
+  "hy": "Որտե՞ղ է գտնվում Կենտրոն և Նոր Նորք շրջանների առաջին ատյանի դատարանը և ինչպե՞ս կապվել",
+  "ru": "Где находится суд первой инстанции районов Центр и Нор-Норк и как с ним связаться?",
+  "en": "Where are the Centre and Nor Nork first-instance courts located and how to contact them?"
+ },
+ "topic": "court",
+ "score": 60,
+ "short_answer": {
+  "hy": "Տրված կանոնադրությունները չսպեցիֆիկացնում են Կենտրոն և Նոր Նորք շրջանների առաջին ատյանի ընդհանուր իրավասության դատարանի ճիշտ հասցեն և կապի տվյալները: Դատարանի նստավայրերը սահմանում է Բարձրագույն դատական խորհուրդը դատարանի նախագահի առաջարկության հիման վրա:",
+  "ru": "Данные нормы не указывают точный адрес и контактные данные суда первой инстанции общей юрисдикции для районов Центр и Нор-Норк: Места нахождения суда определяет Высший судебный совет по предложению председателя суда:",
+  "en": "The given norms do not specify the exact address and contact details of the first instance court of general jurisdiction for the Kentron and Nor Nork districts. The court's locations are determined by the Supreme Judicial Council based on the court president's proposal."
+ },
+ "full_answer": {
+  "hy": "ՀՀ Դատական օրենսգիրքի 22-րդ հոդվածի 1-ին մասով՝ առաջին ատյանի ընդհանուր իրավասության դատարանի դատական տարածքը համապատասխանում է Երևան քաղաքի, մարզի կամ մարզերի տարածքին [[227243:art22:p1]]: 2-րդ մասով՝ դատարանը ունի կենտրոնական և այլ նստավայրեր, որոնք սահմանում է Բարձրագույն դատական խորհուրդը դատարանի նախագահի առաջարկությունը ուսումնասիրելով [[227243:art22:p2]]: Իսկ Կենտրոն և Նոր Նորք շրջանների դատարանի ճիշտ հասցեն, հեռախոսահամարը կամ էլ. փոստը տրված կանոնադրություններում չկան: Այդ տվյալները կائվում են Բարձրագույն դատական խորհուրդի համապատասխան որոշումով կամ դատարանի պաշտոնական կայքում:",
+  "ru": "Согласно ч. 1 ст. 22 Судебного кодекса РА, судебная территория суда первой инстанции общей юрисдикции соответствует территории города Ереван, области или областей [[227243:art22:p1]]. По ч. 2 той же статьи суд имеет центральное и иные места нахождения, которые определяет Высший судебный совет, изучая предложение председателя суда [[227243:art22:p2]]. При этом точный адрес, телефон или электронная почта суда для районов Центр и Нор-Норк в данных нормах не приведены. Эти сведения устанавливаются соответствующим решением Высшего судебного совета или на официальном сайте суда.",
+  "en": "Under Article 22(1) of the Judicial Code, the judicial territory of a first instance court of general jurisdiction corresponds to the territory of Yerevan city, a province, or provinces [[227243:art22:p1]]. Article 22(2) provides that the court has a central and other locations, which are determined by the Supreme Judicial Council after studying the proposal of the court president [[227243:art22:p2]]. However, the specific address, phone number, or email for the court serving the Kentron and Nor Nork districts are not contained in these norms. That information is established by a separate decision of the Supreme Judicial Council or on the court's official website."
+ },
+ "steps": [],
+ "norms": [
+  {
+   "address": "227243:art22:p1",
+   "quote": "Առաջին ատյանի ընդհանուր իրավասության դատարանի դատական տարածքը համապատասխանաբար Երևան քաղաքի, մարզի կամ մարզերի տարածքն է:",
+   "why": {
+    "hy": "Սահմանում է, որ դատարանի իրավասության տարածքը համապատասխանում է Երևան քաղաքի տարածքին, որտեղ գտնվում են Կենտրոն և Նոր Նորք շրջանները:",
+    "ru": "Устанавливает, что территория юрисдикции суда соответствует территории города Ереван, где находятся районы Центр и Нор-Норк.",
+    "en": "Establishes that the court's jurisdictional territory corresponds to the territory of Yerevan city, where the Kentron and Nor Nork districts are located."
+   }
+  },
+  {
+   "address": "227243:art22:p2",
+   "quote": "Առաջին ատյանի ընդհանուր իրավասության դատարանն ունի կենտրոնական և այլ նստավայրեր: Բարձրագույն դատական խորհուրդն ուսումնասիրում է համապատասխան դատարանի նախագահի առաջարկությունը և կայացնում է որոշում դատարանի նստավայրերը և նստավայրի սպասարկման տարածքը սահմանելու մասին:",
+   "why": {
+    "hy": "Արդյունքում՝ դատարանի ճիշտ նստավայրերը և նրանց սպասարկման տարածքը սահմանում է Բարձրագույն դատական խորհուրդը, نه թե օրենսգիրքը:",
+    "ru": "Следовательно, точные места нахождения суда и зоны их обслуживания определяет Высший судебный совет, а не сам закон.",
+    "en": "Thus, the exact court locations and their service territories are determined by the Supreme Judicial Council, not by the statute itself."
+   }
+  }
+ ],
+ "practice": [],
+ "caveats": [
+  {
+   "hy": "Տրված կանոնադրությունները չպարունակում են դատարանի ճիշտ հասցեն, հեռախոսահամարը, էլ. փոստը կամ աշխատաժամը: Այդ տվյալները կարող են փոխվել Բարձրագույն դատական խորհուրդի նոր որոշմամբ:",
+   "ru": "Данные нормы не содержат точного адреса суда, телефона, электронной почты или режима работы. Эти сведения могут измениться новым решением Высшего судебного совета.",
+   "en": "The given norms do not contain the court's exact address, phone number, email, or working hours. These details may change by a new decision of the Supreme Judicial Council."
+  }
+ ],
+ "as_of": "2026-12-04",
+ "status": "auto_verified",
+ "fix_reasons": [],
+ "generated_by": "nvidia/nemotron-3-ultra-550b-a55b",
+ "reviewed_by": null,
+ "translation": "ai_unofficial",
+ "checks": {
+  "quotes": true,
+  "footnotes": true,
+  "footnotes_partial": 0
+ }
+}

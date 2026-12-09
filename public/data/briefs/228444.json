@@ -1,0 +1,78 @@
+{
+ "act_id": 228444,
+ "model": "z-ai/glm-5.3-flash",
+ "generated_at": "2026-12-03T22:57:24Z",
+ "source_fetched_at": "2026-12-03T14:35:27Z",
+ "status": "auto_verified",
+ "summary": {
+  "hy": "Սույն սահմանադրական օրենքը սահմանում է ՀՀ Ազգային ժողովի կանոնակարգը՝ նրա կարգավիճակը, գործառույթները և մարմինները (պատգամավորներ, նախագահ և տեղակալներ, խմբակցություններ, մշտական, ժամանակավոր և քննիչ հանձնաժողովներ, Խորհուրդ): Կարգավորվում են նստաշրջանների և նիստերի, այդ թվում՝ արտահերթ և հատուկ նիստերի գումարման ու անցկացման կարգերը: Մանրամասն կարգավորվում է օրենսդրական գործընթացը՝ օրենսդրական նախաձեռնությունից մինչև օրենքի նախագծի քննարկումն առաջին և երկրորդ ընթերցումներով, ինչպես նաև Սահմանադրության ընդունման ու փոփոխության և պետական բյուջեի ընդունման կարգերը: Առանձին բաժիններ վերաբերում են Ազգային ժողովի որոշումների, հայտարարությունների և ուղերձների ընդունման գործընթացին: Օրենքն ուղղված է Ազգային ժողովի պատգամավորներին, նրա մարմիններին և օրենսդրական գործընթացի մասնակիցներին:",
+  "ru": "Настоящий конституционный закон устанавливает Регламент Национального Собрания РА: его статус, функции и органы (депутаты, председатель и его заместители, фракции, постоянные, временные и следственные комиссии, Совет). Регулируются порядок созыва и проведения сессий и заседаний, включая внеочередные и специальные заседания. Подробно урегулирован законодательный процесс — от законодательной инициативы до обсуждения законопроектов в первом и втором чтениях, а также порядок принятия и изменения Конституции и принятия государственного бюджета. Отдельные разделы касаются порядка принятия решений, заявлений и обращений Национального Собрания. Закон адресован депутатам, органам Собрания и участникам законодательного процесса.",
+  "en": "This constitutional law establishes the Rules of Procedure of the National Assembly of the RA: its status, functions and bodies (deputies, the President and deputy presidents, factions, standing, ad hoc and inquiry committees, and the Council). It regulates the convening and conduct of sessions and sittings, including extraordinary and special sittings. The legislative process is regulated in detail — from legislative initiative to consideration of draft laws in first and second readings, as well as the procedures for adopting and amending the Constitution and adopting the state budget. Separate sections concern the process of adopting decisions, statements and messages of the National Assembly. The law is addressed to deputies, the Assembly's bodies and participants in the legislative process."
+ },
+ "key_articles": [
+  {
+   "article": "1",
+   "why": {
+    "hy": "Ազգային ժողովի սահմանադրական կարգավիճակն ու գործառույթները",
+    "ru": "Конституционный статус и функции Национального Собрания",
+    "en": "Constitutional status and functions of the National Assembly"
+   }
+  },
+  {
+   "article": "2",
+   "why": {
+    "hy": "Ազգային ժողովի մարմինների ցանկը",
+    "ru": "Перечень органов Национального Собрания",
+    "en": "List of the National Assembly's bodies"
+   }
+  },
+  {
+   "article": "7",
+   "why": {
+    "hy": "Խմբակցությունների ստեղծումը և կառավարող/ընդդիմադիր կարգավիճակը",
+    "ru": "Создание фракций и статус правящей/оппозиционной",
+    "en": "Formation of factions and ruling/opposition status"
+   }
+  },
+  {
+   "article": "12",
+   "why": {
+    "hy": "Մշտական հանձնաժողովի լիազորությունները և հարցումների կարգը",
+    "ru": "Полномочия постоянной комиссии и порядок запросов",
+    "en": "Powers of a standing committee and inquiry procedure"
+   }
+  },
+  {
+   "article": "35",
+   "why": {
+    "hy": "Հերթական նստաշրջանների գումարման կարգը",
+    "ru": "Порядок созыва очередных сессий",
+    "en": "Convening of regular sessions"
+   }
+  },
+  {
+   "article": "65",
+   "why": {
+    "hy": "Օրենսդրական նախաձեռնության իրավունքը",
+    "ru": "Право законодательной инициативы",
+    "en": "Right of legislative initiative"
+   }
+  },
+  {
+   "article": "76",
+   "why": {
+    "hy": "Օրենքների ընդունումը",
+    "ru": "Принятие законов",
+    "en": "Adoption of laws"
+   }
+  },
+  {
+   "article": "87",
+   "why": {
+    "hy": "Պետական բյուջեի նախագծի ներկայացման և ընդունման ժամկետները",
+    "ru": "Сроки представления и принятия проекта госбюджета",
+    "en": "Deadlines for submitting and adopting the state budget draft"
+   }
+  }
+ ]
+}

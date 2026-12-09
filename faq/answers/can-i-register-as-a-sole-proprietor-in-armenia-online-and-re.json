@@ -1,0 +1,109 @@
+{
+ "id": "can-i-register-as-a-sole-proprietor-in-armenia-online-and-re",
+ "tree_path": [
+  "company",
+  "registration-companies-ip"
+ ],
+ "related": [
+  "what-documents-are-needed-and-what-is-the-procedure-for-regi",
+  "how-much-does-state-registration-of-a-sole-proprietorship-or",
+  "can-a-foreigner-register-as-a-sole-proprietor-in-armenia-and",
+  "how-do-i-get-the-sole-proprietor-registration-certificate-an"
+ ],
+ "question": {
+  "hy": "Կարո՞ղ եմ անհատ ձեռնարկատեր գրանցվել առցանց՝ առանց Հայաստան գալու",
+  "ru": "Можно ли зарегистрировать ИП в Армении онлайн и удалённо, не приезжая в страну?",
+  "en": "Can I register as a sole proprietor in Armenia online and remotely without visiting the country?"
+ },
+ "topic": "company",
+ "score": 85,
+ "short_answer": {
+  "hy": "Այո, անհատ ձեռնարկատեր կարող եք գրանցվել առցանց՝ առանց Հայաստան գալու, գործակալության էլեկտրոնային համակարգի միջոցով՝ ինքնաթիռով նույնականանալու և անհրաժեշտ տվյալները լրացնելու համար։",
+  "ru": "Да, ИП можно зарегистрировать онлайн, не приезжая в Армению, через электронную систему Агентства после идентификации и заполнения необходимых данных.",
+  "en": "Yes, you can register as an individual entrepreneur online without coming to Armenia, via the Agency's electronic system after identification and filling in the required data."
+ },
+ "full_answer": {
+  "hy": "ՀՀ օրենքի համաձայն գործակալությունում պետական գրանցման և հաշվառման գործընթացները ամբողջությամբ էլեկտրոնային են [[218933:art9:p1]]։ Անհատ ձեռնարկատեր որպես հաշվառման համար դիմումը համարվում է պատշաճ ներկայացված, եթե անձը տեղեկատվական համակարգում նույնականացվելուց հետո լրացնում է անհրաժեշտ տեղեկատվությունը, և սա չպահանջում է ֆիզիկական ներկայություն [[218933:art27:p3]]։ Էլեկտրոնային ներկայացման դեպքում անձնագրի ներկայացման պահանջը համարվում է կատարված, եթե տվյալները լրացվում են համակարգում և ստուգվում են այլ բազաների հետ [[218933:art27:p4]]։ Պետական տուրք էլեկտրոնային կարգով հաշվառման համար չի գանձվում [[218933:art27:p3]]։ Գրանցման մասին քաղվածքը ուղարկվում է էլեկտրոնային փոստով և հասանելի է համացանցում [[218933:art27:p8]]։",
+  "ru": "Согласно закону процессы государственной регистрации и учета в Агентстве полностью электронны [[218933:art9:p1]]. Заявление на учет как ИП считается надлежаще поданным, если лицо после идентификации в информационной системе заполняет необходимые сведения, что не требует физического присутствия [[218933:art27:p3]]. При электронном представлении требование предъявить паспорт считается выполненным, если данные заполнены в системе и проверены с другими базами [[218933:art27:p4]]. Государственная пошлина за электронный учет не взимается [[218933:art27:p3]]. Выписка о регистрации направляется на электронную почту и доступна в интернете [[218933:art27:p8]].",
+  "en": "Under the law, the Agency's state registration and record-registration processes are entirely electronic [[218933:art9:p1]]. An application for record-registration as an individual entrepreneur is deemed properly submitted if the person, after identification in the information system, fills in the required data, which does not require physical presence [[218933:art27:p3]]. When submitting electronically, the requirement to present a passport is considered fulfilled if the data are entered in the system and verified against other databases [[218933:art27:p4]]. No state duty is charged for electronic record-registration [[218933:art27:p3]]. The registration extract is sent by email and is available online [[218933:art27:p8]]."
+ },
+ "steps": [
+  {
+   "hy": "Ստանալ գործակալության տեղեկատվական համակարգում նույնականացման միջոց (օրինակ՝ հայկական էլեկտրոնային ստորագրություն կամ այլ ճանաչված միջոց)։",
+   "ru": "Получить средство идентификации в информационной системе Агентства (например, армянскую электронную подпись или иное признанное средство).",
+   "en": "Obtain a means of identification in the Agency's information system (e.g., Armenian electronic signature or other recognized method)."
+  },
+  {
+   "hy": "Մուտք գործել գործակալության էլեկտրոնային համակարգ և լրացնել անհատ ձեռնարկատեր որպես հաշվառման համար դիմումը։",
+   "ru": "Войти в электронную систему Агентства и заполнить заявление на учет как индивидуального предпринимателя.",
+   "en": "Access the Agency's electronic system and fill in the application for record-registration as an individual entrepreneur."
+  },
+  {
+   "hy": "Առցանց ներկայացնել դիմումը։ Պետական տուրք էլեկտրոնային կարգով չպահանջվում է։",
+   "ru": "Подать заявление онлайн. Государственная пошлина за электронный учет не взимается.",
+   "en": "Submit the application online. No state duty is required for electronic registration."
+  },
+  {
+   "hy": "Ստանալ գրանցման քաղվածքը էլեկտրոնային փոստով կամ դրան մուտք գործել համացանցում։",
+   "ru": "Получить выписку о регистрации по электронной почте или получить к ней доступ в интернете.",
+   "en": "Receive the registration extract by email or access it online."
+  }
+ ],
+ "norms": [
+  {
+   "address": "218933:art9:p1",
+   "quote": "Գործակալությունում պետական գրանցման և պետական հաշվառման գործընթացներն ամբողջությամբ էլեկտրոնային են:",
+   "why": {
+    "hy": "Հաստատում է, որ գրանցման և հաշվառման բոլոր գործընթացները իրականացվում են էլեկտրոնային ձևով, առանց ֆիզիկական ներկայության։",
+    "ru": "Устанавливает, что все процессы регистрации и учета осуществляются в электронном виде без физического присутствия.",
+    "en": "Establishes that all registration and record-registration processes are carried out electronically, without physical presence."
+   }
+  },
+  {
+   "address": "218933:art27:p3",
+   "quote": "Էլեկտրոնային եղանակով տեղեկատվական համակարգի միջոցով պետական հաշվառման համար դիմումը համարվում է պատշաճ ներկայացված, եթե որպես անհատ ձեռնարկատեր հաշվառվող անձը տեղեկատվական համակարգում նույնականացվելուց հետո լրացնում է հաշվառման համար անհրաժեշտ տեղեկատվությունը: Սույն մասով սահմանված կարգով հաշվառման համար պետական տուրք չի գանձվում:",
+   "why": {
+    "hy": "Թվարկում է, որ էլեկտրոնային դիմումը համարվում է պատշաճ, եթե անձը նույնականացվելուց հետո լրացնում է տվյալները, և պետական տուրք չի վճարվում։",
+    "ru": "Определяет, что электронное заявление считается надлежащим, если лицо после идентификации заполняет данные, и государственная пошлина не взимается.",
+    "en": "Provides that an electronic application is deemed proper if the person, after identification, fills in the data, and no state duty is charged."
+   }
+  },
+  {
+   "address": "218933:art27:p4",
+   "quote": "Էլեկտրոնային եղանակով փաստաթղթերը գործակալություն ներկայացնելու դեպքում անձնագիր ներկայացնելու պահանջը համարվում է կատարված, եթե անձնագրային տվյալները պատշաճ լրացվում են տեղեկատվական համակարգում, և տվյալների ճշտությունը հավաստվում է տեղեկատվական համակարգի կողմից այլ տվյալների բազաների, ներառյալ` էլեկտրոնային ստորագրության տվյալների բազայի հետ համադրելու միջոցով:",
+   "why": {
+    "hy": "Հաստատում է, որ էլեկտրոնային ներկայացման դեպքում անձնագրի ֆիզիկական ներկայացման պահանջը համարվում է կատարված, եթե տվյալները լրացվում են համակարգում և ստուգվում են։",
+    "ru": "Устанавливает, что при электронном представлении требование предъявить паспорт считается выполненным, если данные заполнены в системе и проверены.",
+    "en": "Establishes that when submitting electronically, the requirement to present a passport is considered fulfilled if data are entered in the system and verified."
+   }
+  },
+  {
+   "address": "218933:art27:p8",
+   "quote": "Որպես անհատ ձեռնարկատեր` անձի հաշվառումը հավաստվում է միասնական պետական գրանցամատյանից տրված քաղվածքով, որն ուղարկվում է անձի տրամադրած էլեկտրոնային փոստի հասցեով, ինչպես նաև հասանելի է դառնում համացանցում՝ տեղեկատվական համակարգում համապատասխան ծածկագիրը մուտքագրելու պայմանով:",
+   "why": {
+    "hy": "Թվարկում է, որ գրանցման důրըը ուղարկվում է էլեկտրոնային փոստով և հասանելի է онլայն։",
+    "ru": "Определяет, что выписка о регистрации направляется на электронную почту и доступна онлайн.",
+    "en": "Provides that the registration extract is sent by email and is available online."
+   }
+  }
+ ],
+ "practice": [],
+ "caveats": [
+  {
+   "hy": "Տրված նորմերը չսպեցիֆիկացնում են, թե ինչպես կարող է օտարերկրյա անձը ստանալ տեղեկատվական համակարգում նույնականացման միջոց (օրինակ՝ էլեկտրոնային ստորագրություն)։ Նախադեպում կարող են լինել հավելյալ պահանջներ (օրինակ՝ Հայաստանում իրավական հասցե), որոնք չկան տրված հատվածներում։",
+   "ru": "Данные нормы не регламентируют, как иностранное лицо может получить средство идентификации в информационной системе (например, электронную подпись). Возможны дополнительные требования (например, юридический адрес в Армении), которых нет в приведенных фрагментах.",
+   "en": "The given norms do not specify how a foreign person can obtain identification means in the information system (e.g., electronic signature). Additional requirements (e.g., a legal address in Armenia) may apply but are not covered in the provided excerpts."
+  }
+ ],
+ "checks": {
+  "quotes": true,
+  "footnotes": true,
+  "footnotes_partial": 2
+ },
+ "as_of": "2026-12-04",
+ "status": "auto_verified",
+ "fix_reasons": [],
+ "generated_by": "nvidia/nemotron-3-ultra-550b-a55b",
+ "reviewed_by": null,
+ "translation": "ai_unofficial"
+}

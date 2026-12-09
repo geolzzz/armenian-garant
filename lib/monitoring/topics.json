@@ -1,0 +1,1525 @@
+{
+ "generated_at": "2026-12-05T14:45:07Z",
+ "model": "nvidia/nemotron-3-ultra-550b-a55b",
+ "reviewed": false,
+ "note": "Acts and chapters assigned to spheres by a model; to be checked by an editor.",
+ "spheres": [
+  {
+   "id": "labour",
+   "title": {
+    "hy": "Աշխատանքային հարաբերություններ",
+    "ru": "Трудовые отношения",
+    "en": "Labour relations"
+   },
+   "acts": [
+    {
+     "base_id": 51,
+     "act_id": 227661,
+     "title": "ՀՀ ԱՇԽԱՏԱՆՔԱՅԻՆ ՕՐԵՆՍԳԻՐՔ",
+     "why": "The Labour Code's subject article establishes it as the comprehensive regulation of individual and collective labour relations, so labour is its only primary area.",
+     "articles": null
+    },
+    {
+     "base_id": 87734,
+     "act_id": 199715,
+     "title": "ՀՀ ՕՐԵՆՔԸ ԶԲԱՂՎԱԾՈՒԹՅԱՆ ՄԱՍԻՆ",
+     "why": "The law regulates employment promotion, unemployment services, and social assistance for the unemployed, which are core labour relations matters.",
+     "articles": null
+    },
+    {
+     "base_id": 64546,
+     "act_id": 224823,
+     "title": "ՀՀ ՕՐԵՆՔԸ ԿՈՒՏԱԿԱՅԻՆ ԿԵՆՍԱԹՈՇԱԿՆԵՐԻ ՄԱՍԻՆ",
+     "why": "The law regulates funded and voluntary pension components, social payments, pension accounts and fund management, which are core labour and social security matters.",
+     "articles": null
+    },
+    {
+     "base_id": 1457,
+     "act_id": 172160,
+     "title": "ՀՀ ՕՐԵՆՔԸ ՆՎԱԶԱԳՈՒՅՆ ԱՄՍԱԿԱՆ ԱՇԽԱՏԱՎԱՐՁԻ ՄԱՍԻՆ",
+     "why": "This law establishes minimum monthly wage and hourly tariff rates, which are core labor relations standards.",
+     "articles": null
+    },
+    {
+     "base_id": 64540,
+     "act_id": 230043,
+     "title": "ՀՀ ՕՐԵՆՔԸ ՊԵՏԱԿԱՆ ԿԵՆՍԱԹՈՇԱԿՆԵՐԻ ՄԱՍԻՆ",
+     "why": "The law regulates state pension insurance for civil servants, which is a matter of public administration and state officials' status.",
+     "edited": "State pensions.",
+     "articles": null
+    }
+   ]
+  },
+  {
+   "id": "tax",
+   "title": {
+    "hy": "Հարկեր և մաքսային կարգավորում",
+    "ru": "Налоги и таможня",
+    "en": "Taxes and customs"
+   },
+   "acts": [
+    {
+     "base_id": 109017,
+     "act_id": 230455,
+     "title": "ՀՀ ՀԱՐԿԱՅԻՆ ՕՐԵՆՍԳԻՐՔ",
+     "why": "The Tax Code establishes the tax system, defines taxes and fees, taxpayers, rates, calculation, payment and collection procedures, and tax incentives.",
+     "articles": null
+    },
+    {
+     "base_id": 137752,
+     "act_id": 164910,
+     "title": "ՀՀ ՕՐԵՆՔԸ ԱՈՒԴԻՏՈՐԱԿԱՆ ԳՈՐԾՈՒՆԵՈՒԹՅԱՆ ՄԱՍԻՆ",
+     "why": "The law regulates the auditing profession and auditing activities, which are fundamentally tied to company law through statutory audits and financial statement verification for companies.",
+     "edited": "Audit sits with accounting.",
+     "articles": null
+    },
+    {
+     "base_id": 137754,
+     "act_id": 208618,
+     "title": "ՀՀ ՕՐԵՆՔԸ ՀԱՇՎԱՊԱՀԱԿԱՆ ՀԱՇՎԱՌՄԱՆ ՄԱՍԻՆ",
+     "why": "The law establishes unified rules for accounting, financial statement preparation and presentation, which are core to tax compliance and reporting obligations.",
+     "articles": null
+    },
+    {
+     "base_id": 169292,
+     "act_id": 227658,
+     "title": "ՀՀ ՕՐԵՆՔԸ ՄԱՔՍԱՅԻՆ ԿԱՐԳԱՎՈՐՄԱՆ ՄԱՍԻՆ",
+     "why": "The law comprehensively regulates customs procedures, customs duties, taxes and fees payable to customs bodies, and the movement of goods across borders, which is the core of customs and tax legislation.",
+     "articles": null
+    }
+   ]
+  },
+  {
+   "id": "company",
+   "title": {
+    "hy": "Ընկերություններ և անհատ ձեռնարկատերեր",
+    "ru": "Компании и ИП",
+    "en": "Companies and sole proprietors"
+   },
+   "acts": [
+    {
+     "base_id": 29,
+     "act_id": 233594,
+     "title": "ՀՀ ՔԱՂԱՔԱՑԻԱԿԱՆ ՕՐԵՆՍԳԻՐՔ",
+     "why": "The Civil Code comprehensively regulates both the law of obligations (contracts, torts, unjust enrichment) and property rights (ownership, servitudes, pledge), making it essential for both practice areas.",
+     "edited": "Civil Code: obligations, property, inheritance, legal entities; the model gave no area.",
+     "articles": null
+    },
+    {
+     "base_id": 137752,
+     "act_id": 164910,
+     "title": "ՀՀ ՕՐԵՆՔԸ ԱՈՒԴԻՏՈՐԱԿԱՆ ԳՈՐԾՈՒՆԵՈՒԹՅԱՆ ՄԱՍԻՆ",
+     "why": "The law regulates the auditing profession and auditing activities, which are fundamentally tied to company law through statutory audits and financial statement verification for companies.",
+     "edited": "Audit sits with accounting.",
+     "articles": null
+    },
+    {
+     "base_id": 58408,
+     "act_id": 218572,
+     "title": "ՀՀ ՕՐԵՆՔԸ ԱՊՐԱՆՔԱՅԻՆ ՆՇԱՆՆԵՐԻ ՄԱՍԻՆ",
+     "why": "The law regulates registration, legal protection and use of trademarks, which are essential business identifiers for companies and sole proprietors.",
+     "articles": null
+    },
+    {
+     "base_id": 1695,
+     "act_id": 230006,
+     "title": "ՀՀ ՕՐԵՆՔԸ ԱՌԵՎՏՐԻ ԵՎ ԾԱՌԱՅՈՒԹՅՈՒՆՆԵՐԻ ՄԱՍԻՆ",
+     "why": "The law establishes the regulatory framework for trade and services activities of companies and sole proprietors, including state administration, licensing, and consumer protection aspects.",
+     "edited": "Trade and services: businesses and their customers.",
+     "articles": null
+    },
+    {
+     "base_id": 961,
+     "act_id": 233595,
+     "title": "ՀՀ ՕՐԵՆՔԸ ԲԱԺՆԵՏԻՐԱԿԱՆ ԸՆԿԵՐՈՒԹՅՈՒՆՆԵՐԻ ՄԱՍԻՆ",
+     "why": "This law establishes the legal framework for joint-stock companies including formation, governance, shareholder rights, and dissolution.",
+     "articles": null
+    },
+    {
+     "base_id": 863,
+     "act_id": 218933,
+     "title": "ՀՀ ՕՐԵՆՔԸ ԻՐԱՎԱԲԱՆԱԿԱՆ ԱՆՁԱՆՑ ՊԵՏԱԿԱՆ ԳՐԱՆՑՄԱՆ, ԻՐԱՎԱԲԱՆԱԿԱՆ ԱՆՁԱՆՑ ԱՌԱՆՁՆԱՑՎԱԾ ՍՏՈՐԱԲԱԺԱՆՈՒՄՆԵՐԻ, ՀԻՄՆԱՐԿՆԵՐԻ ԵՎ ԱՆՀԱՏ ՁԵՌՆԱՐԿԱՏԵՐԵՐԻ ՊԵՏԱԿԱՆ ՀԱՇՎԱՌՄԱՆ ՄԱՍԻՆ",
+     "why": "The law regulates state registration and accounting of legal persons, their subdivisions, branches, representative offices, and individual entrepreneurs — the core lifecycle of companies and sole proprietors.",
+     "articles": null
+    },
+    {
+     "base_id": 22555,
+     "act_id": 234129,
+     "title": "ՀՀ ՕՐԵՆՔԸ ԼԻՑԵՆԶԱՎՈՐՄԱՆ ՄԱՍԻՆ",
+     "why": "The law establishes the general licensing framework and procedures for state authorities to grant activity licenses, which is a core public administration matter.",
+     "edited": "Licensing concerns businesses.",
+     "articles": null
+    },
+    {
+     "base_id": 110802,
+     "act_id": 183139,
+     "title": "ՀՀ ՕՐԵՆՔԸ ՀԱՍԱՐԱԿԱԿԱՆ ԿԱԶՄԱԿԵՐՊՈՒԹՅՈՒՆՆԵՐԻ ՄԱՍԻՆ",
+     "why": "The law regulates the legal status, creation, management, reorganization and dissolution of public organizations (non‑commercial legal entities), which is a matter of organizational/corporate law.",
+     "articles": null
+    },
+    {
+     "base_id": 25161,
+     "act_id": 86179,
+     "title": "ՀՀ ՕՐԵՆՔԸ ՀԵՂԻՆԱԿԱՅԻՆ ԻՐԱՎՈՒՆՔԻ ԵՎ ՀԱՐԱԿԻՑ ԻՐԱՎՈՒՆՔՆԵՐԻ ՄԱՍԻՆ",
+     "why": "The law regulates copyright and related rights — proprietary rights in creative works and performances that are exercised primarily through licensing and transfer contracts, placing it in the contracts and obligations practice area.",
+     "edited": "Intellectual property kept with trademarks under \"company\".",
+     "articles": null
+    },
+    {
+     "base_id": 1340,
+     "act_id": 218999,
+     "title": "ՀՀ ՕՐԵՆՔԸ ՀԻՄՆԱԴՐԱՄՆԵՐԻ ՄԱՍԻՆ",
+     "why": "The law regulates the legal status, creation, operation, reorganization, and dissolution of foundations, which are non-commercial legal entities governed by corporate law.",
+     "articles": null
+    },
+    {
+     "base_id": 991,
+     "act_id": 218832,
+     "title": "ՀՀ ՕՐԵՆՔԸ ՍԱՀՄԱՆԱՓԱԿ ՊԱՏԱՍԽԱՆԱՏՎՈՒԹՅԱՄԲ ԸՆԿԵՐՈՒԹՅՈՒՆՆԵՐԻ ՄԱՍԻՆ",
+     "why": "The law regulates the creation, operation, reorganization, dissolution and legal status of limited liability companies, which are a form of business entity.",
+     "articles": null
+    },
+    {
+     "base_id": 30576,
+     "act_id": 233591,
+     "title": "ՀՀ ՕՐԵՆՔԸ ՍՆԱՆԿՈՒԹՅԱՆ ՄԱՍԻՆ",
+     "why": "The law regulates the procedure for examining insolvency cases, which is a court procedure under the Civil Procedure Code.",
+     "edited": "Bankruptcy of companies and individuals.",
+     "articles": null
+    }
+   ]
+  },
+  {
+   "id": "property",
+   "title": {
+    "hy": "Անշարժ գույք և վարձակալություն",
+    "ru": "Недвижимость и аренда",
+    "en": "Real estate and lease"
+   },
+   "acts": [
+    {
+     "base_id": 39,
+     "act_id": 232728,
+     "title": "ՀՀ ՀՈՂԱՅԻՆ ՕՐԵՆՍԳԻՐՔ",
+     "why": "The Land Code comprehensively regulates land ownership, use, disposal, protection, management, allocation, transactions and disputes — all core real estate matters.",
+     "articles": null
+    },
+    {
+     "base_id": 29,
+     "act_id": 233594,
+     "title": "ՀՀ ՔԱՂԱՔԱՑԻԱԿԱՆ ՕՐԵՆՍԳԻՐՔ",
+     "why": "The Civil Code comprehensively regulates both the law of obligations (contracts, torts, unjust enrichment) and property rights (ownership, servitudes, pledge), making it essential for both practice areas.",
+     "edited": "Civil Code: obligations, property, inheritance, legal entities; the model gave no area.",
+     "articles": null
+    },
+    {
+     "base_id": 1105,
+     "act_id": 223635,
+     "title": "ՀՀ ՕՐԵՆՔԸ ԲԱԶՄԱԲՆԱԿԱՐԱՆ ՇԵՆՔԻ ԿԱՌԱՎԱՐՄԱՆ ՄԱՍԻՆ",
+     "why": "The law regulates management of common joint ownership in multi-apartment buildings, defining ownership rights, management bodies, and procedures for common property — core real estate and lease matters.",
+     "articles": null
+    },
+    {
+     "base_id": 669,
+     "act_id": 232731,
+     "title": "ՀՀ ՕՐԵՆՔԸ ԳՈՒՅՔԻ ՆԿԱՏՄԱՄԲ ԻՐԱՎՈՒՆՔՆԵՐԻ ՊԵՏԱԿԱՆ ԳՐԱՆՑՄԱՆ ՄԱՍԻՆ",
+     "why": "The law establishes the legal framework for state registration of real estate rights and encumbrances, cadastre maintenance, and related information systems.",
+     "articles": null
+    },
+    {
+     "base_id": 528,
+     "act_id": 232023,
+     "title": "ՀՀ ՕՐԵՆՔԸ ՔԱՂԱՔԱՇԻՆՈՒԹՅԱՆ ՄԱՍԻՆ",
+     "why": "The law establishes the foundations and regulates relations in urban planning activity, which is a sphere of state administration involving permits, approvals, and spatial planning control.",
+     "edited": "Urban planning: construction permits for real estate.",
+     "articles": null
+    },
+    {
+     "base_id": 21354,
+     "act_id": 187800,
+     "title": "ՀՀ ԱՆՏԱՌԱՅԻՆ ՕՐԵՆՍԳԻՐՔ",
+     "why": "The Forest Code establishes the public regulatory regime for forest management, protection, and state supervision, while specific chapters govern property alienation and contractual tenure arrangements.",
+     "articles": [
+      "18",
+      "19",
+      "20",
+      "48",
+      "49",
+      "50",
+      "51",
+      "52"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "contracts",
+   "title": {
+    "hy": "Պայմանագրեր և պարտավորություններ",
+    "ru": "Договоры и обязательства",
+    "en": "Contracts and obligations"
+   },
+   "acts": [
+    {
+     "base_id": 29,
+     "act_id": 233594,
+     "title": "ՀՀ ՔԱՂԱՔԱՑԻԱԿԱՆ ՕՐԵՆՍԳԻՐՔ",
+     "why": "The Civil Code comprehensively regulates both the law of obligations (contracts, torts, unjust enrichment) and property rights (ownership, servitudes, pledge), making it essential for both practice areas.",
+     "edited": "Civil Code: obligations, property, inheritance, legal entities; the model gave no area.",
+     "articles": null
+    },
+    {
+     "base_id": 30646,
+     "act_id": 178466,
+     "title": "ՀՀ ՕՐԵՆՔԸ ԱՌԵՎՏՐԱՅԻՆ ԱՐԲԻՏՐԱԺԻ ՄԱՍԻՆ",
+     "why": "The law regulates commercial arbitration as a dispute resolution mechanism for commercial and contractual relations.",
+     "edited": "Commercial arbitration is dispute resolution.",
+     "articles": null
+    },
+    {
+     "base_id": 1547,
+     "act_id": 218694,
+     "title": "ՀՀ ՕՐԵՆՔԸ ԷԼԵԿՏՐՈՆԱՅԻՆ ՓԱՍՏԱԹՂԹԻ ԵՎ ԷԼԵԿՏՐՈՆԱՅԻՆ ԹՎԱՅԻՆ ՍՏՈՐԱԳՐՈՒԹՅԱՆ ՄԱՍԻՆ",
+     "why": "The law establishes the legal regime for electronic documents and digital signatures, which are fundamental to the formation, validity, and proof of contracts and obligations in electronic form.",
+     "edited": "Electronic documents and signatures.",
+     "articles": null
+    },
+    {
+     "base_id": 21354,
+     "act_id": 187800,
+     "title": "ՀՀ ԱՆՏԱՌԱՅԻՆ ՕՐԵՆՍԳԻՐՔ",
+     "why": "The Forest Code establishes the public regulatory regime for forest management, protection, and state supervision, while specific chapters govern property alienation and contractual tenure arrangements.",
+     "articles": [
+      "53",
+      "54",
+      "55"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "banking",
+   "title": {
+    "hy": "Բանկեր, ֆինանսներ և ապահովագրություն",
+    "ru": "Банки, финансы и страхование",
+    "en": "Banking, finance and insurance"
+   },
+   "acts": [
+    {
+     "base_id": 35747,
+     "act_id": 224838,
+     "title": "ՀՀ ՕՐԵՆՔԸ ԱՊԱՀՈՎԱԳՐՈՒԹՅԱՆ ԵՎ ԱՊԱՀՈՎԱԳՐԱԿԱՆ ԳՈՐԾՈՒՆԵՈՒԹՅԱՆ ՄԱՍԻՆ",
+     "why": "The law regulates insurance, reinsurance, and insurance intermediary activities, including licensing, operation, and state supervision, which fall squarely under banking, finance and insurance.",
+     "articles": null
+    },
+    {
+     "base_id": 39647,
+     "act_id": 224805,
+     "title": "ՀՀ ՕՐԵՆՔԸ ԱՐԺԵԹՂԹԵՐԻ ՇՈՒԿԱՅԻ ՄԱՍԻՆ",
+     "why": "The law regulates the securities market, investor protection, and financial market stability, which falls squarely under banking, finance and insurance.",
+     "articles": null
+    },
+    {
+     "base_id": 1696,
+     "act_id": 209982,
+     "title": "ՀՀ ՕՐԵՆՔԸ ԱՐԺՈՒԹԱՅԻՆ ԿԱՐԳԱՎՈՐՄԱՆ ԵՎ ԱՐԺՈՒԹԱՅԻՆ ՎԵՐԱՀՍԿՈՂՈՒԹՅԱՆ ՄԱՍԻՆ",
+     "why": "The law establishes the regime for currency transactions, possession and use of currency values, and the framework for currency regulation and control, which are core banking and finance matters.",
+     "articles": null
+    },
+    {
+     "base_id": 309,
+     "act_id": 224817,
+     "title": "ՀՀ ՕՐԵՆՔԸ ԲԱՆԿԵՐԻ ԵՎ ԲԱՆԿԱՅԻՆ ԳՈՐԾՈՒՆԵՈՒԹՅԱՆ ՄԱՍԻՆ",
+     "why": "The law governs the registration, licensing, operation, supervision and termination of banks and their branches in Armenia, which is the core of banking regulation.",
+     "articles": null
+    },
+    {
+     "base_id": 1151,
+     "act_id": 209997,
+     "title": "ՀՀ ՕՐԵՆՔԸ ՎԱՐԿԱՅԻՆ ԿԱԶՄԱԿԵՐՊՈՒԹՅՈՒՆՆԵՐԻ ՄԱՍԻՆ",
+     "why": "The law comprehensively regulates licensing, activity, and supervision of credit organizations (credit unions, savings unions, leasing, factoring companies, etc.), which are financial institutions under the banking/finance regulatory framework.",
+     "articles": null
+    },
+    {
+     "base_id": 44673,
+     "act_id": 210014,
+     "title": "ՀՀ ՕՐԵՆՔԸ ՓՈՂԵՐԻ ԼՎԱՑՄԱՆ ԵՎ ԱՀԱԲԵԿՉՈՒԹՅԱՆ ՖԻՆԱՆՍԱՎՈՐՄԱՆ ԴԵՄ ՊԱՅՔԱՐԻ ՄԱՍԻՆ",
+     "why": "The law regulates anti-money laundering and counter-terrorism financing obligations for financial institutions and designated non-financial businesses, supervision and cooperation among competent authorities.",
+     "articles": null
+    },
+    {
+     "base_id": 102510,
+     "act_id": 143723,
+     "title": "ՀՀ ՍԱՀՄԱՆԱԴՐՈՒԹՅՈՒՆ",
+     "why": "The Constitution establishes the state's fundamental structure and sovereignty, making it a core public administration act.",
+     "articles": [
+      "200",
+      "201"
+     ]
+    },
+    {
+     "base_id": 29,
+     "act_id": 233594,
+     "title": "ՀՀ ՔԱՂԱՔԱՑԻԱԿԱՆ ՕՐԵՆՍԳԻՐՔ",
+     "why": "The Civil Code comprehensively regulates both the law of obligations (contracts, torts, unjust enrichment) and property rights (ownership, servitudes, pledge), making it essential for both practice areas.",
+     "edited": "Civil Code: obligations, property, inheritance, legal entities; the model gave no area.",
+     "articles": [
+      "589",
+      "590",
+      "591",
+      "592",
+      "593",
+      "594",
+      "595",
+      "596",
+      "597",
+      "598",
+      "599",
+      "600",
+      "601",
+      "602",
+      "603",
+      "604",
+      "605",
+      "606",
+      "607",
+      "608",
+      "609",
+      "610",
+      "611",
+      "612",
+      "613",
+      "614",
+      "615",
+      "616",
+      "617",
+      "618",
+      "619",
+      "620",
+      "621",
+      "622",
+      "623",
+      "624",
+      "625",
+      "626",
+      "627",
+      "628",
+      "629",
+      "630",
+      "631",
+      "632",
+      "633",
+      "634",
+      "635",
+      "636",
+      "637",
+      "638",
+      "639",
+      "640",
+      "641",
+      "642",
+      "643",
+      "644",
+      "645",
+      "646",
+      "647",
+      "648",
+      "649",
+      "650",
+      "651",
+      "652",
+      "653",
+      "654",
+      "655",
+      "656",
+      "657",
+      "658",
+      "659",
+      "660",
+      "661",
+      "662",
+      "663",
+      "664",
+      "665",
+      "666",
+      "667",
+      "668",
+      "669",
+      "670",
+      "671",
+      "672",
+      "673",
+      "674",
+      "675",
+      "676",
+      "677",
+      "678",
+      "679",
+      "680",
+      "681",
+      "682",
+      "683",
+      "684",
+      "684.1",
+      "684.2",
+      "684.3",
+      "684.4",
+      "684.5",
+      "684.6",
+      "685",
+      "686",
+      "687",
+      "688",
+      "689",
+      "690",
+      "691",
+      "692",
+      "693",
+      "694",
+      "695",
+      "696",
+      "697",
+      "698",
+      "699",
+      "700",
+      "701",
+      "702",
+      "703",
+      "704",
+      "705",
+      "706",
+      "707",
+      "708",
+      "709",
+      "710",
+      "711",
+      "712",
+      "713",
+      "714",
+      "715",
+      "716",
+      "717",
+      "718",
+      "719",
+      "720",
+      "721",
+      "722",
+      "723",
+      "724",
+      "725",
+      "726",
+      "727",
+      "728",
+      "729",
+      "730",
+      "731",
+      "732",
+      "733",
+      "734",
+      "735",
+      "736",
+      "737",
+      "738",
+      "739",
+      "740",
+      "741",
+      "742",
+      "743",
+      "744",
+      "745",
+      "746",
+      "747",
+      "748",
+      "749",
+      "750",
+      "751",
+      "752",
+      "753",
+      "754",
+      "755",
+      "756",
+      "757",
+      "758",
+      "759",
+      "760",
+      "761",
+      "762",
+      "763",
+      "764",
+      "765",
+      "766",
+      "767",
+      "768",
+      "769",
+      "770",
+      "771",
+      "772",
+      "773",
+      "774",
+      "775",
+      "776",
+      "777",
+      "778",
+      "779",
+      "780",
+      "780.1",
+      "781",
+      "782",
+      "783",
+      "784",
+      "785",
+      "786",
+      "787",
+      "788",
+      "789",
+      "790"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "data",
+   "title": {
+    "hy": "Անձնական տվյալներ և տեղեկատվություն",
+    "ru": "Персональные данные и информация",
+    "en": "Personal data and information"
+   },
+   "acts": [
+    {
+     "base_id": 98338,
+     "act_id": 229131,
+     "title": "ՀՀ ՕՐԵՆՔԸ ԱՆՁՆԱԿԱՆ ՏՎՅԱԼՆԵՐԻ ՊԱՇՏՊԱՆՈՒԹՅԱՆ ՄԱՍԻՆ",
+     "why": "The law establishes the legal framework for processing and protection of personal data by public and private entities, which is the core of data protection law.",
+     "articles": null
+    },
+    {
+     "base_id": 1379,
+     "act_id": 230437,
+     "title": "ՀՀ ՕՐԵՆՔԸ ԶԱՆԳՎԱԾԱՅԻՆ ԼՐԱՏՎՈՒԹՅԱՆ ՄԱՍԻՆ",
+     "why": "The law regulates mass media relations, freedom of speech in the information field, journalist accreditation, and liability exemptions for information activities, which falls under information law.",
+     "articles": null
+    },
+    {
+     "base_id": 1547,
+     "act_id": 218694,
+     "title": "ՀՀ ՕՐԵՆՔԸ ԷԼԵԿՏՐՈՆԱՅԻՆ ՓԱՍՏԱԹՂԹԻ ԵՎ ԷԼԵԿՏՐՈՆԱՅԻՆ ԹՎԱՅԻՆ ՍՏՈՐԱԳՐՈՒԹՅԱՆ ՄԱՍԻՆ",
+     "why": "The law establishes the legal regime for electronic documents and digital signatures, which are fundamental to the formation, validity, and proof of contracts and obligations in electronic form.",
+     "edited": "Electronic documents and signatures.",
+     "articles": null
+    },
+    {
+     "base_id": 1372,
+     "act_id": 218688,
+     "title": "ՀՀ ՕՐԵՆՔԸ ՏԵՂԵԿԱՏՎՈՒԹՅԱՆ ԱԶԱՏՈՒԹՅԱՆ ՄԱՍԻՆ",
+     "why": "The law regulates freedom of information and the right to access information held by public bodies, which is a core matter of information law.",
+     "articles": null
+    },
+    {
+     "base_id": 51,
+     "act_id": 227661,
+     "title": "ՀՀ ԱՇԽԱՏԱՆՔԱՅԻՆ ՕՐԵՆՍԳԻՐՔ",
+     "why": "The Labour Code's subject article establishes it as the comprehensive regulation of individual and collective labour relations, so labour is its only primary area.",
+     "articles": [
+      "131",
+      "132",
+      "133",
+      "134",
+      "135",
+      "136"
+     ]
+    },
+    {
+     "base_id": 29,
+     "act_id": 233594,
+     "title": "ՀՀ ՔԱՂԱՔԱՑԻԱԿԱՆ ՕՐԵՆՍԳԻՐՔ",
+     "why": "The Civil Code comprehensively regulates both the law of obligations (contracts, torts, unjust enrichment) and property rights (ownership, servitudes, pledge), making it essential for both practice areas.",
+     "edited": "Civil Code: obligations, property, inheritance, legal entities; the model gave no area.",
+     "articles": [
+      "892",
+      "893",
+      "894",
+      "895",
+      "896",
+      "897",
+      "898",
+      "899",
+      "900",
+      "901",
+      "902",
+      "903",
+      "904",
+      "905",
+      "905.1",
+      "906",
+      "907",
+      "908",
+      "909",
+      "910",
+      "911",
+      "912",
+      "913",
+      "914",
+      "915",
+      "916",
+      "917",
+      "918",
+      "919",
+      "920",
+      "921",
+      "922",
+      "923",
+      "924",
+      "925",
+      "926",
+      "927",
+      "928",
+      "928.1",
+      "928.2",
+      "928.3",
+      "928.4",
+      "928.5",
+      "928.6",
+      "928.7",
+      "928.8",
+      "928.9",
+      "929",
+      "930",
+      "931",
+      "932",
+      "933",
+      "934",
+      "935",
+      "936",
+      "937",
+      "938",
+      "939",
+      "940",
+      "941",
+      "942",
+      "943",
+      "944",
+      "945",
+      "946",
+      "947",
+      "948",
+      "949",
+      "950",
+      "951",
+      "952",
+      "953",
+      "954",
+      "955",
+      "956",
+      "957",
+      "958",
+      "959",
+      "960",
+      "961",
+      "962",
+      "963",
+      "964",
+      "965",
+      "966",
+      "967",
+      "968",
+      "968.1",
+      "968.2",
+      "968.3",
+      "968.4",
+      "968.5",
+      "968.6",
+      "968.7",
+      "968.8",
+      "968.9",
+      "968.10",
+      "968.11",
+      "968.12",
+      "969",
+      "970",
+      "971",
+      "972",
+      "973",
+      "974",
+      "975",
+      "976",
+      "977",
+      "978",
+      "979",
+      "980",
+      "981",
+      "982"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "foreigners",
+   "title": {
+    "hy": "Օտարերկրացիներ, միգրացիա և քաղաքացիություն",
+    "ru": "Иностранцы, миграция и гражданство",
+    "en": "Foreigners, migration and citizenship"
+   },
+   "acts": [
+    {
+     "base_id": 238,
+     "act_id": 218433,
+     "title": "ՀՀ ՕՐԵՆՔԸ ՀՀ ՔԱՂԱՔԱՑԻՈՒԹՅԱՆ ՄԱՍԻՆ",
+     "why": "The law regulates Armenian citizenship acquisition, termination, and related procedures, which falls squarely under foreigners, migration and citizenship.",
+     "articles": null
+    },
+    {
+     "base_id": 30348,
+     "act_id": 232965,
+     "title": "ՀՀ ՕՐԵՆՔԸ ՕՏԱՐԵՐԿՐԱՑԻՆԵՐԻ ՄԱՍԻՆ",
+     "why": "The law regulates entry, stay, residence, work, transit and exit of foreigners in Armenia, which is the core subject of the foreigners area.",
+     "articles": null
+    }
+   ]
+  },
+  {
+   "id": "court",
+   "title": {
+    "hy": "Դատարաններ, դատավարություն և հարկադիր կատարում",
+    "ru": "Суды, процесс и исполнение решений",
+    "en": "Courts, procedure and enforcement"
+   },
+   "acts": [
+    {
+     "base_id": 119531,
+     "act_id": 227243,
+     "title": "ՀՀ ԴԱՏԱԿԱՆ ՕՐԵՆՍԳԻՐՔ ՀՀ ՍԱՀՄԱՆԱԴՐԱԿԱՆ ՕՐԵՆՔԸ",
+     "why": "The Judicial Code regulates the formation, organization, and operation of courts and the status of judges, which is the core subject of the 'court' area.",
+     "articles": null
+    },
+    {
+     "base_id": 119246,
+     "act_id": 224415,
+     "title": "ՀՀ ՍԱՀՄԱՆԱԴՐԱԿԱՆ ՕՐԵՆՔԸ ՍԱՀՄԱՆԱԴՐԱԿԱՆ ԴԱՏԱՐԱՆԻ ՄԱՍԻՆ",
+     "why": "The law establishes the Constitutional Court, its powers, organization and procedure, which is a core court matter.",
+     "articles": null
+    },
+    {
+     "base_id": 87705,
+     "act_id": 229991,
+     "title": "ՀՀ ՎԱՐՉԱԿԱՆ ԴԱՏԱՎԱՐՈՒԹՅԱՆ ՕՐԵՆՍԳԻՐՔ",
+     "why": "The Code of Administrative Procedure regulates the procedure for judicial review of administrative acts and decisions in administrative courts, which is court procedure.",
+     "articles": null
+    },
+    {
+     "base_id": 120057,
+     "act_id": 230005,
+     "title": "ՀՀ ՔԱՂԱՔԱՑԻԱԿԱՆ ԴԱՏԱՎԱՐՈՒԹՅԱՆ ՕՐԵՆՍԳԻՐՔ",
+     "why": "The Civil Procedure Code regulates civil litigation procedure in all court instances.",
+     "articles": null
+    },
+    {
+     "base_id": 30646,
+     "act_id": 178466,
+     "title": "ՀՀ ՕՐԵՆՔԸ ԱՌԵՎՏՐԱՅԻՆ ԱՐԲԻՏՐԱԺԻ ՄԱՍԻՆ",
+     "why": "The law regulates commercial arbitration as a dispute resolution mechanism for commercial and contractual relations.",
+     "edited": "Commercial arbitration is dispute resolution.",
+     "articles": null
+    },
+    {
+     "base_id": 192589,
+     "act_id": 227340,
+     "title": "ՀՀ ՕՐԵՆՔԸ ԿԱՏԱՐՈՂԱԿԱՆ ՎԱՐՈՒՅԹԻ ՄԱՍԻՆ",
+     "why": "The law regulates enforcement proceedings (կատարողական վարույթ) — the execution of court decisions and other enforceable titles — which is a core part of court procedure and enforcement.",
+     "articles": null
+    },
+    {
+     "base_id": 123437,
+     "act_id": 218666,
+     "title": "ՀՀ ՕՐԵՆՔԸ ՀԱՇՏԱՐԱՐՈՒԹՅԱՆ ՄԱՍԻՆ",
+     "why": "The law regulates the organization and conduct of mediation as a dispute-resolution procedure applicable to civil, family, labour and other disputes, which is a procedural/ADR matter.",
+     "articles": null
+    },
+    {
+     "base_id": 487,
+     "act_id": 234134,
+     "title": "ՀՀ ՕՐԵՆՔԸ ՊԵՏԱԿԱՆ ՏՈՒՐՔԻ ՄԱՍԻՆ",
+     "why": "The law defines the concept, types, rates, payers, and procedures for collecting, refunding, and exempting state duties — core public administration fees.",
+     "edited": "State duty is paid mostly for court and registration actions.",
+     "articles": null
+    },
+    {
+     "base_id": 30576,
+     "act_id": 233591,
+     "title": "ՀՀ ՕՐԵՆՔԸ ՍՆԱՆԿՈՒԹՅԱՆ ՄԱՍԻՆ",
+     "why": "The law regulates the procedure for examining insolvency cases, which is a court procedure under the Civil Procedure Code.",
+     "edited": "Bankruptcy of companies and individuals.",
+     "articles": null
+    },
+    {
+     "base_id": 1527,
+     "act_id": 209967,
+     "title": "ՀՀ ՕՐԵՆՔԸ ՓԱՍՏԱԲԱՆՈՒԹՅԱՆ ՄԱՍԻՆ",
+     "why": "The law regulates the advocacy profession — licensing, discipline, status and the Chamber of Advocates — which exists to provide representation in judicial proceedings.",
+     "articles": null
+    },
+    {
+     "base_id": 102510,
+     "act_id": 143723,
+     "title": "ՀՀ ՍԱՀՄԱՆԱԴՐՈՒԹՅՈՒՆ",
+     "why": "The Constitution establishes the state's fundamental structure and sovereignty, making it a core public administration act.",
+     "articles": [
+      "162",
+      "163",
+      "164",
+      "165",
+      "166",
+      "167",
+      "168",
+      "169",
+      "170",
+      "171",
+      "172",
+      "173",
+      "174",
+      "175"
+     ]
+    },
+    {
+     "base_id": 20,
+     "act_id": 232726,
+     "title": "ՎԱՐՉԱԿԱՆ ԻՐԱՎԱԽԱԽՏՈՒՄՆԵՐԻ ՎԵՐԱԲԵՐՅԱԼ ՀՀ ՕՐԵՆՍԳԻՐՔ",
+     "why": "The Code of Administrative Offences establishes the system of administrative liability and the procedure for its enforcement, which is a core public administration matter.",
+     "articles": [
+      "172",
+      "172.1",
+      "172.2",
+      "172.3",
+      "173",
+      "173.1",
+      "173.2",
+      "173.3",
+      "174",
+      "174.1",
+      "174.2",
+      "175",
+      "176",
+      "177",
+      "178",
+      "178.1",
+      "178.2",
+      "179",
+      "179.1",
+      "180",
+      "180.1",
+      "180.2",
+      "181",
+      "267",
+      "268",
+      "269",
+      "270",
+      "271",
+      "272",
+      "273",
+      "274",
+      "275",
+      "276",
+      "277",
+      "278",
+      "278.1",
+      "279",
+      "280",
+      "281",
+      "282",
+      "283",
+      "284",
+      "285"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "family",
+   "title": {
+    "hy": "Ընտանիք և ժառանգություն",
+    "ru": "Семья и наследство",
+    "en": "Family and inheritance"
+   },
+   "acts": [
+    {
+     "base_id": 49,
+     "act_id": 230461,
+     "title": "ՀՀ ԸՆՏԱՆԵԿԱՆ ՕՐԵՆՍԳԻՐՔ",
+     "why": "The Family Code comprehensively regulates marriage, divorce, personal and property relations between spouses, parent-child relations, alimony, guardianship, adoption, and international family relations — all core family law matters.",
+     "articles": null
+    },
+    {
+     "base_id": 29,
+     "act_id": 233594,
+     "title": "ՀՀ ՔԱՂԱՔԱՑԻԱԿԱՆ ՕՐԵՆՍԳԻՐՔ",
+     "why": "The Civil Code comprehensively regulates both the law of obligations (contracts, torts, unjust enrichment) and property rights (ownership, servitudes, pledge), making it essential for both practice areas.",
+     "edited": "Civil Code: obligations, property, inheritance, legal entities; the model gave no area.",
+     "articles": null
+    },
+    {
+     "base_id": 216720,
+     "act_id": 216720,
+     "title": "ՀՀ ՕՐԵՆՔԸ ԵՐԵԽԱՅԻ ԻՐԱՎՈՒՆՔՆԵՐԻ ԵՎ ԵՐԵԽԱՅԻ ՊԱՇՏՊԱՆՈՒԹՅԱՆ ՀԱՄԱԿԱՐԳԻ ՄԱՍԻՆ",
+     "why": "The law defines children's rights, parental responsibilities, adoption, guardianship, trusteeship, foster care and the child protection system — core family law matters.",
+     "articles": null
+    },
+    {
+     "base_id": 29,
+     "act_id": 233594,
+     "title": "ՀՀ ՔԱՂԱՔԱՑԻԱԿԱՆ ՕՐԵՆՍԳԻՐՔ",
+     "why": "The Civil Code comprehensively regulates both the law of obligations (contracts, torts, unjust enrichment) and property rights (ownership, servitudes, pledge), making it essential for both practice areas.",
+     "edited": "Civil Code: obligations, property, inheritance, legal entities; the model gave no area.",
+     "articles": [
+      "983",
+      "983.1",
+      "984",
+      "985",
+      "986",
+      "987",
+      "988",
+      "989",
+      "990",
+      "990.1",
+      "991",
+      "992",
+      "993",
+      "994",
+      "995",
+      "996",
+      "997",
+      "998",
+      "999",
+      "1000",
+      "1000.1",
+      "1000.2",
+      "1001",
+      "1002",
+      "1003",
+      "1003.1",
+      "1004",
+      "1005",
+      "1006",
+      "1007",
+      "1008",
+      "1009",
+      "1010",
+      "1011",
+      "1012",
+      "1013",
+      "1014",
+      "1015",
+      "1016",
+      "1017",
+      "1018",
+      "1019",
+      "1020",
+      "1021",
+      "1021.1",
+      "1022",
+      "1023",
+      "1024",
+      "1025",
+      "1026",
+      "1027",
+      "1028",
+      "1029",
+      "1030",
+      "1031",
+      "1032",
+      "1033",
+      "1034",
+      "1035",
+      "1036",
+      "1037",
+      "1038",
+      "1038.1",
+      "1039",
+      "1040",
+      "1041",
+      "1042",
+      "1043",
+      "1044",
+      "1045",
+      "1046",
+      "1047",
+      "1048",
+      "1049",
+      "1050",
+      "1051",
+      "1052",
+      "1053",
+      "1054",
+      "1055",
+      "1056",
+      "1057",
+      "1058",
+      "1059",
+      "1060",
+      "1061",
+      "1062",
+      "1063",
+      "1064",
+      "1065",
+      "1066",
+      "1067",
+      "1068",
+      "1069",
+      "1070",
+      "1071",
+      "1071.1",
+      "1071.2",
+      "1072",
+      "1073",
+      "1074",
+      "1075",
+      "1076",
+      "1077",
+      "1078",
+      "1079",
+      "1080",
+      "1081",
+      "1082",
+      "1083",
+      "1084",
+      "1085",
+      "1086",
+      "1087",
+      "1087.1",
+      "1087.2",
+      "1087.3",
+      "1088",
+      "1089",
+      "1090",
+      "1091",
+      "1091.1",
+      "1092",
+      "1093",
+      "1094",
+      "1095",
+      "1096",
+      "1097",
+      "1098",
+      "1099"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "consumer",
+   "title": {
+    "hy": "Սպառողների իրավունքներ և մրցակցություն",
+    "ru": "Права потребителей и конкуренция",
+    "en": "Consumer rights and competition"
+   },
+   "acts": [
+    {
+     "base_id": 1695,
+     "act_id": 230006,
+     "title": "ՀՀ ՕՐԵՆՔԸ ԱՌԵՎՏՐԻ ԵՎ ԾԱՌԱՅՈՒԹՅՈՒՆՆԵՐԻ ՄԱՍԻՆ",
+     "why": "The law establishes the regulatory framework for trade and services activities of companies and sole proprietors, including state administration, licensing, and consumer protection aspects.",
+     "edited": "Trade and services: businesses and their customers.",
+     "articles": null
+    },
+    {
+     "base_id": 286,
+     "act_id": 230017,
+     "title": "ՀՀ ՕՐԵՆՔԸ ԳՈՎԱԶԴԻ ՄԱՍԻՆ",
+     "why": "The law regulates advertising to protect consumers from misleading information and ensure fair competition, which falls squarely under consumer rights and competition.",
+     "articles": null
+    },
+    {
+     "base_id": 908,
+     "act_id": 226867,
+     "title": "ՀՀ ՕՐԵՆՔԸ ՍՊԱՌՈՂՆԵՐԻ ԻՐԱՎՈՒՆՔՆԵՐԻ ՊԱՇՏՊԱՆՈՒԹՅԱՆ ՄԱՍԻՆ",
+     "why": "The law establishes the legal framework for consumer rights protection relations.",
+     "articles": null
+    },
+    {
+     "base_id": 796,
+     "act_id": 233598,
+     "title": "ՀՀ ՕՐԵՆՔԸ ՏՆՏԵՍԱԿԱՆ ՄՐՑԱԿՑՈՒԹՅԱՆ ԵՎ ՍՊԱՌՈՂՆԵՐԻ ՇԱՀԵՐԻ ՊԱՇՏՊԱՆՈՒԹՅԱՆ ՄԱՍԻՆ",
+     "why": "The law regulates both economic competition and consumer protection, which are combined in the single 'consumer' practice area.",
+     "articles": null
+    }
+   ]
+  },
+  {
+   "id": "traffic",
+   "title": {
+    "hy": "Ճանապարհային երթևեկություն",
+    "ru": "Дорожное движение",
+    "en": "Road traffic"
+   },
+   "acts": [
+    {
+     "base_id": 20,
+     "act_id": 232726,
+     "title": "ՎԱՐՉԱԿԱՆ ԻՐԱՎԱԽԱԽՏՈՒՄՆԵՐԻ ՎԵՐԱԲԵՐՅԱԼ ՀՀ ՕՐԵՆՍԳԻՐՔ",
+     "why": "The Code of Administrative Offences establishes the system of administrative liability and the procedure for its enforcement, which is a core public administration matter.",
+     "articles": [
+      "115",
+      "116",
+      "116.1",
+      "116.2",
+      "116.3",
+      "116.4",
+      "116.5",
+      "116.6",
+      "116.7",
+      "116.8",
+      "116.9",
+      "116.10",
+      "117",
+      "118",
+      "119",
+      "120",
+      "121",
+      "122",
+      "123",
+      "123.1",
+      "123.2",
+      "123.3",
+      "123.4",
+      "123.5",
+      "123.6",
+      "123.7",
+      "124",
+      "124.1",
+      "124.2",
+      "124.3",
+      "124.4",
+      "124.5",
+      "124.6",
+      "124.7",
+      "124.8",
+      "125",
+      "125.1",
+      "126",
+      "127",
+      "128",
+      "129",
+      "129.1",
+      "129.2",
+      "129.3",
+      "130",
+      "131",
+      "131.1",
+      "131.2",
+      "132",
+      "133",
+      "134",
+      "134.1",
+      "135",
+      "135.1",
+      "135.2",
+      "136",
+      "136.1",
+      "137",
+      "137.1",
+      "137.2",
+      "137.3",
+      "137.4",
+      "137.5",
+      "137.6",
+      "137.7",
+      "137.8",
+      "137.9",
+      "137.10",
+      "138",
+      "139",
+      "140",
+      "141",
+      "142",
+      "143",
+      "144",
+      "145",
+      "146",
+      "147",
+      "148",
+      "149",
+      "150",
+      "150.1",
+      "150.2",
+      "150.3",
+      "150.4",
+      "150.5",
+      "150.6",
+      "150.7",
+      "150.8",
+      "150.9",
+      "150.10",
+      "150.11",
+      "150.12",
+      "150.13",
+      "150.14",
+      "150.15",
+      "150.16",
+      "150.17",
+      "150.18"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "criminal",
+   "title": {
+    "hy": "Քրեական իրավունք և քրեական դատավարություն",
+    "ru": "Уголовное право и процесс",
+    "en": "Criminal law and procedure"
+   },
+   "acts": [
+    {
+     "base_id": 154763,
+     "act_id": 232980,
+     "title": "ՀՀ ՔՐԵԱԿԱՆ ԴԱՏԱՎԱՐՈՒԹՅԱՆ ՕՐԵՆՍԳԻՐՔ",
+     "why": "The code regulates criminal procedure in Armenia, covering investigation, trial, appeals, and enforcement of criminal cases.",
+     "articles": null
+    },
+    {
+     "base_id": 153080,
+     "act_id": 232729,
+     "title": "ՀՀ ՔՐԵԱԿԱՆ ՕՐԵՆՍԳԻՐՔ",
+     "why": "The Criminal Code defines crimes, penalties, and general principles of criminal liability, making it the core statute for criminal law practitioners.",
+     "articles": null
+    },
+    {
+     "base_id": 164938,
+     "act_id": 232943,
+     "title": "ՀՀ ՔՐԵԱԿԱՏԱՐՈՂԱԿԱՆ ՕՐԵՆՍԳԻՐՔ",
+     "why": "The Penal Execution Code governs the execution of criminal penalties, treatment of convicts, and penal institutions, which is the core of criminal law and procedure.",
+     "articles": null
+    },
+    {
+     "base_id": 102510,
+     "act_id": 143723,
+     "title": "ՀՀ ՍԱՀՄԱՆԱԴՐՈՒԹՅՈՒՆ",
+     "why": "The Constitution establishes the state's fundamental structure and sovereignty, making it a core public administration act.",
+     "articles": [
+      "176",
+      "177",
+      "178"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "public",
+   "title": {
+    "hy": "Պետական կառավարում, գնումներ և վարչական իրավախախտումներ",
+    "ru": "Госуправление, закупки и административные правонарушения",
+    "en": "Public administration, procurement and administrative offences"
+   },
+   "acts": [
+    {
+     "base_id": 110824,
+     "act_id": 228444,
+     "title": "ԱԶԳԱՅԻՆ ԺՈՂՈՎԻ ԿԱՆՈՆԱԿԱՐԳ ՍԱՀՄԱՆԱԴՐԱԿԱՆ ՕՐԵՆՔԸ",
+     "why": "The law regulates the internal organization and procedural rules of the National Assembly, a state legislative body.",
+     "articles": null
+    },
+    {
+     "base_id": 21354,
+     "act_id": 187800,
+     "title": "ՀՀ ԱՆՏԱՌԱՅԻՆ ՕՐԵՆՍԳԻՐՔ",
+     "why": "The Forest Code establishes the public regulatory regime for forest management, protection, and state supervision, while specific chapters govern property alienation and contractual tenure arrangements.",
+     "articles": null
+    },
+    {
+     "base_id": 72865,
+     "act_id": 230174,
+     "title": "ՀՀ ԸՆԴԵՐՔԻ ՄԱՍԻՆ ՕՐԵՆՍԳԻՐՔ",
+     "why": "The Subsoil Code regulates the use of subsoil resources, licensing, and state oversight, which primarily concerns property rights to natural resources.",
+     "edited": "Subsoil code regulates the use of natural resources by permits, not real estate.",
+     "articles": null
+    },
+    {
+     "base_id": 105967,
+     "act_id": 230464,
+     "title": "ՀՀ ԸՆՏՐԱԿԱՆ ՕՐԵՆՍԳԻՐՔ ՀՀ ՍԱՀՄԱՆԱԴՐԱԿԱՆ ՕՐԵՆՔԸ",
+     "why": "The Electoral Code regulates the conduct of elections for national and local offices, which is a core matter of public administration.",
+     "articles": null
+    },
+    {
+     "base_id": 41,
+     "act_id": 234253,
+     "title": "ՀՀ ՋՐԱՅԻՆ ՕՐԵՆՍԳԻՐՔ",
+     "why": "The Water Code establishes the state administration system for water resources, including licensing, supervision, quality standards, and administrative liability, making it a core public administration act.",
+     "articles": null
+    },
+    {
+     "base_id": 120709,
+     "act_id": 229829,
+     "title": "ՀՀ ՍԱՀՄԱՆԱԴՐԱԿԱՆ ՕՐԵՆՔԸ ՀԱՆՐԱՔՎԵԻ ՄԱՍԻՆ",
+     "why": "The law regulates the procedure for conducting referendums as a form of direct exercise of state power, which is a matter of public administration and constitutional procedure.",
+     "articles": null
+    },
+    {
+     "base_id": 102510,
+     "act_id": 143723,
+     "title": "ՀՀ ՍԱՀՄԱՆԱԴՐՈՒԹՅՈՒՆ",
+     "why": "The Constitution establishes the state's fundamental structure and sovereignty, making it a core public administration act.",
+     "articles": null
+    },
+    {
+     "base_id": 265,
+     "act_id": 225396,
+     "title": "ՀՀ ՕՐԵՆՔԸ ԲՆԱԿՉՈՒԹՅԱՆ ԲԺՇԿԱԿԱՆ ՕԳՆՈՒԹՅԱՆ ԵՎ ՍՊԱՍԱՐԿՄԱՆ ՄԱՍԻՆ",
+     "why": "The law regulates the organization of medical aid and services, prevention, and circulation of medical products, which constitutes public health administration.",
+     "articles": null
+    },
+    {
+     "base_id": 110820,
+     "act_id": 233596,
+     "title": "ՀՀ ՕՐԵՆՔԸ ԳՆՈՒՄՆԵՐԻ ՄԱՍԻՆ",
+     "why": "The law regulates relationships between consumers and suppliers regarding the acquisition of goods, works, and services, defining their rights and obligations, which is the core of consumer protection.",
+     "edited": "Procurement is state procurement (area \"public\"), not consumer protection.",
+     "articles": null
+    },
+    {
+     "base_id": 117713,
+     "act_id": 223075,
+     "title": "ՀՀ ՕՐԵՆՔԸ ԴԱՏԱԽԱԶՈՒԹՅԱՆ ՄԱՍԻՆ",
+     "why": "The law regulates the organization, powers, and functioning of the Prosecutor's Office as a state body.",
+     "articles": null
+    },
+    {
+     "base_id": 117633,
+     "act_id": 225571,
+     "title": "ՀՀ ՕՐԵՆՔԸ ԶԻՆՎՈՐԱԿԱՆ ԾԱՌԱՅՈՒԹՅԱՆ ԵՎ ԶԻՆԾԱՌԱՅՈՂԻ ԿԱՐԳԱՎԻՃԱԿԻ ՄԱՍԻՆ",
+     "why": "The law organizes compulsory military service and the legal status of servicemen, which is a state administrative procedure concerning national defense obligations.",
+     "articles": null
+    },
+    {
+     "base_id": 1869,
+     "act_id": 209934,
+     "title": "ՀՀ ՕՐԵՆՔԸ ԷԼԵԿՏՐՈՆԱՅԻՆ ՀԱՂՈՐԴԱԿՑՈՒԹՅԱՆ ՄԱՍԻՆ",
+     "why": "The law establishes the regulatory regime for electronic communications, primarily governing contractual obligations between service providers and users.",
+     "edited": "Electronic communication: regulation of telecom networks and operators, not contracts.",
+     "articles": null
+    },
+    {
+     "base_id": 22555,
+     "act_id": 234129,
+     "title": "ՀՀ ՕՐԵՆՔԸ ԼԻՑԵՆԶԱՎՈՐՄԱՆ ՄԱՍԻՆ",
+     "why": "The law establishes the general licensing framework and procedures for state authorities to grant activity licenses, which is a core public administration matter.",
+     "edited": "Licensing concerns businesses.",
+     "articles": null
+    },
+    {
+     "base_id": 120915,
+     "act_id": 231075,
+     "title": "ՀՀ ՕՐԵՆՔԸ ԿԱՌԱՎԱՐՈՒԹՅԱՆ ԿԱՌՈՒՑՎԱԾՔԻ ԵՎ ԳՈՐԾՈՒՆԵՈՒԹՅԱՆ ՄԱՍԻՆ",
+     "why": "The law defines the composition, structure, activity procedure and guarantees of the Government — the core executive body — which is a matter of public administration.",
+     "articles": null
+    },
+    {
+     "base_id": 114355,
+     "act_id": 228532,
+     "title": "ՀՀ ՕՐԵՆՔԸ ԿՈՌՈՒՊՑԻԱՅԻ ԿԱՆԽԱՐԳԵԼՄԱՆ ՀԱՆՁՆԱԺՈՂՈՎԻ ՄԱՍԻՆ",
+     "why": "The law establishes and regulates the Corruption Prevention Commission as an independent state body, governing its formation, operation, powers, and member requirements.",
+     "articles": null
+    },
+    {
+     "base_id": 22493,
+     "act_id": 227817,
+     "title": "ՀՀ ՕՐԵՆՔԸ ԿՐԹՈՒԹՅԱՆ ՄԱՍԻՆ",
+     "why": "The law establishes state policy principles and organizational-legal foundations of the education system, which falls under public administration.",
+     "articles": null
+    },
+    {
+     "base_id": 120832,
+     "act_id": 230454,
+     "title": "ՀՀ ՕՐԵՆՔԸ ՀԱՆՐԱՅԻՆ ԾԱՌԱՅՈՒԹՅԱՆ ՄԱՍԻՆ",
+     "why": "The law establishes the principles, entry requirements, classification, rights, obligations, social guarantees, ethics, and asset declaration rules for public servants and public authority bodies, which is the core of public administration.",
+     "articles": null
+    },
+    {
+     "base_id": 725,
+     "act_id": 230443,
+     "title": "ՀՀ ՕՐԵՆՔԸ ՀՀ-ՈՒՄ ՍՏՈՒԳՈՒՄՆԵՐԻ ԿԱԶՄԱԿԵՐՊՄԱՆ ԵՎ ԱՆՑԿԱՑՄԱՆ ՄԱՍԻՆ",
+     "why": "The law establishes the unified framework for state inspections across all sectors, regulating administrative procedures of public authorities rather than any substantive area.",
+     "articles": null
+    },
+    {
+     "base_id": 1023,
+     "act_id": 218715,
+     "title": "ՀՀ ՕՐԵՆՔԸ ՆՈՏԱՐԻԱՏԻ ՄԱՍԻՆ",
+     "why": "The law regulates the state-licensed notary profession, its organization, appointment, and procedural rules for notarial acts.",
+     "articles": null
+    },
+    {
+     "base_id": 120733,
+     "act_id": 218697,
+     "title": "ՀՀ ՕՐԵՆՔԸ ՆՈՐՄԱՏԻՎ ԻՐԱՎԱԿԱՆ ԱԿՏԵՐԻ ՄԱՍԻՆ",
+     "why": "This law governs the legislative process, legal technique, publication, interpretation, and hierarchy of normative acts, which is a core public administration function.",
+     "articles": null
+    },
+    {
+     "base_id": 874,
+     "act_id": 230016,
+     "title": "ՀՀ ՕՐԵՆՔԸ ՈՍՏԻԿԱՆՈՒԹՅԱՆ ՄԱՍԻՆ",
+     "why": "The law establishes the police as a state administration body under the ministry, defining its tasks and powers, which is a matter of public administration.",
+     "articles": null
+    },
+    {
+     "base_id": 64540,
+     "act_id": 230043,
+     "title": "ՀՀ ՕՐԵՆՔԸ ՊԵՏԱԿԱՆ ԿԵՆՍԱԹՈՇԱԿՆԵՐԻ ՄԱՍԻՆ",
+     "why": "The law regulates state pension insurance for civil servants, which is a matter of public administration and state officials' status.",
+     "edited": "State pensions.",
+     "articles": null
+    },
+    {
+     "base_id": 487,
+     "act_id": 234134,
+     "title": "ՀՀ ՕՐԵՆՔԸ ՊԵՏԱԿԱՆ ՏՈՒՐՔԻ ՄԱՍԻՆ",
+     "why": "The law defines the concept, types, rates, payers, and procedures for collecting, refunding, and exempting state duties — core public administration fees.",
+     "edited": "State duty is paid mostly for court and registration actions.",
+     "articles": null
+    },
+    {
+     "base_id": 1549,
+     "act_id": 230026,
+     "title": "ՀՀ ՕՐԵՆՔԸ ՎԱՐՉԱՐԱՐՈՒԹՅԱՆ ՀԻՄՈՒՆՔՆԵՐԻ ԵՎ ՎԱՐՉԱԿԱՆ ՎԱՐՈՒՅԹԻ ՄԱՍԻՆ",
+     "why": "The law regulates the foundations of administration, administrative acts, administrative proceedings, and relations between administrative bodies and persons, which is core public administration law.",
+     "articles": null
+    },
+    {
+     "base_id": 1109,
+     "act_id": 231070,
+     "title": "ՀՀ ՕՐԵՆՔԸ ՏԵՂԱԿԱՆ ԻՆՔՆԱԿԱՌԱՎԱՐՄԱՆ ՄԱՍԻՆ",
+     "why": "The law regulates the organization, powers, and legal foundations of local self-government bodies and their relations with state authorities, which is a core public administration matter.",
+     "articles": null
+    },
+    {
+     "base_id": 528,
+     "act_id": 232023,
+     "title": "ՀՀ ՕՐԵՆՔԸ ՔԱՂԱՔԱՇԻՆՈՒԹՅԱՆ ՄԱՍԻՆ",
+     "why": "The law establishes the foundations and regulates relations in urban planning activity, which is a sphere of state administration involving permits, approvals, and spatial planning control.",
+     "edited": "Urban planning: construction permits for real estate.",
+     "articles": null
+    },
+    {
+     "base_id": 120807,
+     "act_id": 229147,
+     "title": "ՀՀ ՕՐԵՆՔԸ ՔԱՂԱՔԱՑԻԱԿԱՆ ԾԱՌԱՅՈՒԹՅԱՆ ՄԱՍԻՆ",
+     "why": "The law regulates the organization, staffing, legal status, evaluation, and termination of civil servants across all state bodies, which is the core of public administration.",
+     "articles": null
+    },
+    {
+     "base_id": 96299,
+     "act_id": 216711,
+     "title": "ՄԱՐԴՈՒ ԻՐԱՎՈՒՆՔՆԵՐԻ ՊԱՇՏՊԱՆԻ ՄԱՍԻՆ ՍԱՀՄԱՆԱԴՐԱԿԱՆ ՕՐԵՆՔԸ",
+     "why": "The law establishes and regulates the Human Rights Defender as an independent state oversight body, its powers, election, staff status and procedures — a matter of public administration.",
+     "articles": null
+    },
+    {
+     "base_id": 20,
+     "act_id": 232726,
+     "title": "ՎԱՐՉԱԿԱՆ ԻՐԱՎԱԽԱԽՏՈՒՄՆԵՐԻ ՎԵՐԱԲԵՐՅԱԼ ՀՀ ՕՐԵՆՍԳԻՐՔ",
+     "why": "The Code of Administrative Offences establishes the system of administrative liability and the procedure for its enforcement, which is a core public administration matter.",
+     "articles": null
+    }
+   ]
+  }
+ ]
+}

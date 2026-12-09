@@ -1,0 +1,78 @@
+{
+ "act_id": 225396,
+ "model": "z-ai/glm-5.3-flash",
+ "generated_at": "2026-12-03T22:55:56Z",
+ "source_fetched_at": "2026-12-03T14:36:34Z",
+ "status": "auto_verified",
+ "summary": {
+  "hy": "Օրենքը կարգավորում է ՀՀ-ում բնակչության բժշկական օգնության և սպասարկման կազմակերպման, իրավական, տնտեսական և ֆինանսական հարաբերությունները, ինչպես նաև բժշկական արտադրատեսակների շրջանառությունը: Սահմանում է պացիենտների իրավունքներն ու պարտականությունները, բժշկական օգնություն իրականացնողների և բուժաշխատողների կարգավիճակը, բժշկական գաղտնիքի և փաստաթղթաշրջանառության կանոնները: Կարգավորում է նաև հեռաբժշկությունը, լաբորատոր գործունեությունը, էլեկտրոնային առողջապահության համակարգը, բուժաշխատողների շարունակական մասնագիտական զարգացումն ու էթիկան: Առանձին գլուխներ վերաբերում են ֆինանսավորմանը, պետական վերահսկողությանը, որակի կառավարմանը և արտակարգ իրավիճակներում բժշկական օգնությանը:",
+  "ru": "Закон регулирует отношения в сфере организации, правового, экономического и финансового обеспечения медицинской помощи и обслуживания населения в РА, а также оборот медицинских изделий. Он определяет права и обязанности пациентов, статус лиц, оказывающих медицинскую помощь, и медицинских работников, правила врачебной тайны и оборота медицинских документов. Также урегулированы телемедицина, лабораторная деятельность, система электронного здравоохранения, непрерывное профессиональное развитие и этика медицинских работников. Отдельные главы посвящены финансированию, государственному надзору, управлению качеством и медицинской помощи в чрезвычайных ситуациях.",
+  "en": "The law regulates the organization, legal, economic and financial aspects of medical aid and services to the population in the RA, as well as the circulation of medical products. It defines patients' rights and obligations, the status of providers of medical aid and healthcare workers, and rules on medical confidentiality and medical documentation. It also covers telemedicine, laboratory activities, the electronic healthcare system, continuing professional development and ethics of healthcare workers. Separate chapters address financing, state supervision, quality management and medical aid in emergency situations."
+ },
+ "key_articles": [
+  {
+   "article": "13",
+   "why": {
+    "hy": "Բժշկական օգնության և սպասարկման իրավունքի հիմքը",
+    "ru": "Основная норма о праве на медицинскую помощь",
+    "en": "Core norm on the right to medical aid"
+   }
+  },
+  {
+   "article": "14",
+   "why": {
+    "hy": "Պացիենտի իրավունքների համապարփակ ցանկը",
+    "ru": "Полный перечень прав пациента",
+    "en": "Comprehensive list of patient rights"
+   }
+  },
+  {
+   "article": "16",
+   "why": {
+    "hy": "Բժշկական միջամտության համար համաձայնության կարգը",
+    "ru": "Порядок согласия на медицинское вмешательство",
+    "en": "Rules on consent to medical intervention"
+   }
+  },
+  {
+   "article": "24",
+   "why": {
+    "hy": "Երբ օգնությունն իրականացվում է առանց համաձայնության",
+    "ru": "Когда помощь оказывается без согласия",
+    "en": "When aid may be given without consent"
+   }
+  },
+  {
+   "article": "11",
+   "why": {
+    "hy": "Բժշկական գաղտնիքը և տվյալների մշակման պահանջները",
+    "ru": "Врачебная тайна и требования к обработке данных",
+    "en": "Medical confidentiality and data processing requirements"
+   }
+  },
+  {
+   "article": "43",
+   "why": {
+    "hy": "Ֆինանսավորման աղբյուրները",
+    "ru": "Источники финансирования",
+    "en": "Sources of financing"
+   }
+  },
+  {
+   "article": "48",
+   "why": {
+    "hy": "Պետական վերահսկողության լիազորությունները",
+    "ru": "Полномочия государственного надзора",
+    "en": "State supervision powers"
+   }
+  },
+  {
+   "article": "50",
+   "why": {
+    "hy": "Պատասխանատվությունը օրենքը խախտելու համար",
+    "ru": "Ответственность за нарушение закона",
+    "en": "Liability for violations of the law"
+   }
+  }
+ ]
+}

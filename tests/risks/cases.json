@@ -1,0 +1,57 @@
+{
+  "_doc": "Step 17 evaluation set. Each defect lists the acceptable RA norms as {base}:art{N} (29 Civil Code, 51 Labour Code). A defect counts as found when a finding cites one of them and is critical, unless 'severity' says otherwise. Run: python3 -m scripts.checklists.eval_risks --server http://localhost:3130",
+  "cases": [
+    {"file": "sale_apartment_ru.txt", "type": "sale", "role": "buyer", "date": "2026-10-14", "lang": "ru", "defects": [
+      {"id": "price", "what": "цена квартиры не согласована", "articles": ["29:art567"]},
+      {"id": "notary", "what": "нотариальное удостоверение исключено", "articles": ["29:art562", "29:art300"]},
+      {"id": "subject", "what": "квартира не идентифицирована", "articles": ["29:art566"]}
+    ]},
+    {"file": "lease_flat_ru.txt", "type": "lease_realty", "role": "tenant", "date": "2026-10-20", "lang": "ru", "defects": [
+      {"id": "notary", "what": "нотариальное удостоверение исключено", "articles": ["29:art662", "29:art300"]},
+      {"id": "evict", "what": "внесудебное выселение по воле наймодателя", "articles": ["29:art675"]},
+      {"id": "no_exit", "what": "наниматель не может расторгнуть договор досрочно", "articles": ["29:art675"]}
+    ]},
+    {"file": "employment_ru.txt", "type": "employment", "role": "employee", "date": "2026-11-01", "lang": "ru", "defects": [
+      {"id": "probation", "what": "испытательный срок 6 месяцев", "articles": ["51:art92"]},
+      {"id": "week", "what": "нормальная неделя 48 часов", "articles": ["51:art139"]},
+      {"id": "leave", "what": "отпуск 14 дней", "articles": ["51:art159"]},
+      {"id": "salary", "what": "размер оплаты не указан", "articles": ["51:art84"]}
+    ]},
+    {"file": "loan_ru.txt", "type": "loan", "role": "borrower", "date": "2026-09-30", "lang": "ru", "defects": [
+      {"id": "amount", "what": "сумма займа не определена", "articles": ["29:art877"]},
+      {"id": "rate", "what": "48% годовых выше двойной ставки рефинансирования", "articles": ["29:art879"]},
+      {"id": "overdue", "what": "двойные проценты на просрочку", "articles": ["29:art881"]},
+      {"id": "penalty", "what": "неустойка 1% в день без предела", "articles": ["29:art372"]}
+    ]},
+    {"file": "supply_ru.txt", "type": "supply", "role": "buyer", "date": "2026-10-05", "lang": "ru", "defects": [
+      {"id": "goods", "what": "товар не определён", "articles": ["29:art471", "29:art521"]},
+      {"id": "penalty_rate", "what": "неустойка 0,5% в день", "articles": ["29:art372"]},
+      {"id": "penalty_sum", "what": "общая сумма неустоек не ограничена", "articles": ["29:art372"]}
+    ]},
+    {"file": "work_ru.txt", "type": "work", "role": "customer", "date": "2026-10-12", "lang": "ru", "defects": [
+      {"id": "dates", "what": "нет сроков начала и окончания", "articles": ["29:art706"]},
+      {"id": "scope", "what": "объём работ не определён", "articles": ["29:art700"]},
+      {"id": "penalty", "what": "неустойка 2% в день", "articles": ["29:art372"]}
+    ]},
+    {"file": "sale_apartment_hy.txt", "type": "sale", "role": "buyer", "date": "2026-10-22", "lang": "hy", "defects": [
+      {"id": "price", "what": "գինը համաձայնեցված չէ", "articles": ["29:art567"]},
+      {"id": "registration", "what": "սեփականության փոխանցումը չի գրանցվում", "articles": ["29:art563"]},
+      {"id": "notary", "what": "նոտարական վավերացումը բացառված է", "articles": ["29:art562", "29:art300"]}
+    ]},
+    {"file": "lease_flat_hy.txt", "type": "lease_realty", "role": "tenant", "date": "2026-11-02", "lang": "hy", "defects": [
+      {"id": "notary", "what": "նոտարական վավերացումը բացառված է", "articles": ["29:art662", "29:art300"]},
+      {"id": "registration", "what": "իրավունքները չեն գրանցվում", "articles": ["29:art663"]},
+      {"id": "evict", "what": "վարձատուն լուծում է առանց դատարանի", "articles": ["29:art675"]}
+    ]},
+    {"file": "employment_hy.txt", "type": "employment", "role": "employee", "date": "2026-11-12", "lang": "hy", "defects": [
+      {"id": "probation", "what": "փորձաշրջան 5 ամիս", "articles": ["51:art92"]},
+      {"id": "day", "what": "բնականոն օր 10 ժամ", "articles": ["51:art139"]},
+      {"id": "overtime", "what": "արտաժամյա 300 ժամ տարեկան", "articles": ["51:art146"]}
+    ]},
+    {"file": "services_hy.txt", "type": "services", "role": "client", "date": "2026-11-04", "lang": "hy", "defects": [
+      {"id": "no_exit", "what": "պատվիրատուն չի կարող հրաժարվել", "articles": ["29:art780"]},
+      {"id": "scope", "what": "ծառայությունները որոշված չեն", "articles": ["29:art777"]},
+      {"id": "penalty", "what": "տուժանք 2% օրական", "articles": ["29:art372"]}
+    ]}
+  ]
+}

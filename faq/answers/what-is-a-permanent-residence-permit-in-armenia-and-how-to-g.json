@@ -1,0 +1,31 @@
+{
+ "id": "what-is-a-permanent-residence-permit-in-armenia-and-how-to-g",
+ "tree_path": [
+  "foreigners",
+  "permanent-special-residence-permit"
+ ],
+ "related": [
+  "what-is-the-difference-between-temporary-permanent-and-speci",
+  "can-i-get-residence-status-in-armenia-through-investment"
+ ],
+ "question": {
+  "hy": "Ի՞նչ է մշտական կացության կարգավիճակը և ինչպե՞ս ստանալ այն",
+  "ru": "Что такое постоянный вид на жительство в Армении и как его получить?",
+  "en": "What is a permanent residence permit in Armenia and how to get it?"
+ },
+ "topic": "foreigners",
+ "score": 65,
+ "short_answer": null,
+ "full_answer": null,
+ "steps": [],
+ "norms": [],
+ "practice": [],
+ "caveats": [],
+ "as_of": "2026-12-05",
+ "status": "needs_fix",
+ "fix_reasons": [
+  "no norms found in the base for this question"
+ ],
+ "generated_by": "nvidia/nemotron-3-ultra-550b-a55b",
+ "reviewed_by": null
+}

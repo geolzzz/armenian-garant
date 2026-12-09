@@ -1,0 +1,78 @@
+{
+ "act_id": 232728,
+ "model": "z-ai/glm-5.3-flash",
+ "generated_at": "2026-12-03T23:01:06Z",
+ "source_fetched_at": "2026-12-03T14:35:17Z",
+ "status": "auto_verified",
+ "summary": {
+  "hy": "Հայաստանի Հանրապետության Հողային օրենսգիրքը (2001 թ.) սահմանում է հողային հարաբերությունների իրավական հիմքերը՝ հողի տնտեսավարման, բերրիության պահպանման և հողի նկատմամբ իրավունքների պաշտպանության նպատակով։ Օրենսգիրքը դասակարգում է ՀՀ հողային ֆոնդը ըստ նպատակային նշանակության (գյուղատնտեսական, բնակավայրերի, արդյունաբերական, հատուկ պահպանվող, անտառային և այլ հողեր)։ Կարգավորում է հողային պաշարների կառավարումը, կադաստրը, հողերի պահպանությունն ու վերահսկողությունը։ Հատուկ մասով սահմանում է քաղաքացիների և իրավաբանական անձանց իրավունքները հողամասերի նկատմամբ՝ սեփականություն, վարձակալություն, կառուցապատում, պետական և համայնքային հողերի մասնավորեցում և օտարում, հողամասերի շրջանառություն։ Վերաբերում է պետությանը, համայնքներին, քաղաքացիներին և իրավաբան անձանց, այդ թվում՝ օտարերկրյա անձանց՝ սահմանված սահմանափակումներով։",
+  "ru": "Земельный кодекс Республики Армения (2001 г.) устанавливает правовые основы земельных отношений в целях развития различных организационно-правовых форм хозяйствования на земле, сохранения плодородия почв, повышения эффективности землепользования и защиты прав на землю. Кодекс классифицирует земельный фонд РА по целевому назначению (земли сельскохозяйственного назначения, населенных пунктов, промышленности, особо охраняемых территорий, лесного фонда и др.). Он регулирует управление земельными ресурсами, кадастр, охрану земель и государственный контроль за их использованием и охраной. Особенная часть определяет права граждан и юридических лиц на земельные участки — собственность, аренду, право застройки, приватизацию и отчуждение государственных и общинных земель, оборот земельных участков. Кодекс касается государства, общин, граждан и юридических лиц, включая иностранных лиц с установленными ограничениями.",
+  "en": "The Land Code of the Republic of Armenia (2001) establishes the legal basis for land relations, aimed at developing various organizational-legal forms of land management, preserving soil fertility, improving land-use efficiency and protecting rights to land. The Code classifies the land fund of the RA by designated purpose (agricultural, settlement, industrial, specially protected, forest and other lands). It regulates land resource management, the cadastre, land protection and state supervision over land use and conservation. The special part defines the rights of citizens and legal entities to land plots — ownership, lease, development rights, privatization and alienation of state and community lands, and circulation of land plots. The Code concerns the state, communities, citizens and legal entities, including foreign persons subject to established restrictions."
+ },
+ "key_articles": [
+  {
+   "article": "4",
+   "why": {
+    "hy": "Հողային հարաբերությունների, սուբյեկտների և օտարերկրացիների սեփականության սահմանափակման սահմանումը",
+    "ru": "Определение земельных отношений, субъектов и ограничений собственности иностранцев",
+    "en": "Defines land relations, subjects and restrictions on foreign ownership"
+   }
+  },
+  {
+   "article": "5",
+   "why": {
+    "hy": "Հողամասի հասկացությունը, իրավական կարգավիճակը, բաժանելիությունը",
+    "ru": "Понятие земельного участка, правовой режим, делимость",
+    "en": "Concept of land plot, legal status, divisibility"
+   }
+  },
+  {
+   "article": "7",
+   "why": {
+    "hy": "Հողերի նպատակային նշանակությունը և հողատեսքերը",
+    "ru": "Целевое назначение земель и категории",
+    "en": "Designated purpose and categories of lands"
+   }
+  },
+  {
+   "article": "44",
+   "why": {
+    "hy": "Քաղաքացիների և իրավաբանական անձանց սեփականության և այլ իրավունքները հողամասերի նկատմամբ",
+    "ru": "Права собственности и иные права граждан и юрлиц на участки",
+    "en": "Ownership and other rights of citizens and legal entities to plots"
+   }
+  },
+  {
+   "article": "60",
+   "why": {
+    "hy": "Սեփականության իրավունքով չփոխանցվող հողերի ցանկը",
+    "ru": "Земли, не передаваемые в частную собственность",
+    "en": "Lands not transferable into private ownership"
+   }
+  },
+  {
+   "article": "66",
+   "why": {
+    "hy": "Պետական և համայնքային հողամասերի ուղղակի վաճառքի կարգը",
+    "ru": "Порядок прямой продажи государственных и общинных участков",
+    "en": "Procedure for direct sale of state and community plots"
+   }
+  },
+  {
+   "article": "86",
+   "why": {
+    "hy": "Հողամասի առուվաճառքի առանձնահատկությունները",
+    "ru": "Особенности купли-продажи земельных участков",
+    "en": "Specifics of purchase and sale of land plots"
+   }
+  },
+  {
+   "article": "100",
+   "why": {
+    "hy": "Հողամասերի նկատմամբ իրավունքների դադարման հիմքերը",
+    "ru": "Основания прекращения прав на земельные участки",
+    "en": "Grounds for termination of rights to land plots"
+   }
+  }
+ ]
+}

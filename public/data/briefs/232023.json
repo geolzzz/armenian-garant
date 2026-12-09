@@ -1,0 +1,78 @@
+{
+ "act_id": 232023,
+ "model": "z-ai/glm-5.3-flash",
+ "generated_at": "2026-12-03T23:00:41Z",
+ "source_fetched_at": "2026-12-03T14:36:24Z",
+ "status": "auto_verified",
+ "summary": {
+  "hy": "Օրենքը սահմանում է ՀՀ-ում քաղաքաշինական գործունեության հիմնադրույթները և կարգավորում դրա հետ կապված հարաբերությունները։ Այն որոշում է քաղաքաշինական գործունեության օբյեկտները (տարածքներ, բնակավայրեր, շենքեր, ենթակառուցվածքներ, փաստաթղթեր) և սուբյեկտները՝ կառուցապատողներ, փաստաթղթեր կազմողներ, շինարարություն իրականացնողներ, պատասխանատու մասնագետներ և այլն։ Կարգավորվում են պետական մարմինների և տեղական ինքնակառավարման իրավասությունները, լիցենզավորումը, շարունակական մասնագիտական զարգացումը, հասարակայնության մասնակցությունը, գոտիավորումը, շինարարության և քանդման թույլտվությունները, վերահսկողությունն ու պատասխանատվությունը։ Օրենքը վերաբերում է քաղաքաշինական գործունեության բոլոր մասնակիցներին՝ պետությանը, ֆիզիկական և իրավաբանական անձանց։",
+  "ru": "Закон определяет основы градостроительной деятельности в РА и регулирует связанные с ней отношения. Он устанавливает объекты градостроительной деятельности (территории, населённые пункты, здания, инфраструктуру, документы) и субъектов — застройщиков, разработчиков документов, осуществляющих строительство, ответственных специалистов и др. Регулируются полномочия государственных органов и местного самоуправления, лицензирование, непрерывное профессиональное развитие, участие общественности, зонирование, разрешения на строительство и снос, контроль и ответственность. Закон касается всех участников градостроительной деятельности — государства, физических и юридических лиц.",
+  "en": "The law establishes the fundamentals of urban development activity in the RA and regulates relations connected with it. It defines the objects of urban development activity (territories, settlements, buildings, infrastructure, documents) and its subjects — developers, document preparers, construction performers, responsible specialists and others. It regulates the powers of state bodies and local self-government, licensing, continuing professional development, public participation, zoning, construction and demolition permits, supervision and liability. The law applies to all participants in urban development activity — the state, individuals and legal entities."
+ },
+ "key_articles": [
+  {
+   "article": "3",
+   "why": {
+    "hy": "Քաղաքաշինական գործունեության օբյեկտների և ռիսկայնության դասակարգման սահմանում",
+    "ru": "Определение объектов градостроительной деятельности и классификации по риску",
+    "en": "Definition of objects of urban development activity and risk classification"
+   }
+  },
+  {
+   "article": "4",
+   "why": {
+    "hy": "Գործունեության սուբյեկտների շրջանակը",
+    "ru": "Круг субъектов градостроительной деятельности",
+    "en": "Scope of subjects of urban development activity"
+   }
+  },
+  {
+   "article": "6",
+   "why": {
+    "hy": "Կառուցապատողի իրավունքներն ու պարտականությունները",
+    "ru": "Права и обязанности застройщика",
+    "en": "Rights and obligations of the developer"
+   }
+  },
+  {
+   "article": "21",
+   "why": {
+    "hy": "Լիցենզավորումը և որակավորման պահանջները",
+    "ru": "Лицензирование и квалификационные требования",
+    "en": "Licensing and professional qualification requirements"
+   }
+  },
+  {
+   "article": "23",
+   "why": {
+    "hy": "Շինարարության թույլտվության կարգը",
+    "ru": "Порядок получения разрешения на строительство",
+    "en": "Procedure for construction permit"
+   }
+  },
+  {
+   "article": "25",
+   "why": {
+    "hy": "Ավարտական ակտը և շահագործման թույլտվությունը",
+    "ru": "Акт завершения и разрешение на эксплуатацию",
+    "en": "Completion act and operation permit"
+   }
+  },
+  {
+   "article": "26",
+   "why": {
+    "hy": "Վերահսկողությունը քաղաքաշինական գործունեության նկատմամբ",
+    "ru": "Контроль за градостроительной деятельностью",
+    "en": "Supervision over urban development activity"
+   }
+  },
+  {
+   "article": "28",
+   "why": {
+    "hy": "Պատասխանատվությունը օրենսդրությունը խախտելու համար",
+    "ru": "Ответственность за нарушение законодательства",
+    "en": "Liability for violation of legislation"
+   }
+  }
+ ]
+}
