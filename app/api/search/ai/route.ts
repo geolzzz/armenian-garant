@@ -1,7 +1,7 @@
 import type { NextRequest } from "next/server";
 import { aiConfigured } from "@/lib/ai/client";
 import { errorSummary } from "@/lib/ai/llm";
-import { clientIp, limited } from "@/lib/ai/rate-limit";
+import { limited, requester } from "@/lib/ai/rate-limit";
 import { aiSearch } from "@/lib/ai/search";
 
 // AI_SEARCH_PER_10MIN=0 lifts the per-address limit.
@@ -14,7 +14,7 @@ export async function GET(request: NextRequest) {
   const q = (request.nextUrl.searchParams.get("q") ?? "").trim();
   if (q.length < 3 || q.length > 500)
     return Response.json({ error: "bad_request" }, { status: 400 });
-  if (limited("search", clientIp(request.headers), PER_WINDOW))
+  if (limited("search", await requester(request.headers), PER_WINDOW))
     return Response.json({ error: "rate_limited" }, { status: 429 });
   try {
     const res = await aiSearch(q, { signal: request.signal });

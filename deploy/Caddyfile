@@ -1,0 +1,17 @@
+# HTTPS with automatic certificates (Let's Encrypt or ZeroSSL) for SITE_DOMAIN. An e-mail for the
+# certificate authority is optional; to give one, add a global block: { email admin@example.am }
+
+{$SITE_DOMAIN} {
+	encode zstd gzip
+	header {
+		Strict-Transport-Security "max-age=31536000; includeSubDomains"
+		-Server
+	}
+	# the worker calls this inside the network; from outside it does not exist
+	respond /api/internal/* 404
+	reverse_proxy app:3000
+	log {
+		# addresses and paths only: no bodies, no cookies
+		format json
+	}
+}

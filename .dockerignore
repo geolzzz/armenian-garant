@@ -1,0 +1,16 @@
+.git
+.next
+node_modules
+.env*
+!.env.example
+data/raw
+data/processed
+data/feedback
+data/monitoring
+data/changes
+data/channel_drafts
+data/bot
+data/worker
+reports/*.json
+**/__pycache__
+*.log

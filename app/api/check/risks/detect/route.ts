@@ -1,6 +1,6 @@
 import type { NextRequest } from "next/server";
 import { aiConfigured } from "@/lib/ai/client";
-import { clientIp, limited } from "@/lib/ai/rate-limit";
+import { limited, requester } from "@/lib/ai/rate-limit";
 import { toParagraphs } from "@/lib/check/check";
 import { documentDate } from "@/lib/check/dates";
 import { ExtractError, extractText, MAX_UPLOAD } from "@/lib/check/extract";
@@ -55,7 +55,7 @@ export async function POST(request: NextRequest) {
       }));
     let type: string | null = null;
     if (aiConfigured("risks")) {
-      if (limited("risks-detect", clientIp(request.headers), PER_WINDOW))
+      if (limited("risks-detect", await requester(request.headers), PER_WINDOW))
         return Response.json({ error: "rate_limited" }, { status: 429 });
       type = await detectType(paragraphs, all.filter(usable), request.signal);
     }

@@ -4,7 +4,7 @@ import { ask } from "@/lib/ai/ask";
 import { aiConfigured } from "@/lib/ai/client";
 import { errorSummary, isRateLimited } from "@/lib/ai/llm";
 import { loadAct } from "@/lib/ai/context";
-import { clientIp, limited } from "@/lib/ai/rate-limit";
+import { limited, requester } from "@/lib/ai/rate-limit";
 import type { AskEvent } from "@/lib/ai/schema";
 import { queryLang } from "@/lib/search/engine";
 
@@ -38,7 +38,7 @@ export async function POST(request: NextRequest) {
     return fail("bad_request", 400);
   const locale =
     routing.locales.find((l) => l === body.locale) ?? routing.defaultLocale;
-  if (limited("ask", clientIp(request.headers), PER_WINDOW))
+  if (limited("ask", await requester(request.headers), PER_WINDOW))
     return fail("rate_limited", 429);
 
   let scope: number[] | undefined;

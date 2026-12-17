@@ -5,7 +5,7 @@ import { aiConfigured, readyTargets } from "@/lib/ai/client";
 import { errorSummary, isAbort, llm } from "@/lib/ai/llm";
 import { normText } from "@/lib/ai/norms";
 import { CHECK_MEANING_SYSTEM } from "@/lib/ai/prompts/ask";
-import { clientIp, limited } from "@/lib/ai/rate-limit";
+import { limited, requester } from "@/lib/ai/rate-limit";
 import { CheckMeaningSchema } from "@/lib/ai/schema";
 import { quoteMatches } from "@/lib/ai/verify";
 import { parseAddress } from "@/lib/data/address";
@@ -30,7 +30,7 @@ export async function POST(request: NextRequest) {
   const locale = routing.locales.find((l) => l === body.locale) ?? routing.defaultLocale;
   if (!Array.isArray(body.items) || !body.items.length)
     return Response.json({ error: "bad_request" }, { status: 400 });
-  if (limited("check-meaning", clientIp(request.headers), PER_WINDOW))
+  if (limited("check-meaning", await requester(request.headers), PER_WINDOW))
     return Response.json({ error: "rate_limited" }, { status: 429 });
 
   const items: { id: string; orig: string | number; fragment: string; norm: string }[] = [];

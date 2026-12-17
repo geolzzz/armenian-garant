@@ -1,7 +1,7 @@
 import type { NextRequest } from "next/server";
 import { aiConfigured } from "@/lib/ai/client";
 import { errorSummary } from "@/lib/ai/llm";
-import { clientIp, limited } from "@/lib/ai/rate-limit";
+import { limited, requester } from "@/lib/ai/rate-limit";
 import { analyzeContract } from "@/lib/check/risks";
 
 // Step 17: risk analysis of a contract for one of its parties, by RA law. The text comes from the
@@ -36,7 +36,7 @@ export async function POST(request: NextRequest) {
   const date =
     typeof body.date === "string" && ISO.test(body.date) ? body.date : today;
   const lang = body.lang === "hy" || body.lang === "en" ? body.lang : "ru";
-  if (limited("risks", clientIp(request.headers), PER_WINDOW))
+  if (limited("risks", await requester(request.headers), PER_WINDOW))
     return Response.json({ error: "rate_limited" }, { status: 429 });
   try {
     const res = await analyzeContract({

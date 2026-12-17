@@ -2,7 +2,7 @@ import type { NextRequest } from "next/server";
 import { aiConfigured } from "@/lib/ai/client";
 import { semanticInDocument } from "@/lib/ai/doc-search";
 import { errorSummary } from "@/lib/ai/llm";
-import { clientIp, limited } from "@/lib/ai/rate-limit";
+import { limited, requester } from "@/lib/ai/rate-limit";
 
 // AI_SEARCH_PER_10MIN=0 lifts the per-address limit (shared with the AI search of step 04).
 const PER_WINDOW = Number(process.env.AI_SEARCH_PER_10MIN ?? 40);
@@ -19,7 +19,7 @@ export async function GET(
   const q = (request.nextUrl.searchParams.get("q") ?? "").trim();
   if (!Number.isInteger(actId) || q.length < 3 || q.length > 300)
     return Response.json({ error: "bad_request" }, { status: 400 });
-  if (limited("search", clientIp(request.headers), PER_WINDOW))
+  if (limited("search", await requester(request.headers), PER_WINDOW))
     return Response.json({ error: "rate_limited" }, { status: 429 });
   try {
     const matches = await semanticInDocument(actId, q, request.signal);

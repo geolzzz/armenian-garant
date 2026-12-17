@@ -2,7 +2,7 @@ import type { NextRequest } from "next/server";
 import { aiConfigured } from "@/lib/ai/client";
 import { compareRf } from "@/lib/ai/compare-rf";
 import { errorSummary } from "@/lib/ai/llm";
-import { clientIp, limited } from "@/lib/ai/rate-limit";
+import { limited, requester } from "@/lib/ai/rate-limit";
 import type { Lang } from "@/lib/data/types";
 
 // COMPARE_RF_PER_10MIN=0 lifts the per-address limit.
@@ -23,7 +23,7 @@ export async function POST(request: NextRequest) {
   const lang = LANGS.find((l) => l === body.lang) ?? "ru";
   if (!/^\d+:art[\w.-]+$/.test(address))
     return Response.json({ status: "bad_request" }, { status: 400 });
-  if (limited("compare-rf", clientIp(request.headers), PER_WINDOW))
+  if (limited("compare-rf", await requester(request.headers), PER_WINDOW))
     return Response.json({ status: "rate_limited" }, { status: 429 });
   try {
     const res = await compareRf(address, lang, request.signal);

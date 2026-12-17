@@ -9,7 +9,7 @@
  *   npm run user -- list
  *
  * The link is printed here, not mailed: this is how the first admin gets in before a mail service
- * is set up. SITE_URL sets the address in the link (default http://localhost:3000).
+ * is set up. PUBLIC_SITE_URL (or SITE_URL) sets the address in the link (default http://localhost:3000).
  */
 import { pathToFileURL } from "node:url";
 import { audit, issueLoginToken, normalizeEmail, type Role } from "../../lib/auth/core.ts";
@@ -22,7 +22,7 @@ async function link(email: string) {
   await db().query("DELETE FROM login_tokens WHERE email = $1 AND used_at IS NULL", [email]);
   const token = await issueLoginToken(email, null);
   if (!token) throw new Error("no link: the account is disabled");
-  const site = (process.env.SITE_URL ?? "http://localhost:3000").replace(/\/$/, "");
+  const site = (process.env.PUBLIC_SITE_URL ?? process.env.SITE_URL ?? "http://localhost:3000").replace(/\/$/, "");
   console.log(`login link (15 min, one use): ${site}/hy/login/verify#${token}`);
 }
 

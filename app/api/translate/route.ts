@@ -1,7 +1,7 @@
 import type { NextRequest } from "next/server";
 import { aiConfigured } from "@/lib/ai/client";
 import { errorSummary } from "@/lib/ai/llm";
-import { clientIp, limited } from "@/lib/ai/rate-limit";
+import { limited, requester } from "@/lib/ai/rate-limit";
 import type { TranslateEvent } from "@/lib/ai/schema";
 import { translateText } from "@/lib/ai/translate";
 import type { Lang } from "@/lib/data/types";
@@ -29,7 +29,7 @@ export async function POST(request: NextRequest) {
   const to = LANGS.find((l) => l === body.to);
   if (!to || text.length < 2 || text.length > MAX_CHARS)
     return fail("bad_request", 400);
-  if (limited("translate", clientIp(request.headers), PER_WINDOW))
+  if (limited("translate", await requester(request.headers), PER_WINDOW))
     return fail("rate_limited", 429);
 
   const encoder = new TextEncoder();
