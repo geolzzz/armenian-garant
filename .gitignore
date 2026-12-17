@@ -57,3 +57,4 @@ __pycache__/
 /data/bot/
 /data/channel_drafts/
 /data/changes/
+data/worker/
