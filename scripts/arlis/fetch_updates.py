@@ -194,8 +194,11 @@ def parse_card(html: str, url: str, fetched_at: str) -> dict:
     return act, res
 
 
-def fetch_and_store(client: PoliteClient, url: str, refresh: bool = False) -> dict | None:
+def fetch_and_store(client: PoliteClient, url: str, refresh: bool = False, refresh_misses: bool = False) -> dict | None:
     resp = client.get(url, refresh=refresh)
+    if refresh_misses and resp.from_cache and (resp.status_code != 200 or "act-info__wrap" not in resp.text):
+        # an id that was empty when cached may hold a document by now
+        resp = client.get(url, refresh=True)
     if resp.status_code != 200 or "act-info__wrap" not in resp.text:
         return None
     act, res = parse_card(resp.text, url, resp.fetched_at)
@@ -247,6 +250,30 @@ def crawl_new(client: PoliteClient, start: int, stop: int, refresh: bool) -> Non
             found += 1
         if uid % 100 == 0:
             print(f"  id {uid}: {found} documents so far", flush=True)
+
+
+def crawl_forward(client: PoliteClient, start: int, max_ids: int = 4000, gap: int = 400,
+                  progress=None) -> dict:
+    """Daily update (step 15, stage 5): ids from `start` on, until `gap` empty ids in a row or
+    `max_ids` ids. New documents, new consolidated editions and new translations all get new ids,
+    so this is how the base learns of them. Returns what was found and where to start next time."""
+    found: list[int] = []
+    last_found = start - 1
+    misses = 0
+    uid = start
+    while uid < start + max_ids and misses < gap:
+        act = fetch_and_store(client, f"{BASE}/hy/acts/{uid}", refresh_misses=True)
+        if act:
+            found.append(act["arlis_id"])
+            last_found = uid
+            misses = 0
+        else:
+            misses += 1
+        uid += 1
+        if progress and (uid - start) % 200 == 0:
+            progress(uid, last_found)  # an interrupted run goes on from here
+    return {"start": start, "checked_to": uid - 1, "last_found": last_found, "found": found,
+            "stopped": "gap" if misses >= gap else "limit"}
 
 
 def main() -> int:

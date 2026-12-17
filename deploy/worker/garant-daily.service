@@ -1,0 +1,19 @@
+# Daily update of the base (step 15, stage 5): scripts/worker/daily.py.
+# Install: copy both files to /etc/systemd/system/, adjust User and WorkingDirectory, then
+#   systemctl daemon-reload && systemctl enable --now garant-daily.timer
+# Settings (DATABASE_URL, SITE_URL, WORKER_TOKEN, TELEGRAM_BOT_TOKEN, WORKER_ALERT_CHAT,
+# SCRAPER_USER_AGENT) go in /etc/garant/worker.env, readable by root and the service user only.
+[Unit]
+Description=Daily update of the ARLIS base
+After=network-online.target postgresql.service
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+User=garant
+WorkingDirectory=/opt/garant
+EnvironmentFile=/etc/garant/worker.env
+ExecStart=/usr/bin/python3 -m scripts.worker.daily
+# the crawl alone may take an hour at 1 request a second; catching up after a pause, longer
+TimeoutStartSec=6h
+Nice=10

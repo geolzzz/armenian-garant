@@ -1,0 +1,2 @@
+# Without systemd: the same run from cron (crontab -e of the service user). Logs to a file.
+30 2 * * * cd /opt/garant && set -a && . /etc/garant/worker.env && set +a && /usr/bin/python3 -m scripts.worker.daily >> /var/log/garant/daily.log 2>&1

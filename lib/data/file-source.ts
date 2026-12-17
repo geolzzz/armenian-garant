@@ -534,3 +534,12 @@ function loadRefs(): Promise<RefsFile> {
   );
   return refsPromise;
 }
+
+/** Drops what this module keeps in memory, after the working set was rebuilt (lib/data/refresh.ts). */
+export function resetFileCaches() {
+  editionStores.clear();
+  practiceIndexP = null;
+  practicePositionsP = null;
+  titlesP = null;
+  refsPromise = null;
+}

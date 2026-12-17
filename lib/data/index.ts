@@ -1,6 +1,6 @@
 import "server-only";
 
-import { cacheLife } from "next/cache";
+import { cacheLife, cacheTag } from "next/cache";
 import { fileSource } from "./file-source";
 import { pgSource } from "./pg-source";
 import type { Act, ActListFilters, DataSource, Lang } from "./types";
@@ -10,125 +10,147 @@ import type { Act, ActListFilters, DataSource, Lang } from "./types";
 // importing from here.
 const source: DataSource = process.env.DATA_SOURCE === "pg" ? pgSource : fileSource;
 
-// The working set changes only when scripts/ republish public/data, so results are cached.
+// The data changes only when scripts/ republish public/data or the daily update (step 15, stage 5)
+// loads new editions, so results are cached; the update drops them by the tag (lib/data/refresh.ts).
+export const DATA_TAG = "data";
 
 export async function getActList(filters?: ActListFilters) {
   "use cache";
   cacheLife("hours");
+  cacheTag(DATA_TAG);
   return source.getActList(filters);
 }
 
 export async function getActFacets(lang?: Lang) {
   "use cache";
   cacheLife("hours");
+  cacheTag(DATA_TAG);
   return source.getActFacets(lang);
 }
 
 export async function getAct(arlisId: number) {
   "use cache";
   cacheLife("hours");
+  cacheTag(DATA_TAG);
   return source.getAct(arlisId);
 }
 
 export async function getArticle(address: string) {
   "use cache";
   cacheLife("hours");
+  cacheTag(DATA_TAG);
   return source.getArticle(address);
 }
 
 export async function getEditions(arlisId: number) {
   "use cache";
   cacheLife("hours");
+  cacheTag(DATA_TAG);
   return source.getEditions(arlisId);
 }
 
 export async function getPractice(address: string) {
   "use cache";
   cacheLife("hours");
+  cacheTag(DATA_TAG);
   return source.getPractice(address);
 }
 
 export async function getPracticeIndex() {
   "use cache";
   cacheLife("hours");
+  cacheTag(DATA_TAG);
   return source.getPracticeIndex();
 }
 
 export async function getPracticeByAct(actId: number) {
   "use cache";
   cacheLife("hours");
+  cacheTag(DATA_TAG);
   return source.getPracticeByAct(actId);
 }
 
 export async function getDecision(id: string) {
   "use cache";
   cacheLife("hours");
+  cacheTag(DATA_TAG);
   return source.getDecision(id);
 }
 
 export async function getDecisionPositions(id: string) {
   "use cache";
   cacheLife("hours");
+  cacheTag(DATA_TAG);
   return source.getDecisionPositions(id);
 }
 
 export async function getPracticePositions() {
   "use cache";
   cacheLife("hours");
+  cacheTag(DATA_TAG);
   return source.getPracticePositions();
 }
 
 export async function getPracticeActs() {
   "use cache";
   cacheLife("hours");
+  cacheTag(DATA_TAG);
   return source.getPracticeActs();
 }
 
 export async function getFaqQuestions() {
   "use cache";
   cacheLife("hours");
+  cacheTag(DATA_TAG);
   return source.getFaqQuestions();
 }
 
 export async function getFaqTree() {
   "use cache";
   cacheLife("hours");
+  cacheTag(DATA_TAG);
   return source.getFaqTree();
 }
 
 export async function getFaqAnswer(id: string) {
   "use cache";
   cacheLife("hours");
+  cacheTag(DATA_TAG);
   return source.getFaqAnswer(id);
 }
 
 export async function getFaqArticleIndex() {
   "use cache";
   cacheLife("hours");
+  cacheTag(DATA_TAG);
   return source.getFaqArticleIndex();
 }
 
 export async function getFaqByArticle(article: string) {
   "use cache";
   cacheLife("hours");
+  cacheTag(DATA_TAG);
   return source.getFaqByArticle(article);
 }
 
 export async function getRelatedActs(ids: number[]) {
   "use cache";
   cacheLife("hours");
+  cacheTag(DATA_TAG);
   return source.getRelatedActs(ids);
 }
 
 export async function getAiTranslation(originalId: number, lang: Lang) {
   "use cache";
   cacheLife("hours");
+  cacheTag(DATA_TAG);
   return source.getAiTranslation(originalId, lang);
 }
 
 export async function getTitleIndex() {
   "use cache";
   cacheLife("hours");
+  cacheTag(DATA_TAG);
   return source.getTitleIndex();
 }
 
@@ -142,18 +164,21 @@ export async function getTitles(id: number) {
 export async function getAiTranslationIndex() {
   "use cache";
   cacheLife("hours");
+  cacheTag(DATA_TAG);
   return source.getAiTranslationIndex();
 }
 
 export async function getActBrief(originalId: number) {
   "use cache";
   cacheLife("hours");
+  cacheTag(DATA_TAG);
   return source.getActBrief(originalId);
 }
 
 export async function getEditionHistory(actId: number) {
   "use cache";
   cacheLife("hours");
+  cacheTag(DATA_TAG);
   return source.getEditionHistory(actId);
 }
 
@@ -170,24 +195,28 @@ export async function getActOrEdition(id: number) {
 export async function getChanges() {
   "use cache";
   cacheLife("hours");
+  cacheTag(DATA_TAG);
   return source.getChanges();
 }
 
 export async function getMonitoring() {
   "use cache";
   cacheLife("hours");
+  cacheTag(DATA_TAG);
   return source.getMonitoring();
 }
 
 export async function getExplainedIndex() {
   "use cache";
   cacheLife("hours");
+  cacheTag(DATA_TAG);
   return source.getExplainedIndex();
 }
 
 export async function getExplained(id: string) {
   "use cache";
   cacheLife("hours");
+  cacheTag(DATA_TAG);
   return source.getExplained(id);
 }
 
@@ -195,6 +224,7 @@ export async function getExplained(id: string) {
 export async function getExplainedForEdition(editionId: number) {
   "use cache";
   cacheLife("hours");
+  cacheTag(DATA_TAG);
   const rows = await source.getExplainedIndex();
   return rows.filter((r) => r.edition_id === editionId);
 }
@@ -202,6 +232,7 @@ export async function getExplainedForEdition(editionId: number) {
 export async function getRfConcordance() {
   "use cache";
   cacheLife("hours");
+  cacheTag(DATA_TAG);
   return source.getRfConcordance();
 }
 
@@ -209,6 +240,7 @@ export async function getRfConcordance() {
 export async function getRfComparable(base: number): Promise<string[]> {
   "use cache";
   cacheLife("hours");
+  cacheTag(DATA_TAG);
   const map = await source.getRfConcordance();
   const prefix = `${base}:art`;
   return Object.entries(map)
@@ -219,12 +251,14 @@ export async function getRfComparable(base: number): Promise<string[]> {
 export async function getRfArticles() {
   "use cache";
   cacheLife("hours");
+  cacheTag(DATA_TAG);
   return source.getRfArticles();
 }
 
 export async function getSpheres() {
   "use cache";
   cacheLife("hours");
+  cacheTag(DATA_TAG);
   return source.getSpheres();
 }
 
