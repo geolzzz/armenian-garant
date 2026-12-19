@@ -55,6 +55,42 @@ function likePattern(q: string): string {
   return `%${q.replace(/[\\%_]/g, (c) => `\\${c}`)}%`;
 }
 
+/**
+ * ARLIS links a translation to the Armenian edition it was made for, and a new consolidated
+ * edition often has none of its own. As in the working set (scripts/build_public_set.py), an
+ * Armenian edition without a translation gets the newest translation of an earlier edition of the
+ * same act, and that translation is marked outdated (translation_of = the edition it translates)
+ * and points to the current Armenian edition.
+ */
+async function withTranslations(act: Act): Promise<Act> {
+  if (act.lang === "hy") {
+    const have = act.translations ?? {};
+    if (have.ru && have.en) return act;
+    const found = await rows<{ lang: Lang; arlis_id: number }>(
+      `SELECT DISTINCT ON (t.lang) t.lang, t.arlis_id
+       FROM acts t JOIN acts o ON o.arlis_id = t.original_id
+       WHERE t.lang IN ('ru', 'en') AND o.lang = 'hy' AND t.original_id <= $2
+         AND COALESCE(o.base_id, o.arlis_id) = $1
+       ORDER BY t.lang, t.original_id DESC, t.arlis_id DESC`,
+      [act.base_id ?? act.arlis_id, act.arlis_id],
+    );
+    if (!found.length) return act;
+    const translations = { ...have };
+    for (const f of found) translations[f.lang] ??= f.arlis_id;
+    return { ...act, translations };
+  }
+  const cur = await rows<{ arlis_id: number }>(
+    `SELECT c.arlis_id FROM acts o
+     JOIN acts c ON COALESCE(c.base_id, c.arlis_id) = COALESCE(o.base_id, o.arlis_id)
+                AND c.lang = 'hy' AND c.is_current
+     WHERE o.arlis_id = $1`,
+    [act.original_id],
+  );
+  const current = cur[0]?.arlis_id;
+  if (!current || current === act.original_id) return act;
+  return { ...act, translation_of: act.translation_of ?? act.original_id, translation_outdated: true, original_id: current };
+}
+
 const ORDER: Record<NonNullable<ActListFilters["sort"]>, string> = {
   changed_desc:
     "COALESCE(a.edition_from::text, a.summary->'last_change'->>'date', '') DESC, a.arlis_id DESC",
@@ -156,7 +192,8 @@ export const pgSource: DataSource = {
   async getAct(arlisId: number): Promise<Act | null> {
     if (!Number.isInteger(arlisId) || arlisId <= 0) return null;
     const { rows } = await db().query<{ doc: Act }>("SELECT doc FROM acts WHERE arlis_id = $1", [arlisId]);
-    return rows[0]?.doc ?? null;
+    const act = rows[0]?.doc ?? null;
+    return act ? withTranslations(act) : null;
   },
 
   // ---- court practice: by base act, so it shows on the current edition of any act

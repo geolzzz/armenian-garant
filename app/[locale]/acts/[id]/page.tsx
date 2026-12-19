@@ -24,7 +24,6 @@ import {
   getAct,
   getActOrEdition,
   getEditionHistory,
-  getActList,
   getAiTranslationIndex,
   getTitles,
   getTranslationFor,
@@ -76,19 +75,25 @@ async function compareLinks(act: Act) {
   };
 }
 
-async function versionsOf(
-  hyId: number,
-): Promise<Partial<Record<Lang, ActListItem>>> {
+/** The act's language versions, from its own links to translations (any act of the base). */
+async function versionsOf(act: Act): Promise<Partial<Record<Lang, ActListItem>>> {
+  // only the fields a list row has: the texts stay out of the page payload
+  const slim = (a: Act) => {
+    const { structure: _s, parts: _p, annexes: _a, preamble: _pr, editions: _e, relations: _r, ...rest } = a;
+    void _s; void _p; void _a; void _pr; void _e; void _r;
+    return rest as unknown as ActListItem;
+  };
+  const hy = act.lang === "hy" ? act : await getAct(act.original_id);
   const out: Partial<Record<Lang, ActListItem>> = {};
-  const lists = await Promise.all(
-    (["hy", "ru", "en"] as Lang[]).map((lang) =>
-      getActList({ lang, limit: 1000 }),
-    ),
+  if (!hy) return { [act.lang]: slim(act) };
+  out.hy = slim(hy);
+  await Promise.all(
+    (["ru", "en"] as Lang[]).map(async (l) => {
+      const id = hy.translations?.[l];
+      const tr = id === act.arlis_id ? act : id ? await getAct(id) : null;
+      if (tr) out[l] = slim(tr);
+    }),
   );
-  for (const list of lists)
-    for (const a of list.items)
-      if ((a.lang === "hy" ? a.arlis_id : a.original_id) === hyId)
-        out[a.lang] = a;
   return out;
 }
 
@@ -106,9 +111,7 @@ async function ActDetails({ params, searchParams }: Props) {
       </EmptyState>
     );
 
-  const versions = await versionsOf(
-    act.lang === "hy" ? act.arlis_id : act.original_id,
-  );
+  const versions = await versionsOf(act);
   const hyId = act.lang === "hy" ? act.arlis_id : act.original_id;
   const aiLangs = (await getAiTranslationIndex())[hyId] ?? [];
   const hasToc = act.structure.length > 0;
