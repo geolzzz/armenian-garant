@@ -1,0 +1,78 @@
+{
+ "act_id": 232729,
+ "model": "z-ai/glm-5.3-flash",
+ "generated_at": "2026-12-03T23:01:13Z",
+ "source_fetched_at": "2026-12-03T14:35:11Z",
+ "status": "auto_verified",
+ "summary": {
+  "hy": "Սույն օրենքը Հայաստանի Հանրապետության նոր Քրեական օրենսգիրքն է, որն ընդունվել է 2021 թվականի մայիսի 5-ին։ Այն սահմանում է քրեական օրենսդրության խնդիրներն ու սկզբունքները, քրեական պատասխանատվության հիմքերը, հանցանքի հասկացությունն ու տեսակները, քրեական պատասխանատվությունը բացառող հանգամանքները, հանցագործության փուլերն ու հանցակցությունը։ Օրենսգիրքը կարգավորում է նաև պատժի հասկացությունը, տեսակներն ու նշանակման կարգը, քրեական պատասխանատվությունից և պատժից ազատելը, անչափահասների պատասխանատվության առանձնահատկությունները, ինչպես նաև անվտանգության միջոցների կիրառումը և գույքի բռնագրավումը։ Վերաբերում է ֆիզիկական անձանց և քրեական պատասխանատվության ենթակա իրավաբանական անձանց։",
+  "ru": "Настоящий закон — новый Уголовный кодекс Республики Армения, принятый 5 мая 2021 года. Он определяет задачи и принципы уголовного законодательства, основания уголовной ответственности, понятие и виды преступлений, обстоятельства, исключающие уголовную ответственность, стадии преступления и соучастие. Кодекс также регулирует понятие, виды и порядок назначения наказания, освобождение от уголовной ответственности и наказания, особенности ответственности несовершеннолетних, а также применение мер безопасности и конфискацию имущества. Кодекс касается физических лиц и юридических лиц, подлежащих уголовной ответственности.",
+  "en": "This law is the new Criminal Code of the Republic of Armenia, adopted on 5 May 2021. It defines the tasks and principles of criminal legislation, the grounds of criminal liability, the concept and types of crimes, circumstances excluding criminal liability, stages of crime and complicity. The Code also regulates the concept, types and imposition of punishment, release from criminal liability and punishment, features of liability of minors, as well as the application of security measures and confiscation of property. It applies to natural persons and legal persons subject to criminal liability."
+ },
+ "key_articles": [
+  {
+   "article": "1",
+   "why": {
+    "hy": "Սահմանում է քրեական օրենսդրության կազմը և օրենսգրքի բացառիկ դերը",
+    "ru": "Определяет состав уголовного законодательства и исключительную роль Кодекса",
+    "en": "Defines the composition of criminal legislation and the exclusive role of the Code"
+   }
+  },
+  {
+   "article": "4",
+   "why": {
+    "hy": "Օրինականության սկզբունքը և անալոգիայի կիրառման կանոնները",
+    "ru": "Принцип законности и правила применения аналогии",
+    "en": "Principle of legality and rules on application by analogy"
+   }
+  },
+  {
+   "article": "8",
+   "why": {
+    "hy": "Քրեական օրենքի գործողությունը ժամանակի ընթացքում",
+    "ru": "Действие уголовного закона во времени",
+    "en": "Temporal operation of criminal law"
+   }
+  },
+  {
+   "article": "9",
+   "why": {
+    "hy": "Օրենսդրության հետադարձ ուժի կանոնները",
+    "ru": "Правила обратной силы законодательства",
+    "en": "Rules on retroactive force of legislation"
+   }
+  },
+  {
+   "article": "16",
+   "why": {
+    "hy": "Հանցանքի հասկացությունը՝ պատասխանատվության հիմքի համար",
+    "ru": "Понятие преступления — основа ответственности",
+    "en": "Concept of crime — basis of liability"
+   }
+  },
+  {
+   "article": "19",
+   "why": {
+    "hy": "Քրեական պատասխանատվության սուբյեկտի սահմանումը",
+    "ru": "Определение субъекта уголовной ответственности",
+    "en": "Definition of the subject of criminal liability"
+   }
+  },
+  {
+   "article": "56",
+   "why": {
+    "hy": "Պատժի տեսակների համակարգը",
+    "ru": "Система видов наказаний",
+    "en": "System of types of punishment"
+   }
+  },
+  {
+   "article": "69",
+   "why": {
+    "hy": "Պատիժ նշանակելու ընդհանուր սկզբունքները",
+    "ru": "Общие принципы назначения наказания",
+    "en": "General principles of imposing punishment"
+   }
+  }
+ ]
+}

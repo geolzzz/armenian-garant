@@ -1,0 +1,31 @@
+{
+ "id": "what-must-an-employment-contract-contain-and-how-is-it-concl",
+ "tree_path": [
+  "labour",
+  "employment-contract"
+ ],
+ "related": [
+  "how-is-an-electronic-employment-contract-concluded",
+  "when-can-a-fixed-term-employment-contract-be-concluded"
+ ],
+ "question": {
+  "hy": "Ի՞նչ է պետք գրել աշխատանքային պայմանագրում և ինչպե՞ս է այն կնքվում",
+  "ru": "Что должно быть в трудовом договоре и как он заключается?",
+  "en": "What must an employment contract contain and how is it concluded?"
+ },
+ "topic": "labour",
+ "score": 70,
+ "short_answer": null,
+ "full_answer": null,
+ "steps": [],
+ "norms": [],
+ "practice": [],
+ "caveats": [],
+ "as_of": "2026-12-05",
+ "status": "needs_fix",
+ "fix_reasons": [
+  "no norms found in the base for this question"
+ ],
+ "generated_by": "nvidia/nemotron-3-ultra-550b-a55b",
+ "reviewed_by": null
+}

@@ -1,0 +1,78 @@
+{
+ "act_id": 232980,
+ "model": "z-ai/glm-5.3-flash",
+ "generated_at": "2026-12-04T01:30:53Z",
+ "source_fetched_at": "2026-12-03T14:35:12Z",
+ "status": "auto_verified",
+ "summary": {
+  "hy": "Այս օրենքը Հայաստանի Հանրապետության նոր Քրեական դատավարության օրենսգիրքն է, որն ընդունվել է 2021 թվականի հունիսի 30-ին և կարգավորում է քրեական վարույթն իրականացնելու կարգը։ Օրենսգիրքը սահմանում է քրեական վարույթի իրականացման հիմունքներն ու սկզբունքները, վարույթն իրականացնող մարմինների՝ դատարանի, դատախազի, քննչական մարմինների լիազորությունները, ինչպես նաև վարույթին ներգրավված անձանց՝ մեղադրյալի, պաշտպանի, տուժողի, վկայի կարգավիճակը։ Առանձին բաժիններ նվիրված են ապացույցներին և ապացուցմանը, հարկադրանքի միջոցներին՝ ձերբակալմանը, խափանման միջոցներին, գույքի արգելադրմանը, ինչպես նաև վարույթին ներգրավված անձանց հատուկ պաշտպանությանը։ Օրենսգիրքը նախատեսում է նաև վարույթի ամրագրումը՝ նախատեսելով էլեկտրոնային քրեական վարույթի վարում։",
+  "ru": "Данный закон — новый Уголовно-процессуальный кодекс Республики Армения, принятый 30 июня 2021 года и регулирующий порядок осуществления уголовного судопроизводства. Кодекс устанавливает основы и принципы уголовного процесса, полномочия органов, ведущих процесс, — суда, прокуратуры, следственных органов, а также статус участвующих в процессе лиц: обвиняемого, защитника, потерпевшего, свидетеля. Отдельные разделы посвящены доказательствам и доказыванию, мерам принуждения — задержанию, мерам пресечения, запрету на распоряжение имуществом, а также специальной защите лиц, вовлечённых в процесс. Кодекс также предусматривает фиксацию процесса, включая ведение электронного уголовного дела.",
+  "en": "This law is the new Criminal Procedure Code of the Republic of Armenia, adopted on 30 June 2021, which regulates the conduct of criminal proceedings. The Code establishes the foundations and principles of criminal procedure, the powers of the bodies conducting proceedings — the court, the prosecutor and investigative bodies — as well as the status of persons involved in the proceedings, such as the accused, defence counsel, victim and witness. Separate sections are devoted to evidence and proof, coercive measures — detention, measures of restraint, prohibition on disposal of property — and the special protection of persons involved in proceedings. The Code also provides for the recording of proceedings, including the keeping of an electronic criminal case file."
+ },
+ "key_articles": [
+  {
+   "article": "2",
+   "why": {
+    "hy": "Օրենսգրքի նպատակի սահմանումը",
+    "ru": "Определение цели Кодекса",
+    "en": "Defines the purpose of the Code"
+   }
+  },
+  {
+   "article": "6",
+   "why": {
+    "hy": "Օրենսգրքում օգտագործվող հիմնական հասկացությունները",
+    "ru": "Основные понятия, используемые в Кодексе",
+    "en": "Key definitions used in the Code"
+   }
+  },
+  {
+   "article": "17",
+   "why": {
+    "hy": "Անմեղության կանխավարկածը՝ վարույթի հիմնարար սկզբունք",
+    "ru": "Презумпция невиновности — основополагающий принцип процесса",
+    "en": "Presumption of innocence — a fundamental principle of proceedings"
+   }
+  },
+  {
+   "article": "43",
+   "why": {
+    "hy": "Մեղադրյալի իրավունքներն ու պարտականությունները",
+    "ru": "Права и обязанности обвиняемого",
+    "en": "Rights and duties of the accused"
+   }
+  },
+  {
+   "article": "86",
+   "why": {
+    "hy": "Ապացույցի տեսակների թվարկումը",
+    "ru": "Перечень видов доказательств",
+    "en": "Lists the types of evidence"
+   }
+  },
+  {
+   "article": "97",
+   "why": {
+    "hy": "Ապացույցների թույլատրելիությունը և օգտագործման սահմանափակումները",
+    "ru": "Допустимость доказательств и ограничения их использования",
+    "en": "Admissibility of evidence and limits on its use"
+   }
+  },
+  {
+   "article": "115",
+   "why": {
+    "hy": "Խափանման միջոցների տեսակները",
+    "ru": "Виды мер пресечения",
+    "en": "Types of measures of restraint"
+   }
+  },
+  {
+   "article": "118",
+   "why": {
+    "hy": "Կալանքի իրավաչափության առանձնահատկությունները",
+    "ru": "Особенности правомерности заключения под стражу",
+    "en": "Specifics of the lawfulness of detention on remand"
+   }
+  }
+ ]
+}

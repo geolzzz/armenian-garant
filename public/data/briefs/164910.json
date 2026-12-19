@@ -1,0 +1,78 @@
+{
+ "act_id": 164910,
+ "model": "z-ai/glm-5.3-flash",
+ "generated_at": "2026-12-03T22:50:27Z",
+ "source_fetched_at": "2026-12-03T14:36:02Z",
+ "status": "auto_verified",
+ "summary": {
+  "hy": "Օրենքը սահմանում է ՀՀ-ում աուդիտորական գործունեության իրականացման հիմունքները և կարգավորում դրա հետ կապված հարաբերությունները։ Քաղաքականություն իրականացնող մարմինը ֆինանսների նախարարությունն է։ Օրենքը սահմանում է աուդիտորական կազմակերպության և աուդիտորի կարգավիճակը, ռեեստրում գրանցման կարգը, աուդիտի և հարակից ծառայությունների (աուդիտորական դիտարկում, համաձայնեցված ընթացակարգեր, կոմպիլյացիա) տեսակները, գործունեության սահմանափակումները, փաստաթղթավորումն ու որակի հսկողությունը։ Առանձին գլուխ նվիրված է աուդիտորի որակավորմանը՝ քննությունների կազմակերպմանը և որակավորման չեղարկմանը։ Պետական (հանրային) հատվածի արտաքին աուդիտը (հաշվեքննությունը) կարգավորվում է առանձին օրենքով։",
+  "ru": "Закон определяет основы осуществления аудиторской деятельности в РА и регулирует связанные с ней отношения. Органом, проводящим политику в сфере аудиторской деятельности, является министерство финансов. Закон устанавливает статус аудиторской организации и аудитора, порядок внесения в реестр, виды аудита и сопутствующих услуг (аудиторское обозрение, согласованные процедуры, компиляция), ограничения деятельности, документирование и контроль качества. Отдельная глава посвящена квалификации аудитора — организации квалификационных экзаменов и аннулированию квалификации. Внешний аудит государственного (публичного) сектора (ревизия) регулируется отдельным законом.",
+  "en": "The law establishes the fundamentals of carrying out audit activity in the RA and regulates relations connected with it. The body implementing policy in the field of audit activity is the Ministry of Finance. The law defines the status of an audit organization and an auditor, the procedure for entry into the register, types of audit and related services (audit review, agreed-upon procedures, compilation), restrictions on activity, documentation and quality control. A separate chapter deals with auditor qualification, including the organization of qualification examinations and revocation of qualification. External audit of the state (public) sector (audit examination) is regulated by a separate law."
+ },
+ "key_articles": [
+  {
+   "article": "6",
+   "why": {
+    "hy": "Աուդիտորական կազմակերպության ռեեստրում գրանցման կարգը",
+    "ru": "Порядок внесения аудиторской организации в реестр",
+    "en": "Procedure for registering an audit organization in the register"
+   }
+  },
+  {
+   "article": "7",
+   "why": {
+    "hy": "Աուդիտոր ճանաչվելու հիմքերը և էթիկայի կանոնագրքի պահանջները",
+    "ru": "Основания признания аудитором и требования Кодекса этики",
+    "en": "Basis for being recognized as an auditor and Code of Ethics requirements"
+   }
+  },
+  {
+   "article": "10",
+   "why": {
+    "hy": "Պարտադիր և կամավոր աուդիտի սահմանումը",
+    "ru": "Определение обязательного и добровольного аудита",
+    "en": "Definition of mandatory and voluntary audit"
+   }
+  },
+  {
+   "article": "15",
+   "why": {
+    "hy": "Աուդիտորի և աուդիտորական կազմակերպության գործունեության սահմանափակումները",
+    "ru": "Ограничения деятельности аудитора и аудиторской организации",
+    "en": "Restrictions on the activity of an auditor and audit organization"
+   }
+  },
+  {
+   "article": "17",
+   "why": {
+    "hy": "Աուդիտորական եզրակացության կարգավորումը",
+    "ru": "Регулирование аудиторского заключения",
+    "en": "Regulation of the audit opinion"
+   }
+  },
+  {
+   "article": "20",
+   "why": {
+    "hy": "Աուդիտորական գաղտնիքը",
+    "ru": "Аудиторская тайна",
+    "en": "Audit confidentiality"
+   }
+  },
+  {
+   "article": "21",
+   "why": {
+    "hy": "Որակի հսկողությունը և արտաքին գնահատումը",
+    "ru": "Контроль качества и внешняя оценка",
+    "en": "Quality control and external assessment"
+   }
+  },
+  {
+   "article": "29",
+   "why": {
+    "hy": "Որակավորման չեղարկման հիմքերը և կարգը",
+    "ru": "Основания и порядок аннулирования квалификации",
+    "en": "Grounds and procedure for revocation of qualification"
+   }
+  }
+ ]
+}

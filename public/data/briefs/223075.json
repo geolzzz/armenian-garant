@@ -1,0 +1,78 @@
+{
+ "act_id": 223075,
+ "model": "z-ai/glm-5.3-flash",
+ "generated_at": "2026-12-03T22:54:12Z",
+ "source_fetched_at": "2026-12-03T14:35:36Z",
+ "status": "auto_verified",
+ "summary": {
+  "hy": "Օրենքը կարգավորում է ՀՀ դատախազության կազմավորումը և գործունեությունը։ Այն սահմանում է դատախազության լիազորությունները, գործունեության սկզբունքները (հրապարակայնություն, դատախազի ինքնուրույնություն, ապաքաղաքականացվածություն) և համակարգը՝ գլխավոր դատախազի գլխավորությամբ, ներառյալ Երևանի և մարզերի դատախազությունները, զինվորական դատախազությունը, կոլեգիան և էթիկայի ու որակավորման հանձնաժողովները։ Օրենքը նաև ամրագրում է դատախազական ակտերը, դատախազների նշանակման և ազատման կարգը, դասային աստիճանները, իրավունքներն ու պարտականությունները, կարգապահական պատասխանատվությունը, վարքագծի կանոնները, սոցիալական երաշխիքները և դատախազության ֆինանսավորումը։ Վերաբերում է դատախազներին, դատախազության ծառայողներին, ինչպես նաև դատախազի օրինական պահանջներին ենթակա մարմիններին և անձանց։",
+  "ru": "Закон регулирует формирование и деятельность прокуратуры РА. Он определяет полномочия прокуратуры, принципы её деятельности (гласность, самостоятельность прокурора, деполитизация) и систему во главе с Генеральным прокурором, включая прокуратуры Еревана и областей, военную прокуратуру, коллегию, а также комиссии по этике и квалификации. Закон также закрепляет акты прокурора, порядок назначения и освобождения прокуроров, классные чины, права и обязанности, дисциплинарную ответственность, правила поведения, социальные гарантии и финансирование прокуратуры. Он касается прокуроров и работников прокуратуры, а также органов и лиц, обязанных исполнять законные требования прокурора.",
+  "en": "The law regulates the formation and operation of the Prosecutor's Office of the RA. It defines the powers of the prosecution, the principles of its activity (publicity, independence of the prosecutor, depoliticization) and its system headed by the Prosecutor General, including the Yerevan and regional prosecutor's offices, the military prosecution, the collegium, and ethics and qualification commissions. The law also covers prosecutorial acts, the procedure for appointing and dismissing prosecutors, class ranks, rights and duties, disciplinary liability, rules of conduct, social guarantees and financing of the prosecution service. It concerns prosecutors and prosecution staff, as well as bodies and persons obliged to comply with lawful demands of a prosecutor."
+ },
+ "key_articles": [
+  {
+   "article": "4",
+   "why": {
+    "hy": "",
+    "ru": "",
+    "en": ""
+   }
+  },
+  {
+   "article": "8",
+   "why": {
+    "hy": "",
+    "ru": "",
+    "en": ""
+   }
+  },
+  {
+   "article": "9",
+   "why": {
+    "hy": "",
+    "ru": "",
+    "en": ""
+   }
+  },
+  {
+   "article": "24",
+   "why": {
+    "hy": "",
+    "ru": "",
+    "en": ""
+   }
+  },
+  {
+   "article": "25",
+   "why": {
+    "hy": "",
+    "ru": "",
+    "en": ""
+   }
+  },
+  {
+   "article": "30",
+   "why": {
+    "hy": "",
+    "ru": "",
+    "en": ""
+   }
+  },
+  {
+   "article": "35",
+   "why": {
+    "hy": "",
+    "ru": "",
+    "en": ""
+   }
+  },
+  {
+   "article": "42",
+   "why": {
+    "hy": "",
+    "ru": "",
+    "en": ""
+   }
+  }
+ ]
+}

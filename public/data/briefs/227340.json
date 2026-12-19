@@ -1,0 +1,78 @@
+{
+ "act_id": 227340,
+ "model": "z-ai/glm-5.3-flash",
+ "generated_at": "2026-12-03T22:56:39Z",
+ "source_fetched_at": "2026-12-03T14:42:02Z",
+ "status": "auto_verified",
+ "summary": {
+  "hy": "Օրենքը սահմանում է Հայաստանի Հանրապետությունում կատարողական վարույթի իրականացման կարգը։ Այն վերաբերում է քաղաքացիներին, օտարերկրյա քաղաքացիներին և քաղաքացիություն չունեցող անձանց, իրավաբան անձանց և անհատ ձեռնարկատերերին, համայնքներին, ՀՀ-ին, օտարերկրյա պետություններին և միջազգային կազմակերպություններին՝ դատական իմունիտետի և միջազգային պայմանագրերով սահմանված սահմանափակումներով։ Կատարողական վարույթն իրականացնում է հարկադիր կատարողը՝ Հարկադիր կատարումն ապահովող ծառայության շրջանակներում։ Օրենքը կարգավորում է վարույթի սուբյեկտներին և մասնակիցներին, ապացուցումը, հաղորդակցությունը, կատարողական ծախսերն ու վճարները, վարույթի հարուցումը, հարկադիր կատարման միջոցները, գույքի արգելադրումը, գնահատումն ու իրացումը, եկամուտների վրա բռնագանձումը և բռնագանձված գումարների բաշխումը։ Առանձին դրույթներ նախատեսված են ոչ դրամական պահանջների, այդ թվում՝ երեխայի տեսակցության, վտարման և աշխատանքում վերականգնելու պահանջների հարկադիր կատարման համար։",
+  "ru": "Закон определяет порядок осуществления исполнительного производства в Республике Армения. Он распространяется на граждан, иностранных граждан и лиц без гражданства, юридических лиц и индивидуальных предпринимателей, общины, РА, а также иностранные государства и международные организации — с учетом ограничений судебного иммунитета и международных договоров. Исполнительное производство осуществляет принудительный исполнитель в рамках Службы обеспечения принудительного исполнения. Закон регулирует субъектов и участников производства, доказывание, порядок связи, исполнительские сборы и расходы, возбуждение производства, меры принудительного исполнения, арест имущества, его оценку и реализацию, обращение взыскания на доходы и распределение взысканных сумм. Отдельные положения касаются принудительного исполнения неденежных требований, включая свидание с ребенком, выселение и восстановление на работе.",
+  "en": "The law establishes the procedure for enforcement proceedings in the Republic of Armenia. It applies to citizens, foreign nationals and stateless persons, legal entities and individual entrepreneurs, communities, the RA, as well as foreign states and international organizations, subject to judicial immunity and international treaties. Enforcement is carried out by a compulsory enforcement officer within the Compulsory Enforcement Service. The law regulates the subjects and participants of proceedings, evidence, communication, enforcement fees and costs, initiation of proceedings, compulsory enforcement measures, attachment of property, its valuation and sale, garnishment of income, and distribution of collected amounts. Separate provisions govern enforcement of non-monetary claims, including child visitation, eviction and reinstatement at work."
+ },
+ "key_articles": [
+  {
+   "article": "3",
+   "why": {
+    "hy": "Հարկադիր կատարման ենթակա ակտերի ցանկը",
+    "ru": "Перечень актов, подлежащих принудительному исполнению",
+    "en": "List of acts subject to compulsory enforcement"
+   }
+  },
+  {
+   "article": "5",
+   "why": {
+    "hy": "Կատարողական վարույթն իրականացնող մարմինը և հարկադիր կատարողի կարգավիճակը",
+    "ru": "Орган, осуществляющий исполнительное производство, и статус принудительного исполнителя",
+    "en": "Body conducting enforcement and status of the enforcement officer"
+   }
+  },
+  {
+   "article": "27",
+   "why": {
+    "hy": "Կատարողական վճարի և ծախսերի հատուցման ընդհանուր կանոնները",
+    "ru": "Общие правила об исполнительском сборе и возмещении расходов",
+    "en": "General rules on enforcement fees and cost reimbursement"
+   }
+  },
+  {
+   "article": "35",
+   "why": {
+    "hy": "Կատարողական վաղեմության ժամկետը",
+    "ru": "Срок исполнительной давности",
+    "en": "Limitation period for enforcement"
+   }
+  },
+  {
+   "article": "41",
+   "why": {
+    "hy": "Հարկադիր կատարման միջոցների ցանկը",
+    "ru": "Перечень мер принудительного исполнения",
+    "en": "List of compulsory enforcement measures"
+   }
+  },
+  {
+   "article": "64",
+   "why": {
+    "hy": "Գույքը, որի վրա բռնագանձում չի կարող տարածվել",
+    "ru": "Имущество, на которое не может быть обращено взыскание",
+    "en": "Property exempt from attachment"
+   }
+  },
+  {
+   "article": "87.1",
+   "why": {
+    "hy": "Կրիպտոակտիվների վրա բռնագանձումը",
+    "ru": "Обращение взыскания на криптоактивы",
+    "en": "Attachment of crypto-assets"
+   }
+  },
+  {
+   "article": "102",
+   "why": {
+    "hy": "Բռնագանձված գումարների բաշխման հերթականությունը",
+    "ru": "Очередность и порядок распределения взысканных сумм",
+    "en": "Order and procedure for distributing collected amounts"
+   }
+  }
+ ]
+}

@@ -1,0 +1,4087 @@
+{
+ "arlis_id": 108723,
+ "lang": "en",
+ "original_id": 143723,
+ "translations": {
+  "hy": 102510,
+  "ru": 108722
+ },
+ "translation_official": null,
+ "number": "",
+ "type": "constitution",
+ "type_raw": "Constitution",
+ "title": "AMENDMENTS TO THE CONSTITUTION OF THE REPUBLIC OF ARMENIA",
+ "status": "active",
+ "status_raw": "Active",
+ "dates": {
+  "adopted": "2015-12-06",
+  "signed": null,
+  "ratified": null,
+  "in_force": "2015-12-22",
+  "lost_force": null
+ },
+ "doc_kind": "original",
+ "official_publication": false,
+ "base_id": 102510,
+ "latest_in_source": true,
+ "organs": {
+  "enacted_by": "Referendum",
+  "signed_by": null,
+  "ratified_by": null,
+  "place": null
+ },
+ "publication": "Booklet",
+ "special_note": null,
+ "source_url": "https://www.arlis.am/en/acts/108723",
+ "pdf_url": "https://pdf.arlis.am/108723",
+ "files": [],
+ "data_source": "opendata.am arlis-db dump (2023-04-14)",
+ "fetched_at": "2023-04-14T09:49:11Z",
+ "preamble": [
+  "Article 1. The Constitution of the Republic of Armenia of 5 July 1995, with the amendments of 2005, shall be amended as follows:",
+  "\"The Armenian people — taking as a basis the fundamental principles of the Armenian Statehood and the nation-wide objectives enshrined in the Declaration on the Independence of Armenia, having fulfilled the sacred behest of its freedom-loving ancestors for the restoration of the sovereign state, committed to the strengthening and prosperity of the fatherland, with a view of ensuring the freedom of generations, general well-being and civic solidarity, assuring the allegiance to universal values — hereby adopt the Constitution of the Republic of Armenia."
+ ],
+ "structure": [
+  {
+   "kind": "chapter",
+   "number": "1",
+   "title": "FUNDAMENTALS OF THE CONSTITUTIONAL ORDER",
+   "children": [
+    {
+     "kind": "article",
+     "number": "1",
+     "title": "The Republic of Armenia is a sovereign, democratic, social state governed by the rule of law.",
+     "parts": [],
+     "status": "repealed"
+    },
+    {
+     "kind": "article",
+     "number": "2",
+     "title": "In the Republic of Armenia, the power belongs to the people.",
+     "parts": [
+      {
+       "number": "1",
+       "text": "The people shall exercise their power through free elections, referenda, as well as through state and local self-government bodies and officials provided for by the Constitution.\nUsurpation of power by any organisation or individual shall be a crime.",
+       "numbered": false
+      }
+     ]
+    },
+    {
+     "kind": "article",
+     "number": "3",
+     "title": "The Human Being, His or Her Dignity, Basic Rights and Freedoms",
+     "parts": [
+      {
+       "number": "1",
+       "text": "The human being shall be the highest value in the Republic of Armenia. The inalienable dignity of the human being shall constitute the integral basis of his or her rights and freedoms."
+      },
+      {
+       "number": "2",
+       "text": "The respect for and protection of the basic rights and freedoms of the human being and the citizen shall be the duty of the public power."
+      },
+      {
+       "number": "3",
+       "text": "The public power shall be restricted by the basic rights and freedoms of the human being and the citizen as a directly applicable law."
+      }
+     ]
+    },
+    {
+     "kind": "article",
+     "number": "4",
+     "title": "The Principle of Separation and Balance of Powers",
+     "parts": [
+      {
+       "number": "1",
+       "text": "State power shall be exercised in conformity with the Constitution and the laws, based on the separation and balance of the legislative, executive and judicial powers.",
+       "numbered": false
+      }
+     ]
+    },
+    {
+     "kind": "article",
+     "number": "5",
+     "title": "The Hierarchy of Legal Norms",
+     "parts": [
+      {
+       "number": "1",
+       "text": "The Constitution shall have supreme legal force."
+      },
+      {
+       "number": "2",
+       "text": "Laws must comply with constitutional laws, whereas secondary regulatory legal acts must comply with constitutional laws and laws."
+      },
+      {
+       "number": "3",
+       "text": "In case of conflict between the norms of international treaties ratified by the Republic of Armenia and those of laws, the norms of international treaties shall apply."
+      }
+     ]
+    },
+    {
+     "kind": "article",
+     "number": "6",
+     "title": "The Principle of Lawfulness",
+     "parts": [
+      {
+       "number": "1",
+       "text": "State and local self-government bodies and officials shall be entitled to perform only such actions for which they are authorised under the Constitution or laws."
+      },
+      {
+       "number": "2",
+       "text": "Bodies provided for by the Constitution may, based on the Constitution and laws and with the purpose of ensuring the implementation thereof, be authorised by law to adopt secondary regulatory legal acts. Authorising norms must comply with the principle of legal certainty."
+      },
+      {
+       "number": "3",
+       "text": "Laws and secondary regulatory legal acts shall enter into force after being promulgated as prescribed by law."
+      }
+     ]
+    },
+    {
+     "kind": "article",
+     "number": "7",
+     "title": "The Principles of the Right of Suffrage",
+     "parts": [
+      {
+       "number": "1",
+       "text": "Elections of the National Assembly and of community councils of elders, as well as referenda shall be held on the basis of universal, equal, free and direct suffrage, by secret ballot.",
+       "numbered": false
+      }
+     ]
+    },
+    {
+     "kind": "article",
+     "number": "8",
+     "title": "Ideological Pluralism and Multiparty System",
+     "parts": [
+      {
+       "number": "1",
+       "text": "Ideological pluralism and a multiparty system shall be guaranteed in the Republic of Armenia."
+      },
+      {
+       "number": "2",
+       "text": "Political parties shall be formed and operate freely. Equal legal opportunities shall be guaranteed by law for the activities of political parties."
+      },
+      {
+       "number": "3",
+       "text": "Political parties shall promote the formulation and expression of the political will of the people."
+      },
+      {
+       "number": "4",
+       "text": "The structure and activities of political parties may not contradict the democratic principles."
+      }
+     ]
+    },
+    {
+     "kind": "article",
+     "number": "9",
+     "title": "Guaranteeing Local Self-Governance",
+     "parts": [
+      {
+       "number": "1",
+       "text": "Local self-governance shall be guaranteed in the Republic of Armenia as one of the essential fundamentals of democracy.",
+       "numbered": false
+      }
+     ]
+    },
+    {
+     "kind": "article",
+     "number": "10",
+     "title": "Guaranteeing Ownership",
+     "parts": [
+      {
+       "number": "1",
+       "text": "All forms of ownership shall be recognised and equally protected in the Republic of Armenia."
+      },
+      {
+       "number": "2",
+       "text": "The subsoil and water resources shall fall under the exclusive ownership of the State."
+      }
+     ]
+    },
+    {
+     "kind": "article",
+     "number": "11",
+     "title": "Economic Order",
+     "parts": [
+      {
+       "number": "1",
+       "text": "The basis of economic order in the Republic of Armenia shall be the social market economy, which shall be based on private ownership, freedom of economic activities and free economic competition, and through the state policy be aimed at general economic well-being and social justice.",
+       "numbered": false
+      }
+     ]
+    },
+    {
+     "kind": "article",
+     "number": "12",
+     "title": "Preservation of the Environment and Sustainable Development",
+     "parts": [
+      {
+       "number": "1",
+       "text": "The State shall promote the preservation, improvement and restoration of the environment, the reasonable utilisation of natural resources, guided by the principle of sustainable development and taking into account the responsibility before future generations."
+      },
+      {
+       "number": "2",
+       "text": "Everyone shall be obliged to take care of the preservation of the environment."
+      }
+     ]
+    },
+    {
+     "kind": "article",
+     "number": "13",
+     "title": "Foreign Policy",
+     "parts": [
+      {
+       "number": "1",
+       "text": "The foreign policy of the Republic of Armenia shall be implemented on the basis of international law, with the aim of establishing good neighbourly and mutually beneficial relations with all States.",
+       "numbered": false
+      }
+     ]
+    },
+    {
+     "kind": "article",
+     "number": "14",
+     "title": "The Armed Forces and Defence",
+     "parts": [
+      {
+       "number": "1",
+       "text": "The armed forces of the Republic of Armenia shall ensure the defence, security, territorial integrity and inviolability of the borders of the Republic of Armenia."
+      },
+      {
+       "number": "2",
+       "text": "The armed forces of the Republic of Armenia shall maintain neutrality in political matters and shall be under civilian control."
+      },
+      {
+       "number": "3",
+       "text": "Every citizen shall be obliged to take part, as prescribed by law, in the defence of the Republic of Armenia."
+      }
+     ]
+    },
+    {
+     "kind": "article",
+     "number": "15",
+     "title": "Promotion of Culture, Education and Science, Protection of the Armenian Language and Cultural Heritage",
+     "parts": [
+      {
+       "number": "1",
+       "text": "The State shall promote the development of culture, education and science."
+      },
+      {
+       "number": "2",
+       "text": "The Armenian language and cultural heritage shall be under the care and protection of the State."
+      }
+     ]
+    },
+    {
+     "kind": "article",
+     "number": "16",
+     "title": "Protection of the Family",
+     "parts": [
+      {
+       "number": "1",
+       "text": "Family — being the natural and basic unit of the society, the basis for the preservation and reproduction of the population, as well as motherhood and childhood — shall be under special protection and care of the State.",
+       "numbered": false
+      }
+     ]
+    },
+    {
+     "kind": "article",
+     "number": "17",
+     "title": "The State and Religious Organisations",
+     "parts": [
+      {
+       "number": "1",
+       "text": "The freedom of activities of religious organisations shall be guaranteed in the Republic of Armenia."
+      },
+      {
+       "number": "2",
+       "text": "Religious organisations shall be separate from the State."
+      }
+     ]
+    },
+    {
+     "kind": "article",
+     "number": "18",
+     "title": "The Armenian Apostolic Holy Church",
+     "parts": [
+      {
+       "number": "1",
+       "text": "The Republic of Armenia shall recognise the exceptional mission of the Armenian Apostolic Holy Church, as a national church, in the spiritual life of the Armenian people, in the development of their national culture and preservation of their national identity."
+      },
+      {
+       "number": "2",
+       "text": "The relations between the Republic of Armenia and the Armenian Apostolic Holy Church may be regulated by law."
+      }
+     ]
+    },
+    {
+     "kind": "article",
+     "number": "19",
+     "title": "Ties with the Armenian Diaspora",
+     "parts": [
+      {
+       "number": "1",
+       "text": "The Republic of Armenia shall, together with the Armenian Diaspora, implement a policy targeted at the development of comprehensive ties and preservation of the Armenian identity, promote repatriation."
+      },
+      {
+       "number": "2",
+       "text": "The Republic of Armenia shall, based on international law, contribute to the preservation of the Armenian language, Armenian historical and cultural values and to the development of Armenian educational and cultural life in other states."
+      }
+     ]
+    },
+    {
+     "kind": "article",
+     "number": "20",
+     "title": "The State Language of the Republic of Armenia",
+     "parts": [
+      {
+       "number": "1",
+       "text": "The state language of the Republic of Armenia shall be the Armenian language.",
+       "numbered": false
+      }
+     ]
+    },
+    {
+     "kind": "article",
+     "number": "21",
+     "title": "Symbols of the Republic of Armenia",
+     "parts": [
+      {
+       "number": "1",
+       "text": "The flag of the Republic of Armenia shall be tricolour, with equal horizontal stripes of red, blue and orange."
+      },
+      {
+       "number": "2",
+       "text": "The Coat of Arms of the Republic of Armenia shall be as follows: in the centre, a shield with the representation of Mount Ararat with Noah’s Ark and the Coats of Arms of the four kingdoms of historical Armenia. The shield is held by an eagle and a lion, whereas a sword, a branch, a corn sheaf, a chain and a ribbon are depicted under the shield."
+      },
+      {
+       "number": "3",
+       "text": "The detailed description of the flag and Coat of Arms shall be prescribed by law."
+      },
+      {
+       "number": "4",
+       "text": "The anthem of the Republic of Armenia shall be prescribed by law."
+      }
+     ]
+    },
+    {
+     "kind": "article",
+     "number": "22",
+     "title": "The Capital of the Republic of Armenia",
+     "parts": [
+      {
+       "number": "1",
+       "text": "The capital of the Republic of Armenia is Yerevan.",
+       "numbered": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "chapter",
+   "number": "2",
+   "title": "BASIC RIGHTS AND FREEDOMS OF THE HUMAN BEING AND THE CITIZEN",
+   "children": [
+    {
+     "kind": "article",
+     "number": "23",
+     "title": "Human Dignity",
+     "parts": [
+      {
+       "number": "1",
+       "text": "Human dignity is inviolable.",
+       "numbered": false
+      }
+     ]
+    },
+    {
+     "kind": "article",
+     "number": "24",
+     "title": "Right to Life",
+     "parts": [
+      {
+       "number": "1",
+       "text": "Everyone shall have the right to life."
+      },
+      {
+       "number": "2",
+       "text": "No one may be arbitrarily deprived of his or her life."
+      },
+      {
+       "number": "3",
+       "text": "No one may be sentenced or subjected to death penalty."
+      }
+     ]
+    },
+    {
+     "kind": "article",
+     "number": "25",
+     "title": "Right to Physical and Mental Integrity",
+     "parts": [
+      {
+       "number": "1",
+       "text": "Everyone shall have the right to physical and mental integrity."
+      },
+      {
+       "number": "2",
+       "text": "The right to physical and mental integrity may be restricted only by law, for the purpose of state security, preventing or disclosing crimes, protecting public order, health and morals or the basic rights and freedoms of others."
+      },
+      {
+       "number": "3",
+       "text": "In the fields of medicine and biology, eugenic practices, making the human organs and tissues a source of financial gain, the reproductive cloning of a human being shall be particularly prohibited."
+      },
+      {
+       "number": "4",
+       "text": "No one may be subjected to scientific, medical or other experiments without his or her freely and clearly expressed consent. The person shall be priorly informed about the potential consequences of such experiments."
+      }
+     ]
+    },
+    {
+     "kind": "article",
+     "number": "26",
+     "title": "Prohibition of Torture, Inhuman or Degrading Treatment or Punishment",
+     "parts": [
+      {
+       "number": "1",
+       "text": "No one may be subjected to torture, inhuman or degrading treatment or punishment."
+      },
+      {
+       "number": "2",
+       "text": "Corporal punishments shall be prohibited."
+      },
+      {
+       "number": "3",
+       "text": "Persons deprived of liberty shall have the right to humane treatment."
+      }
+     ]
+    },
+    {
+     "kind": "article",
+     "number": "27",
+     "title": "Personal Liberty",
+     "parts": [
+      {
+       "number": "1",
+       "text": "Everyone shall have the right to personal liberty. No one may be deprived of personal liberty otherwise than in the following cases and as prescribed by law:\n(1) the person has been sentenced by a competent court for committing a criminal offence;\n(2) the person has failed to obey a legitimate court order;\n(3) for the purpose of ensuring the fulfilment of a certain obligation prescribed by law;\n(4) for the purpose of bringing a person before a competent authority where there exists a reasonable suspicion that the person has committed a criminal offence, or a justified necessity of preventing the committal of a criminal offence by the person or his or her fleeing after having done so;\n(5) for the purpose of placing a minor under educational supervision or bringing him or her before a competent authority;\n(6) for the purpose of preventing the spread of contagious diseases dangerous for the public, as well as the danger posed by persons with mental disorder, drug addicts and alcoholics;\n(7) for the purpose of preventing the unauthorised entry of a person into the Republic of Armenia, or for deporting or extraditing a person to another state."
+      },
+      {
+       "number": "2",
+       "text": "Everyone deprived of personal liberty shall be promptly informed, in a language which he or she understands, about the reasons for deprivation of liberty, whereas in case a criminal charge is brought — also about the charge."
+      },
+      {
+       "number": "3",
+       "text": "Everyone deprived of personal liberty shall be entitled to have the person of his or her choice be immediately informed thereon. The exercise of this right may be delayed only in the cases, under the procedure and within the time limits prescribed by law, for the purpose of preventing or disclosing crimes."
+      },
+      {
+       "number": "4",
+       "text": "If within a reasonable time period upon depriving of liberty but no later than within 72 hours the court fails to render a decision on authorising further confinement of a person deprived of liberty on the ground referred to in point 4 of part 1 of this Article, he or she shall be immediately released."
+      },
+      {
+       "number": "5",
+       "text": "Everyone deprived of personal liberty shall have the right to challenge the legitimacy of depriving him or her of liberty, whereon the court shall render a decision within a short time period and shall order his or her release if the deprivation of liberty is non legitimate."
+      },
+      {
+       "number": "6",
+       "text": "No one may be deprived of personal liberty merely on the ground of inability to fulfil civil-law obligations."
+      }
+     ]
+    },
+    {
+     "kind": "article",
+     "number": "28",
+     "title": "General Equality before the Law",
+     "parts": [
+      {
+       "number": "1",
+       "text": "Everyone shall be equal before the law.",
+       "numbered": false
+      }
+     ]
+    },
+    {
+     "kind": "article",
+     "number": "29",
+     "title": "Prohibition of Discrimination",
+     "parts": [
+      {
+       "number": "1",
+       "text": "Discrimination based on sex, race, skin colour, ethnic or social origin, genetic features, language, religion, world view, political or other views, belonging to a national minority, property status, birth, disability, age, or other personal or social circumstances shall be prohibited.",
+       "numbered": false
+      }
+     ]
+    },
+    {
+     "kind": "article",
+     "number": "30",
+     "title": "Legal Equality of Women and Men",
+     "parts": [
+      {
+       "number": "1",
+       "text": "Women and men shall enjoy legal equality.",
+       "numbered": false
+      }
+     ]
+    },
+    {
+     "kind": "article",
+     "number": "31",
+     "title": "Inviolability of Private and Family Life, Honour and Good Reputation",
+     "parts": [
+      {
+       "number": "1",
+       "text": "Everyone shall have the right to inviolability of his or her private and family life, honour and good reputation."
+      },
+      {
+       "number": "2",
+       "text": "The right to inviolability of private and family life may be restricted only by law, for the purpose of state security, economic welfare of the country, preventing or disclosing crimes, protecting public order, health and morals or the basic rights and freedoms of others."
+      }
+     ]
+    },
+    {
+     "kind": "article",
+     "number": "32",
+     "title": "Inviolability of the Home",
+     "parts": [
+      {
+       "number": "1",
+       "text": "Everyone shall have the right to inviolability of the home."
+      },
+      {
+       "number": "2",
+       "text": "The right to inviolability of the home may be restricted only by law, for the purpose of state security, economic welfare of the country, preventing or disclosing crimes, protecting public order, health and morals or the basic rights and freedoms of others."
+      },
+      {
+       "number": "3",
+       "text": "A home may be searched only upon a court decision, in the cases and under the procedure prescribed by law. Other cases of restricting the right to inviolability of the home upon court decision may be prescribed by law."
+      }
+     ]
+    },
+    {
+     "kind": "article",
+     "number": "33",
+     "title": "Freedom and Secrecy of Communications",
+     "parts": [
+      {
+       "number": "1",
+       "text": "Everyone shall have the right to freedom and secrecy of correspondence, telephone conversations and other means of communication."
+      },
+      {
+       "number": "2",
+       "text": "Freedom and secrecy of communication may be restricted only by law, for the purpose of state security, economic welfare of the country, preventing or disclosing crimes, protecting public order, health and morals or the basic rights and freedoms of others."
+      },
+      {
+       "number": "3",
+       "text": "The secrecy of communication may be restricted only upon court decision, except where it is necessary for the protection of state security and is conditioned by the particular status of communicators prescribed by law."
+      }
+     ]
+    },
+    {
+     "kind": "article",
+     "number": "34",
+     "title": "Protection of Personal Data",
+     "parts": [
+      {
+       "number": "1",
+       "text": "Everyone shall have the right to protection of data concerning him or her."
+      },
+      {
+       "number": "2",
+       "text": "The processing of personal data shall be carried out in good faith, for the purpose prescribed by law, with the consent of the person concerned or without such consent in case there exists another legitimate ground prescribed by law."
+      },
+      {
+       "number": "3",
+       "text": "Everyone shall have the right to get familiar with the data concerning him or her collected at state and local self-government bodies and the right to request correction of any inaccurate data concerning him or her, as well as elimination of data obtained illegally or no longer having legal grounds."
+      },
+      {
+       "number": "4",
+       "text": "The right to get familiar with personal data may be restricted only by law, for the purpose of state security, economic welfare of the country, preventing or disclosing crimes, protecting public order, health and morals or the basic rights and freedoms of others."
+      },
+      {
+       "number": "5",
+       "text": "Details related to the protection of personal data shall be prescribed by law."
+      }
+     ]
+    },
+    {
+     "kind": "article",
+     "number": "35",
+     "title": "Freedom to Marry",
+     "parts": [
+      {
+       "number": "1",
+       "text": "A woman and a man having attainted the marriageable age shall have the right to marry and form a family with free expression of their will. The marriageable age and the procedure for marriage and divorce shall be prescribed by law."
+      },
+      {
+       "number": "2",
+       "text": "A woman and a man are entitled to equal rights as to marriage, during marriage and at its dissolution."
+      },
+      {
+       "number": "3",
+       "text": "Freedom to marry may be restricted only by law with the aim of protecting health and morals."
+      }
+     ]
+    },
+    {
+     "kind": "article",
+     "number": "36",
+     "title": "Rights and Obligations of Parents",
+     "parts": [
+      {
+       "number": "1",
+       "text": "Parents shall have the right and obligation to take care of the upbringing, education, health, comprehensive and harmonious development of their children."
+      },
+      {
+       "number": "2",
+       "text": "Deprivation or restriction of parental rights may be exercised only by law, upon court decision, for the purpose of protecting the vital interests of the child."
+      },
+      {
+       "number": "3",
+       "text": "Adults capable of working shall be obliged to take care of their parents who are incapable of working and are in need. Details shall be prescribed by law."
+      }
+     ]
+    },
+    {
+     "kind": "article",
+     "number": "37",
+     "title": "Rights of the Child",
+     "parts": [
+      {
+       "number": "1",
+       "text": "A child shall have the right to freely express his or her opinion which, in accordance with the age and maturity of the child, shall be taken into consideration in matters concerning him or her."
+      },
+      {
+       "number": "2",
+       "text": "In matters concerning the child, primary attention must be given to the interests of the child."
+      },
+      {
+       "number": "3",
+       "text": "Every child shall have the right to maintain regular personal relations and direct contacts with his or her parents, except for the cases where pursuant to a court decision it is against the interests of the child. Details shall be prescribed by law."
+      },
+      {
+       "number": "4",
+       "text": "Children left without parental care shall be under the care and protection of the State."
+      }
+     ]
+    },
+    {
+     "kind": "article",
+     "number": "38",
+     "title": "Right to Education",
+     "parts": [
+      {
+       "number": "1",
+       "text": "Everyone shall have the right to education. The programmes and duration of compulsory education shall be prescribed by law. Secondary education within state educational institutions shall be free of charge."
+      },
+      {
+       "number": "2",
+       "text": "Everyone shall, in the cases and under the procedure prescribed by law, have the right to receive free education on a competitive basis within state higher and other vocational education institutions."
+      },
+      {
+       "number": "3",
+       "text": "Higher education institutions shall, within the scope prescribed by law, have the right to self-governance, including academic and research freedom."
+      }
+     ]
+    },
+    {
+     "kind": "article",
+     "number": "39",
+     "title": "Right of a Human Being to Act Freely",
+     "parts": [
+      {
+       "number": "1",
+       "text": "A human being shall be free to do anything that does not violate the rights of others and does not contradict the Constitution and laws. No one may bear obligations that are not prescribed by law.",
+       "numbered": false
+      }
+     ]
+    },
+    {
+     "kind": "article",
+     "number": "40",
+     "title": "Right to Freedom of Movement",
+     "parts": [
+      {
+       "number": "1",
+       "text": "Everyone lawfully within the territory of the Republic Armenia shall have the right to freedom of movement and choice of place of residence."
+      },
+      {
+       "number": "2",
+       "text": "Everyone shall have the right to leave the Republic of Armenia."
+      },
+      {
+       "number": "3",
+       "text": "Every citizen and everyone having the right to lawfully reside in the Republic of Armenia shall have the right to enter the Republic of Armenia."
+      },
+      {
+       "number": "4",
+       "text": "The right to freedom of movement may be restricted only by law, for the purpose of state security, preventing or disclosing crimes, protecting public order, health and morals or the basic rights and freedoms of others. The right of a citizen to enter the Republic of Armenia shall not be subject to restriction."
+      }
+     ]
+    },
+    {
+     "kind": "article",
+     "number": "41",
+     "title": "Freedom of Thought, Conscience and Religion",
+     "parts": [
+      {
+       "number": "1",
+       "text": "Everyone shall have the right to freedom of thought, conscience and religion. This right shall include the freedom to change religion or belief and, either alone or in community with others and in public or in private, the freedom to manifest them in preaching, church ceremonies, other rites of worship or in other forms."
+      },
+      {
+       "number": "2",
+       "text": "The expression of freedom of thought, conscience and religion may be restricted only by law for the purpose of state security, protecting public order, health and morals or the basic rights and freedoms of others."
+      },
+      {
+       "number": "3",
+       "text": "Every citizen shall have the right to replace military service with alternative service, as prescribed by law, if it contradicts the religious faith or belief thereof."
+      },
+      {
+       "number": "4",
+       "text": "Religious organisations shall enjoy legal equality and shall be vested with autonomy. The procedure for the establishment and operation of religious organisations shall be prescribed by law."
+      }
+     ]
+    },
+    {
+     "kind": "article",
+     "number": "42",
+     "title": "Freedom of Expression of Opinion",
+     "parts": [
+      {
+       "number": "1",
+       "text": "Everyone shall have the right to freely express his or her opinion. This right shall include freedom to hold own opinion, as well as to seek, receive and disseminate information and ideas through any media, without the interference of state or local self-government bodies and regardless of state frontiers."
+      },
+      {
+       "number": "2",
+       "text": "The freedom of the press, radio, television and other means of information shall be guaranteed. The State shall guarantee the activities of independent public television and radio offering diversity of informational, educational, cultural and entertainment programmes."
+      },
+      {
+       "number": "3",
+       "text": "Freedom of expression of opinion may be restricted only by law, for the purpose of state security, protecting public order, health and morals or the honour and good reputation of others and other basic rights and freedoms thereof."
+      }
+     ]
+    },
+    {
+     "kind": "article",
+     "number": "43",
+     "title": "Freedom of Creation",
+     "parts": [
+      {
+       "number": "1",
+       "text": "Everyone shall have the freedom of literary, artistic, scientific and technical creation.",
+       "numbered": false
+      }
+     ]
+    },
+    {
+     "kind": "article",
+     "number": "44",
+     "title": "Freedom of Assembly",
+     "parts": [
+      {
+       "number": "1",
+       "text": "Everyone shall have the right to freely participate and organise peaceful, unarmed assemblies."
+      },
+      {
+       "number": "2",
+       "text": "Outdoor assemblies shall be held in the cases prescribed by law on the basis of notification given within a reasonable time period. Notification shall not be required for holding spontaneous assemblies."
+      },
+      {
+       "number": "3",
+       "text": "The law may prescribe restrictions on the exercise of the right to freedom of assembly for judges, prosecutors, investigators, as well as servicemen of the armed forces, national security, the police and other militarised bodies."
+      },
+      {
+       "number": "4",
+       "text": "The conditions and procedure for the exercise and protection of the freedom of assembly shall be prescribed by law."
+      },
+      {
+       "number": "5",
+       "text": "The right to freedom of assembly may be restricted only by law, for the purpose of state security, preventing crimes, protecting public order, health and morals or protecting the basic rights and freedoms of others."
+      }
+     ]
+    },
+    {
+     "kind": "article",
+     "number": "45",
+     "title": "Freedom of Associations",
+     "parts": [
+      {
+       "number": "1",
+       "text": "Everyone shall have the right to freedom of association with others, including the right to form and join trade unions for the protection of labour interests. No one may be compelled to join any private association."
+      },
+      {
+       "number": "2",
+       "text": "The procedure for the establishment and operation of associations shall be prescribed by law."
+      },
+      {
+       "number": "3",
+       "text": "The freedom of associations may be restricted only by law, for the purpose of state security, protecting public order, health and morals or the basic rights and freedoms of others."
+      },
+      {
+       "number": "4",
+       "text": "The activities of associations may be suspended or prohibited only upon court decision, in the cases and under the procedure prescribed by law."
+      }
+     ]
+    },
+    {
+     "kind": "article",
+     "number": "46",
+     "title": "Right to Establish a Political Party and Join a Political Party",
+     "parts": [
+      {
+       "number": "1",
+       "text": "Every citizen shall have the right to establish a political party together with other citizens and the right to join any political party. No one may be compelled to join any political party."
+      },
+      {
+       "number": "2",
+       "text": "Judges, prosecutors and investigators may not be members of a political party. The law may prescribe restrictions on the right to establish a political party and the right to join any political party for servicemen of the armed forces, national security, the police and other militarised bodies."
+      },
+      {
+       "number": "3",
+       "text": "Political parties shall publish annual reports on the sources of their financial means and expenditures, as well as on their property."
+      },
+      {
+       "number": "4",
+       "text": "The activities of a political party may, in the cases prescribed by law, be suspended upon the decision of the Constitutional Court. Political parties advocating violent overthrow of the constitutional order or using violence for the purpose of overthrowing the constitutional order shall be unconstitutional and shall be subject to prohibition upon the decision of the Constitutional Court."
+      }
+     ]
+    },
+    {
+     "kind": "article",
+     "number": "47",
+     "title": "Right to Citizenship of the Republic of Armenia",
+     "parts": [
+      {
+       "number": "1",
+       "text": "A child born to citizens of the Republic of Armenia shall be a citizen of the Republic of Armenia."
+      },
+      {
+       "number": "2",
+       "text": "Every child with one of the parents holding citizenship of the Republic of Armenia shall have the right to acquire citizenship of the Republic of Armenia."
+      },
+      {
+       "number": "3",
+       "text": "Armenians by national origin shall have the right to acquire citizenship of the Republic of Armenia upon settling in the territory of the Republic Armenia."
+      },
+      {
+       "number": "4",
+       "text": "Armenians by national origin shall acquire citizenship of the Republic of Armenia through a simplified procedure prescribed by law."
+      },
+      {
+       "number": "5",
+       "text": "A citizen of the Republic of Armenia may not be deprived of citizenship. A citizen of the Republic of Armenia may not be deprived of the right to change citizenship."
+      },
+      {
+       "number": "6",
+       "text": "The procedure for exercising the rights prescribed by this Article, the other grounds for acquiring citizenship of the Republic of Armenia, and the grounds for termination thereof shall be prescribed by law."
+      },
+      {
+       "number": "7",
+       "text": "The rights prescribed by parts 2-4, as well as by the second sentence of part 5 of this Article may be restricted only by law, for the purpose of state security, preventing or disclosing crimes, as well as protecting other public interests."
+      },
+      {
+       "number": "8",
+       "text": "Citizens of the Republic of Armenia, while beyond borders of the Republic of Armenia, shall be under the protection of the Republic of Armenia on the basis of international law."
+      }
+     ]
+    },
+    {
+     "kind": "article",
+     "number": "48",
+     "title": "Right of Suffrage and Right to Participate in a Referendum",
+     "parts": [
+      {
+       "number": "1",
+       "text": "Citizens of the Republic of Armenia having attained the age of eighteen on the day of an election to the National Assembly or on the day of a referendum, shall have the right to elect and the right to participate in the referendum."
+      },
+      {
+       "number": "2",
+       "text": "Everyone who has attained the age of twenty-five, has held citizenship of only the Republic of Armenia for the preceding four years, has been permanently residing in the Republic for the preceding four years, has the right of suffrage and has command of the Armenian language, may be elected as a Deputy of the National Assembly."
+      },
+      {
+       "number": "3",
+       "text": "Citizens of the Republic of Armenia having attained the age of eighteen on the day of election or referendum shall have the right to elect and be elected during the elections of local self-government bodies, and the right to participate in a local referendum. The law may prescribe the right of persons not holding citizenship of the Republic of Armenia to take part in the elections of local self-government bodies and in local referenda."
+      },
+      {
+       "number": "4",
+       "text": "Persons declared, upon civil judgment of the court having entered into legal force, as having no active legal capacity, as well as persons sentenced and those serving the sentence, upon criminal judgment having entered into legal force, for a grave criminal offence committed intentionally shall not be entitled to elect or be elected or participate in a referendum. Persons sentenced and those serving the sentence, upon criminal judgment having entered into legal force, for other criminal offences shall not be entitled to elect as well."
+      }
+     ]
+    },
+    {
+     "kind": "article",
+     "number": "49",
+     "title": "Right to Join Public Service",
+     "parts": [
+      {
+       "number": "1",
+       "text": "Every citizen shall have the right to join public service on general grounds. Details shall be prescribed by law.",
+       "numbered": false
+      }
+     ]
+    },
+    {
+     "kind": "article",
+     "number": "50",
+     "title": "Right to Proper Administrative Action",
+     "parts": [
+      {
+       "number": "1",
+       "text": "Everyone shall have the right to impartial and fair examination by administrative bodies of a case concerning him or her, within a reasonable time period."
+      },
+      {
+       "number": "2",
+       "text": "In the course of administrative proceedings everyone shall have the right to get familiar with all documents concerning him or her, except for the secrets guarded by law."
+      },
+      {
+       "number": "3",
+       "text": "State and local self-government bodies and officials shall be obliged to hear the person prior to the adoption of an interfering individual act thereon, except for the cases prescribed by law."
+      }
+     ]
+    },
+    {
+     "kind": "article",
+     "number": "51",
+     "title": "Right to Receive Information",
+     "parts": [
+      {
+       "number": "1",
+       "text": "Everyone shall have the right to receive information and get familiar with documents relating to the activities of state and local self-government bodies and officials."
+      },
+      {
+       "number": "2",
+       "text": "The right to receive information may be restricted only by law, for the purpose of protecting public interests or the basic rights and freedoms of others."
+      },
+      {
+       "number": "3",
+       "text": "The procedure for receiving information, as well as the grounds for liability of officials for concealing information or for unjustified refusal of providing information thereby shall be prescribed by law."
+      }
+     ]
+    },
+    {
+     "kind": "article",
+     "number": "52",
+     "title": "Right to Apply to the Human Rights Defender",
+     "parts": [
+      {
+       "number": "1",
+       "text": "Everyone shall have the right to receive the assistance of the Human Rights Defender in the event of violation of his or her rights and freedoms, enshrined by the Constitution and laws, on the part of state and local self-government bodies and officials, whereas in the cases prescribed by the Law on the Human Rights Defender — also on the part of organisations. Details shall be prescribed by law.",
+       "numbered": false
+      }
+     ]
+    },
+    {
+     "kind": "article",
+     "number": "53",
+     "title": "Right to Submit Petition",
+     "parts": [
+      {
+       "number": "1",
+       "text": "Everyone shall have the right to submit, either individually or jointly with others, petition to state and local self-government bodies and officials and to receive an appropriate reply within a reasonable time period. Details shall be prescribed by law.",
+       "numbered": false
+      }
+     ]
+    },
+    {
+     "kind": "article",
+     "number": "54",
+     "title": "Right to Political Asylum",
+     "parts": [
+      {
+       "number": "1",
+       "text": "Everyone subjected to political persecution shall have the right to seek political asylum in the Republic of Armenia. The procedure and conditions for granting political asylum shall be prescribed by law.",
+       "numbered": false
+      }
+     ]
+    },
+    {
+     "kind": "article",
+     "number": "55",
+     "title": "Prohibition of Expulsion or Extradition",
+     "parts": [
+      {
+       "number": "1",
+       "text": "No one may be expelled or extradited to a foreign state, if there is a real danger that the given person may be subjected to death penalty, torture, inhuman or degrading treatment or punishment in that country."
+      },
+      {
+       "number": "2",
+       "text": "A citizen of the Republic of Armenia may not be extradited to a foreign state, except for the cases provided for by the international treaties ratified by the Republic of Armenia."
+      }
+     ]
+    },
+    {
+     "kind": "article",
+     "number": "56",
+     "title": "Right to Preserve National and Ethnic Identity",
+     "parts": [
+      {
+       "number": "1",
+       "text": "Everyone shall have the right to preserve his or her national and ethnic identity."
+      },
+      {
+       "number": "2",
+       "text": "Persons belonging to national minorities shall have the right to preserve and develop their traditions, religion, language and culture."
+      },
+      {
+       "number": "3",
+       "text": "Exercise of the rights prescribed in this Article shall be regulated by law."
+      }
+     ]
+    },
+    {
+     "kind": "article",
+     "number": "57",
+     "title": "Freedom to Choose Employment and Labour Rights",
+     "parts": [
+      {
+       "number": "1",
+       "text": "Everyone shall have the right to free choice of employment."
+      },
+      {
+       "number": "2",
+       "text": "Every worker shall have the right to protection against unjustified dismissal from work. The grounds for dismissal from work shall be prescribed by law."
+      },
+      {
+       "number": "3",
+       "text": "Dismissal from work due to reasons related to maternity shall be prohibited. Every employed woman shall, in case of pregnancy and child delivery, have the right to a paid leave. Every employed parent shall, in case of birth of a child or adoption of a child, have the right to a leave. Details shall be prescribed by law."
+      },
+      {
+       "number": "4",
+       "text": "Admission of children under the age of sixteen to permanent employment shall be prohibited. The procedure and conditions for admission to temporary employment shall be prescribed by law."
+      },
+      {
+       "number": "5",
+       "text": "Compulsory or forced labour shall be prohibited. The following shall not be considered as compulsory or forced labour:\n(1) work performed, in accordance with law, by a sentenced person;\n(2) military or alternative service;\n(3) any work required in emergency situations posing danger to the life or well-being of the population."
+      }
+     ]
+    },
+    {
+     "kind": "article",
+     "number": "58",
+     "title": "Right to Strike",
+     "parts": [
+      {
+       "number": "1",
+       "text": "Workers shall have the right to strike for the protection of their economic, social and labour interests. The procedure for holding a strike shall be prescribed by law."
+      },
+      {
+       "number": "2",
+       "text": "The right to strike may be restricted only by law, for the purpose of protecting public interests or the basic rights and freedoms of others."
+      }
+     ]
+    },
+    {
+     "kind": "article",
+     "number": "59",
+     "title": "Freedom of Economic Activities and Guaranteeing Economic Competition",
+     "parts": [
+      {
+       "number": "1",
+       "text": "Everyone shall have the right to engage in economic, including entrepreneurial activities. The conditions and procedure for exercising this right shall be prescribed by law."
+      },
+      {
+       "number": "2",
+       "text": "Restriction of competition, the possible types of monopoly and the permitted extent thereof may be prescribed only by law, for the purpose of protecting public interests."
+      },
+      {
+       "number": "3",
+       "text": "Abuse of monopoly or dominant position in the market, as well as unfair competition and anti-competitive agreements shall be prohibited."
+      }
+     ]
+    },
+    {
+     "kind": "article",
+     "number": "60",
+     "title": "Right of Ownership",
+     "parts": [
+      {
+       "number": "1",
+       "text": "Everyone shall have the right to possess, use and dispose of legally acquired property at his or her discretion."
+      },
+      {
+       "number": "2",
+       "text": "The right to inherit shall be guaranteed."
+      },
+      {
+       "number": "3",
+       "text": "The right of ownership may be restricted only by law, for the purpose of protecting public interests or the basic rights and freedoms of others."
+      },
+      {
+       "number": "4",
+       "text": "No one may be deprived of ownership except through judicial procedure, in the cases prescribed by law."
+      },
+      {
+       "number": "5",
+       "text": "Alienation of property with a view to ensuring overriding public interests shall be carried out in exceptional cases and under the procedure prescribed by law, only with prior and equivalent compensation."
+      },
+      {
+       "number": "6",
+       "text": "Foreign citizens and stateless persons shall not enjoy the right of ownership over land, except for the cases prescribed by law."
+      },
+      {
+       "number": "7",
+       "text": "Intellectual property shall be protected by law."
+      },
+      {
+       "number": "8",
+       "text": "Everyone shall be obliged to pay taxes and duties prescribed in accordance with law and make other mandatory payments to the state or community budget."
+      }
+     ]
+    },
+    {
+     "kind": "article",
+     "number": "61",
+     "title": "Right to Judicial Protection and the Right to Apply to International Bodies for the Protection of Human Rights",
+     "parts": [
+      {
+       "number": "1",
+       "text": "Everyone shall have the right to effective judicial protection of his or her rights and freedoms."
+      },
+      {
+       "number": "2",
+       "text": "Everyone shall, in accordance with the international treaties of the Republic of Armenia, have the right to apply to international bodies for the protection of human rights and freedoms with regard to the protection of his or her rights and freedoms."
+      }
+     ]
+    },
+    {
+     "kind": "article",
+     "number": "62",
+     "title": "Right to Compensation for Damage",
+     "parts": [
+      {
+       "number": "1",
+       "text": "Everyone shall have the right to compensation for damage inflicted through a non legitimate action or inaction of state and local self-government bodies and officials, whereas in the cases prescribed by law — also the right to compensation for damage inflicted through legitimate administration. The conditions and procedure for compensation for damage shall be prescribed by law."
+      },
+      {
+       "number": "2",
+       "text": "Where a person sentenced, upon a criminal judgment entered into legal force, for the committal of a criminal offence has been acquitted on the ground of a new or newly emerged circumstance proving the non legitimate nature of his or her sentence, this person shall have the right to receive compensation in accordance with law where it is not proven that the timely detection of that circumstance fully or partially depended on the given person."
+      }
+     ]
+    },
+    {
+     "kind": "article",
+     "number": "63",
+     "title": "Right to Fair Trial",
+     "parts": [
+      {
+       "number": "1",
+       "text": "Everyone shall have the right to a fair and public hearing of his or her case, within a reasonable time period, by an independent and impartial court."
+      },
+      {
+       "number": "2",
+       "text": "The judicial proceedings or a part thereof may, in the cases and under the procedure prescribed by law, be held behind closed doors upon a court decision, for the purpose of protecting the private life of the participants of proceedings, the interests of minors or interests of justice, as well as state security, public order or morals."
+      },
+      {
+       "number": "3",
+       "text": "The use of evidence obtained in violation of basic rights or that undermining the right to fair trial shall be prohibited."
+      }
+     ]
+    },
+    {
+     "kind": "article",
+     "number": "64",
+     "title": "Right to Receive Legal Aid",
+     "parts": [
+      {
+       "number": "1",
+       "text": "Everyone shall have the right to receive legal aid. Legal aid shall be provided at the expense of state funds in the cases prescribed by law."
+      },
+      {
+       "number": "2",
+       "text": "Advocacy based on independence, self-governance and legal equality of advocates shall be guaranteed with a view of ensuring legal aid. The status, rights and responsibilities of advocates shall be prescribed by law."
+      }
+     ]
+    },
+    {
+     "kind": "article",
+     "number": "65",
+     "title": "Right to Be Exempt from the Obligation to Testify",
+     "parts": [
+      {
+       "number": "1",
+       "text": "No one shall be obliged to testify about himself or herself, his or her spouse or close relatives if it is reasonably assumed that it may be used against him or her or against them in the future. The law may prescribe other cases of being exempt from the obligation to testify.",
+       "numbered": false
+      }
+     ]
+    },
+    {
+     "kind": "article",
+     "number": "66",
+     "title": "Presumption of innocence",
+     "parts": [
+      {
+       "number": "1",
+       "text": "Anyone charged with a crime shall be presumed innocent until proven guilty as prescribed by law, upon criminal judgment of the court entered into legal force.",
+       "numbered": false
+      }
+     ]
+    },
+    {
+     "kind": "article",
+     "number": "67",
+     "title": "Right to Be Defended Against a Charge",
+     "parts": [
+      {
+       "number": "1",
+       "text": "Everyone accused of a crime shall have:\n(1) the right to be promptly and thoroughly informed, in a language which he or she understands, of the nature of and grounds for the charge brought;\n(2) the right to defend himself or herself personally or be defended through an advocate chosen thereby;\n(3) the right to have adequate time and opportunities to prepare his or her defence and to communicate with the advocate chosen thereby;\n(4) the right to question persons testifying against him or her, or have these persons questioned, as well as have the persons testifying in his or her favour to be summoned and interrogated under the same conditions as those for the persons having testified against him or her;\n(5) the right to avail of the services of a translator, free of charge, in case he or she does not have command of the Armenian language.",
+       "numbered": false
+      }
+     ]
+    },
+    {
+     "kind": "article",
+     "number": "68",
+     "title": "Prohibition of Double Jeopardy",
+     "parts": [
+      {
+       "number": "1",
+       "text": "No one may be tried twice for the same act."
+      },
+      {
+       "number": "2",
+       "text": "The provisions of part 1 of this Article shall not prevent the review of a case in accordance with law in case of availability of new or newly emerged circumstances, or where there have been fundamental shortcomings in the examination of the case which could affect the outcome of the case."
+      }
+     ]
+    },
+    {
+     "kind": "article",
+     "number": "69",
+     "title": "Right of a Sentenced Person to Appeal",
+     "parts": [
+      {
+       "number": "1",
+       "text": "Everyone sentenced for committal of a criminal offence shall have the right to have the criminal judgment, rendered against him or her, reviewed by superior judicial instance, on the grounds and under the procedure prescribed by law.",
+       "numbered": false
+      }
+     ]
+    },
+    {
+     "kind": "article",
+     "number": "70",
+     "title": "Right to Seek Pardon",
+     "parts": [
+      {
+       "number": "1",
+       "text": "Every convict shall have the right to seek pardon, including mitigation of the imposed punishment. Details shall be prescribed by law.",
+       "numbered": false
+      }
+     ]
+    },
+    {
+     "kind": "article",
+     "number": "71",
+     "title": "Principle of Guilt and Principle of Proportionality of Punishments",
+     "parts": [
+      {
+       "number": "1",
+       "text": "Guilt shall be the ground for punishment of a person having committed a criminal offence."
+      },
+      {
+       "number": "2",
+       "text": "The punishment prescribed by law, as well as the type and size of the punishment imposed must be proportionate to the committed act."
+      }
+     ]
+    },
+    {
+     "kind": "article",
+     "number": "72",
+     "title": "Principle of Lawfulness in Defining Crimes and Imposing Punishments",
+     "parts": [
+      {
+       "number": "1",
+       "text": "No one shall be sentenced for an action or inaction not deemed to be a crime at the time of committal. A punishment more severe than that applicable at the time of committing the criminal offence may not be imposed. A law decriminalising an act or mitigating the punishment therefor shall have retroactive effect.",
+       "numbered": false
+      }
+     ]
+    },
+    {
+     "kind": "article",
+     "number": "73",
+     "title": "Retroactive Effect of Laws and Other Legal Acts",
+     "parts": [
+      {
+       "number": "1",
+       "text": "Laws and other legal acts deteriorating the legal condition of a person shall not have retroactive effect."
+      },
+      {
+       "number": "2",
+       "text": "Laws and other legal acts improving the legal condition of a person shall have retroactive effect where these acts so provide for."
+      }
+     ]
+    },
+    {
+     "kind": "article",
+     "number": "74",
+     "title": "Applicability of Basic Rights and Freedoms with Respect to Legal Persons",
+     "parts": [
+      {
+       "number": "1",
+       "text": "The basic rights and freedoms shall also extend to legal persons to the extent these rights and freedoms, by virtue of their nature, are applicable thereto.",
+       "numbered": false
+      }
+     ]
+    },
+    {
+     "kind": "article",
+     "number": "75",
+     "title": "Organisational Mechanisms and Procedures for the Exercise of Basic Rights and Freedoms",
+     "parts": [
+      {
+       "number": "1",
+       "text": "When regulating basic rights and freedoms, laws shall define organisational mechanisms and procedures necessary for effective exercise of these rights and freedoms.",
+       "numbered": false
+      }
+     ]
+    },
+    {
+     "kind": "article",
+     "number": "76",
+     "title": "Restrictions on Basic Rights and Freedoms During State of Emergency or Martial Law",
+     "parts": [
+      {
+       "number": "1",
+       "text": "During state of emergency or martial law, basic rights and freedoms of the human being and the citizen — with the exception of those referred to in Articles 23-26, 28-30, 35-37, part 1 of Article 38, part 1 of Article 41, part 1, first sentence of part 5 and part 8 of Article 47, Article 52, part 2 of Article 55, Article 56, Article 61, Articles 63-72 of the Constitution — may be temporarily suspended or subjected to additional restrictions under the procedure prescribed by law, only to the extent required by the existing situation within the framework of international commitments undertaken with respect to derogations from obligations during state of emergency or martial law.",
+       "numbered": false
+      }
+     ]
+    },
+    {
+     "kind": "article",
+     "number": "77",
+     "title": "Prohibition of Abuse of Basic Rights and Freedoms",
+     "parts": [
+      {
+       "number": "1",
+       "text": "The use of basic rights and freedoms for the purpose of violent overthrow of the constitutional order, incitement of national, racial or religious hatred or propaganda of violence or war shall be prohibited.",
+       "numbered": false
+      }
+     ]
+    },
+    {
+     "kind": "article",
+     "number": "78",
+     "title": "Principle of Proportionality",
+     "parts": [
+      {
+       "number": "1",
+       "text": "The means chosen for restricting basic rights and freedoms must be suitable and necessary for achievement of the objective prescribed by the Constitution. The means chosen for restriction must be commensurate to the significance of the basic right or freedom being restricted.",
+       "numbered": false
+      }
+     ]
+    },
+    {
+     "kind": "article",
+     "number": "79",
+     "title": "Principle of Certainty",
+     "parts": [
+      {
+       "number": "1",
+       "text": "When restricting basic rights and freedoms, laws must define the grounds and extent of restrictions, be sufficiently certain to enable the holders and addressees of these rights and freedoms to display appropriate conduct.",
+       "numbered": false
+      }
+     ]
+    },
+    {
+     "kind": "article",
+     "number": "80",
+     "title": "Inviolability of the Essence of the Provisions on Basic Rights and Freedoms",
+     "parts": [
+      {
+       "number": "1",
+       "text": "The essence of the provisions on basic rights and freedoms enshrined in this Chapter shall be inviolable.",
+       "numbered": false
+      }
+     ]
+    },
+    {
+     "kind": "article",
+     "number": "81",
+     "title": "Basic Rights and Freedoms and International Legal Practice",
+     "parts": [
+      {
+       "number": "1",
+       "text": "The practice of bodies operating on the basis of international treaties on human rights, ratified by the Republic of Armenia, shall be taken into account when interpreting the provisions concerning basic rights and freedoms enshrined in the Constitution."
+      },
+      {
+       "number": "2",
+       "text": "Restrictions on basic rights and freedoms may not exceed the restrictions prescribed by international treaties of the Republic of Armenia."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "chapter",
+   "number": "3",
+   "title": "LEGISLATIVE GUARANTEES AND MAIN OBJECTIVES OF STATE POLICY IN SOCIAL, ECONOMIC AND CULTURAL SPHERES",
+   "children": [
+    {
+     "kind": "article",
+     "number": "82",
+     "title": "Working Conditions",
+     "parts": [
+      {
+       "number": "1",
+       "text": "Every worker shall, in accordance with law, have the right to healthy, safe and decent working conditions, to limitation of maximum working hours, to daily and weekly rest, as well as to annual paid leave.",
+       "numbered": false
+      }
+     ]
+    },
+    {
+     "kind": "article",
+     "number": "83",
+     "title": "Social Security",
+     "parts": [
+      {
+       "number": "1",
+       "text": "Everyone shall, in accordance with law, have the right to social security in cases of maternity, having many children, sickness, disability, accidents at work, need of care, loss of bread-winner, old-age, unemployment, loss of employment, and in other cases.",
+       "numbered": false
+      }
+     ]
+    },
+    {
+     "kind": "article",
+     "number": "84",
+     "title": "Decent Living and Minimum Salary",
+     "parts": [
+      {
+       "number": "1",
+       "text": "Every person in need and the elderly shall, in accordance with law, have the right to a decent living."
+      },
+      {
+       "number": "2",
+       "text": "The minimum salary shall be prescribed by law."
+      }
+     ]
+    },
+    {
+     "kind": "article",
+     "number": "85",
+     "title": "Health Care",
+     "parts": [
+      {
+       "number": "1",
+       "text": "Everyone shall, in accordance with law, have the right to health care."
+      },
+      {
+       "number": "2",
+       "text": "The law shall prescribe the list of free of charge basic medical services and the procedure for the provision thereof."
+      }
+     ]
+    },
+    {
+     "kind": "article",
+     "number": "86",
+     "title": "Main Objectives of State Policy",
+     "parts": [
+      {
+       "number": "1",
+       "text": "The main objectives of state policy in the economic, social and cultural spheres shall be as follows:\n(1) improving the business environment and promoting entrepreneurship;\n(2) promoting the employment of the population and improving the working conditions;\n(3) fostering housing construction;\n(4) promoting actual equality between women and men;\n(5) promoting birth and having many children;\n(6) creating favourable conditions for the full and comprehensive development of individuality in children;\n(7) implementing programmes for population’s health care and improvement, creating conditions for effective and affordable medical services;\n(8) implementing programmes for disability prevention, treatment, rehabilitation of persons with disability, promoting the participation of persons with disability in public life;\n(9) protecting consumer rights and exercising supervision over the quality of goods, services and works;\n(10) ensuring proportional territorial development;\n(11) ensuring development of physical culture and sports;\n(12) promoting the participation of youth in political, economic and cultural life;\n(13) ensuring development of free of charge higher and other vocational education;\n(14) ensuring development of fundamental and applied sciences;\n(15) contributing to free access by everyone to national and universal values;\n(16) promoting charity for the establishment, financing of cultural, educational, scientific, health care, athletic, social and other institutions, as well as for ensuring financial independence thereof.",
+       "numbered": false
+      }
+     ]
+    },
+    {
+     "kind": "article",
+     "number": "87",
+     "title": "Fulfilment of Main Objectives of State Policy",
+     "parts": [
+      {
+       "number": "1",
+       "text": "Within the framework of their competences and possibilities, state and local self-government bodies shall be obliged to fulfil the objectives prescribed by Article 86 of the Constitution."
+      },
+      {
+       "number": "2",
+       "text": "Within the framework of the report provided for by Article 156 of the Constitution, the Government shall submit information regarding fulfilment of the objectives prescribed by Article 86 of the Constitution."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "chapter",
+   "number": "4",
+   "title": "NATIONAL ASSEMBLY",
+   "children": [
+    {
+     "kind": "article",
+     "number": "88",
+     "title": "Status and Functions of the National Assembly",
+     "parts": [
+      {
+       "number": "1",
+       "text": "The National Assembly shall be the representative body of the people."
+      },
+      {
+       "number": "2",
+       "text": "he National Assembly shall implement the legislative power."
+      },
+      {
+       "number": "3",
+       "text": "The National Assembly shall exercise supervision over the executive power, shall adopt the State Budget and perform other functions prescribed by the Constitution."
+      },
+      {
+       "number": "4",
+       "text": "The powers of the National Assembly shall be prescribed by the Constitution."
+      },
+      {
+       "number": "5",
+       "text": "The National Assembly shall operate in accordance with its Rules of Procedure."
+      }
+     ]
+    },
+    {
+     "kind": "article",
+     "number": "89",
+     "title": "Composition of the National Assembly and Procedure for the Election Thereto",
+     "parts": [
+      {
+       "number": "1",
+       "text": "The National Assembly shall be composed of at least one hundred and one Deputies."
+      },
+      {
+       "number": "2",
+       "text": "Representatives of national minorities shall be allocated with seats in the National Assembly under the procedure prescribed by the Electoral Code."
+      },
+      {
+       "number": "3",
+       "text": "The National Assembly shall be elected through proportional electoral system. The Electoral Code shall guarantee formation of stable parliamentary majority. Where stable parliamentary majority is not formed as a result of elections or through formation of a political coalition, a second round of election may be held. In case of holding a second round of elections, the formation of new alliances shall be permitted. The restrictions on, conditions and procedure for formation of political coalition shall be prescribed by the Electoral Code."
+      }
+     ]
+    },
+    {
+     "kind": "article",
+     "number": "90",
+     "title": "Term of Powers of the National Assembly",
+     "parts": [
+      {
+       "number": "1",
+       "text": "The National Assembly shall be elected for a term of five years."
+      },
+      {
+       "number": "2",
+       "text": "In case of regular elections, the term of powers of the newly-elected National Assembly shall commence at the time of opening the first session of the newly-elected National Assembly convened on the day of expiry of the term of powers of the National Assembly of previous convocation."
+      },
+      {
+       "number": "3",
+       "text": "In case a newly-elected National Assembly is not formed prior to the expiry of the powers of the existing National Assembly, the term of powers of the existing National Assembly shall expire and the term of powers of the newly-elected National Assembly shall commence after the formation of newly-elected National Assembly, at the time of opening the first session of the newly-elected National Assembly convened on the second Monday."
+      },
+      {
+       "number": "4",
+       "text": "In case the elections to the National Assembly have been held within the time period prescribed by part 2 of Article 91 of the Constitution due to martial law or state of emergency, the term of powers of the existing National Assembly shall expire and the term of powers of the newly-elected National Assembly shall commence after the formation of the newly-elected National Assembly, at the time of opening the first session of the National Assembly convened on the second Monday."
+      },
+      {
+       "number": "5",
+       "text": "In case of extraordinary elections, the term of powers of the existing National Assembly shall expire and the term of powers of the newly-elected National Assembly shall commence after the formation of the newly-elected National Assembly, at the time of opening the first session of the National Assembly convened on the second Monday."
+      },
+      {
+       "number": "6",
+       "text": "The fact of formation of the National Assembly shall be established in accordance with the Electoral Code."
+      }
+     ]
+    },
+    {
+     "kind": "article",
+     "number": "91",
+     "title": "Regular Elections to the National Assembly",
+     "parts": [
+      {
+       "number": "1",
+       "text": "Regular elections to the National Assembly shall be held not earlier than sixty and not later than fifty days prior to the expiry of the term of powers of the National Assembly."
+      },
+      {
+       "number": "2",
+       "text": "Elections to the National Assembly shall not be held during martial law or state of emergency. In this case regular elections to the National Assembly shall be held not earlier than fifty and not later than sixty-five days after the end of martial law or state of emergency."
+      }
+     ]
+    },
+    {
+     "kind": "article",
+     "number": "92",
+     "title": "Extraordinary Elections to the National Assembly",
+     "parts": [
+      {
+       "number": "1",
+       "text": "Extraordinary elections to the National Assembly shall be held after the dissolution of the National Assembly in the cases prescribed by part 3 of Article 149, parts 3 and 4 of Article 151 of the Constitution."
+      },
+      {
+       "number": "2",
+       "text": "Extraordinary elections to the National Assembly shall be held not earlier than thirty and not later than forty-five days after the dissolution of the National Assembly."
+      }
+     ]
+    },
+    {
+     "kind": "article",
+     "number": "93",
+     "title": "Calling Elections to the National Assembly",
+     "parts": [
+      {
+       "number": "1",
+       "text": "Regular and extraordinary elections to the National Assembly shall be called by the President of the Republic.",
+       "numbered": false
+      }
+     ]
+    },
+    {
+     "kind": "article",
+     "number": "94",
+     "title": "Representation Mandate",
+     "parts": [
+      {
+       "number": "1",
+       "text": "Deputies shall represent the whole people, shall not be bound by imperative mandate, shall be guided by their conscience and convictions.",
+       "numbered": false
+      }
+     ]
+    },
+    {
+     "kind": "article",
+     "number": "95",
+     "title": "Incompatibility of Parliamentarian Mandate",
+     "parts": [
+      {
+       "number": "1",
+       "text": "A Deputy may not hold any position, not related to his or her status, within state or local self-government bodies, or any position within commercial organisations, engage in entrepreneurial activities or perform other paid work, except for scientific, educational and creative work.",
+       "numbered": false
+      }
+     ]
+    },
+    {
+     "kind": "article",
+     "number": "96",
+     "title": "Immunity of a Deputy",
+     "parts": [
+      {
+       "number": "1",
+       "text": "A Deputy may not, during his or her term of powers or thereafter, be prosecuted or held liable for an opinion expressed or voting within the framework of parliamentarian activities."
+      },
+      {
+       "number": "2",
+       "text": "Criminal prosecution may be initiated against a Deputy only upon the consent of the National Assembly. A Deputy may not be deprived of liberty without the consent of the National Assembly, except for the case of having been caught at the time of committing a criminal offence or immediately thereafter. In such case, deprivation of liberty may not last more than seventy-two hours. The Chairperson of the National Assembly shall be immediately notified of the deprivation of liberty of the Deputy."
+      }
+     ]
+    },
+    {
+     "kind": "article",
+     "number": "97",
+     "title": "Amount of Remuneration of Deputies and Other Guarantees for the Activities thereof",
+     "parts": [
+      {
+       "number": "1",
+       "text": "The amount of remuneration of Deputies and other guarantees for the activities thereof shall be prescribed by law.",
+       "numbered": false
+      }
+     ]
+    },
+    {
+     "kind": "article",
+     "number": "98",
+     "title": "Discontinuation and Termination of Powers of a Deputy",
+     "parts": [
+      {
+       "number": "1",
+       "text": "The powers of a Deputy shall discontinue upon expiry of the term of powers of the National Assembly, in case of loss of citizenship of the Republic of Armenia or acquisition of citizenship of another State, entry into force of a criminal judgment on sentencing him or her to imprisonment, entry into force of a civil judgment on declaring him or her as having no active legal capacity, as missing or dead, in case of his or her death, or resignation."
+      },
+      {
+       "number": "2",
+       "text": "The powers of a Deputy shall be terminated in case of unexcused absence from at least half of the votings held during each half of the calendar year, as well as in case of violating the requirements of Article 95 of the Constitution."
+      }
+     ]
+    },
+    {
+     "kind": "article",
+     "number": "99",
+     "title": "Regular Session of the National Assembly",
+     "parts": [
+      {
+       "number": "1",
+       "text": "Regular sessions of the National Assembly shall be convened twice a year, from the third Monday of January to the third Thursday of June, and from the second Monday of September to the third Thursday of December.",
+       "numbered": false
+      }
+     ]
+    },
+    {
+     "kind": "article",
+     "number": "100",
+     "title": "Extraordinary Session and Sitting of the National Assembly",
+     "parts": [
+      {
+       "number": "1",
+       "text": "An extraordinary session or sitting of the National Assembly shall be convened by the Chairperson of the National Assembly upon the initiative of at least one fourth of the total number of Deputies, or of the Government."
+      },
+      {
+       "number": "2",
+       "text": "The extraordinary session or sitting shall be held according to the agenda and time period defined by the initiator."
+      }
+     ]
+    },
+    {
+     "kind": "article",
+     "number": "101",
+     "title": "Publicity of Sittings of the National Assembly",
+     "parts": [
+      {
+       "number": "1",
+       "text": "Sittings of the National Assembly shall be public."
+      },
+      {
+       "number": "2",
+       "text": "The National Assembly shall, upon recommendation of at least one fifth of the total number of Deputies or of the Government, hold a closed sitting upon the decision rendered by majority of votes of the total number of Deputies. Voting during a closed sitting shall be prohibited."
+      }
+     ]
+    },
+    {
+     "kind": "article",
+     "number": "102",
+     "title": "Quorum of Sittings of the National Assembly",
+     "parts": [
+      {
+       "number": "1",
+       "text": "A sitting of the National Assembly shall have quorum if more than half of the total number of Deputies have registered in the beginning of the sitting.",
+       "numbered": false
+      }
+     ]
+    },
+    {
+     "kind": "article",
+     "number": "103",
+     "title": "Adoption of Laws, National Assembly Decisions, Statements and Addresses",
+     "parts": [
+      {
+       "number": "1",
+       "text": "Laws, National Assembly decisions, statements and addresses, except for the cases prescribed by the Constitution, shall be adopted by majority of votes of the Deputies participating in the voting, provided that more than half of the total number of Deputies have participated in the voting."
+      },
+      {
+       "number": "2",
+       "text": "The Rules of Procedure of the National Assembly, the Electoral Code, the Judicial Codes, the Law on the Constitutional Court, the Law on Referendum, the Law on Political Parties and the Law on the Human Rights Defender shall be constitutional laws and be adopted by at least three fifths of votes of the total number of Deputies. Legal regulation of a constitutional law must not extend beyond the scope of its subject matter."
+      },
+      {
+       "number": "3",
+       "text": "The National Assembly shall adopt decisions in the cases prescribed by the Constitution, as well as on matters related with the organising of its activities."
+      },
+      {
+       "number": "4",
+       "text": "The National Assembly decisions, statements and addresses shall be signed and promulgated by the Chairperson of the National Assembly."
+      }
+     ]
+    },
+    {
+     "kind": "article",
+     "number": "104",
+     "title": "Chairperson and Deputy Chairpersons of the National Assembly, and the Council of the National Assembly",
+     "parts": [
+      {
+       "number": "1",
+       "text": "The National Assembly shall elect from among its members the Chairperson of the National Assembly and three deputies thereof. One of the deputies shall be elected from among the Deputies included in the opposition factions. The Chairperson of the National Assembly and the deputies thereof shall be elected and recalled by majority of votes of the total number of Deputies."
+      },
+      {
+       "number": "2",
+       "text": "The Chairperson of the National Assembly shall represent the National Assembly and ensure normal operation thereof."
+      },
+      {
+       "number": "3",
+       "text": "Council of the National Assembly shall be formed within the National Assembly and shall be composed of the National Assembly Chairperson, deputies thereof, one representative from each faction and the chairpersons of standing committees. The Council of the National Assembly shall approve the draft agendas for regular sessions and sittings, as well as exercise other powers provided for by the Rules of Procedure of the National Assembly."
+      }
+     ]
+    },
+    {
+     "kind": "article",
+     "number": "105",
+     "title": "Factions of the National Assembly",
+     "parts": [
+      {
+       "number": "1",
+       "text": "The factions shall contribute to the formation of the political will of the National Assembly."
+      },
+      {
+       "number": "2",
+       "text": "The faction shall include Deputies only of the same political party or alliance of political parties."
+      }
+     ]
+    },
+    {
+     "kind": "article",
+     "number": "106",
+     "title": "Standing Committees of the National Assembly",
+     "parts": [
+      {
+       "number": "1",
+       "text": "The National Assembly shall establish standing committees for preliminary discussion of draft laws and other issues falling under its competence and for submission of opinions thereon to the National Assembly, as well as for the exercise of parliamentary supervision. Not more than twelve standing committees may be established within the National Assembly."
+      },
+      {
+       "number": "2",
+       "text": "Seats within standing committees shall be allocated in proportion to the number of Deputies included in factions. The positions of chairpersons of standing committees shall be distributed among factions in proportion to the number of Deputies included in the faction."
+      }
+     ]
+    },
+    {
+     "kind": "article",
+     "number": "107",
+     "title": "Ad Hoc Committees of the National Assembly",
+     "parts": [
+      {
+       "number": "1",
+       "text": "Ad hoc committees may be established upon the decision of the National Assembly for the discussion of drafts of individual laws, National Assembly decisions, statements and addresses, as well as issues relating to parliamentarian ethics, and for submission of opinions thereon to the National Assembly.",
+       "numbered": false
+      }
+     ]
+    },
+    {
+     "kind": "article",
+     "number": "108",
+     "title": "Inquiry Committees of the National Assembly",
+     "parts": [
+      {
+       "number": "1",
+       "text": "Upon the request of at least one fourth of the total number of Deputies, an inquiry committee of the National Assembly shall be established by virtue of law for the purpose of clarifying facts about issues falling under the competence of the National Assembly and those of public interest, as well as for submitting them to the National Assembly."
+      },
+      {
+       "number": "2",
+       "text": "Seats within an inquiry committee shall be allocated in proportion to the number of Deputies included in factions. The number of the members of inquiry committee shall be determined by the National Assembly. The inquiry committee shall be chaired by one of the Deputies submitting the request."
+      },
+      {
+       "number": "3",
+       "text": "Upon the request of at least one fourth of the members of inquiry committee, state and local self-government bodies and officials shall be obliged to provide to the committee the necessary information related to the field of competence of the committee, provided that the provision thereof is not prohibited by law."
+      },
+      {
+       "number": "4",
+       "text": "The powers of an inquiry committee in the spheres of defence and security may be exercised only by the competent standing committee of the National Assembly, upon the request of at least one third of the total number of Deputies."
+      },
+      {
+       "number": "5",
+       "text": "Details related to the activities of inquiry committees shall be prescribed by the Rules of Procedure of the National Assembly."
+      }
+     ]
+    },
+    {
+     "kind": "article",
+     "number": "109",
+     "title": "Legislative Initiative",
+     "parts": [
+      {
+       "number": "1",
+       "text": "A Deputy, a faction of the National Assembly and the Government shall have the right to legislative initiative."
+      },
+      {
+       "number": "2",
+       "text": "The author of a legislative initiative may, at any time, recall the draft law submitted thereby."
+      },
+      {
+       "number": "3",
+       "text": "If, according to the opinion of the Government, a draft law significantly reduces the revenues of the State Budget or increases state expenditures, then, upon the request of the Government, this law may be adopted by majority of votes of the total number of Deputies."
+      },
+      {
+       "number": "4",
+       "text": "A draft law deemed to be urgent upon the decision of the Government shall be either adopted or rejected within a period of two months."
+      },
+      {
+       "number": "5",
+       "text": "Draft laws for which the Government has the exclusive right to legislative initiative may be put to vote only with the corrections acceptable for the Government."
+      },
+      {
+       "number": "6",
+       "text": "At least fifty thousand citizens having the right of suffrage shall be entitled to propose, upon popular initiative, a draft law to the National Assembly."
+      }
+     ]
+    },
+    {
+     "kind": "article",
+     "number": "110",
+     "title": "Adoption of the State Budget",
+     "parts": [
+      {
+       "number": "1",
+       "text": "The National Assembly shall adopt the State Budget upon submission of the Government. The State Budget shall include all revenues and expenditures as prescribed by law."
+      },
+      {
+       "number": "2",
+       "text": "The Government shall submit the draft State Budget to the National Assembly at least ninety days prior to the beginning of the fiscal year."
+      },
+      {
+       "number": "3",
+       "text": "The State Budget shall be adopted prior to the beginning of the fiscal year. In case the State Budget is not adopted within this time period, the expenditures shall, until the adoption of the State Budget, be made in accordance with the proportions of the budget for the previous year."
+      }
+     ]
+    },
+    {
+     "kind": "article",
+     "number": "111",
+     "title": "Supervision over the State Budget Performance",
+     "parts": [
+      {
+       "number": "1",
+       "text": "The National Assembly shall exercise supervision over the State Budget performance, as well as over the use of loans and credits received from foreign states and international organisations."
+      },
+      {
+       "number": "2",
+       "text": "The National Assembly shall, upon availability of an opinion of the Audit Chamber, discuss and adopt a decision on the annual report relating to the performance of the State Budget submitted by the Government."
+      }
+     ]
+    },
+    {
+     "kind": "article",
+     "number": "112",
+     "title": "Oral and Written Questions of Deputies",
+     "parts": [
+      {
+       "number": "1",
+       "text": "In one of the sittings convened during the sittings week of the regular session, members of the Government shall answer the oral questions of the Deputies. The National Assembly shall not adopt decisions in respect of the questions of the Deputies."
+      },
+      {
+       "number": "2",
+       "text": "Deputies shall have the right to address written questions to the members of the Government. The answers to written questions shall not be presented at the sitting of the National Assembly."
+      }
+     ]
+    },
+    {
+     "kind": "article",
+     "number": "113",
+     "title": "Interpellations",
+     "parts": [
+      {
+       "number": "1",
+       "text": "Factions of the National Assembly shall have the right to address the members of the Government with written interpellations. The members of the Government shall respond to interpellations not later than within thirty days after the receipt thereof."
+      },
+      {
+       "number": "2",
+       "text": "The responses to interpellations shall be presented at the sitting of the National Assembly. The response to an interpellation shall be discussed upon the recommendation of a faction. Where as a result of discussions a proposal for seeking non-confidence against the Prime Minister is submitted by at least one third of the total number of Deputies, the provisions of Article 115 of the Constitution shall apply. As a result of an interpellation, the National Assembly may recommend the Prime Minister to discuss the issue of an individual member of the Government holding the office in the future."
+      }
+     ]
+    },
+    {
+     "kind": "article",
+     "number": "114",
+     "title": "Discussions on Urgent Topics",
+     "parts": [
+      {
+       "number": "1",
+       "text": "In one of the sittings convened during the sittings week of the regular session, discussions on urgent topics of public interest may be held upon the request of at least one fourth of the total number of Deputies.",
+       "numbered": false
+      }
+     ]
+    },
+    {
+     "kind": "article",
+     "number": "115",
+     "title": "Seeking Non-Confidence Against the Prime Minister",
+     "parts": [
+      {
+       "number": "1",
+       "text": "A draft decision of the National Assembly on seeking non-confidence against the Prime Minister may be submitted by at least one third of the total number of Deputies only in the case when a candidate for a new Prime Minister is simultaneously nominated by the draft decision."
+      },
+      {
+       "number": "2",
+       "text": "The draft decision of the National Assembly on seeking non-confidence against the Prime Minister shall be put to vote not earlier than forty-eight and not later than seventy-two hours upon the submission thereof. The decision shall be adopted by majority of votes of the total number of Deputies, by roll-call voting. In case of adoption of the decision, the Prime Minister is considered to have submitted resignation. The provisions of parts 2-4 of Article 149 of the Constitution shall not be applicable in this case."
+      },
+      {
+       "number": "3",
+       "text": "Non-confidence may be sought against the Prime Minister not earlier than one year after his or her appointment. In case the draft decision of the National Assembly on seeking non-confidence against the Prime Minister is not adopted, such draft may be submitted not earlier than after six months."
+      },
+      {
+       "number": "4",
+       "text": "A draft decision of the National Assembly on seeking non-confidence against the Prime Minister may not be submitted or discussed during state of emergency or martial law."
+      }
+     ]
+    },
+    {
+     "kind": "article",
+     "number": "116",
+     "title": "Ratification, Suspension or Revocation of International Treaties",
+     "parts": [
+      {
+       "number": "1",
+       "text": "The National Assembly shall ratify, suspend and revoke international treaties:\n(1) which concern the basic rights and freedoms of the human being and the citizen, as well as obligations thereof;\n(2) which have a political or military nature;\n(3) which envisage the membership of the Republic of Armenia to an international organisation;\n(4) which envisage financial or property-related obligations for the Republic of Armenia;\n(5) the application of which implies amendments to a law or adoption of a new law, or include norms contradicting the law;\n(6) which directly envisage ratification;\n(7) which contain issues subject to regulation by law."
+      },
+      {
+       "number": "2",
+       "text": "The National Assembly shall, upon recommendation of the Government, ratify, suspend and revoke international treaties through a law, by majority of votes of the total number of Deputies."
+      },
+      {
+       "number": "3",
+       "text": "International treaties contradicting the Constitution may not be ratified."
+      }
+     ]
+    },
+    {
+     "kind": "article",
+     "number": "117",
+     "title": "Amnesty",
+     "parts": [
+      {
+       "number": "1",
+       "text": "The National Assembly may, upon recommendation of the Government, adopt a law on amnesty, by majority of votes of the total number of Deputies.",
+       "numbered": false
+      }
+     ]
+    },
+    {
+     "kind": "article",
+     "number": "118",
+     "title": "Declaring War and Establishing Peace",
+     "parts": [
+      {
+       "number": "1",
+       "text": "The National Assembly may, upon recommendation of the Government, adopt a decision on declaring war or establishing peace, by majority of votes of the total number of Deputies."
+      },
+      {
+       "number": "2",
+       "text": "In case of impossibility to convene a sitting of the National Assembly, the Government shall decide on the issue of declaring war."
+      }
+     ]
+    },
+    {
+     "kind": "article",
+     "number": "119",
+     "title": "Martial Law",
+     "parts": [
+      {
+       "number": "1",
+       "text": "In the event of an armed attack against the Republic of Armenia or imminent danger thereof or declaration of war, the Government shall declare martial law, deliver an address to the people, as well as may call for general or partial mobilisation."
+      },
+      {
+       "number": "2",
+       "text": "In case of declaration of martial law, a special sitting of the National Assembly shall be immediately convened by virtue of law."
+      },
+      {
+       "number": "3",
+       "text": "The National Assembly may lift martial law or cancel the implementation of measures provided for under the legal regime of martial law, by majority of votes of the total number of Deputies."
+      },
+      {
+       "number": "4",
+       "text": "The legal regime of martial law shall be prescribed by a law adopted by majority of votes of the total number of Deputies."
+      }
+     ]
+    },
+    {
+     "kind": "article",
+     "number": "120",
+     "title": "State of Emergency",
+     "parts": [
+      {
+       "number": "1",
+       "text": "In the event of an imminent danger posed to the constitutional order, the Government shall declare a state of emergency, take measures resulting from the situation and address the people thereon."
+      },
+      {
+       "number": "2",
+       "text": "In case of declaration of a state of emergency, a special sitting of the National Assembly shall be immediately convened by virtue of law."
+      },
+      {
+       "number": "3",
+       "text": "The National Assembly may lift the state of emergency or cancel the implementation of measures provided for under the legal regime of state of emergency, by majority of votes of the total number of Deputies."
+      },
+      {
+       "number": "4",
+       "text": "The legal regime of state of emergency shall be prescribed by a law adopted by majority of votes of the total number of Deputies."
+      }
+     ]
+    },
+    {
+     "kind": "article",
+     "number": "121",
+     "title": "Administrative-Territorial Units and Division",
+     "parts": [
+      {
+       "number": "1",
+       "text": "The administrative-territorial units of the Republic of Armenia shall be the marzes [regions] and the communities. Upon submission of the Government, the administrative-territorial division shall be prescribed by law.",
+       "numbered": false
+      }
+     ]
+    },
+    {
+     "kind": "article",
+     "number": "122",
+     "title": "Autonomous Bodies",
+     "parts": [
+      {
+       "number": "1",
+       "text": "In order to ensure exercise of the basic rights and freedoms of the human being and the citizen, as well as to protect public interests of fundamental significance prescribed by the Constitution, autonomous bodies may be established by a law adopted by majority of votes of the total number of Deputies."
+      },
+      {
+       "number": "2",
+       "text": "The members of autonomous bodies shall be appointed by majority of votes of the total number of Deputies."
+      },
+      {
+       "number": "3",
+       "text": "Autonomous bodies may be vested by law with the competence of adopting secondary regulatory legal acts."
+      },
+      {
+       "number": "4",
+       "text": "The powers of autonomous bodies, guarantees for independence, the requirements set forth for the members and the rules of operation thereof shall be prescribed by law."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "chapter",
+   "number": "5",
+   "title": "PRESIDENT OF THE REPUBLIC",
+   "children": [
+    {
+     "kind": "article",
+     "number": "123",
+     "title": "Status and Functions of the President of the Republic",
+     "parts": [
+      {
+       "number": "1",
+       "text": "The President of the Republic shall be the head of the State."
+      },
+      {
+       "number": "2",
+       "text": "The President of the Republic shall observe the compliance with the Constitution."
+      },
+      {
+       "number": "3",
+       "text": "In the course of exercising his or her powers, the President of the Republic shall be impartial and shall be guided exclusively by state-wide and nation-wide interests."
+      },
+      {
+       "number": "4",
+       "text": "The President of the Republic shall perform his or her functions through the powers prescribed by the Constitution."
+      }
+     ]
+    },
+    {
+     "kind": "article",
+     "number": "124",
+     "title": "Term of Powers of and Requirements Set Forth for the President of the Republic",
+     "parts": [
+      {
+       "number": "1",
+       "text": "The President of the Republic shall be elected for a term of seven years."
+      },
+      {
+       "number": "2",
+       "text": "Everyone having attained the age of forty, having held citizenship of only the Republic of Armenia for the preceding six years, having been permanently residing in the Republic of Armenia for the preceding six years, having the right of suffrage and having command of the Armenian language may be elected as President of the Republic."
+      },
+      {
+       "number": "3",
+       "text": "The same person may be elected as President of the Republic only once."
+      },
+      {
+       "number": "4",
+       "text": "The President of the Republic may not hold any other position, engage in entrepreneurial activities or perform other paid work."
+      },
+      {
+       "number": "5",
+       "text": "In the course of exercising his or her powers, the President of the Republic may not hold membership in any political party."
+      }
+     ]
+    },
+    {
+     "kind": "article",
+     "number": "125",
+     "title": "Procedure for Electing the President of the Republic",
+     "parts": [
+      {
+       "number": "1",
+       "text": "The President of the Republic shall be elected by the National Assembly."
+      },
+      {
+       "number": "2",
+       "text": "Regular elections of the President of the Republic shall be held not earlier than forty and not later than thirty days prior to the expiry of the powers of the President of the Republic."
+      },
+      {
+       "number": "3",
+       "text": "At least one fourth of the total number of Deputies shall have the right to nominate a candidate for the President of the Republic."
+      },
+      {
+       "number": "4",
+       "text": "The candidate having received at least three fourths of votes of the total number of Deputies shall be elected as President of the Republic. In case President of the Republic is not elected, a second round of elections shall be held wherein all candidates having taken part in the first round may participate. In the second round, the candidate having received at least three fifths of votes of the total number of Deputies shall be elected as President of the Republic. In case President of the Republic is not elected, a third round of elections shall be held wherein the two candidates having received a greater number of votes in the second round may participate. In the third round, the candidate having received the majority of votes of the total number of Deputies shall be elected as President of the Republic."
+      },
+      {
+       "number": "5",
+       "text": "In case President of the Republic is not elected, a new election for the President of the Republic shall be held within a period of ten days."
+      },
+      {
+       "number": "6",
+       "text": "The details related to the procedure for electing the President of the Republic shall be prescribed by the Rules of Procedure of the National Assembly."
+      }
+     ]
+    },
+    {
+     "kind": "article",
+     "number": "126",
+     "title": "Extraordinary Election of the President of the Republic",
+     "parts": [
+      {
+       "number": "1",
+       "text": "In the event of removal from office of the President of the Republic, impossibility to exercise the powers thereby, resignation or death thereof, an extraordinary election of the President of the Republic shall be held not earlier than twenty-five and not later than thirty-five days after the office of the President of the Republic becomes vacant.",
+       "numbered": false
+      }
+     ]
+    },
+    {
+     "kind": "article",
+     "number": "127",
+     "title": "Assuming Office by the President of the Republic",
+     "parts": [
+      {
+       "number": "1",
+       "text": "The President of the Republic shall assume office on the day of expiry of powers of the previous President of the Republic."
+      },
+      {
+       "number": "2",
+       "text": "The President of the Republic elected through extraordinary elections shall assume office on the tenth day after having been elected."
+      },
+      {
+       "number": "3",
+       "text": "The President of the Republic shall assume office by taking the following oath to the people at a special sitting of the National Assembly: “Assuming the office of the President of the Republic of Armenia, I hereby swear to remain faithful to the Constitution of the Republic of Armenia, to be impartial in the exercise of my powers, to be guided only by state-wide and nation-wide interests, and to invest all of my efforts for strengthening national unity.”"
+      }
+     ]
+    },
+    {
+     "kind": "article",
+     "number": "128",
+     "title": "Address of the President of the Republic",
+     "parts": [
+      {
+       "number": "1",
+       "text": "The President of the Republic may deliver an address to the National Assembly on issues falling under his or her competence.",
+       "numbered": false
+      }
+     ]
+    },
+    {
+     "kind": "article",
+     "number": "129",
+     "title": "Signature and Promulgation of Law",
+     "parts": [
+      {
+       "number": "1",
+       "text": "The President of the Republic shall sign and promulgate a law adopted by the National Assembly within a period of twenty-one days, or shall apply within the same time period to the Constitutional Court for the purpose of determining the compliance of the law with the Constitution."
+      },
+      {
+       "number": "2",
+       "text": "In case the Constitutional Court decides that the law complies with the Constitution, the President of the Republic shall sign and promulgate the law within a period of five days."
+      },
+      {
+       "number": "3",
+       "text": "In case the President of the Republic fails to fulfil the requirements prescribed by this Article, the Chairperson of the National Assembly shall sign and promulgate the law within a period of five days."
+      }
+     ]
+    },
+    {
+     "kind": "article",
+     "number": "130",
+     "title": "Accepting the Resignation of the Government",
+     "parts": [
+      {
+       "number": "1",
+       "text": "In the cases prescribed by Article 158 of the Constitution, the President of the Republic shall immediately accept the resignation of the Government.",
+       "numbered": false
+      }
+     ]
+    },
+    {
+     "kind": "article",
+     "number": "131",
+     "title": "Changes in the Composition of the Government",
+     "parts": [
+      {
+       "number": "1",
+       "text": "The President of the Republic shall, upon recommendation of the Prime Minister, make changes in the composition of the Government.",
+       "numbered": false
+      }
+     ]
+    },
+    {
+     "kind": "article",
+     "number": "132",
+     "title": "Powers of the President of the Republic in the Area of Foreign Policy",
+     "parts": [
+      {
+       "number": "1",
+       "text": "In the cases and under the procedure prescribed by law, the President of the Republic shall:\n(1) conclude international treaties, upon recommendation of the Government;\n(2) appoint and recall diplomatic representatives to foreign states and international organisations, upon recommendation of the Prime Minister;\n(3) receive the letters of credence and letters of recall of diplomatic representatives to foreign states and international organisations."
+      },
+      {
+       "number": "2",
+       "text": "Upon recommendation of the Government, the President of the Republic shall, in the cases and under the procedure prescribed by law, approve, suspend or revoke international treaties not requiring ratification."
+      },
+      {
+       "number": "3",
+       "text": "Upon recommendation of the Prime Minister, the President of the Republic shall, in the cases and under the procedure prescribed by law, confer the highest diplomatic ranks."
+      }
+     ]
+    },
+    {
+     "kind": "article",
+     "number": "133",
+     "title": "Powers of the President of the Republic in the Area of Armed Forces",
+     "parts": [
+      {
+       "number": "1",
+       "text": "Upon recommendation of the Prime Minister, the President of the Republic shall, in the cases and under the procedure prescribed by law, appoint and dismiss the supreme command of the armed forces and of other troops."
+      },
+      {
+       "number": "2",
+       "text": "Upon recommendation of the Prime Minister, the President of the Republic shall, in the cases and under the procedure prescribed by law, confer the highest military ranks."
+      }
+     ]
+    },
+    {
+     "kind": "article",
+     "number": "134",
+     "title": "Deciding on Issues Related to Citizenship",
+     "parts": [
+      {
+       "number": "1",
+       "text": "The President of the Republic shall, in the cases and under the procedure prescribed by law, decide on issues in respect of granting and terminating citizenship of the Republic of Armenia.",
+       "numbered": false
+      }
+     ]
+    },
+    {
+     "kind": "article",
+     "number": "135",
+     "title": "Granting Pardon",
+     "parts": [
+      {
+       "number": "1",
+       "text": "The President of the Republic shall decide on the issue of granting pardon to convicts in the cases and under the procedure prescribed by law.",
+       "numbered": false
+      }
+     ]
+    },
+    {
+     "kind": "article",
+     "number": "136",
+     "title": "Decorating with Awards and Conferring Honorary Titles",
+     "parts": [
+      {
+       "number": "1",
+       "text": "The President of the Republic shall, in the cases and under the procedure prescribed by law, decorate with orders and medals of the Republic of Armenia, and confer honorary titles.",
+       "numbered": false
+      }
+     ]
+    },
+    {
+     "kind": "article",
+     "number": "137",
+     "title": "Conferring the Highest Class Ranks",
+     "parts": [
+      {
+       "number": "1",
+       "text": "The President of the Republic shall, in the cases and under the procedure prescribed by law, confer the highest class ranks.",
+       "numbered": false
+      }
+     ]
+    },
+    {
+     "kind": "article",
+     "number": "138",
+     "title": "Temporary Appointment of Officials",
+     "parts": [
+      {
+       "number": "1",
+       "text": "In case the National Assembly fails to elect appropriate officials under the procedure prescribed by part 3 of Article 174, part 1 of Article 177, part 1 of Article 192, part 2 of Article 195, part 2 of Article 197, part 2 of Article 199 and part 1 of Article 201 of the Constitution within a period of three months, the President of the Republic shall, prior to the election thereof by the National Assembly, appoint acting officials on the grounds and under the procedure prescribed by law.",
+       "numbered": false
+      }
+     ]
+    },
+    {
+     "kind": "article",
+     "number": "139",
+     "title": "Decrees and Executive Orders of the President of the Republic",
+     "parts": [
+      {
+       "number": "1",
+       "text": "In the course of exercising his or her powers, the President shall adopt decrees and executive orders."
+      },
+      {
+       "number": "2",
+       "text": "The President of the Republic may, within a period of three days, return the relevant act with his or her objections to the authority submitting the proposal or filing a motion, in the cases prescribed by Articles 131-137, part 3 of Article 155, parts 3, 4, 6 and 7 of Article 166 of the Constitution. In case this objection is not accepted by the competent authority, the President of the Republic shall sign the relevant act or apply to the Constitutional Court."
+      },
+      {
+       "number": "3",
+       "text": "In case the President of the Republic fails to fulfil the requirements prescribed by part 2 of this Article, the relevant act shall enter into force by virtue of law."
+      }
+     ]
+    },
+    {
+     "kind": "article",
+     "number": "140",
+     "title": "Immunity of the President of the Republic",
+     "parts": [
+      {
+       "number": "1",
+       "text": "The President of the Republic shall be immune."
+      },
+      {
+       "number": "2",
+       "text": "During the term of his or her powers and thereafter, the President of the Republic may not be prosecuted and subjected to liability for actions deriving from his or her status."
+      },
+      {
+       "number": "3",
+       "text": "The President of the Republic may be subjected to liability for actions not related with his or her status only after the expiry of the powers thereof."
+      }
+     ]
+    },
+    {
+     "kind": "article",
+     "number": "141",
+     "title": "Removal of the President of the Republic from Office",
+     "parts": [
+      {
+       "number": "1",
+       "text": "The President of the Republic may be removed from office for treason, another grave crime, or gross violation of the Constitution."
+      },
+      {
+       "number": "2",
+       "text": "For the purpose of obtaining an opinion on the existence of grounds for removing the President of the Republic from office, the National Assembly shall apply to the Constitutional Court, upon a decision adopted by majority of votes of the total number of Deputies."
+      },
+      {
+       "number": "3",
+       "text": "The decision to remove the President of the Republic from office shall be adopted by the National Assembly, on the basis of the opinion of the Constitutional Court, by at least two thirds of votes of the total number of Deputies."
+      }
+     ]
+    },
+    {
+     "kind": "article",
+     "number": "142",
+     "title": "Resignation of the President of the Republic",
+     "parts": [
+      {
+       "number": "1",
+       "text": "The President of Republic shall submit his or her resignation to the National Assembly. The resignation shall be considered as accepted upon publication thereof as prescribed by law.",
+       "numbered": false
+      }
+     ]
+    },
+    {
+     "kind": "article",
+     "number": "143",
+     "title": "Impossibility of Exercising the Powers of the President of the Republic",
+     "parts": [
+      {
+       "number": "1",
+       "text": "In case of serious illness of the President of Republic or other insurmountable obstacles to the exercise of his or her powers, which result in lasting impossibility of exercising his or her powers, the Constitutional Court shall, based on the request of the Government, take a decision on the impossibility of exercise of the powers of the President of the Republic.",
+       "numbered": false
+      }
+     ]
+    },
+    {
+     "kind": "article",
+     "number": "144",
+     "title": "Temporary Exercise of the Powers of the President of the Republic",
+     "parts": [
+      {
+       "number": "1",
+       "text": "In case of removal from office, impossibility of exercise of the powers, resignation or death of the President of the Republic, before the newly-elected President of the Republic assumes the office the powers of the President of the Republic shall be exercised by the Chairperson of the National Assembly.",
+       "numbered": false
+      }
+     ]
+    },
+    {
+     "kind": "article",
+     "number": "145",
+     "title": "Ensuring the Activities of the President of the Republic",
+     "parts": [
+      {
+       "number": "1",
+       "text": "The procedure for formation of the Staff to the President of the Republic shall be prescribed by law. In the cases and under the procedure prescribed by law, the President of the Republic shall make appointments to the positions of the Staff to the President of the Republic."
+      },
+      {
+       "number": "2",
+       "text": "The amount of remuneration and the procedure for provision of services and ensuring the security of the President of the Republic shall be prescribed by law."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "chapter",
+   "number": "6",
+   "title": "GOVERNMENT",
+   "children": [
+    {
+     "kind": "article",
+     "number": "146",
+     "title": "Status and Functions of the Government",
+     "parts": [
+      {
+       "number": "1",
+       "text": "The Government shall be the supreme body of the executive power."
+      },
+      {
+       "number": "2",
+       "text": "The Government shall, based on its programme, develop and implement the domestic and foreign policies of the State."
+      },
+      {
+       "number": "3",
+       "text": "The Government shall exercise general management of the bodies of the state administration system."
+      },
+      {
+       "number": "4",
+       "text": "The powers of the Government shall be prescribed by the Constitution and laws. The matters pertaining to the executive power and not reserved to state administration bodies or other local self-government bodies shall fall under the competence of the Government."
+      }
+     ]
+    },
+    {
+     "kind": "article",
+     "number": "147",
+     "title": "Composition and Structure of the Government",
+     "parts": [
+      {
+       "number": "1",
+       "text": "The Government shall be composed of the Prime Minister, Deputy Prime Ministers and ministers."
+      },
+      {
+       "number": "2",
+       "text": "The list of ministries and the rules of operation of the Government shall be prescribed by law, upon submission by the Government. The number of Deputy Prime Ministers may not exceed three, whereas that of the ministers may not exceed eighteen."
+      }
+     ]
+    },
+    {
+     "kind": "article",
+     "number": "148",
+     "title": "Requirements Set Forth for the Members of the Government",
+     "parts": [
+      {
+       "number": "1",
+       "text": "A member of the Government must meet the requirements set forth for a Deputy."
+      },
+      {
+       "number": "2",
+       "text": "The incompatibility requirements prescribed for a Deputy shall extend to the member of the Government. The law may prescribe additional incompatibility requirements therefor."
+      }
+     ]
+    },
+    {
+     "kind": "article",
+     "number": "149",
+     "title": "Election and Appointment of the Prime Minister",
+     "parts": [
+      {
+       "number": "1",
+       "text": "Immediately after commencement of the term of powers of the newly-elected National Assembly, the President of the Republic shall appoint as Prime Minister the candidate nominated by the parliamentary majority formed under the procedure prescribed by Article 89 of the Constitution."
+      },
+      {
+       "number": "2",
+       "text": "In case the Prime Minister submits a resignation or in other cases of the office of the Prime Minister becoming vacant, the factions of the National Assembly shall be entitled to nominate candidates for Prime Minister within a period of seven days after accepting the resignation of the Government. The National Assembly shall elect the Prime Minister by majority of votes of the total number of Deputies."
+      },
+      {
+       "number": "3",
+       "text": "In case Prime Minister is not elected, a new election of Prime Minister shall be held seven days after voting, wherein the candidates for Prime Minister nominated by at least one third of the total number of Deputies shall be entitled to participate. In case Prime Minister is not elected by majority of votes of the total number of Deputies, the National Assembly shall be dissolved by virtue of law."
+      },
+      {
+       "number": "4",
+       "text": "The election of the Prime Minister shall be held by roll-call voting."
+      },
+      {
+       "number": "5",
+       "text": "The President of the Republic shall immediately appoint as Prime Minister the candidate elected by the National Assembly."
+      }
+     ]
+    },
+    {
+     "kind": "article",
+     "number": "150",
+     "title": "Formation of the Government",
+     "parts": [
+      {
+       "number": "1",
+       "text": "The Government shall be formed within a period of fifteen days following appointment of the Prime Minister. The Prime Minister shall, within a period of five days following his or her appointment, propose to the President of the Republic candidates for Deputy Prime Ministers and ministers. The President of the Republic shall, within a period of three days, either appoint Deputy Prime Ministers and ministers, or apply to the Constitutional Court. The Constitutional Court shall examine the application and take a decision within a period of five days. If the President of the Republic fails to fulfil the requirements prescribed by this Article within a period of three days, the corresponding Deputy Prime Minister or minister shall be deemed to be appointed by virtue of law.",
+       "numbered": false
+      }
+     ]
+    },
+    {
+     "kind": "article",
+     "number": "151",
+     "title": "Programme of the Government",
+     "parts": [
+      {
+       "number": "1",
+       "text": "The Prime Minister shall, within a period of twenty days following formation of the Government, submit to the National Assembly the Programme of the Government."
+      },
+      {
+       "number": "2",
+       "text": "The National Assembly shall approve the Programme of the Government within a period of seven days, by majority of votes of the total number of Deputies."
+      },
+      {
+       "number": "3",
+       "text": "In case the National Assembly does not approve the Programme of the Government and does not elect a new Prime Minister in accordance with parts 2 and 3 of Article 149 of the Constitution, the National Assembly shall be dissolved by virtue of law. If the National Assembly elects the Prime Minister, yet again does not approve the Programme of the Government, the National Assembly shall be dissolved by virtue of law."
+      },
+      {
+       "number": "4",
+       "text": "Part 3 of this Article shall not extend to the Programme of the Government formed in accordance with Article 115 of the Constitution. In case the Programme of this Government is not approved, the National Assembly shall be dissolved by virtue of law."
+      }
+     ]
+    },
+    {
+     "kind": "article",
+     "number": "152",
+     "title": "Competences of the Prime Minister and of Other Members of the Government",
+     "parts": [
+      {
+       "number": "1",
+       "text": "The Prime Minister shall, within the framework of the Programme of the Government, determine the main directions of policy of the Government, manage the activities of the Government and coordinate the work of the members of the Government. The Prime Minister may give assignments to the members of the Government in respect of specific issues. The Prime Minister shall head the Security Council and the procedure for the formation and rules of operation thereof shall be prescribed by law."
+      },
+      {
+       "number": "2",
+       "text": "Deputy Prime Ministers shall, upon assignment of the Prime Minister, coordinate individual fields of the activities of the Government. One of the Deputy Prime Ministers shall substitute the Prime Minister, under the procedure defined by the Prime Minister, during his or her absence."
+      },
+      {
+       "number": "3",
+       "text": "Each minister shall independently manage the field of activities entrusted to the ministry."
+      },
+      {
+       "number": "4",
+       "text": "The members of the Government shall be entitled to adopt secondary regulatory legal acts."
+      }
+     ]
+    },
+    {
+     "kind": "article",
+     "number": "153",
+     "title": "Sittings and Decisions of the Government",
+     "parts": [
+      {
+       "number": "1",
+       "text": "Sittings of the Government shall be convened and chaired by the Prime Minister."
+      },
+      {
+       "number": "2",
+       "text": "Decisions of the Government shall be signed by the Prime Minister."
+      },
+      {
+       "number": "3",
+       "text": "The Government shall be entitled to adopt secondary regulatory legal acts."
+      }
+     ]
+    },
+    {
+     "kind": "article",
+     "number": "154",
+     "title": "Economic and Financial Policies",
+     "parts": [
+      {
+       "number": "1",
+       "text": "The Government shall implement a single state policy on financial and economic, credit and tax matters."
+      },
+      {
+       "number": "2",
+       "text": "The Government shall administer state property."
+      }
+     ]
+    },
+    {
+     "kind": "article",
+     "number": "155",
+     "title": "Armed Forces",
+     "parts": [
+      {
+       "number": "1",
+       "text": "The armed forces shall fall under the subordination of the Government. The decision on the use of armed forces shall be taken by the Government. In case of urgent necessity, the Prime Minister shall, upon recommendation of the Minister of Defence, take a decision on the use of armed forces and shall immediately inform the members of the Government thereon."
+      },
+      {
+       "number": "2",
+       "text": "The main directions of the defence policy shall be prescribed by the Security Council. The Minister of Defence shall manage the armed forces within the framework of these main directions."
+      },
+      {
+       "number": "3",
+       "text": "The highest military official of the armed forces shall be the Chief of General Staff, which shall be appointed by the President of the Republic, upon recommendation of the Prime Minister, for the term prescribed by law. In a non-war situation, the Chief of General Staff shall be subordinate to the Minister of Defence."
+      },
+      {
+       "number": "4",
+       "text": "At the time of war, the Prime Minister shall act as the Commander-in-Chief of the armed forces."
+      },
+      {
+       "number": "5",
+       "text": "The subordination and management of the armed forces, as well as other details shall be prescribed by law."
+      }
+     ]
+    },
+    {
+     "kind": "article",
+     "number": "156",
+     "title": "Annual Report of the Government to the National Assembly",
+     "parts": [
+      {
+       "number": "1",
+       "text": "The Government shall submit a report for each year to the National Assembly in respect of the implementation process of its Programme and the results thereof.",
+       "numbered": false
+      }
+     ]
+    },
+    {
+     "kind": "article",
+     "number": "157",
+     "title": "Issue of the Confidence in the Government",
+     "parts": [
+      {
+       "number": "1",
+       "text": "With respect to the adoption of a draft law submitted by the Government, the Government may raise the issue of its confidence. The draft decision on seeking confidence in the Government shall be put to vote not later than within seventy-two hours upon the submission thereof. The decision shall be adopted by majority of votes of the total number of Deputies, by roll-call voting."
+      },
+      {
+       "number": "2",
+       "text": "In case the draft decision on seeking confidence in the Government is adopted, the draft law submitted by the Government shall be deemed adopted."
+      },
+      {
+       "number": "3",
+       "text": "The Government may raise the issue of its confidence with respect to the draft law not more than twice within the same session."
+      },
+      {
+       "number": "4",
+       "text": "The Government may not raise the issue of its confidence with respect to the adoption of a draft constitutional law."
+      },
+      {
+       "number": "5",
+       "text": "The Government may not raise the issue of its confidence during martial law or state of emergency."
+      }
+     ]
+    },
+    {
+     "kind": "article",
+     "number": "158",
+     "title": "Resignation of the Government",
+     "parts": [
+      {
+       "number": "1",
+       "text": "The Government shall submit its resignation to the President of the Republic on the day of the first session of newly-elected National Assembly, of not seeking confidence in the Government, not approving the Programme of the Government, the Prime Minister submitting a resignation or the office of the Prime Minister becoming vacant.\nThe members of the Government shall continue performing their duties until a new Government is formed.",
+       "numbered": false
+      }
+     ]
+    },
+    {
+     "kind": "article",
+     "number": "159",
+     "title": "Bodies of State Administration System",
+     "parts": [
+      {
+       "number": "1",
+       "text": "The bodies of the state administration system shall be the ministries, as well as other bodies subordinate to the Government, the Prime Minister and ministries, the procedure for the formation and powers whereof shall be prescribed by law.",
+       "numbered": false
+      }
+     ]
+    },
+    {
+     "kind": "article",
+     "number": "160",
+     "title": "Implementation of the Territorial Policy of the Government",
+     "parts": [
+      {
+       "number": "1",
+       "text": "The Government shall implement its territorial policy in marzes through marz governors."
+      },
+      {
+       "number": "2",
+       "text": "Marz governors shall be appointed and dismissed by the Government. Marz governors shall co-ordinate the activities of the territorial subdivisions of state administration bodies, except for the cases prescribed by law."
+      },
+      {
+       "number": "3",
+       "text": "Specifics of territorial administration in Yerevan shall be prescribed by law."
+      }
+     ]
+    },
+    {
+     "kind": "article",
+     "number": "161",
+     "title": "Public Council",
+     "parts": [
+      {
+       "number": "1",
+       "text": "The Public Council shall be an advisory body of the Government. The procedure for the formation and rules of operation of the Public Council shall be prescribed by law.",
+       "numbered": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "chapter",
+   "number": "7",
+   "title": "COURTS AND THE SUPREME JUDICIAL COUNCIL",
+   "children": [
+    {
+     "kind": "article",
+     "number": "162",
+     "title": "Administration of Justice",
+     "parts": [
+      {
+       "number": "1",
+       "text": "In the Republic of Armenia, justice shall be administered only by courts in compliance with the Constitution and laws."
+      },
+      {
+       "number": "2",
+       "text": "Any interference with the administration of justice shall be prohibited."
+      }
+     ]
+    },
+    {
+     "kind": "article",
+     "number": "163",
+     "title": "Courts",
+     "parts": [
+      {
+       "number": "1",
+       "text": "The Constitutional Court, the Court of Cassation, courts of appeal, courts of first instance of general jurisdiction, as well as the Administrative Court shall operate in the Republic of Armenia. Other specialised courts may be established in the cases provided for by law."
+      },
+      {
+       "number": "2",
+       "text": "Establishment of extraordinary courts shall be prohibited."
+      }
+     ]
+    },
+    {
+     "kind": "article",
+     "number": "164",
+     "title": "Status of a Judge",
+     "parts": [
+      {
+       "number": "1",
+       "text": "When administering justice, a judge shall be independent, impartial and act only in accordance with the Constitution and laws."
+      },
+      {
+       "number": "2",
+       "text": "A judge may not be held liable for the opinion expressed or judicial act rendered during administration of justice, except where there are elements of crime or disciplinary violation."
+      },
+      {
+       "number": "3",
+       "text": "Criminal prosecution of a judge of the Constitutional Court with respect to the exercise of his or her powers may be initiated only upon the consent of the Constitutional Court. A judge of the Constitutional Court may not be deprived of liberty, with respect to the exercise of his or her powers, without the consent of the Constitutional Court, except where he or she has been caught at the time of or immediately after committing a criminal offence. In this case, deprivation of liberty may not last more than seventy-two hours. The Chairperson of the Constitutional Court shall be immediately notified of the deprivation of liberty of a judge of the Constitutional Court."
+      },
+      {
+       "number": "4",
+       "text": "Criminal prosecution of a judge with respect to the exercise of his or her powers may be initiated only upon the consent of the Supreme Judicial Council. A judge may not be deprived of liberty, with respect to the exercise of his or her powers, without the consent of the Supreme Judicial Council except where he or she has been caught at the time of or immediately after committing a criminal offence. In this case, deprivation of liberty may not last more than seventy-two hours. The Chairperson of the Supreme Judicial Council shall be immediately notified of the deprivation of liberty of a judge."
+      },
+      {
+       "number": "5",
+       "text": "The grounds and procedure for subjecting a judge to disciplinary liability shall be prescribed by the Law on the Constitutional Court and the Judicial Code."
+      },
+      {
+       "number": "6",
+       "text": "A judge may not hold any position not related to his or her status in other state or local self-government bodies, any position in commercial organisations, or engage in entrepreneurial activities or perform other paid work, except for scientific, educational and creative work. The Law on the Constitutional Court and the Judicial Code may prescribe additional incompatibility requirements."
+      },
+      {
+       "number": "7",
+       "text": "A judge may not engage in political activities."
+      },
+      {
+       "number": "8",
+       "text": "The powers of a judge shall discontinue upon expiry of the term of powers thereof, in cases of loss of citizenship of the Republic of Armenia or acquisition of citizenship of another State, entry into force of a criminal judgment of conviction rendered against him or her, termination of criminal prosecution on non-acquitting grounds, entry into force of a civil judgment on declaring him or her as having no active legal capacity, as missing or dead, in case of his or her resignation or death."
+      },
+      {
+       "number": "9",
+       "text": "In cases of violation of incompatibility requirements, engaging in political activities, impossibility of holding office for health reasons, in case of committing essential disciplinary violation the powers of a judge of the Constitutional Court shall be terminated upon the decision of the Constitutional Court, whereas the powers of a judge — upon the decision of the Supreme Judicial Council."
+      },
+      {
+       "number": "10",
+       "text": "The remuneration of a judge shall be determined in compliance with his or her high status and responsibility. The amount of remuneration of a judge shall be prescribed by law."
+      },
+      {
+       "number": "11",
+       "text": "Details related to the status of judges shall be prescribed by the Law on the Constitutional Court and the Judicial Code."
+      }
+     ]
+    },
+    {
+     "kind": "article",
+     "number": "165",
+     "title": "Requirements Set Forth for the Candidates for Judges",
+     "parts": [
+      {
+       "number": "1",
+       "text": "A lawyer with higher education, having attained the age of forty, holding citizenship of only the Republic of Armenia, having the right of suffrage, with high professional qualities and at least fifteen years of professional work experience may be elected as a judge of the Constitutional Court."
+      },
+      {
+       "number": "2",
+       "text": "A lawyer with higher education, having attained the age of forty, holding citizenship of only the Republic of Armenia, having the right of suffrage, with high professional qualities and at least ten years of professional work experience may be appointed as a judge of the Court of Cassation."
+      },
+      {
+       "number": "3",
+       "text": "A lawyer with higher education, holding citizenship of only the Republic of Armenia, having the right of suffrage may be appointed as a judge of a court of first instance and a court of appeal."
+      },
+      {
+       "number": "4",
+       "text": "The candidates for judges must have command of the Armenian language."
+      },
+      {
+       "number": "5",
+       "text": "The Law on the Constitutional Court and the Judicial Code may prescribe additional requirements to the candidates for judges."
+      }
+     ]
+    },
+    {
+     "kind": "article",
+     "number": "166",
+     "title": "Procedure for Election and Appointment of Judges",
+     "parts": [
+      {
+       "number": "1",
+       "text": "Judges of the Constitutional Court shall be elected by the National Assembly for a term of twelve years, by at least three fifths of votes of the total number of Deputies. The Constitutional Court shall be composed of nine judges, of which three judges shall be elected upon recommendation of the President of the Republic, three judges upon recommendation of the Government, and three judges upon recommendation of the General Assembly of Judges. The General Assembly of Judges may nominate only judges. The same person may be elected as a judge of the Constitutional Court only once."
+      },
+      {
+       "number": "2",
+       "text": "The Constitutional Court shall elect the Chairperson and Deputy Chairperson of the Constitutional Court from among its members for a term of six years, without the right to be re-elected."
+      },
+      {
+       "number": "3",
+       "text": "Judges of the Court of Cassation shall, upon recommendation of the National Assembly, be appointed by the President of the Republic. The National Assembly shall elect the nominated candidate by at least three fifths of votes of the total number of Deputies, from among the three candidates nominated by the Supreme Judicial Council for each seat of a judge."
+      },
+      {
+       "number": "4",
+       "text": "The chairpersons of the chambers of the Court of Cassation shall be appointed by the President of the Republic, upon recommendation of the Supreme Judicial Council, from among the members of corresponding chamber, for a term of six years. The same person may be elected as chairperson of a chamber of the Court of Cassation only once."
+      },
+      {
+       "number": "5",
+       "text": "The National Assembly shall elect the Chairperson of the Court of Cassation, by majority of votes of the total number of Deputies, upon recommendation of the Supreme Judicial Council, from among the members of the Court of Cassation, for a term of six years. The same person may be elected as Chairperson of the Court of Cassation only once."
+      },
+      {
+       "number": "6",
+       "text": "Judges of the courts of first instance and courts of appeal shall be appointed by the President of the Republic, upon recommendation of the Supreme Judicial Council."
+      },
+      {
+       "number": "7",
+       "text": "The chairpersons of the courts of first instance and courts of appeal shall be appointed by the President of the Republic, upon recommendation of the Supreme Judicial Council, from among the members of the corresponding court, for a term of three years. The chairperson of the court may not be re-appointed to this position within three years following the expiry of his or her term of office."
+      },
+      {
+       "number": "8",
+       "text": "Judges shall hold office until attaining the age of sixty-five, whereas judges of the Constitutional Court — until attaining the age of seventy."
+      },
+      {
+       "number": "9",
+       "text": "Details related to the election and appointment of judges shall be prescribed by the Law on the Constitutional Court and the Judicial Code."
+      }
+     ]
+    },
+    {
+     "kind": "article",
+     "number": "167",
+     "title": "The Constitutional Court",
+     "parts": [
+      {
+       "number": "1",
+       "text": "Constitutional justice shall be administered by the Constitutional Court, ensuring the supremacy of the Constitution."
+      },
+      {
+       "number": "2",
+       "text": "When administering justice the Constitutional Court shall be independent and shall abide by only the Constitution."
+      },
+      {
+       "number": "3",
+       "text": "The powers of the Constitutional Court shall be prescribed by the Constitution, whereas the procedure for the formation and rules of operation thereof shall be prescribed by the Constitution and the Law on the Constitutional Court."
+      }
+     ]
+    },
+    {
+     "kind": "article",
+     "number": "168",
+     "title": "Powers of the Constitutional Court",
+     "parts": [
+      {
+       "number": "1",
+       "text": "The Constitutional Court, as prescribed by the Law on the Constitutional Court, shall:\n(1) determine the compliance of laws, decisions of the National Assembly, decrees and executive orders of the President of the Republic, decisions of the Government and the Prime Minister, and secondary regulatory legal acts with the Constitution;\n(2) prior to the adoption of draft amendments to the Constitution, as well as draft legal acts put to referendum, determine the compliance thereof with the Constitution;\n(3) prior to the ratification of an international treaty, determine the compliance of the commitments enshrined therein with the Constitution;\n(4) settle disputes arising between constitutional bodies with respect to the constitutional powers thereof;\n(5) settle disputes related to decisions adopted upon the results of a referendum, those of the elections of the National Assembly and President of the Republic;\n(6) render a decision on termination of the powers of a Deputy;\n(7) render an opinion on the existence of grounds for removing the President of the Republic from office;\n(8) render a decision on the impossibility of exercising the powers of the President of the Republic;\n(9) decide on the issue of subjecting a judge of the Constitutional Court to disciplinary liability;\n(10) decide on termination of the powers of a judge of the Constitutional Court;\n(11) decide on giving consent for initiating criminal prosecution against a judge of the Constitutional Court or depriving him or her of liberty with respect to the exercise of his or her powers;\n(12) render a decision, in the cases prescribed by law, on suspending or prohibiting the activities of a political party.",
+       "numbered": false
+      }
+     ]
+    },
+    {
+     "kind": "article",
+     "number": "169",
+     "title": "Applying to the Constitutional Court",
+     "parts": [
+      {
+       "number": "1",
+       "text": "The following may apply to the Constitutional Court:\n(1) the National Assembly — in the cases prescribed by point 12 of Article 168 of the Constitution, and in the case prescribed by point 7 of Article 168 of the Constitution upon the decision adopted by majority of votes of the total number of Deputies, whereas in the case prescribed by point 10 of Article 168 of the Constitution upon the decision adopted by at least three fifths of votes of the total number of Deputies;\n(2) at least one fifth of the total number of Deputies — in the cases prescribed by points 1, 4 and 6 of Article 168 of the Constitution;\n(3) a faction of the National Assembly — in respect of disputes related to decisions adopted upon the results of a referendum and those of the election of the President of the Republic;\n(4) the President of the Republic — in the cases prescribed by part 1 of Article 129, part 2 of Article 139, Article 150, as well as points 1 and 4 of Article 168 of the Constitution;\n(5) the Government — in the cases prescribed by points 1, 4, 8 and 12 of Article 168 of the Constitution;\n(6) the Supreme Judicial Council — in the cases prescribed by point 4 of Article 168 of the Constitution;\n(7) local self-government bodies — with regard to compliance with the Constitution of regulatory legal acts listed in point 1 of Article 168 of the Constitution, violating their constitutional rights, as well as in the cases prescribed by point 4 of Article 168 of the Constitution;\n(8) everyone — under a specific case where the final act of court is available, all judicial remedies have been exhausted, and he or she challenges the constitutionality of the relevant provision of a regulatory legal act applied against him or her upon this act, which has led to the violation of his or her basic rights and freedoms enshrined in Chapter 2 of the Constitution, taking into account also the interpretation of the respective provision in law enforcement practice;\n(9) the Prosecutor General — in respect of the constitutionality of provisions of regulatory legal acts related to specific proceedings administered by the prosecutor’s office, as well as in the case prescribed by point 11 of Article 168 of the Constitution;\n(10) the Human Rights Defender — in respect of the compliance of the regulatory legal acts listed in point 1 of Article 168 of the Constitution with the provisions of Chapter 2 of the Constitution;\n(11) political parties or alliances of political parties having participated in the elections to the National Assembly — in respect of disputes related to decisions adopted upon the results of elections to the National Assembly;\n(12) candidates for the President of the Republic — in respect of disputes related to decisions adopted upon the results of election of the President of the Republic;\n(13) at least three judges of the Constitutional Court — in the case prescribed by point 9 of Article 168 of the Constitution."
+      },
+      {
+       "number": "2",
+       "text": "The National Assembly shall, in the cases prescribed by point 2 of Article 168 of the Constitution, apply to the Constitutional Court in respect of amendments to the Constitution, membership in supranational international organisations, or territorial changes. The authorised representative of a popular initiative shall apply to the Constitutional Court with regard to the issue of a draft law put to referendum upon popular initiative."
+      },
+      {
+       "number": "3",
+       "text": "In the case prescribed by point 3 of Article 168 of the Constitution, the Government shall apply to the Constitutional Court."
+      },
+      {
+       "number": "4",
+       "text": "Courts shall apply to the Constitutional Court in respect of the constitutionality of the regulatory legal act applicable in a specific case they are seized of, if they have reasonable doubts on the constitutionality thereof and find that the adjudication of the case is possible only through the application of the regulatory legal act."
+      },
+      {
+       "number": "5",
+       "text": "In the case prescribed by point 6 of Article 168 of the Constitution, the Council of the National Assembly shall apply to the Constitutional Court."
+      },
+      {
+       "number": "6",
+       "text": "The details related to the procedure for applying to the Constitutional Court shall be prescribed by the Law on the Constitutional Court."
+      },
+      {
+       "number": "7",
+       "text": "The Constitutional Court shall examine a case only in case of availability of the relevant application."
+      }
+     ]
+    },
+    {
+     "kind": "article",
+     "number": "170",
+     "title": "Decisions and Opinions of the Constitutional Court",
+     "parts": [
+      {
+       "number": "1",
+       "text": "The Constitutional Court shall adopt decisions and opinions."
+      },
+      {
+       "number": "2",
+       "text": "The decisions and opinions of the Constitutional Court shall be final and shall enter into force upon their promulgation."
+      },
+      {
+       "number": "3",
+       "text": "The Constitutional Court may, upon its decision, prescribe a later time period for repealing a regulatory legal act or a part thereof not complying with the Constitution."
+      },
+      {
+       "number": "4",
+       "text": "The Constitutional Court shall render decisions on the issues provided for by Article 168 of the Constitution, except for the issue provided for by point 7, whereas it shall render opinions on the issue provided for by point 7 of Article 168."
+      },
+      {
+       "number": "5",
+       "text": "Decisions on the issues provided for by points 10 and 12 of Article 168 of the Constitution, as well as opinions shall be adopted by at least two thirds of votes of the total number of judges of the Constitutional Court; the other decisions shall be adopted by majority of votes of the total number thereof."
+      },
+      {
+       "number": "6",
+       "text": "Where the opinion of the Constitutional Court is negative, the issue shall be excluded from the examination of the competent authority."
+      }
+     ]
+    },
+    {
+     "kind": "article",
+     "number": "171",
+     "title": "The Court of Cassation",
+     "parts": [
+      {
+       "number": "1",
+       "text": "In the Republic of Armenia the supreme court instance shall be the Court of Cassation, except for the field of constitutional justice."
+      },
+      {
+       "number": "2",
+       "text": "The Court of Cassation, by way of revision of judicial acts within the scope of powers prescribed by law, shall:\n(1) ensure the uniform application of laws or other regulatory legal acts;\n(2) eliminate the fundamental violations of human rights and freedoms."
+      }
+     ]
+    },
+    {
+     "kind": "article",
+     "number": "172",
+     "title": "The Courts of Appeal",
+     "parts": [
+      {
+       "number": "1",
+       "text": "The courts of appeal shall be the court instance reviewing, within the scope of powers prescribed by law, the judicial acts of the courts of first instance.",
+       "numbered": false
+      }
+     ]
+    },
+    {
+     "kind": "article",
+     "number": "173",
+     "title": "The Supreme Judicial Council",
+     "parts": [
+      {
+       "number": "1",
+       "text": "The Supreme Judicial Council shall be an independent state body that guarantees the independence of courts and judges.",
+       "numbered": false
+      }
+     ]
+    },
+    {
+     "kind": "article",
+     "number": "174",
+     "title": "Composition and Procedure for the Formation of the Supreme Judicial Council",
+     "parts": [
+      {
+       "number": "1",
+       "text": "The Supreme Judicial Council shall be composed of ten members."
+      },
+      {
+       "number": "2",
+       "text": "Five members of the Supreme Judicial Council shall be elected by the General Assembly of Judges, from among judges having at least ten years of experience as a judge. Judges from all court instances must be included in the Supreme Judicial Council. A member elected by the General Assembly of Judges may not act as chairperson of a court or chairperson of a chamber of the Court of Cassation."
+      },
+      {
+       "number": "3",
+       "text": "Five members of the Supreme Judicial Council shall be elected by the National Assembly, by at least three fifths of votes of the total number of Deputies, from among academic lawyers and other prominent lawyers holding citizenship of only the Republic of Armenia, having the right of suffrage, with high professional qualities and at least fifteen years of professional work experience. The member elected by the National Assembly may not be a judge."
+      },
+      {
+       "number": "4",
+       "text": "Members of the Supreme Judicial Council shall be elected for a term of five years, without the right to be re-elected."
+      },
+      {
+       "number": "5",
+       "text": "The Judicial Code may prescribe incompatibility requirements for the members of the Supreme Judicial Council elected by the National Assembly."
+      },
+      {
+       "number": "6",
+       "text": "The Judicial Code may prescribe a requirement on the suspension of powers of judge-members while holding office in the Supreme Judicial Council."
+      },
+      {
+       "number": "7",
+       "text": "The Supreme Judicial Council shall, within the time limits and under the procedure prescribed by the Judicial Code, elect a Chairperson of the Council, successively from among the members elected by the General Assembly of Judges and the National Assembly."
+      },
+      {
+       "number": "8",
+       "text": "Details related to the formation of the Supreme Judicial Council shall be prescribed by the Judicial Code."
+      }
+     ]
+    },
+    {
+     "kind": "article",
+     "number": "175",
+     "title": "Powers of the Supreme Judicial Council",
+     "parts": [
+      {
+       "number": "1",
+       "text": "The Supreme Judicial Council shall:\n(1) draw up and approve the lists of candidates for judges, including candidates subject to promotion;\n(2) propose to the President of the Republic the candidates for judges subject to appointment, including those subject to appointment by way of promotion;\n(3) propose to the President of the Republic the candidates for chairpersons of courts and the candidates for chairpersons of chambers of the Court of Cassation, subject to appointment;\n(4) propose to the National Assembly the candidates for judges and for Chairperson of the Court of Cassation;\n(5) decide on the issue of secondment of judges to another court;\n(6) decide on giving consent for initiating criminal prosecution against a judge or depriving him or her of liberty with respect to the exercise of his or her powers;\n(7) decide on the issue of subjecting a judge to disciplinary liability;\n(8) decide on the issue of terminating the powers of judges;\n(9) approve its estimate of expenditures as well as those of the courts, and submit them to the Government, in order to include them in the Draft State Budget as prescribed by law;\n(10) form its staff in accordance with law."
+      },
+      {
+       "number": "2",
+       "text": "In case of discussing the issue of subjecting a judge to disciplinary liability, as well as in other cases prescribed by the Judicial Code, the Supreme Judicial Council shall act as a court."
+      },
+      {
+       "number": "3",
+       "text": "The Supreme Judicial Council shall, in the cases and under the procedure prescribed by law, adopt secondary regulatory legal acts."
+      },
+      {
+       "number": "4",
+       "text": "Other powers and rules of operation of the Supreme Judicial Council shall be prescribed by the Judicial Code."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "chapter",
+   "number": "8",
+   "title": "PROSECUTOR'S OFFICE AND INVESTIGATION BODIES",
+   "children": [
+    {
+     "kind": "article",
+     "number": "176",
+     "title": "Prosecutor’s Office",
+     "parts": [
+      {
+       "number": "1",
+       "text": "The Prosecutor's Office shall be a unified system, headed by the Prosecutor General."
+      },
+      {
+       "number": "2",
+       "text": "The Prosecutor's Office, in the cases and under the procedure prescribed by law, shall:\n(1) instigate criminal prosecution;\n(2) exercise oversight over the lawfulness of pre-trial criminal proceedings;\n(3) pursue a charge at court;\n(4) appeal against the civil judgments, criminal judgments and decisions of courts;\n(5) exercise oversight over the lawfulness of applying punishments and other coercive measures."
+      },
+      {
+       "number": "3",
+       "text": "The Prosecutor's Office shall, in exclusive cases and under the procedure prescribed by law, bring an action to court with regard to protection of state interests."
+      },
+      {
+       "number": "4",
+       "text": "The Prosecutor’s Office shall act within the scope of powers vested therein by the Constitution, on the basis of law."
+      },
+      {
+       "number": "5",
+       "text": "The procedure for the formation and rules of operation of the Prosecutor's Office shall be prescribed by law."
+      }
+     ]
+    },
+    {
+     "kind": "article",
+     "number": "177",
+     "title": "The Prosecutor General",
+     "parts": [
+      {
+       "number": "1",
+       "text": "The Prosecutor General shall be elected by the National Assembly, upon recommendation of the competent standing committee of the National Assembly, by at least three fifths of votes of the total number of Deputies, for a term of six years. The same person may not be elected as Prosecutor General for more than two consecutive terms."
+      },
+      {
+       "number": "2",
+       "text": "A lawyer with higher education, having attained the age of thirty-five, holding citizenship of only the Republic of Armenia, having the right of suffrage, with high professional qualities and at least ten years of professional work experience may be elected as Prosecutor General. The law may prescribe additional requirements for the Prosecutor General."
+      },
+      {
+       "number": "3",
+       "text": "The National Assembly may, in the cases prescribed by law, remove the Prosecutor General from office by at least three fifths of votes of the total number of Deputies."
+      }
+     ]
+    },
+    {
+     "kind": "article",
+     "number": "178",
+     "title": "Investigation Bodies",
+     "parts": [
+      {
+       "number": "1",
+       "text": "Investigation bodies shall, in the cases and under the procedure prescribed by law, organise and implement pre-trial criminal proceedings."
+      },
+      {
+       "number": "2",
+       "text": "The status, powers, procedure for the formation and rules of operation of investigation bodies shall be prescribed by law."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "chapter",
+   "number": "9",
+   "title": "LOCAL SELF-GOVERNANCE",
+   "children": [
+    {
+     "kind": "article",
+     "number": "179",
+     "title": "Right to Local Self-Governance",
+     "parts": [
+      {
+       "number": "1",
+       "text": "Local self-governance shall be the right and capacity of local self-government bodies to decide, under their own responsibility, on public issues of community importance — in the interests of residents of the community and in compliance with the Constitution and laws."
+      },
+      {
+       "number": "2",
+       "text": "Local self-governance shall be exercised in communities."
+      }
+     ]
+    },
+    {
+     "kind": "article",
+     "number": "180",
+     "title": "Community",
+     "parts": [
+      {
+       "number": "1",
+       "text": "Community shall be the entirety of residents within one or several settlements."
+      },
+      {
+       "number": "2",
+       "text": "Community shall be a legal person under public law."
+      }
+     ]
+    },
+    {
+     "kind": "article",
+     "number": "181",
+     "title": "Elections of Local Self-Government Bodies",
+     "parts": [
+      {
+       "number": "1",
+       "text": "Local self-government bodies shall be the Council of Elders and the head of community, which shall be elected for a term of five years. Direct or indirect election of the head of community may be prescribed by the Electoral Code. In case of direct election of the head of community, the principles of electoral law prescribed by Article 7 of the Constitution shall apply."
+      },
+      {
+       "number": "2",
+       "text": "The procedure for elections of local self-government bodies shall be prescribed by the Electoral Code."
+      }
+     ]
+    },
+    {
+     "kind": "article",
+     "number": "182",
+     "title": "Community Tasks, and Powers of Local Self-Government Bodies",
+     "parts": [
+      {
+       "number": "1",
+       "text": "Local self-government bodies shall have own powers, for the purpose of performing the mandatory and voluntary tasks of a community, as well as those delegated by the State. The mandatory tasks of a community shall be prescribed by law, whereas voluntary tasks shall be prescribed upon decisions of the Council of Elders of a community."
+      },
+      {
+       "number": "2",
+       "text": "The powers of state bodies may, for the purpose of more effective implementation thereof, be delegated by law to local self-government bodies."
+      },
+      {
+       "number": "3",
+       "text": "The Council of Elders of a community shall, as prescribed by law, adopt secondary regulatory legal acts subject to enforcement within the territory of the community."
+      },
+      {
+       "number": "4",
+       "text": "The head of community shall execute the decisions of the Council of Elders of the community, shall carry out the general management of the staff of community. The head of community shall be responsible before the Council of Elders of the community."
+      },
+      {
+       "number": "5",
+       "text": "The powers of local self-government bodies shall be prescribed by law."
+      }
+     ]
+    },
+    {
+     "kind": "article",
+     "number": "183",
+     "title": "Direct Participation in the Administration of Community Affairs",
+     "parts": [
+      {
+       "number": "1",
+       "text": "Residents of a community may directly participate in the administration of community affairs, by resolving public issues of community importance through a local referendum."
+      },
+      {
+       "number": "2",
+       "text": "The procedure for holding a local referendum, as well as other ways of direct participation of residents of a community in the administration of community affairs shall be prescribed by law."
+      }
+     ]
+    },
+    {
+     "kind": "article",
+     "number": "184",
+     "title": "Community Ownership",
+     "parts": [
+      {
+       "number": "1",
+       "text": "A community shall have the right of ownership over land as well as other property."
+      },
+      {
+       "number": "2",
+       "text": "The land located in the territory of a community shall be under the ownership of the community, except for the land owned by the State as well as by natural and legal persons."
+      },
+      {
+       "number": "3",
+       "text": "The Council of Elders of a community shall dispose of the community property as prescribed by law."
+      }
+     ]
+    },
+    {
+     "kind": "article",
+     "number": "185",
+     "title": "Community Budget, Local Taxes, Duties and Payments",
+     "parts": [
+      {
+       "number": "1",
+       "text": "A community shall have its own budget which shall be approved by the Council of Elders of the community upon submission of the head of community."
+      },
+      {
+       "number": "2",
+       "text": "The procedure for community budget revenue formation and expenditures shall be prescribed by law."
+      },
+      {
+       "number": "3",
+       "text": "The Council of Elders of a community shall establish local taxes and duties within the scope of the rates prescribed by law."
+      },
+      {
+       "number": "4",
+       "text": "The Council of Elders of a community may establish payments to be made to the community budget for the services rendered by the community."
+      }
+     ]
+    },
+    {
+     "kind": "article",
+     "number": "186",
+     "title": "Financing of Community",
+     "parts": [
+      {
+       "number": "1",
+       "text": "With a view of performing the mandatory tasks of a community, the law shall prescribe tax and non-tax sources which are necessary for ensuring the implementation of these tasks."
+      },
+      {
+       "number": "2",
+       "text": "The powers delegated to communities by the State shall be subject to mandatory financing from the State Budget."
+      },
+      {
+       "number": "3",
+       "text": "The State shall, to the extent possible, allocate funds aimed at ensuring the proportional development of communities."
+      }
+     ]
+    },
+    {
+     "kind": "article",
+     "number": "187",
+     "title": "Local Self-Governance in Yerevan",
+     "parts": [
+      {
+       "number": "1",
+       "text": "Yerevan is a community. The specifics of local self-governance in Yerevan shall be prescribed by law.",
+       "numbered": false
+      }
+     ]
+    },
+    {
+     "kind": "article",
+     "number": "188",
+     "title": "Legal and Professional Oversight",
+     "parts": [
+      {
+       "number": "1",
+       "text": "The authorised body of the Government shall, in the cases and under the procedure prescribed by law, exercise legal oversight over the implementation of the own tasks of a community."
+      },
+      {
+       "number": "2",
+       "text": "The authorised bodies of the Government shall, in the cases and under the procedure prescribed by law, exercise legal and professional oversight over the implementation of the powers delegated by the State."
+      }
+     ]
+    },
+    {
+     "kind": "article",
+     "number": "189",
+     "title": "Inter-Community Unions",
+     "parts": [
+      {
+       "number": "1",
+       "text": "With a view of raising the efficiency of local self-governance, the Councils of Elders of communities may establish inter-community unions. In view of public interests, inter-community unions may be established also by law, upon recommendation of the Government."
+      },
+      {
+       "number": "2",
+       "text": "An inter-community union may exercise only the powers reserved thereto by law or by the decisions of the Councils of Elders of communities. An inter-community union shall be a legal person under public law."
+      }
+     ]
+    },
+    {
+     "kind": "article",
+     "number": "190",
+     "title": "Merger and Division of Communities",
+     "parts": [
+      {
+       "number": "1",
+       "text": "In view of public interests, communities may be merged or divided by law. When adopting a relevant law, the National Assembly shall be obliged to hear the opinion of these communities.",
+       "numbered": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "chapter",
+   "number": "10",
+   "title": "HUMAN RIGHTS DEFENDER",
+   "children": [
+    {
+     "kind": "article",
+     "number": "191",
+     "title": "Functions and Powers of the Human Rights Defender",
+     "parts": [
+      {
+       "number": "1",
+       "text": "The Human Rights Defender shall be an independent official who observes the maintenance of human rights and freedoms on the part of state and local self-government bodies and officials, whereas in the cases prescribed by the Law on the Human Rights Defender — also on the part of organisations, as well as contributes to the restoration of violated rights and freedoms and improvement of the regulatory legal acts related to human rights and freedoms."
+      },
+      {
+       "number": "2",
+       "text": "The Human Rights Defender shall submit to the National Assembly an annual communication on his or her activities and state of protection of human rights and freedoms. The communication may contain recommendations regarding legislative measures or measures of other nature."
+      },
+      {
+       "number": "3",
+       "text": "State and local self-government bodies and officials shall be obliged to provide the Human Rights Defender, as prescribed by law, the necessary documents, information and clarifications, as well as assist in the activities thereof."
+      },
+      {
+       "number": "4",
+       "text": "Other powers of the Human Rights Defender shall be prescribed by the Law on the Human Rights Defender."
+      }
+     ]
+    },
+    {
+     "kind": "article",
+     "number": "192",
+     "title": "Election of the Human Rights Defender",
+     "parts": [
+      {
+       "number": "1",
+       "text": "The Human Rights Defender shall be elected by the National Assembly, upon recommendation of the competent standing committee of the National Assembly, by at least three fifths of votes of the total number of Deputies, for a term of six years."
+      },
+      {
+       "number": "2",
+       "text": "Everyone with higher education, complying with the requirements set forth for a Deputy and enjoying high reputation among the public may be elected as Human Rights Defender."
+      }
+     ]
+    },
+    {
+     "kind": "article",
+     "number": "193",
+     "title": "Guarantees for the Activities of the Human Rights Defender",
+     "parts": [
+      {
+       "number": "1",
+       "text": "The right of immunity prescribed for a Deputy shall extend to the Human Rights Defender. The National Assembly shall decide on giving consent for instigating criminal prosecution against the Human Rights Defender or depriving him or her of liberty by at least three fifths of votes of the total number of Deputies."
+      },
+      {
+       "number": "2",
+       "text": "The incompatibility requirements prescribed for a Deputy shall extend to the Human Rights Defender."
+      },
+      {
+       "number": "3",
+       "text": "The Human Rights Defender may not, during his or her term of powers, hold membership in any political party or otherwise engage in political activities. He or she must show political restraint in public speeches."
+      },
+      {
+       "number": "4",
+       "text": "The State shall ensure due financing of the activities of the Human Rights Defender."
+      },
+      {
+       "number": "5",
+       "text": "The powers of the Human Rights Defender shall discontinue upon expiry of the term of his or her powers, in cases of loss of citizenship of the Republic of Armenia or acquisition of citizenship of another State, entry into force of a criminal judgment of conviction rendered against him or her, entry into force of a civil judgment on declaring him or her as having no active legal capacity, as missing or dead, in case of his or her death or resignation."
+      },
+      {
+       "number": "6",
+       "text": "Other guarantees for the activities of the Human Rights Defender shall be prescribed by the Law on the Human Rights Defender."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "chapter",
+   "number": "11",
+   "title": "CENTRAL ELECTORAL COMMISSION",
+   "children": [
+    {
+     "kind": "article",
+     "number": "194",
+     "title": "Functions and Powers of the Central Electoral Commission and the System of Electoral Commissions",
+     "parts": [
+      {
+       "number": "1",
+       "text": "The Central Electoral Commission shall be an independent state body, which organises the elections of the National Assembly and local self-government bodies, referenda, as well as exercises supervision over the lawfulness thereof."
+      },
+      {
+       "number": "2",
+       "text": "The Central Electoral Commission shall, in the cases and under the procedure prescribed by law, adopt secondary regulatory legal acts."
+      },
+      {
+       "number": "3",
+       "text": "The Central Electoral Commission shall submit to the National Assembly a communication on its activities."
+      },
+      {
+       "number": "4",
+       "text": "The system of electoral commissions, the powers, procedure for the formation and rules of operation, guarantees for the activities of electoral commissions shall be prescribed by the Electoral Code."
+      }
+     ]
+    },
+    {
+     "kind": "article",
+     "number": "195",
+     "title": "Composition and Procedure for the Formation of the Central Electoral Commission",
+     "parts": [
+      {
+       "number": "1",
+       "text": "The Central Electoral Commission shall be composed of seven members."
+      },
+      {
+       "number": "2",
+       "text": "The Chairperson and other members of the Central Electoral Commission shall be elected by the National Assembly, upon recommendation of the competent standing committee of the National Assembly, by at least three fifths of votes of the total number of Deputies, for a term of six years. The same person may not be elected as a member, including as Chairperson, of the Central Electoral Commission for more than two consecutive terms."
+      },
+      {
+       "number": "3",
+       "text": "Everyone with higher education and complying with the requirements set forth for a Deputy may be elected as a member of the Central Electoral Commission."
+      },
+      {
+       "number": "4",
+       "text": "The incompatibility requirements prescribed for a Deputy shall extend to the members of the Central Electoral Commission. The law may prescribe additional incompatibility requirements therefor."
+      },
+      {
+       "number": "5",
+       "text": "The members of the Central Electoral Commission may not, during their terms of powers, hold membership in any political party or otherwise engage in political activities. They must show political restraint in public speeches."
+      },
+      {
+       "number": "6",
+       "text": "In case of violation of any of the conditions referred to in parts 4 and 5 of this Article, the powers of a member of the Central Electoral Commission shall be terminated by the National Assembly, by at least three fifths of votes of the total number of Deputies."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "chapter",
+   "number": "12",
+   "title": "TELEVISION AND RADIO COMMISSION",
+   "children": [
+    {
+     "kind": "article",
+     "number": "196",
+     "title": "Functions and Powers of the Television and Radio Commission",
+     "parts": [
+      {
+       "number": "1",
+       "text": "The Television and Radio Commission shall be an independent state body, which ensures the freedom, independence and plurality of broadcasting media, exercises supervision over the activities of television and radio companies."
+      },
+      {
+       "number": "2",
+       "text": "The Television and Radio Commission shall allocate air frequencies on public and competitive basis."
+      },
+      {
+       "number": "3",
+       "text": "The Television and Radio Commission shall exercise supervision over the diversity of informational, educational, cultural and entertainment programmes on public television and radio."
+      },
+      {
+       "number": "4",
+       "text": "The Television and Radio Commission shall submit to the National Assembly an annual communication on its activities and on the state of freedom of information on television and radio."
+      },
+      {
+       "number": "5",
+       "text": "The Television and Radio Commission shall adopt secondary regulatory legal acts in the cases and under the procedure prescribed by law."
+      },
+      {
+       "number": "6",
+       "text": "The powers, rules of operation and guarantees for the activities of the Television and Radio Commission shall be prescribed by law."
+      }
+     ]
+    },
+    {
+     "kind": "article",
+     "number": "197",
+     "title": "Composition and Procedure for the Formation of Television and Radio Commission",
+     "parts": [
+      {
+       "number": "1",
+       "text": "The Television and Radio Commission shall be composed of seven members."
+      },
+      {
+       "number": "2",
+       "text": "Members of the Television and Radio Commission shall be elected by the National Assembly, upon recommendation of the competent standing committee of the National Assembly, by at least three fifths of votes of the total number of Deputies, for a term of six years. The Television and Radio Commission shall elect a Chairperson of the Commission from among its members. The same person may not be elected as a member, including as Chairperson, of the Television and Radio Commission for more than two consecutive terms."
+      },
+      {
+       "number": "3",
+       "text": "Everyone who has higher education, complies with the requirements set forth for a Deputy, who is a prominent specialist in the field of mass media may be elected as a member of the Television and Radio Commission. The law may prescribe additional requirements to the members of the Commission."
+      },
+      {
+       "number": "4",
+       "text": "The incompatibility requirements prescribed for a Deputy shall extend to the members of the Television and Radio Commission. The law may prescribe additional incompatibility requirements therefor."
+      },
+      {
+       "number": "5",
+       "text": "Members of the Television and Radio Commission may not, during their terms of powers, hold membership in any political party or otherwise engage in political activities. They must show political restraint in public speeches."
+      },
+      {
+       "number": "6",
+       "text": "In case of violation of any of the conditions referred to in parts 4 and 5 of this Article, the powers of a member of the Television and Radio Commission shall be terminated by the National Assembly, by at least three fifths of votes of the total number of Deputies."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "chapter",
+   "number": "13",
+   "title": "AUDIT CHAMBER",
+   "children": [
+    {
+     "kind": "article",
+     "number": "198",
+     "title": "Functions and Powers of the Audit Chamber",
+     "parts": [
+      {
+       "number": "1",
+       "text": "The Audit Chamber shall be an independent state body, which conducts audit, in the field of public finance and ownership, over the lawfulness and effectiveness of the use of State Budget and community budgets funds, loans and credits received, as well as state- and community-owned property. The Audit Chamber shall be entitled to conduct inspections of legal persons only in the cases prescribed by law."
+      },
+      {
+       "number": "2",
+       "text": "The Audit Chamber shall act on the basis of the action plan approved thereby."
+      },
+      {
+       "number": "3",
+       "text": "The Audit Chamber shall submit to the National Assembly:\n(1) an annual communication on the activities thereof;\n(2) the opinion on the State Budget performance;\n(3) current opinions in the cases prescribed by law."
+      },
+      {
+       "number": "4",
+       "text": "The powers, rules of operation and guarantees for the activities of the Audit Chamber shall be prescribed by law."
+      }
+     ]
+    },
+    {
+     "kind": "article",
+     "number": "199",
+     "title": "Composition and Procedure for the Formation of Audit Chamber",
+     "parts": [
+      {
+       "number": "1",
+       "text": "The Audit Chamber shall be composed of seven members."
+      },
+      {
+       "number": "2",
+       "text": "The Chairperson and other members of the Audit Chamber shall be elected by the National Assembly, upon recommendation of the competent standing committee of the National Assembly, by at least three fifths of votes of the total number of Deputies, for a term of six years. The same person may not be elected as a member, including as Chairperson, of the Audit Chamber for more than two consecutive terms."
+      },
+      {
+       "number": "3",
+       "text": "Everyone with higher education and complying with the requirements set forth for a Deputy may be elected as a member of the Audit Chamber. The law may prescribe additional requirements to the members of the Audit Chamber."
+      },
+      {
+       "number": "4",
+       "text": "The incompatibility requirements prescribed for a Deputy shall extend to the members of the Audit Chamber. The law may prescribe additional incompatibility requirements therefor."
+      },
+      {
+       "number": "5",
+       "text": "Members of the Audit Chamber may not, during their terms of powers, hold membership in any political party or otherwise engage in political activities. They must show political restraint in public speeches."
+      },
+      {
+       "number": "6",
+       "text": "In case of violation of any of the conditions referred to in parts 4 and 5 of this Article, the powers of a member of the Audit Chamber shall be terminated by the National Assembly, by at least three fifths of votes of the total number of Deputies."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "chapter",
+   "number": "14",
+   "title": "CENTRAL BANK",
+   "children": [
+    {
+     "kind": "article",
+     "number": "200",
+     "title": "Main Objectives and Functions of the Central Bank",
+     "parts": [
+      {
+       "number": "1",
+       "text": "The national bank of the Republic of Armenia shall be the Central Bank. The Central Bank shall be independent when performing the functions vested therein by the Constitution and law."
+      },
+      {
+       "number": "2",
+       "text": "The main objective of the Central Bank is to ensure price and financial stability."
+      },
+      {
+       "number": "3",
+       "text": "The Central Bank shall develop, approve and implement monetary policy programmes."
+      },
+      {
+       "number": "4",
+       "text": "The Central Bank shall issue the currency of the Republic of Armenia — the Armenian Dram."
+      },
+      {
+       "number": "5",
+       "text": "The Central Bank shall adopt secondary regulatory legal acts in the cases and under the procedure prescribed by law."
+      },
+      {
+       "number": "6",
+       "text": "The Central Bank shall submit to the National Assembly an annual communication on its activities."
+      },
+      {
+       "number": "7",
+       "text": "Other objectives, tasks, rules of operation and guarantees for the activities of the Central Bank shall be prescribed by law."
+      }
+     ]
+    },
+    {
+     "kind": "article",
+     "number": "201",
+     "title": "Chairperson and the Board of the Central Bank",
+     "parts": [
+      {
+       "number": "1",
+       "text": "The Board of the Central Bank shall be composed of the Chairperson of the Central Bank, two deputies thereof and five members. The Chairperson of the Central Bank shall be elected by the National Assembly, upon recommendation of the competent standing committee of the National Assembly, by at least three fifths of votes of the total number of Deputies, for a term of six years. The same person may not be elected as Chairperson of the Central Bank for more than two consecutive terms. The other members of the Board of the Central Bank shall be elected by the National Assembly, upon recommendation of the competent standing committee of the National Assembly, by majority of votes of the total number of Deputies, for a term of six years."
+      },
+      {
+       "number": "2",
+       "text": "Everyone with higher education and complying with the requirements set forth for a Deputy may be elected as a member of the Board of the Central Bank. The law may prescribe additional requirements to the members of the Board of the Central Bank."
+      },
+      {
+       "number": "3",
+       "text": "The incompatibility requirements prescribed for a Deputy shall extend to the Chairperson of the Central Bank and other members of the Board. The Chairperson of the Central Bank and other members of the Board shall be entitled to hold positions, by virtue of their status, in commercial organisations and foundations."
+      },
+      {
+       "number": "4",
+       "text": "Members of the Board of the Central Bank may not, during their terms of office, hold membership in any political party or otherwise engage in political activities. They must show political restraint in public speeches."
+      },
+      {
+       "number": "5",
+       "text": "In case of violation of any of the conditions referred to in parts 3 and 4 of this Article, the powers of the Chairperson of the Central Bank shall be terminated by the National Assembly, by at least three fifths of votes of the total number of Deputies, whereas those of the other members — by majority of votes of the total number of Deputies."
+      },
+      {
+       "number": "6",
+       "text": "The powers of the Chairperson of the Central Bank, deputy chairpersons and members of the Board shall be prescribed by law."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "chapter",
+   "number": "15",
+   "title": "ADOPTION OF AND AMENDMENT TO THE CONSTITUTION, AND REFERENDUM",
+   "children": [
+    {
+     "kind": "article",
+     "number": "202",
+     "title": "Adoption of and Amendment to the Constitution",
+     "parts": [
+      {
+       "number": "1",
+       "text": "The Constitution and amendments to Chapters 1-3, 7, 10 and 15 of the Constitution, as well as to Article 88, to the first sentence of part 3 of Article 89, to part 1 of Article 90, to part 2 of Article 103, to Articles 108, 115, 119-120, 123-125, 146, 149 and 155, and to part 4 of Article 200 of the Constitution shall be adopted only through a referendum. At least one third of the total number of Deputies, the Government or two hundred thousand citizens having the right of suffrage shall have the right to the initiative of adopting or amending the Constitution. The National Assembly shall adopt the decision on putting the draft to referendum by at least two thirds of votes of the total number of Deputies."
+      },
+      {
+       "number": "2",
+       "text": "Except for the Articles specified in part 1 of this Article, amendments to other Articles of the Constitution shall be adopted by the National Assembly, by at least two thirds of votes of the total number of Deputies. At least one fourth of the total number of Deputies, the Government or one hundred fifty thousand citizens having the right of suffrage shall have the right to corresponding initiative."
+      },
+      {
+       "number": "3",
+       "text": "In case the National Assembly does not adopt the draft of the amendments to the Constitution provided for in part 2 of this Article, it may be put to referendum upon the decision adopted by at least three fifths of votes of the total number of Deputies."
+      }
+     ]
+    },
+    {
+     "kind": "article",
+     "number": "203",
+     "title": "Non-Amendable Articles of the Constitution",
+     "parts": [
+      {
+       "number": "1",
+       "text": "Articles 1, 2, 3 and 203 of the Constitution shall not be subject to amendment.",
+       "numbered": false
+      }
+     ]
+    },
+    {
+     "kind": "article",
+     "number": "204",
+     "title": "Referendum on the Draft Law Submitted Upon Popular Initiative",
+     "parts": [
+      {
+       "number": "1",
+       "text": "If the National Assembly rejects the adoption of the draft law submitted under the procedure prescribed by part 6 of Article 109 of the Constitution, then the draft shall be put to referendum where an additional three hundred thousand citizens having the right of suffrage join the initiative of adopting the draft law, within a period of sixty days following the rejection, and where the Constitutional Court recognizes the given draft as complying with the Constitution. The Central Electoral Commission shall approve the validity of the signatures of the participants of the popular initiative."
+      },
+      {
+       "number": "2",
+       "text": "Laws adopted through a referendum may be amended only through a referendum. Such amendments may be made at least one year after the adoption of the respective law."
+      },
+      {
+       "number": "3",
+       "text": "Draft laws concerning the subject matter of legal regulation of constitutional laws, the State Budget, taxes, duties, other compulsory payments, amnesty, State defence and security, international treaties, as well as other issues prescribed by the Law on Referendum may not be put to referendum."
+      }
+     ]
+    },
+    {
+     "kind": "article",
+     "number": "205",
+     "title": "Referenda on Accession by the Republic of Armenia to Supranational International Organisations and on Territorial Changes of the Republic of Armenia",
+     "parts": [
+      {
+       "number": "1",
+       "text": "The issues related with the accession by the Republic of Armenia to supranational international organisations, as well as those related with territorial changes of the Republic of Armenia shall be resolved through referenda."
+      },
+      {
+       "number": "2",
+       "text": "The decision on holding a referendum in the case prescribed by part 1 of this Article shall, upon recommendation of the Government, be adopted by the National Assembly, by majority of votes of the total number of Deputies."
+      }
+     ]
+    },
+    {
+     "kind": "article",
+     "number": "206",
+     "title": "Calling a Referendum",
+     "parts": [
+      {
+       "number": "1",
+       "text": "The President of the Republic shall call a referendum within a period of three days following the adoption by the Constitutional Court of a decision on compliance with the Constitution of a draft law submitted upon popular initiative, as well as the adoption by the National Assembly of a decision on holding a referendum. The referendum shall be held not earlier than fifty and not later than sixty-five days after calling a referendum.",
+       "numbered": false
+      }
+     ]
+    },
+    {
+     "kind": "article",
+     "number": "207",
+     "title": "Adoption of an Act Put to Referendum",
+     "parts": [
+      {
+       "number": "1",
+       "text": "An act put to referendum shall be adopted in case more than half of the participants of the referendum, but not less than one fourth of citizens with the right to participate in referenda, have voted in favour.",
+       "numbered": false
+      }
+     ]
+    },
+    {
+     "kind": "article",
+     "number": "208",
+     "title": "Prohibition on Holding a Referendum",
+     "parts": [
+      {
+       "number": "1",
+       "text": "Referendum shall not be held during martial law or state of emergency.",
+       "numbered": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "chapter",
+   "number": "16",
+   "title": "FINAL AND TRANSITIONAL PROVISIONS",
+   "children": [
+    {
+     "kind": "article",
+     "number": "209",
+     "title": "Entry into Force of Individual Provisions of the Constitution",
+     "parts": [
+      {
+       "number": "1",
+       "text": "Chapters 1-3, part 2 of Article 103, Chapter 9, except for the provision of the last sentence of part 4 of Article 182, as well as Chapter 10 of the Constitution shall enter into force on the day following the promulgation of the amendments to the Constitution in the Official Journal of the Republic of Armenia."
+      },
+      {
+       "number": "2",
+       "text": "The provisions of Chapter 4 of the Constitution with the amendments of 2005, except for Article 83.5, shall have effect until the opening day of the first session of subsequent convocation of the National Assembly."
+      },
+      {
+       "number": "3",
+       "text": "The provisions of Articles 88, 90-102, parts 1, 3 and 4 of Article 103, Articles 104-107, 109-112, part 1 of Article 113, Articles 114, 116 and 121 shall enter into force from the opening day of the first session of subsequent convocation of the National Assembly. Starting from the opening day of the first session of subsequent convocation of the National Assembly until the newly-elected President of the Republic assumes office, the provisions of relevant Articles prescribed by the Constitution with the amendments of 2005 shall continue having effect."
+      },
+      {
+       "number": "4",
+       "text": "Article 89 of the Constitution, as well as Chapter 11 of the Constitution shall enter into force from 1 June 2016."
+      },
+      {
+       "number": "5",
+       "text": "The provision of the last sentence of part 4 of Article 182 of the Constitution shall enter into force from 1 January 2017."
+      },
+      {
+       "number": "6",
+       "text": "The provisions of Article 108, part 2 of Article 113, Articles 115, 117-120 and 122, as well as Chapters 5-8, 12-15 shall enter into force on the day the newly-elected President of the Republic assumes office. Theretofore, the relevant provisions of the Constitution with the amendments of 2005 shall continue having effect."
+      }
+     ]
+    },
+    {
+     "kind": "article",
+     "number": "210",
+     "title": "Bringing Laws into Compliance with the Amendments of the Constitution",
+     "parts": [
+      {
+       "number": "1",
+       "text": "The Electoral Code shall be brought into compliance with the Constitution and shall enter into force from 1 June 2016."
+      },
+      {
+       "number": "2",
+       "text": "The Rules of Procedure of the National Assembly, the Constitutional Law on Political Parties and the Constitutional Law on the Human Rights Defender shall be brought into compliance with the Constitution and shall enter into force prior to the opening day of the first session of subsequent convocation of the National Assembly."
+      },
+      {
+       "number": "3",
+       "text": "Other constitutional laws shall be brought into compliance with the Constitution and shall enter into force on the day the newly-elected President of the Republic assumes office."
+      },
+      {
+       "number": "4",
+       "text": "The Law on Local Self-Governance shall be brought into compliance with the Constitution and shall enter into force from 1 January 2017."
+      },
+      {
+       "number": "5",
+       "text": "The Laws on Prosecutor’s Office, on Television and Radio, on Audit Chamber, and on Central Bank shall be brought into compliance with the Constitution and shall enter into force on the day the newly-elected President of the Republic assumes office."
+      }
+     ]
+    },
+    {
+     "kind": "article",
+     "number": "211",
+     "title": "Time Period for the Election of President of the Republic",
+     "parts": [
+      {
+       "number": "1",
+       "text": "First elections of the President of the Republic shall, as prescribed by Article 125 of the Constitution, be held not earlier than forty and not later than thirty days prior to the expiry of powers of the President of the Republic. The candidate having received a greater number of votes in the third round of election of the President of the Republic shall be elected as President of the Republic.",
+       "numbered": false
+      }
+     ]
+    },
+    {
+     "kind": "article",
+     "number": "212",
+     "title": "Resignation of the Government",
+     "parts": [
+      {
+       "number": "1",
+       "text": "The Government shall submit its resignation on the day the newly-elected President of the Republic assumes office. The President of the Republic shall immediately accept the resignation of the Government.",
+       "numbered": false
+      }
+     ]
+    },
+    {
+     "kind": "article",
+     "number": "213",
+     "title": "Holding Office on the Part of the Members and Chairperson of the Constitutional Court",
+     "parts": [
+      {
+       "number": "1",
+       "text": "The Chairperson and members of the Constitutional Court appointed prior to the entry into force of Chapter 7 of the Constitution shall continue holding office until the expiry of the term of their powers specified in the Constitution with the amendments of 2005. After entry into force of Chapter 7 of the Constitution, the nominations for vacant positions of judges of the Constitutional Court shall be made successively by the President of the Republic, the General Assembly of Judges, and the Government.",
+       "numbered": false
+      }
+     ]
+    },
+    {
+     "kind": "article",
+     "number": "214",
+     "title": "Formation of the Supreme Judicial Council",
+     "parts": [
+      {
+       "number": "1",
+       "text": "The Supreme Judicial Council shall, in conformity with Article 174 of the Constitution, be formed after entry into force of relevant provisions of the Judicial Code, not later than one month prior to the expiry of the powers of the President of the Republic."
+      },
+      {
+       "number": "2",
+       "text": "The powers of the members of the Council of Justice shall discontinue, whereas the Supreme Judicial Council shall assume its powers on the day of expiry of the powers of the President of the Republic."
+      },
+      {
+       "number": "3",
+       "text": "The National Assembly and the General Assembly of Judges shall each elect the corresponding three members of the first composition of the Supreme Judicial Council for a term of five years, whereas the two members for a term of three years."
+      }
+     ]
+    },
+    {
+     "kind": "article",
+     "number": "215",
+     "title": "Holding Office on the Part of Judges, Chairpersons of Courts and Chairpersons of Chambers of the Court of Cassation",
+     "parts": [
+      {
+       "number": "1",
+       "text": "The judges appointed prior to the entry into force of Chapter 7 of the Constitution shall continue holding office until the expiry of the term of their powers, specified in the Constitution with the amendments of 2005."
+      },
+      {
+       "number": "2",
+       "text": "The chairpersons of courts and the chairpersons of chambers of the Court of Cassation appointed prior to the entry into force of Chapter 7 of the Constitution shall continue holding office until the appointment or election of chairpersons of courts and chairpersons of chambers of the Court of Cassation under the procedure prescribed by Article 166 of the Constitution, which shall be carried out not later than within six months following the formation of the Supreme Judicial Council."
+      },
+      {
+       "number": "3",
+       "text": "Where the chairpersons of courts appointed prior to the entry into force of Chapter 7 of the Constitution, as well as the chairpersons of chambers of the Court of Cassation are not appointed as chairpersons of relevant courts and as chairpersons of chambers of the Court of Cassation under the procedure and within time limits prescribed by Article 166 of the Constitution, they shall continue holding office as judges in relevant courts."
+      }
+     ]
+    },
+    {
+     "kind": "article",
+     "number": "216",
+     "title": "Holding Office on the Part of the Prosecutor General",
+     "parts": [
+      {
+       "number": "1",
+       "text": "The Prosecutor General appointed prior to the entry into force of Chapter 8 of the Constitution shall continue holding office until the expiry of the term of his or her powers, specified in the Constitution with the amendments of 2005.",
+       "numbered": false
+      }
+     ]
+    },
+    {
+     "kind": "article",
+     "number": "217",
+     "title": "Holding Office on the Part of the Members of the Council of Elders of a Community and Head of Community",
+     "parts": [
+      {
+       "number": "1",
+       "text": "The members of the Council of Elders of a community and head of community elected prior to the entry into force of Chapter 9 of the Constitution shall continue holding office until the expiry of the term of their powers, specified in the Constitution with the amendments of 2005. The provision prescribed in the last sentence of part 4 of Article 182 of the Constitution shall be applied after the elections of local self-government bodies, held following the entry into force of the Law on Local Self-Governance.",
+       "numbered": false
+      }
+     ]
+    },
+    {
+     "kind": "article",
+     "number": "218",
+     "title": "Holding Office on the Part of the Human Rights Defender",
+     "parts": [
+      {
+       "number": "1",
+       "text": "The Human Rights Defender appointed prior to the entry into force of Chapter 10 of the Constitution shall continue holding office until the expiry of the term of his or her powers, specified in the Constitution with the amendments of 2005.",
+       "numbered": false
+      }
+     ]
+    },
+    {
+     "kind": "article",
+     "number": "219",
+     "title": "Formation of the Central Electoral Commission",
+     "parts": [
+      {
+       "number": "1",
+       "text": "The Central Electoral Commission shall be formed prior to 1 November 2016, under the procedure prescribed by Chapter 11 of the Constitution. The powers of the members of the Central Electoral Commission appointed prior to the entry into force of Chapter 11 of the Constitution shall discontinue upon formation of the Central Electoral Commission.",
+       "numbered": false
+      }
+     ]
+    },
+    {
+     "kind": "article",
+     "number": "220",
+     "title": "Holding Office on the Part of the Bodies Provided for by Chapters 12-14 of the Constitution",
+     "parts": [
+      {
+       "number": "1",
+       "text": "After entry into force of Chapters 12-14 of the Constitution, the members of the bodies provided for by these Chapters shall continue holding office until the expiry of the term of their powers, specified in the Constitution with the amendments of 2005 and laws. The members of the Control Chamber shall continue holding office as members of the Audit Chamber.”.\nArticle 2. The amendments to this Constitution shall enter into force from the day following its official promulgation.",
+       "numbered": false
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "parts": [],
+ "annexes": [],
+ "editions": [],
+ "relations": {
+  "amended_by": [],
+  "amends": [],
+  "related": [],
+  "precedents": [],
+  "clarifications": [],
+  "unconstitutional": []
+ },
+ "translation_of": 102510,
+ "translation_outdated": true,
+ "source_header": [
+  "AMENDMENTS TO",
+  "THE CONSTITUTION OF",
+  "THE REPUBLIC OF ARMENIA"
+ ]
+}

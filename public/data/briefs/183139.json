@@ -1,0 +1,78 @@
+{
+ "act_id": 183139,
+ "model": "z-ai/glm-5.3-flash",
+ "generated_at": "2026-12-03T22:50:59Z",
+ "source_fetched_at": "2026-12-03T14:35:56Z",
+ "status": "auto_verified",
+ "summary": {
+  "hy": "Օրենքը սահմանում է Հայաստանի Հանրապետությունում հասարակական կազմակերպությունների իրավական վիճակը և կարգավորում դրանց ստեղծման, կառավարման, գործունեության, վերակազմակերպման և լուծարման հարաբերությունները։ Այն չի տարածվում կրոնական կազմակերպությունների, կուսակցությունների, արհեստակցական միությունների և հիմնադրամների վրա։ Կազմակերպությունն ունի ոչ առևտրային կազմակերպության կարգավիճակ, կարող է ձեռնարկատիրական գործունեություն ծավալել կանոնադրական նպատակներին համապատասխան՝ առանձնացված հաշվառմամբ։ Օրենքը կարգավորում է նաև անդամությունը, կառավարման մարմինները, հրապարակայնությունն ու վերահսկողությունը, միջազգային գործունեությունը։",
+  "ru": "Закон определяет правовое положение общественных организаций в Республике Армения и регулирует отношения, возникающие при их создании, управлении, деятельности, реорганизации и ликвидации. Он не распространяется на религиозные организации, партии, профсоюзы и фонды. Организация имеет статус некоммерческой организации и может вести предпринимательскую деятельность в соответствии с уставными целями с обособленным учетом. Закон также регулирует членство, органы управления, публичность и контроль, международную деятельность.",
+  "en": "The law defines the legal status of public organizations in the Republic of Armenia and regulates relations arising in their establishment, governance, operation, reorganization and liquidation. It does not apply to religious organizations, political parties, trade unions or foundations. An organization has the status of a non-commercial organization and may engage in entrepreneurial activity consistent with its statutory purposes, with separate accounting. The law also regulates membership, governing bodies, publicity and oversight, and international activity."
+ },
+ "key_articles": [
+  {
+   "article": "1",
+   "why": {
+    "hy": "Օրենքի կիրառման շրջանակը և բացառությունները",
+    "ru": "Сфера применения закона и исключения",
+    "en": "Scope of the law and exclusions"
+   }
+  },
+  {
+   "article": "2",
+   "why": {
+    "hy": "Կազմակերպության ոչ առևտրային կարգավիճակը",
+    "ru": "Некоммерческий статус организации",
+    "en": "Non-commercial status of the organization"
+   }
+  },
+  {
+   "article": "5",
+   "why": {
+    "hy": "Անդամության կարգը և պատասխանատվությունը",
+    "ru": "Порядок членства и ответственность",
+    "en": "Membership rules and liability"
+   }
+  },
+  {
+   "article": "8",
+   "why": {
+    "hy": "Ձեռնարկատիրական գործունեության և շահույթի օգտագործման կարգը",
+    "ru": "Предпринимательская деятельность и использование прибыли",
+    "en": "Entrepreneurial activity and use of profit"
+   }
+  },
+  {
+   "article": "10",
+   "why": {
+    "hy": "Հիմնադրման պայմանները և հիմնադիրները",
+    "ru": "Условия учреждения и учредители",
+    "en": "Requirements for founding and founders"
+   }
+  },
+  {
+   "article": "14",
+   "why": {
+    "hy": "Պետական գրանցման կարգը",
+    "ru": "Порядок государственной регистрации",
+    "en": "State registration procedure"
+   }
+  },
+  {
+   "article": "21",
+   "why": {
+    "hy": "Ժողովի իրավասությունը՝ կառավարման հիմնական մարմին",
+    "ru": "Компетенция общего собрания — высшего органа управления",
+    "en": "Competence of the general assembly, the main governing body"
+   }
+  },
+  {
+   "article": "24",
+   "why": {
+    "hy": "Հաշվետվության պարտավորությունները",
+    "ru": "Обязанности по отчетности",
+    "en": "Reporting obligations"
+   }
+  }
+ ]
+}

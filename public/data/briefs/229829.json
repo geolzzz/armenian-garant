@@ -1,0 +1,78 @@
+{
+ "act_id": 229829,
+ "model": "z-ai/glm-5.3-flash",
+ "generated_at": "2026-12-03T22:58:03Z",
+ "source_fetched_at": "2026-12-03T14:35:29Z",
+ "status": "auto_verified",
+ "summary": {
+  "hy": "Սույն սահմանադրական օրենքը կարգավորում է Հայաստանի Հանրապետությունում հանրաքվեի անցկացման կարգը՝ ներառյալ հանրաքվեին մասնակցելու իրավունքը, հանրաքվեի դրվող հարցերը, նախագիծը հանրաքվեի դնելու, հանրաքվեի նշանակման և կազմակերպման կարգը։ Օրենքը սահմանում է քարոզչության կանոնները, դիտորդների իրավունքները, քվեարկության նախապատրաստման և անցկացման կարգը, ինչպես նաև արդյունքներն ամփոփելու և հանրաքվեով ընդունված ակտերի ուժի մեջ մտնելու կարգը։ Այն վերաբերում է քաղաքացիներին, Ազգային ժողովին, ընտրական հանձնաժողովներին և հանրաքվեի գործընթացի այլ մասնակիցներին։",
+  "ru": "Настоящий конституционный закон регулирует порядок проведения референдума в Республике Армения, включая право участия в референдуме, вопросы, выносимые на референдум, порядок вынесения проекта на референдум, назначение и организацию референдума. Закон устанавливает правила агитации, права наблюдателей, порядок подготовки и проведения голосования, а также порядок подведения итогов и вступления в силу актов, принятых на референдуме. Он касается граждан, Национального Собрания, избирательных комиссий и других участников процесса референдума.",
+  "en": "This constitutional law regulates the procedure for holding a referendum in the Republic of Armenia, including the right to participate in a referendum, the questions put to a referendum, the procedure for submitting a draft to a referendum, and the appointment and organization of a referendum. The law establishes rules for campaigning, the rights of observers, the procedure for preparing and conducting voting, as well as the procedure for summing up results and the entry into force of acts adopted by referendum. It concerns citizens, the National Assembly, electoral commissions and other participants in the referendum process."
+ },
+ "key_articles": [
+  {
+   "article": "3",
+   "why": {
+    "hy": "Հանրաքվեին մասնակցելու իրավունքի պայմանները",
+    "ru": "Условия права участия в референдуме",
+    "en": "Conditions for the right to participate in a referendum"
+   }
+  },
+  {
+   "article": "4",
+   "why": {
+    "hy": "Հանրաքվեի դրվող հարցերի ցանկը",
+    "ru": "Перечень вопросов, выносимых на референдум",
+    "en": "List of questions that may be put to a referendum"
+   }
+  },
+  {
+   "article": "5",
+   "why": {
+    "hy": "Հարցեր, որոնք չեն կարող դրվել հանրաքվեի",
+    "ru": "Вопросы, которые не могут быть вынесены на референдум",
+    "en": "Questions that cannot be put to a referendum"
+   }
+  },
+  {
+   "article": "6",
+   "why": {
+    "hy": "Հանրաքվե անցկացնելու արգելքը ռազմական կամ արտակարգ դրության ժամանակ",
+    "ru": "Запрет на проведение референдума при военном или чрезвычайном положении",
+    "en": "Prohibition on holding a referendum during martial or state of emergency"
+   }
+  },
+  {
+   "article": "10",
+   "why": {
+    "hy": "Քաղաքացիների միանալու դեպքում օրենքի նախագիծը հանրաքվեի դնելու կարգը",
+    "ru": "Порядок вынесения законопроекта на референдум при присоединении граждан",
+    "en": "Procedure for putting a draft law to a referendum upon citizens' joining"
+   }
+  },
+  {
+   "article": "15",
+   "why": {
+    "hy": "Հանրաքվեի հանձնաժողովների համակարգը",
+    "ru": "Система комиссий референдума",
+    "en": "System of referendum commissions"
+   }
+  },
+  {
+   "article": "17",
+   "why": {
+    "hy": "Քարոզչության հիմնական կանոնները",
+    "ru": "Основные правила агитации",
+    "en": "Basic rules of campaigning"
+   }
+  },
+  {
+   "article": "35",
+   "why": {
+    "hy": "Հանրաքվեի արդյունքների ամփոփումը",
+    "ru": "Подведение итогов референдума",
+    "en": "Summing up the results of the referendum"
+   }
+  }
+ ]
+}

@@ -1,0 +1,78 @@
+{
+ "act_id": 230437,
+ "model": "z-ai/glm-5.3-flash",
+ "generated_at": "2026-12-03T22:59:26Z",
+ "source_fetched_at": "2026-12-03T14:36:37Z",
+ "status": "auto_verified",
+ "summary": {
+  "hy": "Օրենքը կարգավորում է զանգվածային լրատվության իրականացման հետ կապված հարաբերությունները Հայաստանի Հանրապետությունում։ Այն սահմանում է խոսքի ազատության երաշխիքները, տեղեկատվության աղբյուրների պաշտպանությունը, լրագրողի հավատարմագրման կարգը, ինչպես նաև հերքման և պատասխանի իրավունքը։ Օրենքը վերաբերում է լրատվական գործունեություն իրականացնողներին և լրագրողներին։ Կանոնակարգվում են նաև լրատվության միջոցի անվանումը, տվյալների ներկայացումը, ֆինանսավորման թափանցիկությունը և վարչական ռեգիստրը։",
+  "ru": "Закон регулирует отношения, связанные с осуществлением массовой информации в Республике Армения. Он устанавливает гарантии свободы слова в сфере информации, защиту источников информации, порядок аккредитации журналистов, а также право на опровержение и ответ. Закон касается лиц, осуществляющих информационную деятельность, и журналистов. Также регулируются название средства массовой информации, представление его данных, прозрачность источников финансирования и административный реестр.",
+  "en": "The law regulates relations connected with the exercise of mass information in the Republic of Armenia. It establishes guarantees of freedom of speech in the information sphere, protection of information sources, the procedure for accreditation of journalists, as well as the right of rebuttal and reply. The law concerns persons carrying out informational activities and journalists. It also regulates the name of a media outlet, submission of its details, transparency of financing sources and the administrative register."
+ },
+ "key_articles": [
+  {
+   "article": "1",
+   "why": {
+    "hy": "Կարգավորման առարկան և օրենքի հիմնական ինստիտուտները",
+    "ru": "Предмет регулирования и основные институты закона",
+    "en": "Subject of regulation and main institutions of the law"
+   }
+  },
+  {
+   "article": "3",
+   "why": {
+    "hy": "Հիմնական հասկացությունների սահմանումները",
+    "ru": "Определения основных понятий",
+    "en": "Definitions of key concepts"
+   }
+  },
+  {
+   "article": "4",
+   "why": {
+    "hy": "Խոսքի ազատության երաշխիքները և գրանցման չպահանջելը",
+    "ru": "Гарантии свободы слова и отсутствие требования регистрации",
+    "en": "Guarantees of freedom of speech and no registration requirement"
+   }
+  },
+  {
+   "article": "5",
+   "why": {
+    "hy": "Տեղեկատվության աղբյուրների պաշտպանությունը և բացահայտման դատական կարգը",
+    "ru": "Защита источников информации и судебный порядок их раскрытия",
+    "en": "Protection of sources and court procedure for disclosure"
+   }
+  },
+  {
+   "article": "6",
+   "why": {
+    "hy": "Լրագրողի հավատարմագրման կարգը պետական մարմիններում",
+    "ru": "Порядок аккредитации журналистов в государственных органах",
+    "en": "Procedure for accreditation of journalists in state bodies"
+   }
+  },
+  {
+   "article": "7",
+   "why": {
+    "hy": "Խոսքի ազատության սահմանափակումները, այդ թվում տեսաձայնագրման տվյալների տարածումը",
+    "ru": "Ограничения свободы слова, включая распространение аудио- и видеозаписей",
+    "en": "Restrictions on freedom of speech, including dissemination of audio/video recordings"
+   }
+  },
+  {
+   "article": "8",
+   "why": {
+    "hy": "Հերքման և պատասխանի իրավունքի իրացման կարգը",
+    "ru": "Порядок реализации права на опровержение и ответ",
+    "en": "Procedure for exercising the right of rebuttal and reply"
+   }
+  },
+  {
+   "article": "9",
+   "why": {
+    "hy": "Լրատվական գործունեություն իրականացնողի պատասխանատվության հիմքերը",
+    "ru": "Основания ответственности лица, осуществляющего информационную деятельность",
+    "en": "Grounds of liability of persons carrying out informational activities"
+   }
+  }
+ ]
+}

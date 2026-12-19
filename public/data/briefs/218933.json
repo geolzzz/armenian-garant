@@ -1,0 +1,78 @@
+{
+ "act_id": 218933,
+ "model": "z-ai/glm-5.3-flash",
+ "generated_at": "2026-12-03T22:54:22Z",
+ "source_fetched_at": "2026-12-03T14:35:53Z",
+ "status": "auto_verified",
+ "summary": {
+  "hy": "Օրենքը կարգավորում է իրավաբանական անձանց պետական գրանցման, իրավաբանական անձանց առանձնացված ստորաբաժանումների և հիմնարկների, ինչպես նաև անհատ ձեռնարկատերերի պետական հաշվառման հարաբերությունները Հայաստանի Հանրապետությունում։ Սահմանում է գրանցման և հաշվառման վարչական վարույթների առանձնահատկությունները, գործակալության իրավասությունը, պետական միասնական գրանցամատյանում պահվող տեղեկատվության ծավալը և տրամադրման կարգը։ Կարգավորվում են նաև փոփոխությունների, վերակազմակերպման և լուծարման գրանցումները, իրական շահառուների վերաբերյալ տեղեկատվության գրանցումը, ինչպես և օտարերկրյա իրավաբանական անձանց ռեդոմիցիլացումը։ Բանկերի, ապահովագրական և ֆինանսական կազմակերպությունների գրանցման առանձնահատկությունները սահմանվում են այլ օրենքներով։",
+  "ru": "Закон регулирует отношения в сфере государственной регистрации юридических лиц, государственной учета обособленных подразделений и учреждений юридических лиц, а также государственной учета индивидуальных предпринимателей в РА. Он определяет особенности административных производств по регистрации и учету, компетенцию Агентства, объем сведений, содержащихся в едином государственном реестре, и порядок их предоставления. Также регулируются регистрации изменений, реорганизации и ликвидации, регистрация сведений о конечных бенефициарах, а также редомициляция иностранных юридических лиц. Особенности регистрации банков, страховых и финансовых организаций определяются иными законами.",
+  "en": "The law regulates relations concerning state registration of legal entities, state registration of separate subdivisions and institutions of legal entities, and state registration of sole proprietors in the RA. It defines the specifics of administrative proceedings for registration and recording, the competence of the Agency, the scope of information kept in the unified state register, and the procedure for its provision. It also covers registration of changes, reorganization and liquidation, registration of beneficial owner information, and redomiciliation of foreign legal entities. Specifics of registration of banks, insurance and financial organizations are set by other laws."
+ },
+ "key_articles": [
+  {
+   "article": "1",
+   "why": {
+    "hy": "Օրենքի գործողության ոլորտը և բացառությունները",
+    "ru": "Сфера действия закона и исключения",
+    "en": "Scope of the law and exceptions"
+   }
+  },
+  {
+   "article": "15",
+   "why": {
+    "hy": "Գործակալություն փաստաթղթեր ներկայացնելու կարգը",
+    "ru": "Порядок представления документов в Агентство",
+    "en": "Procedure for submitting documents to the Agency"
+   }
+  },
+  {
+   "article": "34",
+   "why": {
+    "hy": "Իրավաբանական անձանց գրանցման համար անհրաժեշտ փաստաթղթերը",
+    "ru": "Документы, необходимые для регистрации юридических лиц",
+    "en": "Documents required for registration of legal entities"
+   }
+  },
+  {
+   "article": "36",
+   "why": {
+    "hy": "Գրանցման մերժման հիմքերն ու կարգը",
+    "ru": "Основания и порядок отказа в регистрации",
+    "en": "Grounds and procedure for refusal of registration"
+   }
+  },
+  {
+   "article": "42",
+   "why": {
+    "hy": "Փոփոխությունների գրանցման կարգը և ժամկետները",
+    "ru": "Порядок и сроки регистрации изменений",
+    "en": "Procedure and time limits for registration of changes"
+   }
+  },
+  {
+   "article": "50",
+   "why": {
+    "hy": "Լուծարման համար ներկայացվող փաստաթղթերը",
+    "ru": "Документы для ликвидации",
+    "en": "Documents submitted for liquidation"
+   }
+  },
+  {
+   "article": "60.1",
+   "why": {
+    "hy": "Իրական շահառուների վերաբերյալ դրույթները",
+    "ru": "Положения о конечных бенефициарах",
+    "en": "Provisions on beneficial owners"
+   }
+  },
+  {
+   "article": "62",
+   "why": {
+    "hy": "Գրանցամատյանից տրվող քաղվածքը",
+    "ru": "Выписка из реестра",
+    "en": "Extract from the register"
+   }
+  }
+ ]
+}

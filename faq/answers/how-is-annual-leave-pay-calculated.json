@@ -1,0 +1,31 @@
+{
+ "id": "how-is-annual-leave-pay-calculated",
+ "tree_path": [
+  "labour",
+  "working-time-leave"
+ ],
+ "related": [
+  "how-many-days-of-annual-leave-does-an-employee-get-and-how-i",
+  "how-long-is-maternity-leave-in-armenia"
+ ],
+ "question": {
+  "hy": "Ինչպե՞ս է հաշվարկվում ամենամյա արձակուրդի վարձատրությունը",
+  "ru": "Как рассчитывается оплата ежегодного отпуска (отпускные)",
+  "en": "How is annual leave pay calculated?"
+ },
+ "topic": "labour",
+ "score": 63,
+ "short_answer": null,
+ "full_answer": null,
+ "steps": [],
+ "norms": [],
+ "practice": [],
+ "caveats": [],
+ "as_of": "2026-12-05",
+ "status": "needs_fix",
+ "fix_reasons": [
+  "no norms found in the base for this question"
+ ],
+ "generated_by": "nvidia/nemotron-3-ultra-550b-a55b",
+ "reviewed_by": null
+}

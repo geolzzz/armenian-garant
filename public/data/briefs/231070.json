@@ -1,0 +1,78 @@
+{
+ "act_id": 231070,
+ "model": "z-ai/glm-5.3-flash",
+ "generated_at": "2026-12-03T23:00:15Z",
+ "source_fetched_at": "2026-12-03T14:35:36Z",
+ "status": "auto_verified",
+ "summary": {
+  "hy": "Օրենքը սահմանում է ՀՀ տեղական ինքնակառավարման հասկացությունը, սկզբունքները, մարմինները՝ համայնքի ավագանին և համայնքի ղեկավարը, համայնքի պարտադիր և կամավոր խնդիրները, ինչպես նաև տեղական ինքնակառավարման մարմինների լիազորությունների իրավական, տնտեսական և ֆինանսական հիմքերն ու երաշխիքները: Կարգավորվում են ավագանու և համայնքի ղեկավարի կարգավիճակը, գործունեության կազմակերպումը, աշխատակազմը, համայնքի սեփականությունն ու տնտեսական գործունեությունը, համայնքի հնգամյա զարգացման ծրագիրը և բյուջեն: Առանձին գլխով սահմանվում են տեղական ինքնակառավարման առանձնահատկությունները համամասնական ընտրակարգով ընտրվող ավագանի ունեցող համայնքներում: Օրենքը վերաբերում է համայնքներին, նրանց բնակիչներին, տեղական ինքնակառավարման մարմիններին և պետական մարմինների հետ նրանց փոխհարաբերություններին: Կանոնակարգվում են նաև իրավական և մասնագիտական հսկողությունը, միջհամայնքային միավորումները և անցումային դրույթները:",
+  "ru": "Закон определяет понятие, принципы и органы местного самоуправления в РА — совет старейшин и главу общины, обязательные и добровольные задачи общины, а также правовые, экономические и финансовые основы и гарантии полномочий органов местного самоуправления. Регулируются статус и организация деятельности совета старейшин и главы общины, аппарата, имущество и хозяйственная деятельность общины, пятилетний план развития и бюджет общины. Отдельная глава устанавливает особенности местного самоуправления в общинах с советом старейшин, избираемым по пропорциональной системе. Закон касается общин, их жителей, органов местного самоуправления и их отношений с государственными органами. Также регулируются правовой и профессиональный надзор, межобщинные объединения и переходные положения.",
+  "en": "The law defines the concept, principles and bodies of local self-government in the RA — the community council of elders and the head of the community, the mandatory and voluntary tasks of the community, as well as the legal, economic and financial bases and guarantees of the powers of local self-government bodies. It regulates the status and organization of the council of elders and the community head, the staff, community property and economic activity, the five-year development plan and the community budget. A separate chapter sets out the specifics of local self-government in communities with a council of elders elected under a proportional system. The law concerns communities, their residents, local self-government bodies and their relations with state bodies. It also regulates legal and professional oversight, inter-community unions and transitional provisions."
+ },
+ "key_articles": [
+  {
+   "article": "12",
+   "why": {
+    "hy": "Համայնքի պարտադիր խնդիրների ցանկը",
+    "ru": "Перечень обязательных задач общины",
+    "en": "List of the community's mandatory tasks"
+   }
+  },
+  {
+   "article": "18",
+   "why": {
+    "hy": "Ավագանու լիազորությունները",
+    "ru": "Полномочия совета старейшин",
+    "en": "Powers of the council of elders"
+   }
+  },
+  {
+   "article": "35",
+   "why": {
+    "hy": "Համայնքի ղեկավարի ընդհանուր լիազորությունները",
+    "ru": "Общие полномочия главы общины",
+    "en": "General powers of the community head"
+   }
+  },
+  {
+   "article": "38",
+   "why": {
+    "hy": "Ղեկավարի լիազորությունները ֆինանսների բնագավառում",
+    "ru": "Полномочия главы в сфере финансов",
+    "en": "Head's powers in the field of finances"
+   }
+  },
+  {
+   "article": "83",
+   "why": {
+    "hy": "Համայնքի բյուջեի հաստատումը և կառուցվածքը",
+    "ru": "Утверждение и структура бюджета общины",
+    "en": "Approval and structure of the community budget"
+   }
+  },
+  {
+   "article": "86",
+   "why": {
+    "hy": "Բյուջեի ձևավորման աղբյուրները",
+    "ru": "Источники формирования бюджета",
+    "en": "Sources of budget formation"
+   }
+  },
+  {
+   "article": "96",
+   "why": {
+    "hy": "Իրավական և մասնագիտական հսկողության մարմինները",
+    "ru": "Органы правового и профессионального надзора",
+    "en": "Bodies of legal and professional oversight"
+   }
+  },
+  {
+   "article": "102",
+   "why": {
+    "hy": "Անցումային դրույթները",
+    "ru": "Переходные положения",
+    "en": "Transitional provisions"
+   }
+  }
+ ]
+}

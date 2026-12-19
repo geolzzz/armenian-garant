@@ -1,0 +1,78 @@
+{
+ "act_id": 233591,
+ "model": "z-ai/glm-5.3-flash",
+ "generated_at": "2026-12-04T01:34:13Z",
+ "source_fetched_at": "2026-12-03T14:36:01Z",
+ "status": "auto_verified",
+ "summary": {
+  "hy": "Օրենքը կարգավորում է ՀՀ-ում սնանկության վարույթը՝ սահմանելով պարտապանին սնանկ ճանաչելու հիմքերը, անվճարունակության հատկանիշները և գործերի ենթակայությունը սնանկության դատարանում։ Այն վերաբերում է իրավաբան և ֆիզիկական անձանց՝ բացառությամբ պետության, համայնքների, բանկերի, վարկային կազմակերպությունների, ներդրումային ընկերությունների, ապահովագրական ընկերությունների և այլ հատուկ սուբյեկտների, որոնց անվճարունակությունը կարգավորվում է առանձին օրենքով։ Օրենքը սահմանում է դիմումի ներկայացման և վարույթ ընդունելու կարգը, սնանկության վտանգի վարույթը, ժամանակավոր կառավարիչների և կառավարիչների կարգավիճակը, պարտատերերի ժողովի ու խորհրդի լիազորությունները։ Կարգավորվում են նաև պարտատերերի պահանջների հաշվառումը, մորատորիումը, պարտապանի գույքի վաճառքը, ֆինանսական առողջացման ծրագիրը, իրավաբանական անձի լուծարման վարույթը և ֆիզիկական անձանց սնանկության առանձնահատկությունները։",
+  "ru": "Закон регулирует процедуры банкротства в РА: основания признания должника банкротом, признаки неплатежеспособности и подсудность дел о банкротстве суду по банкротствам. Он распространяется на юридических и физических лиц, за исключением государства, общин, банков, кредитных организаций, инвестиционных компаний, страховых компаний и иных специальных субъектов, неплатежеспособность которых регулируется отдельным законом. Закон устанавливает порядок подачи заявления и принятия его к производству, процедуру угрозы банкротства, статус временных управляющих и управляющих, полномочия собрания и совета кредиторов. Также регулируются учет требований кредиторов, мораторий, продажа имущества должника, план финансового оздоровления, процедура ликвидации юридического лица и особенности банкротства физических лиц.",
+  "en": "The law regulates bankruptcy proceedings in the RA, establishing the grounds for declaring a debtor bankrupt, the features of insolvency, and the jurisdiction of bankruptcy cases in the bankruptcy court. It applies to legal entities and individuals, excluding the state, communities, banks, credit organizations, investment companies, insurance companies and other special entities whose insolvency is governed by a separate law. The law sets out the procedure for filing and admitting applications, the imminent-bankruptcy procedure, the status of temporary managers and managers, and the powers of the creditors' meeting and council. It also regulates the registration of creditors' claims, the moratorium, sale of the debtor's property, the financial rehabilitation plan, the liquidation procedure for legal entities, and specific features of bankruptcy of individuals."
+ },
+ "key_articles": [
+  {
+   "article": "2",
+   "why": {
+    "hy": "Օրենքի գործողության շրջանակը և բացառվող անձինք",
+    "ru": "Сфера действия закона и исключаемые лица",
+    "en": "Scope of the law and excluded persons"
+   }
+  },
+  {
+   "article": "3",
+   "why": {
+    "hy": "Սնանկ ճանաչելու հիմքերն ու անվճարունակության հատկանիշները",
+    "ru": "Основания признания банкротом и признаки неплатежеспособности",
+    "en": "Grounds for bankruptcy and insolvency features"
+   }
+  },
+  {
+   "article": "4",
+   "why": {
+    "hy": "Սնանկության գործերի ենթակայությունը և առանձին քաղաքացիական գործերը",
+    "ru": "Подсудность дел о банкротстве и отдельные гражданские дела",
+    "en": "Jurisdiction of bankruptcy cases and separate civil cases"
+   }
+  },
+  {
+   "article": "5",
+   "why": {
+    "hy": "Պարտապանի` դատարան դիմելու պարտականությունը",
+    "ru": "Обязанность должника обратиться в суд",
+    "en": "Debtor's duty to apply to court"
+   }
+  },
+  {
+   "article": "15.5",
+   "why": {
+    "hy": "Պահանջների բավարարման մորատորիումը սնանկության վտանգի վարույթում",
+    "ru": "Мораторий на удовлетворение требований в процедуре угрозы банкротства",
+    "en": "Moratorium on claims in the imminent-bankruptcy procedure"
+   }
+  },
+  {
+   "article": "29",
+   "why": {
+    "hy": "Կառավարչի լիազորությունները",
+    "ru": "Полномочия управляющего",
+    "en": "Powers of the manager"
+   }
+  },
+  {
+   "article": "43",
+   "why": {
+    "hy": "Ապահովված պահանջները և դրանց բավարարումը",
+    "ru": "Обеспеченные требования и их удовлетворение",
+    "en": "Secured claims and their satisfaction"
+   }
+  },
+  {
+   "article": "82",
+   "why": {
+    "hy": "Չապահովված պահանջների բավարարման հերթականությունը",
+    "ru": "Очередность удовлетворения необеспеченных требований",
+    "en": "Priority of satisfaction of unsecured claims"
+   }
+  }
+ ]
+}

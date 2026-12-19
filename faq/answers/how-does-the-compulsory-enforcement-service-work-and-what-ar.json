@@ -1,0 +1,158 @@
+{
+ "id": "how-does-the-compulsory-enforcement-service-work-and-what-ar",
+ "tree_path": [
+  "debt",
+  "enforcement-proceedings"
+ ],
+ "related": [
+  "how-can-i-recover-receivables-from-a-debtor",
+  "how-to-lift-the-seizure-of-a-bank-account-after-paying-the-d"
+ ],
+ "question": {
+  "hy": "Ինչպե՞ս է աշխատում հարկադիր կատարումն ապահովող ծառայությունը և ի՞նչ գործառույթներ ունի",
+  "ru": "Как работает Служба принудительного исполнения и каковы её функции?",
+  "en": "How does the Compulsory Enforcement Service work and what are its functions?"
+ },
+ "topic": "debt",
+ "score": 72,
+ "short_answer": {
+  "hy": "Հարկադիր կատարումն ապահովող ծառայությունը հարկադիր կատարողների միջոցով իրականացնում է կատարողական վարույթ՝ օրենքով հարկադիր կատարման ենթակա ակտերի հիման վրա, իսկ վարչական իրավախախտումների վերաբերյալ գործեր քննում է ծառայության անունից հարկադիր կատարողի վերադասը։",
+  "ru": "Служба принудительного исполнения через принудительных исполнителей осуществляет исполнительное производство на основании подлежащих принудительному исполнению актов, предусмотренных законом, а дела об административных правонарушениях от имени Службы рассматривает и административные взыскания назначает вышестоящий принудительного исполнителя.",
+  "en": "The Compulsory Enforcement Service carries out enforcement proceedings through compulsory enforcement officers on the basis of acts subject to enforcement provided by law, and cases on administrative offences are examined and administrative penalties imposed on behalf of the Service by the superior of the compulsory enforcement officer."
+ },
+ "full_answer": {
+  "hy": "Հարկադիր կատարումն ապահովող ծառայությունը գործում է հարկադիր կատարողների միջոցով, որոնք վարում են կատարողական վարույթ՝ օրենքով հարկադիր կատարման ենթակա ճանաչված ակտերի հիման վրա։ Այդ ակտերի թվում են, մասնավորապես, քաղաքացիական, սնանկության և վարչական գործերով կատարում ենթադրող եզրափակիչ դատական ակտերը, քրեական գործերով դատական ակտերը՝ տուգանքների, գույքային բռնագանձումների մասով, արբիտրաժային տրիբունալների վճիռները, օտարերկրյա դատական ակտերը, ֆինանսական համակարգի հաշտարարի որոշումները, վարչական և նոտարական ակտերը՝ օրենքով նախատեսված դեպքերում [[227340:art3:p1]]։\n\nՎարույթի ընթացքում հարկադիր կատարողը որոշումներ է կայացնում՝ փաստական հիմքը հայտնի դառնալուց հետո եռօրյա ժամկետում [[227340:art50:p1]]։ Որոշման մեջ նշվում են այն կայացնելու օրը և վայրը, քննվող հարցը, եզրահանգումը, ինչպես նաև որոշման բողոքարկման կարգը և ժամկետը [[227340:art50:p3]]։ Որոշումը ոչ ուշ, քան կայացնելուց հետո եռօրյա ժամկետում հանձնվում (ուղարկվում) է կատարողական վարույթի մասնակիցներին [[227340:art50:p5]]։ Հարկադիր կատարողի որոշումը կարող է բողոքարկվել վերադասության կարգով որոշումն ուժի մեջ մտնելուց հետո՝ երկամսյա ժամկետում, կամ վարչական դատարան, ընդ որում բողոքարկումը չի կասեցնում կատարողական գործողությունները [[227340:art50:p6]]։\n\nԾառայության կարևոր գործառույթներից է վարույթի կասեցումը․ հարկադիր կատարողը պարտավոր է իր որոշմամբ կասեցնել կատարողական վարույթը օրենքով նախատեսված դեպքերում, օրինակ՝ երբ պարտապանի նկատմամբ բոլոր գույքային պահանջների չափը գերազանցում է պարտապանի բռնագանձման ենթակա գույքի արժեքը [[227340:art56:p1]]։ Այդ հիմքով վարույթը կասեցվում է «90 օր ժամկետով», որոշումը Ծառայությունը երկու աշխատանքային օրվա ընթացքում հրապարակում է իր ինտերնետային կայքում, իսկ կողմերին ծանուցվում է պարտապանին սնանկ ճանաչելու պահանջով դատարան դիմելու իրավունքի մասին [[227340:art56:p2]]։ Հարկադիր կատարողն իր որոշմամբ ավարտում է կատարողական վարույթը օրենքով նախատեսված դեպքերում, օրինակ՝ երբ պարտապանը չունի գույք կամ եկամուտներ, որոնց վրա կարելի է բռնագանձում տարածել, կամ երբ այդ մասին միջնորդել է պահանջատերը [[227340:art59:p1]]։\n\nԲացի կատարողական վարույթից, Ծառայությունը քննում է նաև Վարչական իրավախախտումների վերաբերյալ օրենսգրքի 206.5-րդ հոդվածով նախատեսված վարչական իրավախախտումների վերաբերյալ գործեր [[232726:art244.21:p1]], և Ծառայության անունից այդ գործերը քննում և վարչական տույժեր նշանակում է հարկադիր կատարողի վերադասը [[232726:art244.21:p2]]։\n\nԵթե հարկադիր կատարման ենթակա դատական ակտի պահանջը պարզ չէ, հարկադիր կատարողը կարող է դիմել դատական ակտը կայացրած դատարան՝ այն պարզաբանելու համար [[229991:art222.32:p1]]։ Դատարանը դիմումը քննում է ստանալու օրվանից տասնօրյա ժամկետում, իսկ անհապաղ կատարման ենթակա դատական ակտերի պարզաբանման դիմումը՝ ոչ ուշ, քան եռօրյա ժամկետում [[229991:art222.32:p2]]։",
+  "ru": "Служба принудительного исполнения действует через принудительных исполнителей, которые ведут исполнительное производство на основании актов, признанных законом подлежащими принудительному исполнению. К таким актам относятся, в частности, заключительные судебные акты по гражданским, банкротным и административным делам, судебные акты по уголовным делам — в части штрафов, имущественных взысканий, решения арбитражных трибуналов, иностранные судебные акты, решения примирителя финансовой системы, административные и нотариальные акты — в предусмотренных законом случаях [[227340:art3:p1]].\n\nВ ходе производства принудительный исполнитель принимает решения — в трёхдневный срок после того, как стало известно фактическое основание [[227340:art50:p1]]. В решении указываются дата и место его принятия, рассматриваемый вопрос, вывод, а также порядок и срок обжалования решения [[227340:art50:p3]]. Решение не позднее трёхдневного срока после его принятия вручается (направляется) участникам исполнительного производства [[227340:art50:p5]]. Решение принудительного исполнителя может быть обжаловано в порядке подчинённости после вступления в силу — в двухмесячный срок, или в административный суд, при этом обжалование не приостанавливает исполнительные действия [[227340:art50:p6]].\n\nК важным функциям Службы относится приостановление производства: принудительный исполнитель обязан своим решением приостановить исполнительное производство в предусмотренных законом случаях, например, когда размер всех имущественных требований к должнику превышает стоимость имущества должника, подлежащего взысканию [[227340:art56:p1]]. По этому основанию производство приостанавливается «на 90 дней», решение публикуется Службой в течение двух рабочих дней на её интернет-сайте, а стороны уведомляются о праве обратиться в суд с требованием о признании должника банкротом [[227340:art56:p2]]. Принудительный исполнитель своим решением завершает исполнительное производство в предусмотренных законом случаях, например, когда должник не имеет имущества или доходов, на которые можно обратить взыскание, или когда об этом ходатайствовал взыскатель [[227340:art59:p1]].\n\nПомимо исполнительного производства, Служба рассматривает также дела об административных правонарушениях, предусмотренных статьёй 206.5 Кодекса об административных правонарушениях [[232726:art244.21:p1]], причём от имени Службы такие дела рассматривает и административные взыскания назначает вышестоящий принудительного исполнителя [[232726:art244.21:p2]].\n\nЕсли требование судебного акта, подлежащего принудительному исполнению, неясно, принудительный исполнитель вправе обратиться в суд, принявший акт, для его разъяснения [[229991:art222.32:p1]]. Суд рассматривает заявление в десятидневный срок со дня его получения, а заявление о разъяснении акта, подлежащего немедленному исполнению, — не позднее трёхдневного срока [[229991:art222.32:p2]].",
+  "en": "The Compulsory Enforcement Service operates through compulsory enforcement officers who conduct enforcement proceedings on the basis of acts recognised by law as subject to compulsory enforcement. These include, in particular, final judicial acts in civil, bankruptcy and administrative cases, judicial acts in criminal cases — regarding fines and property forfeitures, arbitral tribunal awards, foreign judicial acts, decisions of the financial system mediator, and administrative and notarial acts — in cases provided by law [[227340:art3:p1]].\n\nDuring the proceedings the compulsory enforcement officer adopts decisions — within three days after the factual basis becomes known [[227340:art50:p1]]. The decision indicates the date and place of its adoption, the issue examined, the conclusion, as well as the procedure and time limit for appealing the decision [[227340:art50:p3]]. The decision is handed over (sent) to the participants of the enforcement proceedings no later than within three days after its adoption [[227340:art50:p5]]. The decision of the compulsory enforcement officer may be appealed through the hierarchy after entry into force — within two months, or to the administrative court, and the appeal does not suspend enforcement actions [[227340:art50:p6]].\n\nAn important function of the Service is suspension of proceedings: the compulsory enforcement officer must suspend the enforcement proceedings by his decision in cases provided by law, for example where the amount of all property claims against the debtor exceeds the value of the property of the debtor subject to forfeiture [[227340:art56:p1]]. On this ground the proceedings are suspended \"for a period of 90 days\", the decision is published by the Service within two working days on its website, and the parties are notified of the right to apply to court with a claim for recognition of the debtor as bankrupt [[227340:art56:p2]]. The compulsory enforcement officer completes the enforcement proceedings by his decision in cases provided by law, for example where the debtor has no property or income on which forfeiture can be imposed, or where the claimant has so requested [[227340:art59:p1]].\n\nIn addition to enforcement proceedings, the Service also examines cases on administrative offences provided for by Article 206.5 of the Code on Administrative Offences [[232726:art244.21:p1]], and such cases are examined and administrative penalties imposed on behalf of the Service by the superior of the compulsory enforcement officer [[232726:art244.21:p2]].\n\nIf the requirement of a judicial act subject to compulsory enforcement is unclear, the compulsory enforcement officer may apply to the court that adopted the act for its clarification [[229991:art222.32:p1]]. The court examines the application within ten days from its receipt, and an application for clarification of an act subject to immediate enforcement — no later than within three days [[229991:art222.32:p2]]."
+ },
+ "steps": [],
+ "norms": [
+  {
+   "address": "227340:art3:p1",
+   "quote": "Հարկադիր կատարման ենթակա են հետևյալ ակտերը.",
+   "why": {
+    "hy": "Սահմանում է այն ակտերի ցանկը, որոնց հիման վրա Ծառայությունը վարում է կատարողական վարույթ։",
+    "ru": "Определяет перечень актов, на основании которых Служба ведёт исполнительное производство.",
+    "en": "Defines the list of acts on the basis of which the Service conducts enforcement proceedings."
+   }
+  },
+  {
+   "address": "227340:art50:p1",
+   "quote": "Կատարողական վարույթի ընթացքը լուծելիս հարկադիր կատարողը կայացնում է որոշումներ։",
+   "why": {
+    "hy": "Ամրագրում է հարկադիր կատարողի լիազորությունը՝ կայացնել որոշումներ կատարողական վարույթի ընթացքը լուծելիս։",
+    "ru": "Закрепляет полномочие принудительного исполнителя принимать решения при разрешении хода исполнительного производства.",
+    "en": "Establishes the compulsory enforcement officer's power to adopt decisions when resolving the course of enforcement proceedings."
+   }
+  },
+  {
+   "address": "227340:art50:p3",
+   "quote": "Հարկադիր կատարողի որոշման մեջ նշվում են՝",
+   "why": {
+    "hy": "Սահմանում է հարկադիր կատարողի որոշման պարտադիր պարունակությունը, այդ թվում՝ բողոքարկման կարգն ու ժամկետը։",
+    "ru": "Устанавливает обязательное содержание решения принудительного исполнителя, включая порядок и срок обжалования.",
+    "en": "Sets the mandatory content of the compulsory enforcement officer's decision, including the procedure and time limit for appeal."
+   }
+  },
+  {
+   "address": "227340:art50:p5",
+   "quote": "Հարկադիր կատարողի որոշումը ոչ ուշ, քան որոշումը կայացնելուց հետո՝ եռօրյա ժամկետում, հանձնվում (ուղարկվում) է կատարողական վարույթի մասնակիցներին",
+   "why": {
+    "hy": "Սահմանում է որոշումը վարույթի մասնակիցներին հանձնելու եռօրյա ժամկետը։",
+    "ru": "Устанавливает трёхдневный срок вручения решения участникам производства.",
+    "en": "Sets the three-day time limit for handing the decision to the participants of the proceedings."
+   }
+  },
+  {
+   "address": "227340:art50:p6",
+   "quote": "Հարկադիր կատարողի կայացրած որոշումը կարող է բողոքարկվել վերադասության կարգով որոշումն ուժի մեջ մտնելուց հետո` երկամսյա ժամկետում, կամ վարչական դատարան",
+   "why": {
+    "hy": "Սահմանում է հարկադիր կատարողի որոշումների բողոքարկման կարգը և այն, որ բողոքարկումը չի կասեցնում կատարողական գործողությունները։",
+    "ru": "Устанавливает порядок обжалования решений принудительного исполнителя и то, что обжалование не приостанавливает исполнительные действия.",
+    "en": "Establishes the procedure for appealing the compulsory enforcement officer's decisions and that the appeal does not suspend enforcement actions."
+   }
+  },
+  {
+   "address": "227340:art56:p1",
+   "quote": "Հարկադիր կատարողը պարտավոր է իր որոշմամբ կասեցնել կատարողական վարույթը, եթե՝",
+   "why": {
+    "hy": "Սահմանում է հարկադիր կատարողի պարտականությունը՝ կասեցնել վարույթը օրենքով նախատեսված հիմքերով։",
+    "ru": "Устанавливает обязанность принудительного исполнителя приостановить производство по предусмотренным законом основаниям.",
+    "en": "Establishes the compulsory enforcement officer's duty to suspend proceedings on grounds provided by law."
+   }
+  },
+  {
+   "address": "227340:art56:p2",
+   "quote": "Հարկադիր կատարողը սույն հոդվածի 1-ին մասի 9-րդ կետով նախատեսված հիմքով կատարողական վարույթը կասեցնում է 90 օր ժամկետով",
+   "why": {
+    "hy": "Սահմանում է 90 օրյա կասեցման ժամկետը, Ծառայության հրապարակման պարտականությունը և կողմերին սնանկության դիմելու իրավունքի մասին ծանուցումը։",
+    "ru": "Устанавливает 90-дневный срок приостановления, обязанность Службы опубликовать решение и уведомление сторон о праве обратиться с требованием о банкротстве.",
+    "en": "Sets the 90-day suspension period, the Service's duty to publish the decision and notify the parties of the right to apply for bankruptcy."
+   }
+  },
+  {
+   "address": "227340:art59:p1",
+   "quote": "Հարկադիր կատարողն իր որոշմամբ ավարտում է կատարողական վարույթը, եթե`",
+   "why": {
+    "hy": "Սահմանում է կատարողական վարույթն ավարտելու հարկադիր կատարողի լիազորությունը և հիմքերը։",
+    "ru": "Устанавливает полномочие принудительного исполнителя завершить исполнительное производство и основания для этого.",
+    "en": "Establishes the compulsory enforcement officer's power to complete the enforcement proceedings and the grounds for doing so."
+   }
+  },
+  {
+   "address": "232726:art244.21:p1",
+   "quote": "Հարկադիր կատարումն ապահովող ծառայությունը քննում է սույն օրենսգրքի 206.5-րդ հոդվածով նախատեսված վարչական իրավախախտումների վերաբերյալ գործերը:",
+   "why": {
+    "hy": "Ամրագրում է Ծառայության գործառույթը՝ քննել 206.5-րդ հոդվածով նախատեսված վարչական իրավախախտումների վերաբերյալ գործերը։",
+    "ru": "Закрепляет функцию Службы — рассматривать дела об административных правонарушениях, предусмотренных статьёй 206.5.",
+    "en": "Establishes the Service's function of examining cases on administrative offences provided for by Article 206.5."
+   }
+  },
+  {
+   "address": "232726:art244.21:p2",
+   "quote": "Հարկադիր կատարումն ապահովող ծառայության անունից վարչական իրավախախտումների վերաբերյալ գործեր քննում և վարչական տույժեր նշանակում է հարկադիր կատարողի վերադասը:",
+   "why": {
+    "hy": "Սահմանում է, թե ով է Ծառայության անունից քննում գործերը և նշանակում վարչական տույժեր։",
+    "ru": "Определяет, кто от имени Службы рассматривает дела и назначает административные взыскания.",
+    "en": "Determines who examines cases and imposes administrative penalties on behalf of the Service."
+   }
+  },
+  {
+   "address": "229991:art222.32:p1",
+   "quote": "Հարկադիր կատարման ենթակա դատական ակտի պահանջը պարզ չլինելու դեպքում հարկադիր կատարողը կարող է դիմել դատական ակտը կայացրած դատարան` այն պարզաբանելու համար",
+   "why": {
+    "hy": "Տալիս է հարկադիր կատարողին դատական ակտը պարզաբանելու համար դատարան դիմելու իրավունքը։",
+    "ru": "Предоставляет принудительному исполнителю право обратиться в суд для разъяснения судебного акта.",
+    "en": "Gives the compulsory enforcement officer the right to apply to the court for clarification of the judicial act."
+   }
+  },
+  {
+   "address": "229991:art222.32:p2",
+   "quote": "Դատական ակտը կայացրած դատարանը հարկադիր կատարողի դիմումը քննում է այն ստանալու օրվանից տասնօրյա ժամկետում",
+   "why": {
+    "hy": "Սահմանում է պարզաբանման դիմումը քննելու դատարանի ժամկետները։",
+    "ru": "Устанавливает сроки рассмотрения судом заявления о разъяснении.",
+    "en": "Sets the court's time limits for examining the clarification application."
+   }
+  }
+ ],
+ "practice": [],
+ "caveats": [
+  {
+   "hy": "Տրված նորմերը չեն նկարագրում Ծառայության կազմակերպական կառուցվածքը, հարկադիր կատարողների նշանակման կարգը և կատարողական գործողությունների ամբողջական ցանկը։ 206.5-րդ հոդվածի բովանդակությունը (որ իրավախախտումներն են դրանով նախատեսված) տրված նորմերով հայտնի չէ։",
+   "ru": "Приведённые нормы не описывают организационную структуру Службы, порядок назначения принудительных исполнителей и полный перечень исполнительных действий. Содержание статьи 206.5 (какие правонарушения ею предусмотрены) из приведённых норм не известно.",
+   "en": "The given norms do not describe the Service's organisational structure, the procedure for appointing compulsory enforcement officers, or the full list of enforcement actions. The content of Article 206.5 (which offences it provides for) is not known from the given norms."
+  }
+ ],
+ "checks": {
+  "quotes": true,
+  "footnotes": true,
+  "footnotes_partial": 0
+ },
+ "as_of": "2026-12-06",
+ "status": "auto_verified",
+ "fix_reasons": [],
+ "generated_by": "z-ai/glm-5.3-flash",
+ "reviewed_by": null,
+ "translation": "ai_unofficial"
+}

@@ -1,0 +1,78 @@
+{
+ "act_id": 178466,
+ "model": "z-ai/glm-5.3-flash",
+ "generated_at": "2026-12-03T22:50:48Z",
+ "source_fetched_at": "2026-12-03T14:35:50Z",
+ "status": "auto_verified",
+ "summary": {
+  "hy": "Օրենքը կարգավորում է ՀՀ-ում առևտրային արբիտրաժը՝ հիմնված միջազգային մոդելային օրենքի սկզբունքների վրա։ Այն սահմանում է արբիտրաժային համաձայնության հասկացությունը, ձևը և գործողությունը, արբիտրաժային տրիբունալի կազմավորումն ու իրավասությունը, վարույթի ընթացակարգը, վճռի կայացումը, վիճարկումը, ճանաչումն ու կատարումը։ Օրենքը տարածվում է նաև ոչ առևտրային վեճերի վրա, եթե օրենքով նախատեսված է արբիտրաժային կարգով լուծելու հնարավորություն, և սահմանում է դատարանների աջակցող ու վերահսկող գործառույթները։ Առանձին գլուխներ նվիրված են հայցի ապահովման միջոցներին, նախնական կարգադրություններին, արբիտրի վարքագծի կանոններին և սպառողների հետ կապված արբիտրաժային համաձայնություններին։",
+  "ru": "Закон регулирует коммерческий арбитраж в РА, основанный на принципах типового международного закона. Он определяет понятие, форму и действие арбитражного соглашения, состав и компетенцию арбитражного трибунала, порядок разбирательства, вынесение, обжалование, признание и исполнение решения. Закон распространяется также на споры, не имеющие коммерческого характера, если законом предусмотрена возможность их разрешения в арбитражном порядке, и устанавливает поддерживающие и контролирующие функции судов. Отдельные главы посвящены мерам обеспечения иска, предварительным распоряжениям, правилам поведения арбитра и арбитражным соглашениям с потребителями.",
+  "en": "The law regulates commercial arbitration in the RA, based on the principles of the international model law. It defines the concept, form and effect of an arbitration agreement, the composition and jurisdiction of the arbitral tribunal, the conduct of proceedings, and the making, challenge, recognition and enforcement of awards. The law also covers non-commercial disputes where the law allows arbitration, and establishes supportive and supervisory functions of courts. Separate chapters deal with interim measures of protection, preliminary orders, rules of conduct for arbitrators and arbitration agreements with consumers."
+ },
+ "key_articles": [
+  {
+   "article": "7",
+   "why": {
+    "hy": "Արբիտրաժային համաձայնության հասկացությունը, գրավոր ձևը և գործողությունը",
+    "ru": "Понятие, письменная форма и действие арбитражного соглашения",
+    "en": "Concept, written form and effect of the arbitration agreement"
+   }
+  },
+  {
+   "article": "8",
+   "why": {
+    "hy": "Դատարանի կողմից հայցի առանց քննության թողնելը արբիտրաժային համաձայնության առկայության դեպքում, այդ թվում սպառողների նկատմամբ",
+    "ru": "Оставление судом иска без рассмотрения при наличии арбитражного соглашения, в том числе в отношении потребителей",
+    "en": "Court leaving a claim unexamined where an arbitration agreement exists, including for consumers"
+   }
+  },
+  {
+   "article": "10",
+   "why": {
+    "hy": "Արբիտրների թվի որոշումը և կենտ կազմի պահանջը",
+    "ru": "Определение числа арбитров и требование нечётного состава",
+    "en": "Determination of the number of arbitrators and the odd-number requirement"
+   }
+  },
+  {
+   "article": "16",
+   "why": {
+    "hy": "Տրիբունալի` իր իրավասության վերաբերյալ ինքնուրույն որոշում կայացնելու իրավունքը",
+    "ru": "Право трибунала самостоятельно решать вопрос о своей компетенции",
+    "en": "Tribunal's competence to rule on its own jurisdiction"
+   }
+  },
+  {
+   "article": "17",
+   "why": {
+    "hy": "Տրիբունալի իրավասությունը հայցի ապահովման միջոցներ կիրառելու վերաբերյալ",
+    "ru": "Компетенция трибунала по применению мер обеспечения иска",
+    "en": "Tribunal's power to order interim measures of protection"
+   }
+  },
+  {
+   "article": "34",
+   "why": {
+    "hy": "Վճռի չեղյալ ճանաչումը որպես վիճարկման բացառիկ միջոց",
+    "ru": "Отмена решения как исключительное средство обжалования",
+    "en": "Setting aside as the exclusive recourse against an award"
+   }
+  },
+  {
+   "article": "35",
+   "why": {
+    "hy": "Վճռի ճանաչումն ու կատարումը",
+    "ru": "Признание и исполнение решения",
+    "en": "Recognition and enforcement of the award"
+   }
+  },
+  {
+   "article": "36",
+   "why": {
+    "hy": "Ճանաչումը կամ հարկադիր կատարումը մերժելու հիմքերը",
+    "ru": "Основания для отказа в признании или приведении в исполнение",
+    "en": "Grounds for refusing recognition or enforcement"
+   }
+  }
+ ]
+}

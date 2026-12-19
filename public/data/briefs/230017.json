@@ -1,0 +1,78 @@
+{
+ "act_id": 230017,
+ "model": "z-ai/glm-5.3-flash",
+ "generated_at": "2026-12-03T22:58:50Z",
+ "source_fetched_at": "2026-12-03T14:36:20Z",
+ "status": "auto_verified",
+ "summary": {
+  "hy": "Օրենքը սահմանում է ՀՀ տարածքում գովազդի ստեղծման և տարածման իրավական հիմքերը՝ նպատակ ունենալով պաշտպանել հասարակության, գովազդ սպառողների, գովազդատուների, գովազդ արտադրողների և գովազդակիրների շահերը, կանխել մոլորեցնող կամ ոչ պատշաճ գովազդի տարածումը։ Այն գործում է ՀՀ ողջ տարածքում՝ անկախ մասնակիցների քաղաքացիությունից և բնակության վայրից, և չի տարածվում քաղաքական գովազդի ու ձեռնարկատիրական գործունեության հետ կապ չունեցող ֆիզիկական անձանց հայտարարությունների վրա։ Օրենքը սահմանում է գովազդի ընդհանուր պահանջները (օրինականություն, հավաստիություն, պատշաճություն, լեզվական կանոններ), առանձին միջավայրերում (տեսալսողական մեդիա, մամուլ, արտաքին գովազդ, տրանսպորտ) տեղադրման կանոնները, անչափահասների պաշտպանությունը, ինչպես նաև առանձին ապրանքների և ֆինանսական ծառայությունների գովազդի առանձնահատկությունները։ Կարգավորվում են նաև գովազդային գործունեության սուբյեկտների իրավունքներն ու պարտականությունները, անբարեխիղճ գովազդի և հակագովազդի դեպքերը, լիազորված պետական մարմնի վերահսկողությունը և խախտումների համար պատասխանատվությունը։",
+  "ru": "Закон определяет правовые основы создания и распространения рекламы на территории РА с целью защиты интересов общества, потребителей рекламы, рекламодателей, рекламопроизводителей и рекламораспространителей, а также предотвращения распространения вводящей в заблуждение или ненадлежащей рекламы. Он действует на всей территории РА независимо от гражданства и места жительства участников и не распространяется на политическую рекламу и объявления физических лиц, не связанные с предпринимательской деятельностью. Закон устанавливает общие требования к рекламе (законность, достоверность, надлежащесть, языковые правила), правила размещения в отдельных средах (аудиовизуальные СМИ, печать, наружная реклама, транспорт), защиту несовершеннолетних, а также особенности рекламы отдельных видов товаров и финансовых услуг. Регулируются также права и обязанности субъектов рекламной деятельности, случаи недобросовестной рекламы и контррекламы, контроль уполномоченного государственного органа и ответственность за нарушения.",
+  "en": "The law establishes the legal basis for creating and disseminating advertising in the territory of the RA, aiming to protect the interests of society, advertising consumers, advertisers, advertising producers and advertising distributors, and to prevent misleading or improper advertising. It applies throughout the RA regardless of the participants' citizenship and place of residence, and does not cover political advertising or individuals' announcements unrelated to entrepreneurial activity. The law sets general requirements for advertising (legality, reliability, propriety, language rules), rules for placement in specific media (audiovisual media, print, outdoor advertising, transport), protection of minors, and specific rules for advertising certain goods and financial services. It also regulates the rights and obligations of advertising entities, cases of unfair advertising and counter-advertising, supervision by the authorized state body, and liability for violations."
+ },
+ "key_articles": [
+  {
+   "article": "1",
+   "why": {
+    "hy": "Օրենքի կիրառման ոլորտը և բացառությունները",
+    "ru": "Сфера применения закона и исключения",
+    "en": "Scope of the law and its exclusions"
+   }
+  },
+  {
+   "article": "2",
+   "why": {
+    "hy": "Հիմնական հասկացությունների սահմանումները",
+    "ru": "Определения основных понятий",
+    "en": "Definitions of key concepts"
+   }
+  },
+  {
+   "article": "5",
+   "why": {
+    "hy": "Ընդհանուր պահանջները, այդ թվում՝ գովազդի լեզվի կանոնները",
+    "ru": "Общие требования, включая языковые правила рекламы",
+    "en": "General requirements, including language rules for advertising"
+   }
+  },
+  {
+   "article": "7",
+   "why": {
+    "hy": "Գովազդի հավաստիության պահանջները",
+    "ru": "Требования к достоверности рекламы",
+    "en": "Requirements for reliability of advertising"
+   }
+  },
+  {
+   "article": "15",
+   "why": {
+    "hy": "Առանձին ապրանքների գովազդի առանձնահատկությունները",
+    "ru": "Особенности рекламы отдельных видов товаров",
+    "en": "Specifics of advertising certain goods"
+   }
+  },
+  {
+   "article": "16",
+   "why": {
+    "hy": "Ֆինանսական և ապահովագրական ծառայությունների, արժեթղթերի գովազդը",
+    "ru": "Реклама финансовых и страховых услуг, ценных бумаг",
+    "en": "Advertising of financial, insurance services and securities"
+   }
+  },
+  {
+   "article": "21",
+   "why": {
+    "hy": "Անբարեխիղճ գովազդի ընդհանուր դրույթները",
+    "ru": "Общие положения о недобросовестной рекламе",
+    "en": "General provisions on unfair advertising"
+   }
+  },
+  {
+   "article": "26",
+   "why": {
+    "hy": "Պատասխանատվությունը օրենսդրության խախտման համար",
+    "ru": "Ответственность за нарушение законодательства",
+    "en": "Liability for violations of the legislation"
+   }
+  }
+ ]
+}

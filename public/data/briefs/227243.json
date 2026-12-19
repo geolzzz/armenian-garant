@@ -1,0 +1,78 @@
+{
+ "act_id": 227243,
+ "model": "z-ai/glm-5.3-flash",
+ "generated_at": "2026-12-03T22:56:30Z",
+ "source_fetched_at": "2026-12-03T14:35:22Z",
+ "status": "auto_verified",
+ "summary": {
+  "hy": "Սույն սահմանադրական օրենքը (ՀՀ Դատական օրենսգիրք) կարգավորում է դատական իշխանության կազմավորման և գործունեության կազմակերպման հարաբերությունները՝ բացառությամբ Սահմանադրական դատարանի։ Սահմանվում են ՀՀ դատարանների համակարգը՝ Վճռաբեկ, վերաքննիչ, առաջին ատյանի ընդհանուր իրավասության և մասնագիտացված դատարաններ, դատավորի կարգավիճակը, նրա երաշխիքներն ու վարքագծի կանոնները։ Կարգավորվում են նաև Դատավորների ընդհանուր ժողովի և Բարձրագույն դատական խորհրդի կազմավորումն ու լիազորությունները, դատավորների ընտրության և նշանակման կարգը, դատարաններում գործերի բաշխումը և դատական սանկցիաները։ Օրենսգիրքը վերաբերում է դատավորներին, դատարանների աշխատակազմին, Բարձրագույն դատական խորհրդին և դատական իշխանության հետ հարաբերություններ ունեցող անձանց։",
+  "ru": "Настоящий конституционный закон (Судебный кодекс РА) регулирует отношения, связанные с формированием судебной власти и организацией её деятельности, за исключением вопросов, касающихся Конституционного суда. Устанавливаются система судов РА — Кассационный суд, апелляционные суды, суды первой инстанции общей юрисдикции и специализированные суды, а также статус судьи, его гарантии и правила поведения. Регулируются также формирование и полномочия Общего собрания судей и Высшего судебного совета, порядок избрания и назначения судей, распределение дел между судами и судебные санкции. Кодекс касается судей, аппарата судов, Высшего судебного совета и лиц, взаимодействующих с судебной властью.",
+  "en": "This constitutional law (the Judicial Code of the RA) regulates relations related to the formation of judicial power and the organization of its activities, except for matters concerning the Constitutional Court. It establishes the system of RA courts — the Court of Cassation, appellate courts, courts of first instance of general jurisdiction and specialized courts — as well as the status of a judge, his or her guarantees and rules of conduct. It also regulates the formation and powers of the General Assembly of Judges and the Supreme Judicial Council, the procedure for electing and appointing judges, the distribution of cases among courts and judicial sanctions. The Code concerns judges, court staff, the Supreme Judicial Council and persons interacting with the judiciary."
+ },
+ "key_articles": [
+  {
+   "article": "1",
+   "why": {
+    "hy": "Օրենսգրքի կարգավորման առարկան և ոլորտի սահմանումը",
+    "ru": "Предмет регулирования Кодекса и границы сферы",
+    "en": "Subject matter and scope of the Code"
+   }
+  },
+  {
+   "article": "2",
+   "why": {
+    "hy": "ՀՀ դատարանների համակարգի ցանկը",
+    "ru": "Перечень системы судов РА",
+    "en": "List of the RA court system"
+   }
+  },
+  {
+   "article": "20",
+   "why": {
+    "hy": "Առաջին ատյանի ընդհանուր իրավասության դատարանի իրավասությունը",
+    "ru": "Компетенция суда первой инстанции общей юрисдикции",
+    "en": "Jurisdiction of the first-instance court of general jurisdiction"
+   }
+  },
+  {
+   "article": "27",
+   "why": {
+    "hy": "Վերաքննիչ դատարանի իրավասությունը",
+    "ru": "Компетенция апелляционного суда",
+    "en": "Jurisdiction of the appellate court"
+   }
+  },
+  {
+   "article": "29",
+   "why": {
+    "hy": "Վճռաբեկ դատարանի իրավասությունը",
+    "ru": "Компетенция Кассационного суда",
+    "en": "Jurisdiction of the Court of Cassation"
+   }
+  },
+  {
+   "article": "40",
+   "why": {
+    "hy": "Դատավորների միջև գործերի բաշխման կարգը",
+    "ru": "Порядок распределения дел между судьями",
+    "en": "Procedure for distributing cases among judges"
+   }
+  },
+  {
+   "article": "47",
+   "why": {
+    "hy": "Դատական սանկցիա կիրառելու նպատակը և հիմքերը",
+    "ru": "Цель и основания применения судебных санкций",
+    "en": "Purpose and grounds for judicial sanctions"
+   }
+  },
+  {
+   "article": "89",
+   "why": {
+    "hy": "Բարձրագույն դատական խորհրդի լիազորությունները",
+    "ru": "Полномочия Высшего судебного совета",
+    "en": "Powers of the Supreme Judicial Council"
+   }
+  }
+ ]
+}

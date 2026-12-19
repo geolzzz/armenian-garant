@@ -1,0 +1,78 @@
+{
+ "act_id": 218666,
+ "model": "z-ai/glm-5.3-flash",
+ "generated_at": "2026-12-03T22:52:56Z",
+ "source_fetched_at": "2026-12-03T14:35:49Z",
+ "status": "auto_verified",
+ "summary": {
+  "hy": "Օրենքը կարգավորում է հաշտարարության կազմակերպման և գործունեության հետ կապված հարաբերությունները Հայաստանի Հանրապետությունում։ Հաշտարարությունը վեճը հաշտությամբ լուծելուն ուղղված գործընթաց է՝ անկողմնակալ երրորդ անձի՝ հաշտարարի օգնությամբ, և կարող է իրականացվել քաղաքացիական, ընտանեկան, աշխատանքային և օրենքով նախատեսված այլ վեճերով, այդ թվում՝ որոշ դեպքերում պարտադիր կարգով նախքան դատարան դիմելը։ Օրենքը սահմանում է հաշտարարի վարքագծի կանոնները, իրավունքներն ու պարտականությունները, հաշտարարական գաղտնիքը, հաշտարարության իրականացման կարգն ու պայմանները, այդ թվում՝ առցանց և համահաշտարարությունը։ Կարգավորվում են նաև արտոնագրված հաշտարարների որակավորումը, ռեեստրը և վերապատրաստումը, մշտապես գործող հաշտարարական հաստատությունը, հաշտարարների ինքնակարգավորվող կազմակերպությունը և հաշտարարի նկատմամբ կարգապահական վարույթը։ Օրենքը չի կիրառվում ֆինանսական համակարգի հաշտարարի կողմից իրականացվող հաշտարարության նկատմամբ։",
+  "ru": "Закон регулирует отношения, связанные с организацией и деятельностью медиации в Республике Армения. Медиация — это процесс, направленный на урегулирование спора между сторонами путем примирения с помощью беспристрастного третьего лица — медиатора; она может проводиться по гражданским, семейным, трудовым и предусмотренным законом иным спорам, в ряде случаев — в обязательном порядке до обращения в суд. Закон устанавливает правила поведения, права и обязанности медиатора, медиационную тайну, порядок и условия проведения медиации, включая онлайн-медиацию и сомедиацию. Также регулируются квалификация аккредитованных медиаторов, их реестр и переподготовка, постоянно действующий центр медиации, саморегулируемая организация медиаторов и дисциплинарное производство в отношении медиатора. Закон не применяется к медиации, осуществляемой медиатором финансовой системы.",
+  "en": "The law regulates relations related to the organization and activity of mediation in the Republic of Armenia. Mediation is a process aimed at resolving a dispute between parties amicably with the assistance of an impartial third party, the mediator; it may be conducted in civil, family, labor and other disputes provided by law, in some cases mandatorily before going to court. The law establishes the mediator's code of conduct, rights and obligations, mediation confidentiality, and the procedure and conditions for conducting mediation, including online mediation and co-mediation. It also regulates the qualification of accredited mediators, their registry and retraining, the permanent mediation institution, the self-regulatory organization of mediators, and disciplinary proceedings against a mediator. The law does not apply to mediation conducted by the financial system mediator."
+ },
+ "key_articles": [
+  {
+   "article": "2",
+   "why": {
+    "hy": "Հաշտարարության սահմանումը, կիրառելի վեճերը և պարտադիր հաշտարարության դեպքերը",
+    "ru": "Определение медиации, применимые споры и случаи обязательной медиации",
+    "en": "Definition of mediation, applicable disputes and cases of mandatory mediation"
+   }
+  },
+  {
+   "article": "3",
+   "why": {
+    "hy": "Հաշտարարի կարգավիճակը և գործունեության ձևերը",
+    "ru": "Статус медиатора и формы его деятельности",
+    "en": "Status of the mediator and forms of activity"
+   }
+  },
+  {
+   "article": "7",
+   "why": {
+    "hy": "Հաշտարարական գաղտնիքի պահպանման պարտավորությունը և բացառությունները",
+    "ru": "Обязанность сохранения медиационной тайны и исключения",
+    "en": "Duty of mediation confidentiality and its exceptions"
+   }
+  },
+  {
+   "article": "9",
+   "why": {
+    "hy": "Հաշտարարության վերաբերյալ համաձայնության ձևը, պարունակությունը և հաշտարարի նշանակումը",
+    "ru": "Форма и содержание соглашения о медиации, назначение медиатора",
+    "en": "Form and content of the mediation agreement, appointment of mediator"
+   }
+  },
+  {
+   "article": "11.1",
+   "why": {
+    "hy": "Պարտադիր հաշտարարության իրականացման առանձնահատկությունները",
+    "ru": "Особенности проведения обязательной медиации",
+    "en": "Specifics of conducting mandatory mediation"
+   }
+  },
+  {
+   "article": "13",
+   "why": {
+    "hy": "Արտոնագրված հաշտարարի կարգավիճակը",
+    "ru": "Статус аккредитованного медиатора",
+    "en": "Status of the accredited mediator"
+   }
+  },
+  {
+   "article": "17",
+   "why": {
+    "hy": "Հաշտարարների ռեեստրը և դրա ցանկերը",
+    "ru": "Реестр медиаторов и его списки",
+    "en": "Registry of mediators and its lists"
+   }
+  },
+  {
+   "article": "23.1",
+   "why": {
+    "hy": "Հաշտարարի նկատմամբ կարգապահական վարույթ հարուցելու առիթներն ու հիմքերը",
+    "ru": "Поводы и основания для возбуждения дисциплинарного производства в отношении медиатора",
+    "en": "Grounds for initiating disciplinary proceedings against a mediator"
+   }
+  }
+ ]
+}

@@ -1,0 +1,78 @@
+{
+ "act_id": 227658,
+ "model": "z-ai/glm-5.3-flash",
+ "generated_at": "2026-12-03T22:56:31Z",
+ "source_fetched_at": "2026-12-03T14:36:22Z",
+ "status": "auto_verified",
+ "summary": {
+  "hy": "Օրենքը սահմանում է ՀՀ պետական սահմանով ապրանքների տեղափոխման դեպքում մաքսային մարմինների կողմից մաքսային գործառնությունների կատարման կարգն ու պայմանները՝ Եվրասիական տնտեսական միության մաքսային օրենսգրքի հետ համալրումով։ Կարգավորում է մաքսային վճարների, հատուկ, հակագնագցման և փոխհատուցման տուրքերի, մաքսատուրքի և հարկերի վճարման, ապահովման, վերադարձի և բռնագանձման հարաբերությունները, ինչպես նաև ապրանքների դասակարգումը, ծագումը և մաքսային արժեքի որոշումը։ Վերաբերում է մաքսային մարմիններին, հայտարարատուներին և ապրանքների տիրապետման, օգտագործման կամ տնօրինման իրավունքներն իրացնող անձանց։ Մաքսային գործի ղեկավարումն իրականացնում է Պետական եկամուտների կոմիտեն, իսկ օրենսդրության մշակումը՝ Ֆինանսների նախարարությունը։ Օրենքը կարգավորում է նաև մաքսային կանոնների խախտումների վերաբերյալ վարույթի և պատասխանատվության հարաբերությունները։",
+  "ru": "Закон определяет порядок и условия совершения таможенными органами таможенных операций при перемещении товаров через государственную границу РА в дополнение к Таможенному кодексу Евразийского экономического союза. Он регулирует отношения, связанные с уплатой таможенных платежей, специальных, антидемпинговых и компенсационных пошлин, а также таможенных пошлин и налогов, их обеспечением, возвратом и взысканием, а также классификацией товаров, их происхождением и определением таможенной стоимости. Закон касается таможенных органов, декларантов и лиц, реализующих права владения, пользования или распоряжения товарами. Руководство таможенным делом осуществляет Комитет государственных доходов, а разработку законодательства — Министерство финансов. Закон также регулирует производство по нарушениям таможенных правил и связанную с ними ответственность.",
+  "en": "The law establishes the procedure and conditions for customs operations performed by customs authorities when goods are moved across the state border of the RA, supplementing the Customs Code of the Eurasian Economic Union. It regulates relations concerning the payment of customs payments, special, anti-dumping and countervailing duties, as well as customs duties and taxes, their securing, refund and collection, and also the classification of goods, their origin and determination of customs value. It concerns customs authorities, declarants and persons exercising rights of possession, use or disposal of goods. Customs administration is managed by the State Revenue Committee, while legislation is developed by the Ministry of Finance. The law also regulates proceedings on violations of customs rules and the related liability."
+ },
+ "key_articles": [
+  {
+   "article": "1",
+   "why": {
+    "hy": "Օրենքի կարգավորման առարկան և նպատակները",
+    "ru": "Предмет и цели регулирования закона",
+    "en": "Subject and purposes of the law"
+   }
+  },
+  {
+   "article": "4",
+   "why": {
+    "hy": "Միության և ՀՀ օրենսդրության հարաբերությունը և գերակայությունը",
+    "ru": "Соотношение и приоритет права Союза и законодательства РА",
+    "en": "Relationship and primacy of Union law over RA legislation"
+   }
+  },
+  {
+   "article": "5",
+   "why": {
+    "hy": "Օրենքում օգտագործվող հիմնական հասկացությունները",
+    "ru": "Основные понятия, используемые в законе",
+    "en": "Key definitions used in the law"
+   }
+  },
+  {
+   "article": "12",
+   "why": {
+    "hy": "Ապրանքների դասակարգումն ըստ Միության անվանացանկի",
+    "ru": "Классификация товаров по ТН ВЭД Союза",
+    "en": "Classification of goods under the Union nomenclature"
+   }
+  },
+  {
+   "article": "22",
+   "why": {
+    "hy": "Մաքսային արժեքի որոշման հիմունքները",
+    "ru": "Основы определения таможенной стоимости",
+    "en": "Basics of customs value determination"
+   }
+  },
+  {
+   "article": "38",
+   "why": {
+    "hy": "Մաքսատուրքի և հարկերի վճարման ժամկետները",
+    "ru": "Сроки уплаты таможенных пошлин и налогов",
+    "en": "Deadlines for payment of customs duties and taxes"
+   }
+  },
+  {
+   "article": "48",
+   "why": {
+    "hy": "Վճարումների ապահովման եղանակները",
+    "ru": "Способы обеспечения уплаты платежей",
+    "en": "Methods of securing payment"
+   }
+  },
+  {
+   "article": "77",
+   "why": {
+    "hy": "Մաքսային հայտարարագրման ընդհանուր դրույթները",
+    "ru": "Общие положения о таможенном декларировании",
+    "en": "General provisions on customs declaration"
+   }
+  }
+ ]
+}

@@ -1,0 +1,78 @@
+{
+ "act_id": 227661,
+ "model": "z-ai/glm-5.3-flash",
+ "generated_at": "2026-12-03T22:56:44Z",
+ "source_fetched_at": "2026-12-03T14:35:05Z",
+ "status": "auto_verified",
+ "summary": {
+  "hy": "ՀՀ Աշխատանքային օրենսգիրքը կարգավորում է կոլեկտիվ և անհատական աշխատանքային հարաբերությունները, դրանց ծագման, փոփոխման և դադարման հիմքերն ու կարգը, կողմերի իրավունքներն ու պարտականությունները, պատասխանատվությունը, ինչպես նաև աշխատողների անվտանգության և առողջության պահպանման պայմանները։ Օրենսգիրքը վերաբերում է աշխատողներին, գործատուներին և նրանց ներկայացուցիչներին։ Այն սահմանում է աշխատանքային օրենսդրության սկզբունքները, խտրականության, պարտադիր աշխատանքի, աշխատավայրում բռնության և սեռական ոտնձգության արգելումը, ներկայացությունը կոլեկտիվ հարաբերություններում, սոցիալական գործընկերությունը և կոլեկտիվ պայմանագրերի համակարգը։ Կարգավորվում են նաև կոլեկտիվ վեճերի և գործադուլի, աշխատանքային պայմանագրի կնքման, տեսակների և թվային համակարգի հարցերը։",
+  "ru": "Трудовой кодекс РА регулирует коллективные и индивидуальные трудовые отношения, основания и порядок их возникновения, изменения и прекращения, права и обязанности сторон, ответственность, а также условия обеспечения безопасности работников и охраны их здоровья. Кодекс касается работников, работодателей и их представителей. Он устанавливает принципы трудового законодательства, запрет дискриминации, принудительного труда, насилия и сексуальных домогательств на рабочем месте, представительство в коллективных отношениях, социальное партнерство и систему коллективных договоров. Также регулируются коллективные трудовые споры и забастовки, заключение трудовых договоров, их виды и цифровая система заключения трудовых договоров.",
+  "en": "The Labour Code of the RA regulates collective and individual labour relations, the grounds and procedure for their emergence, modification and termination, the rights and obligations of the parties, liability, as well as conditions for ensuring workers' safety and health protection. The Code concerns employees, employers and their representatives. It establishes the principles of labour legislation, the prohibition of discrimination, forced labour, violence and sexual harassment at the workplace, representation in collective relations, social partnership and the system of collective agreements. It also regulates collective labour disputes and strikes, the conclusion of employment contracts, their types and the digital system for concluding employment contracts."
+ },
+ "key_articles": [
+  {
+   "article": "1",
+   "why": {
+    "hy": "Օրենսգրքով կարգավորվող հարաբերությունների շրջանակը",
+    "ru": "Круг отношений, регулируемых Кодексом",
+    "en": "Scope of relations regulated by the Code"
+   }
+  },
+  {
+   "article": "3.1",
+   "why": {
+    "hy": "Խտրականության արգելումը և դրա սահմանումը",
+    "ru": "Запрет дискриминации и её определение",
+    "en": "Prohibition and definition of discrimination"
+   }
+  },
+  {
+   "article": "3.3",
+   "why": {
+    "hy": "Բռնության և սեռական ոտնձգության արգելքը աշխատավայրում",
+    "ru": "Запрет насилия и сексуальных домогательств на рабочем месте",
+    "en": "Prohibition of violence and sexual harassment at the workplace"
+   }
+  },
+  {
+   "article": "5",
+   "why": {
+    "hy": "Գործատուի ներքին և անհատական իրավական ակտերի կարգը",
+    "ru": "Порядок внутренних и индивидуальных правовых актов работодателя",
+    "en": "Rules on employer's internal and individual legal acts"
+   }
+  },
+  {
+   "article": "15",
+   "why": {
+    "hy": "Քաղաքացիների աշխատանքային իրավունակությունը և գործունակությունը",
+    "ru": "Трудовая правоспособность и дееспособность граждан",
+    "en": "Labour legal capacity and capacity of citizens"
+   }
+  },
+  {
+   "article": "83",
+   "why": {
+    "hy": "Աշխատանքային պայմանագրի հասկացությունը",
+    "ru": "Понятие трудового договора",
+    "en": "Concept of the employment contract"
+   }
+  },
+  {
+   "article": "84",
+   "why": {
+    "hy": "Աշխատանքային պայմանագրի բովանդակությունը",
+    "ru": "Содержание трудового договора",
+    "en": "Content of the employment contract"
+   }
+  },
+  {
+   "article": "102.1",
+   "why": {
+    "hy": "Աշխատանքային պայմանագրերի կնքման թվային համակարգը",
+    "ru": "Цифровая система заключения трудовых договоров",
+    "en": "Digital system for concluding employment contracts"
+   }
+  }
+ ]
+}

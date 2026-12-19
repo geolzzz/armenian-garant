@@ -1,0 +1,78 @@
+{
+ "act_id": 209982,
+ "model": "z-ai/glm-5.3-flash",
+ "generated_at": "2026-12-03T22:51:36Z",
+ "source_fetched_at": "2026-12-03T14:36:11Z",
+ "status": "auto_verified",
+ "summary": {
+  "hy": "Օրենքը սահմանում է ՀՀ-ում արժութային գործարքների կնքման կարգն ու պայմանները, արժութային արժեքների տնօրինման, տիրապետման և օգտագործման դեպքերը, ինչպես նաև արժութային կարգավորման ու վերահսկողության հետ կապված հարաբերությունները: Այն վերաբերում է ռեզիդենտներին և ոչ ռեզիդենտներին, որոնք արժութային գործարքներ են իրականացնում ՀՀ-ում: Օրենքը տարանջատում է ընթացիկ արժութային գործարքները, որոնց նկատմամբ սահմանափակումներ չեն կարող կիրառվել, և կապիտալի շարժի ու ֆինանսական արժութային գործարքները, որոնց կարգն ու պայմանները կարող է սահմանել Կենտրոնական բանկը: Կարգավորվում են նաև ՀՀ դրամով և արտարժույթով գործարքների իրականացումը, փոխանակման կետերի գործունեությունը, արժութային վերահսկողությունը և խախտումների համար պատասխանատվությունը:",
+  "ru": "Закон определяет порядок и условия заключения валютных сделок в РА, случаи, порядок и условия распоряжения, владения и использования валютных ценностей, а также регулирует иные отношения, связанные с валютным регулированием и контролем в РА. Он касается резидентов и нерезидентов, осуществляющих валютные сделки в РА. Закон разграничивает текущие валютные операции, к которым не могут применяться ограничения, и операции движения капитала и финансовые валютные операции, порядок и условия которых вправе устанавливать Центральный банк. Также регулируются осуществление сделок в драмах РА и в иностранной валюте, деятельность обменных пунктов, валютный контроль и ответственность за нарушения.",
+  "en": "The law establishes the procedure and conditions for concluding foreign exchange transactions in the RA, the cases, procedure and conditions for disposing of, possessing and using currency values, and also regulates other relations related to currency regulation and control in the RA. It applies to residents and non-residents carrying out foreign exchange transactions in the RA. The law distinguishes current foreign exchange transactions, to which no restrictions may be applied, from capital movement and financial foreign exchange transactions, whose procedure and conditions may be set by the Central Bank. It also regulates transactions in the RA currency and in foreign currency, the activities of exchange points, currency control and liability for violations."
+ },
+ "key_articles": [
+  {
+   "article": "1",
+   "why": {
+    "hy": "Օրենքի կարգավորման առարկան",
+    "ru": "Предмет регулирования закона",
+    "en": "Subject matter of the law"
+   }
+  },
+  {
+   "article": "3",
+   "why": {
+    "hy": "Հիմնական հասկացությունների սահմանումները",
+    "ru": "Определения основных понятий",
+    "en": "Definitions of key concepts"
+   }
+  },
+  {
+   "article": "4",
+   "why": {
+    "hy": "Ընթացիկ, կապիտալի շարժի և ֆինանսական արժութային գործարքների իրականացման կարգը",
+    "ru": "Порядок осуществления текущих, капитальных и финансовых валютных операций",
+    "en": "Procedure for current, capital movement and financial foreign exchange transactions"
+   }
+  },
+  {
+   "article": "5",
+   "why": {
+    "hy": "Արժութային արժեքների ներմուծման և արտահանման ու հայտարարագրման կարգը",
+    "ru": "Порядок ввоза, вывоза и декларирования валютных ценностей",
+    "en": "Rules on import, export and declaration of currency values"
+   }
+  },
+  {
+   "article": "6",
+   "why": {
+    "hy": "ՀՀ դրամով գնանշումների և վճարումների պարտադիրությունն ու բացառությունները",
+    "ru": "Обязательность цен и платежей в драмах РА и исключения",
+    "en": "Mandatory pricing and payments in RA currency and exceptions"
+   }
+  },
+  {
+   "article": "7",
+   "why": {
+    "hy": "Արտարժույթով գործարքների իրականացման դեպքերը ՀՀ-ում",
+    "ru": "Случаи осуществления сделок в иностранной валюте в РА",
+    "en": "Cases of transactions in foreign currency in the RA"
+   }
+  },
+  {
+   "article": "7.1",
+   "why": {
+    "hy": "Փոխանակման կետերի գործունեության կարգավորումը",
+    "ru": "Регулирование деятельности обменных пунктов",
+    "en": "Regulation of exchange point activities"
+   }
+  },
+  {
+   "article": "10",
+   "why": {
+    "hy": "Պատասխանատվությունը օրենքի խախտումների համար",
+    "ru": "Ответственность за нарушения закона",
+    "en": "Liability for violations of the law"
+   }
+  }
+ ]
+}

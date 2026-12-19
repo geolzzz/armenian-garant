@@ -1,0 +1,1097 @@
+{
+ "generated_at": "2026-12-04T23:52:10+00:00",
+ "generated_by": "nvidia/nemotron-3-ultra-550b-a55b",
+ "questions": 309,
+ "spheres": [
+  {
+   "id": "labour",
+   "title": {
+    "hy": "Աշխատանքային հարաբերություններ",
+    "ru": "Трудовые отношения",
+    "en": "Employment"
+   },
+   "children": [
+    {
+     "id": "employment-contract",
+     "title": {
+      "hy": "Աշխատանքային պայմանագիր՝ կնքում և տեսակներ",
+      "ru": "Трудовой договор: заключение и виды",
+      "en": "Employment contract: conclusion and types"
+     },
+     "questions": [
+      "what-must-an-employment-contract-contain-and-how-is-it-concl",
+      "how-is-an-electronic-employment-contract-concluded",
+      "when-can-a-fixed-term-employment-contract-be-concluded",
+      "how-to-conclude-an-employment-contract-with-a-director-or-an",
+      "what-is-the-difference-between-an-employment-contract-and-a",
+      "can-an-employment-contract-be-concluded-with-a-minor-and-wha",
+      "under-what-conditions-can-one-work-part-time-secondary-emplo",
+      "what-is-an-internship-work-practice-contract-and-who-can-con",
+      "what-contract-governs-the-work-of-a-sole-proprietor-s-direct"
+     ]
+    },
+    {
+     "id": "termination",
+     "title": {
+      "hy": "Աշխատանքային պայմանագրի լուծում",
+      "ru": "Прекращение трудового договора",
+      "en": "Termination of Employment Contract"
+     },
+     "questions": [
+      "on-what-grounds-and-how-can-an-employer-dismiss-an-employee",
+      "what-notice-period-must-i-give-my-employer-to-resign-in-arme",
+      "what-is-severance-pay-and-how-is-it-calculated-upon-dismissa",
+      "who-receives-the-final-settlement-if-an-employee-dies",
+      "when-can-an-employer-dismiss-an-employee-over-loss-of-trust",
+      "can-an-employment-contract-be-terminated-by-mutual-agreement"
+     ]
+    },
+    {
+     "id": "working-time-leave",
+     "title": {
+      "hy": "Աշխատաժամանակ և հանգստի ժամանակ",
+      "ru": "Рабочее время и право на отдых",
+      "en": "Working Time and Leave Entitlements"
+     },
+     "questions": [
+      "how-many-days-of-annual-leave-does-an-employee-get-and-how-i",
+      "how-long-is-maternity-leave-in-armenia",
+      "how-is-annual-leave-pay-calculated",
+      "how-is-overtime-paid-and-when-does-work-count-as-overtime",
+      "when-can-an-employee-take-unpaid-leave-and-who-decides",
+      "is-there-paternity-leave-in-armenia"
+     ]
+    },
+    {
+     "id": "sick-leave",
+     "title": {
+      "hy": "Ժամանակավոր անաշխատունակություն",
+      "ru": "Временная нетрудоспособность и больничный лист",
+      "en": "Temporary Disability and Sick Leave"
+     },
+     "questions": [
+      "how-is-sick-leave-paid-in-armenia",
+      "how-do-i-get-a-sick-leave-certificate"
+     ]
+    },
+    {
+     "id": "remote-work",
+     "title": {
+      "hy": "Հեռավար աշխատանք",
+      "ru": "Удаленная работа",
+      "en": "Remote Work"
+     },
+     "questions": [
+      "can-i-work-remotely-and-what-kind-of-contract-applies-to-rem",
+      "how-is-the-switch-to-remote-work-formalised-order-documents"
+     ]
+    },
+    {
+     "id": "employee-documentation",
+     "title": {
+      "hy": "Աշխատանքային փաստաթղթեր և հաշվառում",
+      "ru": "Трудовые документы и регистрация",
+      "en": "Employee Documentation and Registration"
+     },
+     "questions": [
+      "how-is-the-work-record-book-filled-in-and-how-do-i-get-an-ex",
+      "how-does-an-employer-register-a-new-employee",
+      "what-documents-does-the-employer-keep-in-the-employee-s-pers"
+     ]
+    },
+    {
+     "id": "wages-guarantees",
+     "title": {
+      "hy": "Աշխատավարձ և երաշխիքներ",
+      "ru": "Заработная плата и социальные гарантии",
+      "en": "Wages and Social Guarantees"
+     },
+     "questions": [
+      "what-is-the-minimum-wage-in-armenia",
+      "is-an-employer-obliged-to-insure-the-employee",
+      "what-happens-to-wages-when-the-employer-goes-bankrupt"
+     ]
+    },
+    {
+     "id": "disputes-liability",
+     "title": {
+      "hy": "Աշխատանքային վեճեր, պատասխանատվություն և կարգապահություն",
+      "ru": "Трудовые споры, ответственность и дисциплина",
+      "en": "Labor Disputes, Liability and Discipline"
+     },
+     "questions": [
+      "how-are-labour-disputes-handled-in-court",
+      "what-is-the-fine-for-employing-an-unregistered-worker",
+      "when-is-an-employee-fully-materially-liable",
+      "what-disciplinary-penalties-can-an-employer-apply-and-how"
+     ]
+    },
+    {
+     "id": "collective-pension",
+     "title": {
+      "hy": "Կոլեկտիվ պայմանագրեր և կենսաթոշակային տարիք",
+      "ru": "Коллективные договоры и пенсионный возраст",
+      "en": "Collective agreements and retirement age"
+     },
+     "questions": [
+      "what-is-a-collective-labour-agreement-and-who-concludes-it",
+      "at-what-age-does-an-employee-reach-retirement-age-and-can-th"
+     ]
+    },
+    {
+     "id": "general-provisions",
+     "title": {
+      "hy": "Ընդհանուր դրույթներ և Աշխատանքային օրենսգիրք",
+      "ru": "Общие положения и Трудовой кодекс",
+      "en": "General Provisions and Labor Code"
+     },
+     "questions": [
+      "where-can-i-find-the-labour-code-of-armenia-in-russian-and-w",
+      "what-are-an-employee-s-rights-and-duties"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "foreigners",
+   "title": {
+    "hy": "Օտարերկրացիներ. կացություն, աշխատանք, քաղաքացիություն",
+    "ru": "Иностранцы: ВНЖ, работа, гражданство",
+    "en": "Foreigners: residence, work, citizenship"
+   },
+   "children": [
+    {
+     "id": "temporary-residence-permit",
+     "title": {
+      "hy": "Ժամանակավոր կացության կարգավիճակ",
+      "ru": "Временный вид на жительство",
+      "en": "Temporary Residence Permit"
+     },
+     "questions": [
+      "how-can-i-get-a-temporary-residence-permit-in-armenia-and-wh",
+      "what-documents-are-needed-to-obtain-a-residence-permit-in-ar",
+      "how-much-does-a-residence-permit-in-armenia-cost",
+      "how-long-is-a-residence-permit-valid-in-armenia-and-how-long",
+      "can-i-apply-for-residence-status-online-and-track-the-applic",
+      "how-to-book-an-appointment-to-submit-a-residence-permit-appl",
+      "how-do-i-renew-a-residence-permit-in-armenia",
+      "can-i-get-a-residence-permit-in-armenia-without-a-foreign-pa",
+      "what-rights-does-a-residence-permit-in-armenia-give",
+      "what-can-i-do-if-my-residence-status-application-is-rejected",
+      "can-i-get-a-residence-permit-in-armenia-based-on-registered",
+      "can-i-get-a-residence-permit-in-armenia-based-on-work"
+     ]
+    },
+    {
+     "id": "permanent-special-residence-permit",
+     "title": {
+      "hy": "Մշտական և հատուկ կացության կարգավիճակ",
+      "ru": "Постоянный и специальный виды на жительство",
+      "en": "Permanent and Special Residence Permits"
+     },
+     "questions": [
+      "what-is-a-permanent-residence-permit-in-armenia-and-how-to-g",
+      "what-is-the-difference-between-temporary-permanent-and-speci",
+      "can-i-get-residence-status-in-armenia-through-investment",
+      "can-i-get-a-residence-permit-in-armenia-by-buying-real-estat"
+     ]
+    },
+    {
+     "id": "work-permit-business-immigration",
+     "title": {
+      "hy": "Աշխատանքի թույլտվություն և բիզնես-իմմիգրացիա",
+      "ru": "Разрешение на работу и бизнес-иммиграция",
+      "en": "Work Permit and Business Immigration"
+     },
+     "questions": [
+      "how-do-i-get-a-work-permit-in-armenia",
+      "do-russian-citizens-need-a-work-permit-in-armenia",
+      "can-i-get-a-residence-permit-in-armenia-by-registering-as-a"
+     ]
+    },
+    {
+     "id": "citizenship-acquisition",
+     "title": {
+      "hy": "Քաղաքացիության ձեռքբերում",
+      "ru": "Приобретение гражданства",
+      "en": "Citizenship Acquisition"
+     },
+     "questions": [
+      "how-to-get-armenian-citizenship-by-naturalization-and-how-ma",
+      "what-documents-are-needed-to-apply-for-armenian-citizenship",
+      "can-i-get-armenian-citizenship-by-origin-or-by-birth",
+      "can-i-get-armenian-citizenship-through-marriage",
+      "how-can-i-apply-for-armenian-citizenship-online",
+      "what-is-the-fee-and-processing-time-for-an-armenian-citizens",
+      "is-armenian-citizenship-available-through-investment"
+     ]
+    },
+    {
+     "id": "visa-entry-registration",
+     "title": {
+      "hy": "Վիզա, մուտք և գրանցում",
+      "ru": "Виза, въезд и регистрация",
+      "en": "Visa, Entry and Registration"
+     },
+     "questions": [
+      "how-do-i-register-my-residence-at-an-apartment-address-in-th",
+      "how-long-can-i-stay-in-armenia-without-a-visa",
+      "how-do-i-get-a-visa-to-visit-armenia",
+      "how-does-a-foreigner-register-at-their-place-of-residence-in"
+     ]
+    },
+    {
+     "id": "property-investment-immigration",
+     "title": {
+      "hy": "Անշարժ գույք և ներդրումային իմմիգրացիա",
+      "ru": "Недвижимость и инвестиционная иммиграция",
+      "en": "Property and Investment Immigration"
+     },
+     "questions": [
+      "can-a-foreigner-buy-an-apartment-in-armenia-without-citizens"
+     ]
+    },
+    {
+     "id": "rights-status-social",
+     "title": {
+      "hy": "Իրավունքներ, կարգավիճակ և սոցիալական հարցեր",
+      "ru": "Права, статус и социальные вопросы",
+      "en": "Rights, Status and Social Matters"
+     },
+     "questions": [
+      "how-do-i-get-a-social-card-in-armenia-and-what-is-it-for",
+      "how-can-foreigners-marry-in-armenia",
+      "what-rights-do-armenian-citizenship-and-residence-status-giv"
+     ]
+    },
+    {
+     "id": "digital-procedures-legislative-changes",
+     "title": {
+      "hy": "Թվային ընթացակարգեր և օրենսդրական փոփոխություններ",
+      "ru": "Цифровые процедуры и законодательные изменения",
+      "en": "Digital Procedures and Legislative Changes"
+     },
+     "questions": [
+      "what-changes-were-made-to-the-law-on-foreigners-and-how-do-t"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "company",
+   "title": {
+    "hy": "Ընկերություններ և անհատ ձեռնարկատերեր",
+    "ru": "Компании и ИП",
+    "en": "Companies and sole entrepreneurs"
+   },
+   "children": [
+    {
+     "id": "registration-companies-ip",
+     "title": {
+      "hy": "Ընկերությունների և անհատ ձեռնարկատերերի գրանցում",
+      "ru": "Регистрация компаний и ИП",
+      "en": "Registration of Companies and Individual Entrepreneurs"
+     },
+     "questions": [
+      "what-documents-are-needed-and-what-is-the-procedure-for-regi",
+      "can-i-register-as-a-sole-proprietor-in-armenia-online-and-re",
+      "how-much-does-state-registration-of-a-sole-proprietorship-or",
+      "can-a-foreigner-register-as-a-sole-proprietor-in-armenia-and",
+      "can-a-foreigner-including-a-russian-citizen-found-an-llc-in",
+      "how-to-choose-the-name-of-a-sole-proprietorship-or-llc-inclu",
+      "how-do-i-get-the-sole-proprietor-registration-certificate-an",
+      "what-types-of-activity-can-be-specified-when-registering-a-s"
+     ]
+    },
+    {
+     "id": "legal-forms-capital",
+     "title": {
+      "hy": "Կազմակերպաիրավական ձևեր և կապիտալ",
+      "ru": "Правовые формы и капитал",
+      "en": "Legal Forms and Capital"
+     },
+     "questions": [
+      "what-is-a-sole-proprietor-and-how-does-it-differ-from-an-llc",
+      "which-law-regulates-llcs-in-armenia",
+      "what-is-the-llc-charter-capital-and-what-are-the-requirement",
+      "what-changed-in-the-rules-on-payment-for-shares-of-a-joint-s",
+      "how-many-participants-can-an-llc-have"
+     ]
+    },
+    {
+     "id": "corporate-governance",
+     "title": {
+      "hy": "Կորպորատիվ կառավարում և ներքին փաստաթղթեր",
+      "ru": "Корпоративное управление и внутренние документы",
+      "en": "Corporate Governance and Internal Documents"
+     },
+     "questions": [
+      "how-do-i-change-the-founder-of-an-llc-and-what-decision-is-r",
+      "what-are-the-requirements-for-an-llc-charter-and-where-to-fi",
+      "how-is-a-change-of-the-sole-proprietor-s-director-carried-ou",
+      "what-decisions-does-the-sole-participant-of-an-llc-make-and",
+      "what-is-a-power-of-attorney-for-an-llc-director-and-when-is",
+      "what-is-a-major-transaction-of-an-llc-and-what-approval-is-r"
+     ]
+    },
+    {
+     "id": "operations-compliance",
+     "title": {
+      "hy": "Գործունեություն, համապատասխանություն և բանկային սպասարկում",
+      "ru": "Деятельность, соответствие и банковское обслуживание",
+      "en": "Operations, Compliance and Banking"
+     },
+     "questions": [
+      "what-fees-does-an-llc-pay-at-registration-and-during-operati",
+      "can-an-llc-or-sole-proprietor-take-a-loan-and-on-what-terms",
+      "what-does-llc-accounting-involve-and-what-reports-must-be-fi",
+      "how-to-open-a-bank-account-for-a-sole-proprietorship-in-arme",
+      "what-insurance-is-mandatory-for-a-sole-proprietor"
+     ]
+    },
+    {
+     "id": "registry-modifications-liquidation",
+     "title": {
+      "hy": "Ռեգիստր, փոփոխություններ և լուծարում",
+      "ru": "Реестр, изменения и ликвидация",
+      "en": "Registry, Modifications and Liquidation"
+     },
+     "questions": [
+      "how-to-check-company-or-sole-proprietor-data-in-the-state-re",
+      "how-to-close-a-sole-proprietorship-in-armenia-and-can-it-be",
+      "how-do-i-suspend-a-sole-proprietorship-and-what-does-it-mean",
+      "how-do-i-liquidate-an-llc-and-what-is-the-procedure"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tax",
+   "title": {
+    "hy": "Հարկեր",
+    "ru": "Налоги",
+    "en": "Taxes"
+   },
+   "children": [
+    {
+     "id": "individual-entrepreneur-tax-regimes",
+     "title": {
+      "hy": "Անհատ ձեռնարկատերերի հարկման համակարգեր",
+      "ru": "Налоговые режимы ИП",
+      "en": "Individual Entrepreneur Tax Regimes"
+     },
+     "questions": [
+      "what-taxes-does-a-sole-proprietor-pay-in-armenia-and-which-r",
+      "how-is-turnover-tax-calculated",
+      "can-a-sole-proprietor-use-the-turnover-tax-simplified-regime",
+      "what-changes-are-coming-to-the-turnover-tax-in-2025-2026",
+      "what-is-microbusiness-status-and-what-tax-exemptions-does-it"
+     ]
+    },
+    {
+     "id": "corporate-profit-tax-dividends",
+     "title": {
+      "hy": "Շահութահարկ և շահաբաժիններ",
+      "ru": "Налог на прибыль организаций и дивиденды",
+      "en": "Corporate Profit Tax & Dividends"
+     },
+     "questions": [
+      "what-taxes-does-an-llc-pay-profit-tax-vat-turnover-tax",
+      "what-is-the-corporate-income-tax-rate-in-armenia",
+      "how-to-calculate-profit-tax-and-advance-payments-which-form",
+      "how-does-an-llc-pay-dividends-and-what-tax-is-withheld"
+     ]
+    },
+    {
+     "id": "value-added-tax",
+     "title": {
+      "hy": "Ավելացված արժեքի հարկ (ԱԱՀ)",
+      "ru": "Налог на добавленную стоимость (НДС)",
+      "en": "Value Added Tax (VAT)"
+     },
+     "questions": [
+      "what-is-the-vat-rate-in-armenia",
+      "how-to-check-a-partner-s-vat-number-in-armenia",
+      "how-can-i-get-a-vat-refund-in-armenia-including-import-vat",
+      "from-what-turnover-threshold-must-one-register-for-vat-in-ar",
+      "how-is-vat-calculated-how-to-compute-vat-on-an-amount",
+      "which-transactions-and-goods-are-vat-exempt",
+      "what-changed-in-the-vat-taxable-base-rules-and-the-rules-on",
+      "what-changed-in-the-rules-for-determining-the-place-and-time",
+      "what-is-the-import-and-export-customs-tax-declaration",
+      "how-does-the-0-vat-rate-apply-to-exports"
+     ]
+    },
+    {
+     "id": "personal-income-tax",
+     "title": {
+      "hy": "Եկամտային հարկ",
+      "ru": "Подоходный налог",
+      "en": "Personal Income Tax"
+     },
+     "questions": [
+      "what-is-the-personal-income-tax-rate-and-how-is-salary-tax-c",
+      "how-can-i-get-an-income-tax-refund-and-what-application-is-n",
+      "how-to-reclaim-income-tax-when-buying-an-apartment-or-paying",
+      "who-must-file-an-income-declaration-and-in-which-cases",
+      "what-is-the-liability-for-failing-to-submit-an-income-declar",
+      "what-tax-must-be-paid-on-rental-income-from-real-estate-and",
+      "is-foreign-source-income-taxed-in-armenia"
+     ]
+    },
+    {
+     "id": "property-tax-real-estate-acquisition",
+     "title": {
+      "hy": "Գույքահարկ և անշարժ գույքի ձեռքբերում",
+      "ru": "Налог на имущество и приобретение недвижимости",
+      "en": "Property Tax & Real Estate Acquisition"
+     },
+     "questions": [
+      "how-is-property-tax-calculated-and-when-is-it-due",
+      "what-taxes-and-fees-apply-when-buying-real-estate",
+      "what-property-tax-applies-to-electric-cars",
+      "what-happens-if-i-don-t-pay-property-tax-and-how-do-i-pay-of"
+     ]
+    },
+    {
+     "id": "tax-administration-compliance-residency",
+     "title": {
+      "hy": "Հարկային վարչարարություն և ռեզիդենտություն",
+      "ru": "Налоговое администрирование, соблюдение и резидентность",
+      "en": "Tax Administration, Compliance & Residency"
+     },
+     "questions": [
+      "which-tax-declaration-must-i-file-and-by-what-deadline",
+      "what-penalty-applies-to-unpaid-or-late-paid-taxes",
+      "who-is-a-tax-resident-of-armenia-and-how-to-get-a-residency",
+      "what-happens-if-i-have-tax-debt-owed-to-the-state-budget",
+      "what-changed-in-the-rules-on-public-disclosure-of-financial"
+     ]
+    },
+    {
+     "id": "customs-state-duties",
+     "title": {
+      "hy": "Մաքսատուրքեր և պետական տուրքեր",
+      "ru": "Таможенные и государственные пошлины",
+      "en": "Customs and state duties"
+     },
+     "questions": [
+      "how-do-i-clear-customs-when-importing-a-car-into-armenia",
+      "is-a-stamp-fee-payable-in-connection-with-an-employee",
+      "what-changed-in-the-state-duty-rates-for-issuing-licenses-an"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "property",
+   "title": {
+    "hy": "Անշարժ գույք և վարձակալություն",
+    "ru": "Недвижимость и аренда",
+    "en": "Real estate and lease"
+   },
+   "children": [
+    {
+     "id": "lease-housing",
+     "title": {
+      "hy": "Բնակարանի վարձակալություն",
+      "ru": "Аренда жилья",
+      "en": "Lease of Housing"
+     },
+     "questions": [
+      "how-do-i-draft-an-apartment-lease-agreement-and-what-should",
+      "what-is-a-rental-deposit-and-can-the-landlord-keep-it",
+      "is-it-mandatory-to-register-a-lease-agreement-with-the-cadas"
+     ]
+    },
+    {
+     "id": "purchase-sale",
+     "title": {
+      "hy": "Անշարժ գույքի առուվաճառք",
+      "ru": "Купля-продажа недвижимости",
+      "en": "Purchase and Sale of Real Estate"
+     },
+     "questions": [
+      "what-documents-are-needed-to-conclude-an-apartment-sale-cont",
+      "can-i-buy-an-apartment-in-instalments-and-what-does-the-law",
+      "how-do-i-check-encumbrances-and-restrictions-on-an-apartment"
+     ]
+    },
+    {
+     "id": "other-acquisition",
+     "title": {
+      "hy": "Ձեռքբերման այլ հիմքեր",
+      "ru": "Другие основания приобретения",
+      "en": "Other Modes of Acquisition"
+     },
+     "questions": [
+      "how-do-i-draft-a-real-estate-gift-agreement",
+      "how-is-real-estate-an-apartment-inherited",
+      "can-a-foreigner-buy-land-in-armenia-including-agricultural-l"
+     ]
+    },
+    {
+     "id": "registration-cadastre",
+     "title": {
+      "hy": "Պետական գրանցում և կադաստր",
+      "ru": "Государственная регистрация и кадастр",
+      "en": "State Registration and Cadastre"
+     },
+     "questions": [
+      "how-do-i-register-ownership-rights-to-real-estate-in-the-sta",
+      "how-do-i-contact-the-cadastre-committee-and-where-is-it-loca",
+      "how-do-i-use-the-cadastral-map-and-check-land-plot-data",
+      "what-changes-were-made-to-the-state-registration-procedure-f",
+      "what-changed-in-the-state-registration-rules-for-rights-to-b",
+      "how-is-the-zonal-cadastral-value-of-property-determined",
+      "how-do-i-get-a-cadastral-measurement-of-a-property"
+     ]
+    },
+    {
+     "id": "multi-apartment-regulation",
+     "title": {
+      "hy": "Բազմաբնակարան շենքերի կառավարում և հարակից ծառայություններ",
+      "ru": "Регулирование многоквартирных домов и смежных услуг",
+      "en": "Regulation of Multi-Apartment Buildings and Related Services"
+     },
+     "questions": [
+      "what-are-the-developer-s-obligations-in-the-field-of-managem",
+      "what-changed-in-the-rules-on-extending-foreclosure-to-a-pled",
+      "what-changed-in-the-rules-on-providing-realtor-services-and",
+      "what-changed-in-the-regulation-of-common-property-of-apartme"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "family",
+   "title": {
+    "hy": "Ընտանիք և ժառանգություն",
+    "ru": "Семья и наследство",
+    "en": "Family and inheritance"
+   },
+   "children": [
+    {
+     "id": "marriage-registration",
+     "title": {
+      "hy": "Ամուսնության գրանցում",
+      "ru": "Регистрация брака",
+      "en": "Marriage Registration"
+     },
+     "questions": [
+      "how-is-a-marriage-registered-and-what-application-is-needed",
+      "can-marriage-registration-be-done-online",
+      "what-is-the-fee-for-marriage-registration",
+      "what-is-a-marriage-contract-and-how-is-it-concluded"
+     ]
+    },
+    {
+     "id": "divorce-alimony",
+     "title": {
+      "hy": "Ամուսնալուծություն և ալիմենտ",
+      "ru": "Развод и алименты",
+      "en": "Divorce and Alimony"
+     },
+     "questions": [
+      "how-do-i-get-a-divorce-in-armenia-through-court-or-through-t",
+      "who-is-entitled-to-alimony-in-armenia-and-in-what-amount",
+      "how-is-the-spouses-property-divided-upon-divorce",
+      "how-long-does-a-divorce-take-in-armenia",
+      "how-much-does-a-divorce-cost-what-is-the-state-fee",
+      "what-application-and-documents-are-needed-for-a-divorce",
+      "how-are-joint-debts-of-spouses-divided-upon-divorce",
+      "who-gets-custody-of-the-children-in-a-divorce",
+      "what-happens-if-alimony-is-not-paid"
+     ]
+    },
+    {
+     "id": "children-guardianship",
+     "title": {
+      "hy": "Երեխաներ և խնամակալություն",
+      "ru": "Дети и опека",
+      "en": "Children and Guardianship"
+     },
+     "questions": [
+      "how-is-guardianship-over-children-established",
+      "what-changed-in-the-family-code-regarding-marriage-and-child",
+      "how-is-guardianship-established-over-disabled-persons-or-per"
+     ]
+    },
+    {
+     "id": "inheritance-by-will",
+     "title": {
+      "hy": "Ժառանգություն ըստ կտակի",
+      "ru": "Наследование по завещанию",
+      "en": "Inheritance by Will"
+     },
+     "questions": [
+      "how-is-a-will-made-and-what-form-is-required",
+      "what-does-inheritance-by-will-mean-and-how-is-it-distributed",
+      "when-is-a-will-opened-and-within-what-deadline",
+      "what-is-inheritance-by-right-of-representation",
+      "what-is-the-compulsory-share-of-inheritance-and-who-is-entit"
+     ]
+    },
+    {
+     "id": "inheritance-by-law",
+     "title": {
+      "hy": "Ժառանգություն ըստ օրենքի",
+      "ru": "Наследование по закону",
+      "en": "Inheritance by Law"
+     },
+     "questions": [
+      "how-is-an-inheritance-accepted-and-within-what-deadline",
+      "how-is-the-certificate-of-inheritance-rights-issued",
+      "how-to-accept-an-inheritance-in-armenia-from-abroad-notary-c",
+      "what-documents-are-needed-to-accept-an-inheritance",
+      "how-do-i-renounce-an-inheritance-and-what-application-is-nee",
+      "how-do-i-inherit-a-house-and-re-register-it-in-my-name",
+      "who-inherits-by-law-if-there-is-no-will",
+      "can-intangible-assets-such-as-copyright-be-inherited"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "consumer",
+   "title": {
+    "hy": "Սպառողների իրավունքներ",
+    "ru": "Права потребителей",
+    "en": "Consumer rights"
+   },
+   "children": [
+    {
+     "id": "return-of-goods",
+     "title": {
+      "hy": "Ապրանքի և գումարի վերադարձ",
+      "ru": "Возврат товара и возврат средств",
+      "en": "Return of goods and refund"
+     },
+     "questions": [
+      "can-i-return-a-purchased-item-and-get-my-money-back",
+      "how-do-i-return-a-product-bought-from-an-online-store"
+     ]
+    },
+    {
+     "id": "shared-construction-and-trade-rules",
+     "title": {
+      "hy": "Բաժնային շինարարություն և առևտրի կանոնների փոփոխություններ",
+      "ru": "Долевое строительство и изменения в правилах торговли",
+      "en": "Shared construction and changes in trade rules"
+     },
+     "questions": [
+      "what-rights-does-a-buyer-have-when-purchasing-a-new-build-ap",
+      "what-changed-in-the-liability-of-sellers-at-trade-and-public",
+      "what-changed-in-the-rules-for-organizing-trade-for-traders"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "debt",
+   "title": {
+    "hy": "Պարտքեր և հարկադիր կատարում",
+    "ru": "Долги и взыскание",
+    "en": "Debts and enforcement"
+   },
+   "children": [
+    {
+     "id": "bankruptcy",
+     "title": {
+      "hy": "Սնանկություն",
+      "ru": "Банкротство",
+      "en": "Bankruptcy"
+     },
+     "questions": [
+      "how-can-i-be-declared-bankrupt-and-what-documents-are-needed",
+      "what-changed-in-the-scope-of-the-bankruptcy-law-for-debtors",
+      "what-is-deliberate-bankruptcy-and-what-liability-does-it-car",
+      "can-the-bankruptcy-procedure-be-conducted-electronically",
+      "what-happens-after-the-bankruptcy-procedure-are-debts-discha"
+     ]
+    },
+    {
+     "id": "enforcement-proceedings",
+     "title": {
+      "hy": "Հարկադիր կատարում",
+      "ru": "Принудительное исполнение",
+      "en": "Enforcement Proceedings"
+     },
+     "questions": [
+      "how-does-the-compulsory-enforcement-service-work-and-what-ar",
+      "how-can-i-recover-receivables-from-a-debtor",
+      "how-to-lift-the-seizure-of-a-bank-account-after-paying-the-d",
+      "what-portion-of-wages-can-be-garnished-when-a-salary-account",
+      "when-does-the-compulsory-enforcement-service-sell-property-a"
+     ]
+    },
+    {
+     "id": "specific-debts",
+     "title": {
+      "hy": "Պարտքերի առանձին տեսակներ",
+      "ru": "Конкретные виды долгов",
+      "en": "Specific Debt Types"
+     },
+     "questions": [
+      "what-are-my-rights-regarding-a-payday-loan-vivus-debt-and-wh",
+      "what-is-doubtful-bad-receivables-debt-and-how-is-it-recognis",
+      "what-is-accounts-payable-debt-and-what-are-the-consequences",
+      "how-can-i-pay-off-a-gas-debt-and-what-happens-if-i-don-t-pay",
+      "how-are-condominium-debts-distributed-among-residents-and-wh",
+      "what-happens-with-an-electricity-debt-and-can-the-power-be-c",
+      "what-is-a-debt-secured-by-property-pledge-and-how-is-it-regu"
+     ]
+    },
+    {
+     "id": "credit-relations",
+     "title": {
+      "hy": "Վարկային հարաբերություններ",
+      "ru": "Кредитные отношения",
+      "en": "Credit Relations"
+     },
+     "questions": [
+      "how-to-invoke-the-expiry-of-the-limitation-period-and-what-m",
+      "how-can-i-take-a-loan-from-a-lender-and-what-terms-apply-to",
+      "what-is-offsetting-of-debt-and-claim-and-how-is-it-done",
+      "which-claims-are-not-subject-to-the-limitation-period",
+      "what-is-a-contractual-penalty-and-how-is-it-calculated"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "traffic",
+   "title": {
+    "hy": "Ճանապարհային երթևեկություն և ապահովագրություն",
+    "ru": "Дороги, ДТП и страхование",
+    "en": "Road traffic and insurance"
+   },
+   "children": [
+    {
+     "id": "driver-licenses",
+     "title": {
+      "hy": "Վարորդական վկայականներ",
+      "ru": "Водительские права",
+      "en": "Driver's Licenses"
+     },
+     "questions": [
+      "how-do-i-get-a-driving-license-in-armenia",
+      "how-do-i-get-an-international-driving-permit-in-armenia",
+      "are-russian-driving-licenses-valid-in-armenia",
+      "how-do-i-register-online-for-the-driving-exam",
+      "how-do-i-renew-a-driving-license-that-has-expired",
+      "how-much-does-a-driving-license-cost-and-how-long-is-the-tra",
+      "can-i-get-a-driving-license-in-armenia-without-a-residence-p",
+      "how-do-i-restore-a-lost-driving-license"
+     ]
+    },
+    {
+     "id": "osago-accidents",
+     "title": {
+      "hy": "ԱՊՊԱ և ճանապարհատրանսպորտային պատահարներ",
+      "ru": "ОСАГО и ДТП",
+      "en": "OSAGO and Traffic Accidents"
+     },
+     "questions": [
+      "what-should-i-do-after-a-car-accident-in-armenia",
+      "how-do-i-buy-mandatory-car-insurance-online-in-armenia",
+      "what-determines-the-price-of-mandatory-car-insurance-and-how",
+      "what-is-mandatory-car-insurance-osago-and-who-must-have-it",
+      "which-insurance-companies-issue-mandatory-car-insurance"
+     ]
+    },
+    {
+     "id": "vehicle-registration-fines",
+     "title": {
+      "hy": "Տրանսպորտային միջոցների հաշվառում և տուգանքներ",
+      "ru": "Регистрация транспортных средств и дорожные штрафы",
+      "en": "Vehicle Registration and Road Fines"
+     },
+     "questions": [
+      "how-and-within-what-deadline-must-a-traffic-fine-be-paid",
+      "how-is-vehicle-registration-done-in-armenia",
+      "what-is-the-fine-for-driving-without-a-license"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "data",
+   "title": {
+    "hy": "Անձնական տվյալներ",
+    "ru": "Персональные данные",
+    "en": "Personal data"
+   },
+   "children": [
+    {
+     "id": "legal-framework-supervision",
+     "title": {
+      "hy": "Իրավական հիմքեր և վերահսկողություն",
+      "ru": "Правовая основа и надзор",
+      "en": "Legal framework and supervision"
+     },
+     "questions": [
+      "what-liability-exists-for-violating-personal-data-legislatio",
+      "what-counts-as-personal-data-under-armenian-law",
+      "which-authority-supervises-data-protection-and-what-powers-d",
+      "who-must-notify-about-personal-data-processing-and-how"
+     ]
+    },
+    {
+     "id": "data-subject-rights-sensitive-data",
+     "title": {
+      "hy": "Տվյալների սուբյեկտի իրավունքներ և հատուկ կատեգորիայի տվյալներ",
+      "ru": "Права субъекта данных и чувствительные данные",
+      "en": "Data subject rights and sensitive data"
+     },
+     "questions": [
+      "what-rights-does-a-data-subject-have",
+      "is-processing-of-publicly-available-personal-data-treated-di",
+      "what-rules-govern-the-processing-of-biometric-data"
+     ]
+    },
+    {
+     "id": "controller-obligations",
+     "title": {
+      "hy": "Տվյալներ մշակողի պարտականությունները",
+      "ru": "Обязанности оператора персональных данных",
+      "en": "Data controller obligations"
+     },
+     "questions": [
+      "how-must-an-employer-protect-an-employee-s-personal-data",
+      "what-requirements-apply-to-foreign-companies-processing-pers",
+      "what-obligations-apply-to-maintaining-a-personal-data-databa"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "court",
+   "title": {
+    "hy": "Դատարան և դատավարություն",
+    "ru": "Суд и процесс",
+    "en": "Courts and procedure"
+   },
+   "children": [
+    {
+     "id": "court-structure-locations",
+     "title": {
+      "hy": "Դատարանների հասցեներ և կոնտակտներ",
+      "ru": "Расположение судов и контакты",
+      "en": "Court Locations & Contacts"
+     },
+     "questions": [
+      "where-are-the-centre-and-nor-nork-first-instance-courts-loca",
+      "which-court-handles-bankruptcy-cases-and-where-is-it-located",
+      "where-are-the-regional-courts-located-kotayk-lori-shirak-syu",
+      "where-is-the-shengavit-court-located-and-what-cases-does-it",
+      "where-is-the-court-of-appeals-located-and-how-to-contact-it",
+      "where-is-the-administrative-court-located-in-yerevan-and-how"
+     ]
+    },
+    {
+     "id": "jurisdiction-specialized-courts",
+     "title": {
+      "hy": "Ընդդատություն և մասնագիտացված դատարաններ",
+      "ru": "Подсудность и специализированные суды",
+      "en": "Jurisdiction and specialised courts"
+     },
+     "questions": [
+      "which-court-handles-my-case-how-do-i-determine-jurisdiction",
+      "what-is-the-role-of-the-court-of-cassation-and-which-decisio",
+      "what-cases-do-administrative-courts-hear-and-when-can-i-appl",
+      "what-is-the-role-of-the-anti-corruption-court-and-what-cases",
+      "which-is-the-highest-court-in-armenia",
+      "which-court-hears-economic-commercial-disputes",
+      "which-court-hears-corruption-crime-cases"
+     ]
+    },
+    {
+     "id": "constitutional-court",
+     "title": {
+      "hy": "Սահմանադրական դատարան",
+      "ru": "Конституционный суд",
+      "en": "Constitutional Court"
+     },
+     "questions": [
+      "what-is-constitutional-justice-and-can-i-personally-apply-to",
+      "where-is-the-constitutional-court-located-and-where-are-its",
+      "can-i-watch-constitutional-court-sessions-live"
+     ]
+    },
+    {
+     "id": "court-administration",
+     "title": {
+      "hy": "Դատարանների աշխատանքի կազմակերպում",
+      "ru": "Организация работы суда",
+      "en": "Court Administration"
+     },
+     "questions": [
+      "how-is-a-court-organised-office-clerks-judges",
+      "how-to-find-the-on-duty-judge-in-courts-and-what-matters-are",
+      "how-is-the-supreme-court-of-armenia-formed-and-how-does-it-o"
+     ]
+    },
+    {
+     "id": "filing-lawsuit",
+     "title": {
+      "hy": "Հայցի ներկայացում և քաղաքացիական դատավարություն",
+      "ru": "Подача иска и гражданский процесс",
+      "en": "Filing a Lawsuit"
+     },
+     "questions": [
+      "what-is-the-state-duty-for-filing-a-claim-in-court",
+      "how-do-i-file-a-lawsuit-in-court-and-what-are-the-requiremen",
+      "can-i-go-to-court-without-a-lawyer-and-what-does-the-law-req",
+      "in-which-cases-does-the-court-refuse-to-accept-a-claim",
+      "how-do-i-respond-to-a-statement-of-claim-in-court",
+      "what-is-a-motion-in-court-proceedings-and-how-do-i-file-one",
+      "how-do-i-get-clarification-or-information-about-a-case-from"
+     ]
+    },
+    {
+     "id": "appeal-cassation",
+     "title": {
+      "hy": "Վերաքննություն և վճռաբեկություն",
+      "ru": "Апелляция и кассация",
+      "en": "Appeal & Cassation"
+     },
+     "questions": [
+      "what-is-the-deadline-for-filing-an-appeal-against-a-court-de",
+      "on-what-grounds-does-the-court-of-cassation-accept-a-cassati",
+      "how-do-i-draft-an-appeal-and-what-are-the-form-requirements",
+      "how-and-where-can-i-find-decisions-of-the-court-of-cassation",
+      "how-to-appeal-a-case-to-the-court-of-cassation-and-what-dead",
+      "how-does-the-appeal-of-court-decisions-work-in-armenia",
+      "how-do-i-draft-a-cassation-appeal-and-respond-to-one",
+      "how-do-i-respond-to-an-appeal-and-is-there-a-sample-response"
+     ]
+    },
+    {
+     "id": "administrative-court",
+     "title": {
+      "hy": "Վարչական դատավարություն",
+      "ru": "Административное судопроизводство",
+      "en": "Administrative Court Procedure"
+     },
+     "questions": [
+      "what-is-the-deadline-for-appealing-an-administrative-act",
+      "how-do-i-apply-to-the-european-court-of-human-rights-regardi",
+      "how-do-i-file-a-claim-with-the-administrative-court",
+      "can-i-submit-documents-to-the-administrative-court-electroni",
+      "how-do-i-appeal-decisions-and-actions-of-the-ministry-of-jus",
+      "what-is-the-deadline-for-going-to-the-administrative-court"
+     ]
+    },
+    {
+     "id": "state-duties",
+     "title": {
+      "hy": "Պետական տուրք և դատական ծախսեր",
+      "ru": "Госпошлины и судебные издержки",
+      "en": "State duties and court costs"
+     },
+     "questions": [
+      "how-and-where-do-i-pay-the-state-duty-and-what-receipt-is-ne",
+      "what-is-the-state-duty-for-an-appeal",
+      "how-much-is-the-state-fee-for-applying-to-an-administrative",
+      "how-much-is-the-state-fee-for-initiating-a-bankruptcy-case"
+     ]
+    },
+    {
+     "id": "legislative-changes",
+     "title": {
+      "hy": "Վերջին օրենսդրական փոփոխություններ",
+      "ru": "Недавние законодательные изменения",
+      "en": "Recent Legislative Changes"
+     },
+     "questions": [
+      "what-changed-in-the-state-duty-exemptions-in-courts",
+      "what-changed-in-the-procedure-for-challenging-corruption-pre",
+      "what-changed-in-the-procedure-for-procurement-related-disput",
+      "what-changed-in-the-rules-for-initiating-proceedings-of-the",
+      "what-changes-were-made-to-the-criminal-procedure-code-of-arm"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "other",
+   "title": {
+    "hy": "Օրենսդրության վերջին փոփոխություններ և այլ հարցեր",
+    "ru": "Новое в законодательстве и другие вопросы",
+    "en": "Recent changes in legislation and other questions"
+   },
+   "children": [
+    {
+     "id": "licensing-permits-state-duties",
+     "title": {
+      "hy": "Լիցենզավորում, թույլտվություններ և պետական տուրքեր",
+      "ru": "Лицензирование, разрешения и госпошлины",
+      "en": "Licensing, permits and state duties"
+     },
+     "questions": [
+      "how-much-is-the-state-fee-for-obtaining-a-passport-or-a-lice",
+      "what-liability-is-established-for-carrying-out-professional",
+      "what-changed-in-the-list-of-licensed-types-of-activity-for-e"
+     ]
+    },
+    {
+     "id": "financial-market-regulation",
+     "title": {
+      "hy": "Ֆինանսական շուկայի կարգավորում",
+      "ru": "Регулирование финансового рынка",
+      "en": "Financial market regulation"
+     },
+     "questions": [
+      "what-restrictions-have-been-introduced-on-banks-bonus-paymen",
+      "what-changed-in-the-anti-money-laundering-law-regarding-tran",
+      "what-changed-in-the-procedure-for-reducing-an-insurance-comp"
+     ]
+    },
+    {
+     "id": "public-administration-local-government",
+     "title": {
+      "hy": "Պետական կառավարում և տեղական ինքնակառավարում",
+      "ru": "Государственное управление и местное самоуправление",
+      "en": "Public administration and local self-government"
+     },
+     "questions": [
+      "what-changed-in-the-powers-of-the-community-council-of-elder",
+      "what-changed-in-the-right-to-participate-in-procurement-and",
+      "what-changed-in-the-electoral-code-regarding-the-conduct-of",
+      "what-changed-in-the-law-on-public-service-for-civil-servants"
+     ]
+    },
+    {
+     "id": "sectoral-legislation-amendments",
+     "title": {
+      "hy": "Ոլորտային օրենսդրական փոփոխություններ",
+      "ru": "Отраслевые законодательные изменения",
+      "en": "Sectoral legislation amendments"
+     },
+     "questions": [
+      "what-changed-in-the-water-code-for-water-users",
+      "what-changes-were-made-to-the-criminal-executive-code-of-arm",
+      "what-changed-in-the-law-on-mass-media-for-media-outlets",
+      "what-changed-in-the-law-on-organization-and-conduct-of-inspe"
+     ]
+    },
+    {
+     "id": "civil-transactions-social-security",
+     "title": {
+      "hy": "Քաղաքացիաիրավական գործարքներ և սոցիալական ապահովություն",
+      "ru": "Гражданско-правовые сделки и практические вопросы соцобеспечения",
+      "en": "Civil transactions and social security practical issues"
+     },
+     "questions": [
+      "how-do-i-draft-a-car-gift-agreement",
+      "how-do-i-draft-a-vehicle-rental-agreement",
+      "can-a-sole-proprietor-receive-maternity-benefits-and-how",
+      "how-does-queue-registration-work"
+     ]
+    }
+   ]
+  }
+ ],
+ "titles_edited": "hy titles corrected by the editors (fix-review-01, B6): the model mixed scripts and words"
+}

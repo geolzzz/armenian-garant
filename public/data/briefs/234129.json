@@ -1,0 +1,78 @@
+{
+ "act_id": 234129,
+ "model": "z-ai/glm-5.3-flash",
+ "generated_at": "2026-12-04T01:37:33Z",
+ "source_fetched_at": "2026-12-03T14:35:44Z",
+ "status": "auto_verified",
+ "summary": {
+  "hy": "Օրենքը սահմանում է ՀՀ-ում լիցենզավորման ենթակա գործունեության տեսակները և կարգավորում լիցենզավորման հետ կապված հարաբերությունները։ Այն չի տարածվում արտաքին առևտրային նպատակով ապրանքների արտահանման և (կամ) ներմուծման լիցենզիաների, ընդերքի և բնական ռեսուրսների օգտագործման թույլտվությունների, ինչպես նաև լիցենզային պայմանագրերի վրա։ Օրենքը սահմանում է հիմնական հասկացությունները, լիցենզավորման սկզբունքներն ու նպատակը, լիցենզավորող մարմինների կարգավիճակը, լիցենզիա ստանալու, երկարաձգելու, վերաձևակերպելու, կասեցնելու և դադարեցնելու կարգը։ Կարգավորվում են նաև պարտադիր պահանջները, որակավորման ստուգումը, պետական տուրքը, բողոքարկումը և առանց լիցենզիայի գործունեությամբ զբաղվելու հետևանքները։ Օրենքը վերաբերում է իրավաբան և ֆիզիկական անձանց, անհատ ձեռնարկատերերին, ինչպես նաև որոշակի դեպքերում՝ օտարերկրյա իրավաբանական անձանց։",
+  "ru": "Закон определяет виды деятельности, подлежащие лицензированию в РА, и регулирует связанные с лицензированием отношения. Он не распространяется на лицензии на экспорт и (или) импорт товаров для внешнеторговых целей, разрешения на пользование недрами и природными ресурсами государственной собственности, а также лицензионные договоры в гражданско-правовых отношениях. Закон устанавливает основные понятия, принципы и цели лицензирования, статус лицензирующих органов, порядок получения, продления, переоформления, приостановления и прекращения действия лицензии. Также регулируются обязательные требования, проверка квалификации, государственная пошлина, обжалование и последствия деятельности без лицензии. Закон касается юридических и физических лиц, индивидуальных предпринимателей, а в определенных случаях — иностранных юридических лиц.",
+  "en": "The law defines the types of activity subject to licensing in the RA and regulates relations connected with licensing. It does not apply to licenses for export and/or import of goods for foreign trade purposes, permits for the use of state-owned subsoil and natural resources, or license agreements in civil-law relations. The law establishes basic concepts, principles and purposes of licensing, the status of licensing bodies, and the procedures for obtaining, extending, reissuing, suspending and terminating licenses. It also regulates mandatory requirements, qualification checks, state duty, appeals and the consequences of operating without a license. The law concerns legal entities and individuals, sole proprietors and, in certain cases, foreign legal entities."
+ },
+ "key_articles": [
+  {
+   "article": "1",
+   "why": {
+    "hy": "Օրենքի կարգավորման առարկան և բացառությունները",
+    "ru": "Предмет регулирования и исключения",
+    "en": "Subject of regulation and exclusions"
+   }
+  },
+  {
+   "article": "3",
+   "why": {
+    "hy": "Հիմնական հասկացությունների, այդ թվում խախտումների սահմանումը",
+    "ru": "Определение основных понятий, включая виды нарушений",
+    "en": "Definitions of key concepts, including types of violations"
+   }
+  },
+  {
+   "article": "7",
+   "why": {
+    "hy": "Ովքեր իրավունք ունեն զբաղվել լիցենզավորման ենթակա գործունեությամբ",
+    "ru": "Кто вправе осуществлять лицензируемую деятельность",
+    "en": "Who may engage in licensed activities"
+   }
+  },
+  {
+   "article": "12",
+   "why": {
+    "hy": "Պարտադիր պահանջները և պայմանները",
+    "ru": "Обязательные требования и условия",
+    "en": "Mandatory requirements and conditions"
+   }
+  },
+  {
+   "article": "26",
+   "why": {
+    "hy": "Լիցենզիայի տրամադրման ընթացակարգը",
+    "ru": "Порядок выдачи лицензии",
+    "en": "Procedure for issuing a license"
+   }
+  },
+  {
+   "article": "28",
+   "why": {
+    "hy": "Լիցենզիա ստանալու համար անհրաժեշտ փաստաթղթերը",
+    "ru": "Необходимые документы для получения лицензии",
+    "en": "Documents required to obtain a license"
+   }
+  },
+  {
+   "article": "34",
+   "why": {
+    "hy": "Լիցենզիայի գործողության կասեցումը",
+    "ru": "Приостановление действия лицензии",
+    "en": "Suspension of a license"
+   }
+  },
+  {
+   "article": "43",
+   "why": {
+    "hy": "Լիցենզավորման ենթակա գործունեության տեսակների ցանկը",
+    "ru": "Перечень видов деятельности, подлежащих лицензированию",
+    "en": "List of activities subject to licensing"
+   }
+  }
+ ]
+}

@@ -1,0 +1,46 @@
+{
+ "id": "who-must-file-an-income-declaration-and-in-which-cases",
+ "tree_path": [
+  "tax",
+  "personal-income-tax"
+ ],
+ "related": [
+  "what-is-the-personal-income-tax-rate-and-how-is-salary-tax-c",
+  "how-can-i-get-an-income-tax-refund-and-what-application-is-n",
+  "how-to-reclaim-income-tax-when-buying-an-apartment-or-paying"
+ ],
+ "question": {
+  "hy": "Ո՞վքեր և ո՞ր դեպքերում պետք է եկամտի հայտարարագիր ներկայացնեն",
+  "ru": "Кто и в каких случаях должен подавать декларацию о доходах?",
+  "en": "Who must file an income declaration and in which cases?"
+ },
+ "topic": "tax",
+ "score": 49,
+ "short_answer": {
+  "hy": "",
+  "ru": "",
+  "en": ""
+ },
+ "full_answer": {
+  "hy": "",
+  "ru": "",
+  "en": ""
+ },
+ "steps": [],
+ "norms": [],
+ "practice": [],
+ "caveats": [],
+ "checks": {
+  "quotes": true,
+  "footnotes": false,
+  "footnotes_partial": 0
+ },
+ "as_of": "2026-12-05",
+ "status": "needs_fix",
+ "fix_reasons": [
+  "no verified norm"
+ ],
+ "generated_by": "nvidia/nemotron-3-ultra-550b-a55b",
+ "reviewed_by": null,
+ "translation": "ai_unofficial"
+}

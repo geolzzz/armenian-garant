@@ -1,0 +1,78 @@
+{
+ "act_id": 230455,
+ "model": "z-ai/glm-5.3-flash",
+ "generated_at": "2026-12-03T22:59:49Z",
+ "source_fetched_at": "2026-12-03T14:35:10Z",
+ "status": "auto_verified",
+ "summary": {
+  "hy": "Հայաստանի Հանրապետության Հարկային օրենսգիրքը կարգավորում է ՀՀ-ում կիրառվող հարկերի և վճարների հետ կապված հարաբերությունները՝ սահմանելով հարկային համակարգի սկզբունքները, հարկերի և վճարների տեսակները, հարկ վճարողների շրջանակը, դրույքաչափերը, հաշվարկման և վճարման կարգը, ինչպես նաև հարկային արտոնությունները: Օրենսգիրքը վերաբերում է կազմակերպություններին, անհատ ձեռնարկատերերին, նոտարներին և ֆիզիկական անձանց, ինչպես նաև հարկային մարմնին: Սահմանում է հարկման ընդհանուր և հատուկ համակարգերը, հարկային պարտավորության ծագումը, կատարումը և դադարումը, հարկային հաշվարկների և հաշվարկային փաստաթղթերի կանոնները: Հատուկ մասը կարգավորում է ավելացված արժեքի հարկը և ակցիզային հարկը՝ ներառյալ ԵՏՄ անդամ պետությունների հետ առևտրի հարկման առանձնահատկությունները:",
+  "ru": "Налоговый кодекс Республики Армения регулирует отношения, связанные с налогами и сборами, применяемыми в РА, устанавливая принципы налоговой системы, виды налогов и сборов, круг налогоплательщиков, ставки, порядок исчисления и уплаты, а также налоговые льготы. Кодекс касается организаций, индивидуальных предпринимателей, нотариусов и физических лиц, а также налогового органа. Он определяет общую и специальные системы налогообложения, возникновение, исполнение и прекращение налогового обязательства, правила налоговых деклараций и расчетных документов. Особенная часть регулирует налог на добавленную стоимость и акцизный налог, включая особенности налогообложения торговли с государствами — членами ЕАЭС.",
+  "en": "The Tax Code of the Republic of Armenia regulates relations related to taxes and fees applied in the RA, establishing the principles of the tax system, types of taxes and fees, the scope of taxpayers, rates, procedures for calculation and payment, as well as tax benefits. The Code concerns organizations, sole proprietors, notaries and individuals, as well as the tax authority. It defines the general and special taxation systems, the emergence, performance and termination of tax liabilities, and the rules on tax returns and accounting documents. The special part regulates value added tax and excise tax, including taxation features of trade with EAEU member states."
+ },
+ "key_articles": [
+  {
+   "article": "1",
+   "why": {
+    "hy": "Օրենսգրքի կարգավորման առարկան և շրջանակը",
+    "ru": "Предмет и сфера регулирования Кодекса",
+    "en": "Subject and scope of the Code"
+   }
+  },
+  {
+   "article": "2",
+   "why": {
+    "hy": "Հարկային հարաբերությունների կարգավորման աղբյուրները և մեկնաբանման կանոնը",
+    "ru": "Источники регулирования налоговых отношений и правило толкования",
+    "en": "Sources regulating tax relations and interpretation rule"
+   }
+  },
+  {
+   "article": "6",
+   "why": {
+    "hy": "ՀՀ-ում կիրառվող հարկերի տեսակները",
+    "ru": "Виды налогов, применяемых в РА",
+    "en": "Types of taxes applied in the RA"
+   }
+  },
+  {
+   "article": "8",
+   "why": {
+    "hy": "Հարկման ընդհանուր և հատուկ համակարգերը",
+    "ru": "Общая и специальные системы налогообложения",
+    "en": "General and special taxation systems"
+   }
+  },
+  {
+   "article": "43",
+   "why": {
+    "hy": "Հարկային պարտավորության հասկացությունը",
+    "ru": "Понятие налогового обязательства",
+    "en": "Concept of tax liability"
+   }
+  },
+  {
+   "article": "58",
+   "why": {
+    "hy": "ԱԱՀ-ի սահմանումը",
+    "ru": "Определение НДС",
+    "en": "Definition of VAT"
+   }
+  },
+  {
+   "article": "60",
+   "why": {
+    "hy": "ԱԱՀ-ով հարկման օբյեկտը",
+    "ru": "Объект обложения НДС",
+    "en": "VAT taxable object"
+   }
+  },
+  {
+   "article": "64",
+   "why": {
+    "hy": "ԱԱՀ-ից ազատված գործարքները",
+    "ru": "Операции, освобожденные от НДС",
+    "en": "Transactions exempt from VAT"
+   }
+  }
+ ]
+}

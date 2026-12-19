@@ -1,0 +1,78 @@
+{
+ "act_id": 209934,
+ "model": "z-ai/glm-5.3-flash",
+ "generated_at": "2026-12-03T22:51:31Z",
+ "source_fetched_at": "2026-12-03T14:36:39Z",
+ "status": "auto_verified",
+ "summary": {
+  "hy": "Օրենքը կարգավորում է ՀՀ-ում էլեկտրոնային հաղորդակցության ոլորտի գործունեությունը՝ ներառյալ ցանցերի շահագործումը և ծառայությունների մատուցումը։ Այն սահմանում է իրավասու մարմնի և Կարգավորողի (Հանձնաժողովի) գործառույթներն ու իրավասությունները։ Կարգավորվում են լիցենզավորումը և ծանուցման պահանջը, ռադիոհաճախականությունների տիրույթի կառավարումը, մրցակցության երաշխիքները, սակագները, փոխկապակցումը, համընդհանուր ծառայությունները և համարագրումը։ Օրենքը նաև ամրագրում է սպառողների, օպերատորների և վերջնական օգտագործողների իրավունքները, Կարգավորողի որոշումների վերանայման և կիրարկման կարգը։",
+  "ru": "Закон регулирует деятельность в сфере электронной связи в РА, включая эксплуатацию сетей и предоставление услуг. Он определяет функции и полномочия уполномоченного органа и Регулятора (Комиссии). Регулируются лицензирование и уведомительный порядок, управление радиочастотным спектром, гарантии конкуренции, тарифы, взаимное соединение, универсальные услуги и нумерация. Закон также закрепляет права потребителей, операторов и конечных пользователей, а также порядок пересмотра и принудительного исполнения решений Регулятора.",
+  "en": "The law regulates the electronic communications sector in the RA, including network operation and service provision. It defines the functions and powers of the competent body and the Regulator (Commission). It covers licensing and the notification requirement, radio frequency spectrum management, competition safeguards, tariffs, interconnection, universal services and numbering. The law also sets out the rights of consumers, operators and end users, as well as the review and enforcement of the Regulator's decisions."
+ },
+ "key_articles": [
+  {
+   "article": "15",
+   "why": {
+    "hy": "Որոշում է, թե որ գործունեության համար է պահանջվում լիցենզիա",
+    "ru": "Определяет, для какой деятельности требуется лицензия",
+    "en": "Determines which activities require a licence"
+   }
+  },
+  {
+   "article": "10",
+   "why": {
+    "hy": "Լիցենզիայի և թույլտվությունների համար դիմելու կարգը",
+    "ru": "Порядок подачи заявки на лицензию и разрешения",
+    "en": "Procedure for applying for licences and permits"
+   }
+  },
+  {
+   "article": "5",
+   "why": {
+    "hy": "Կարգավորողի գործառույթները",
+    "ru": "Функции Регулятора",
+    "en": "Functions of the Regulator"
+   }
+  },
+  {
+   "article": "17.1",
+   "why": {
+    "hy": "Ռադիոհաճախականության օգտագործման թույլտվություններ և պարտադիր վճարներ",
+    "ru": "Разрешения на использование радиочастот и обязательные платежи",
+    "en": "Radio frequency use permits and mandatory fees"
+   }
+  },
+  {
+   "article": "22",
+   "why": {
+    "hy": "Գերիշխող դիրքի ճանաչումը մրցակցության երաշխիքների համար",
+    "ru": "Признание доминирующего положения для целей конкуренции",
+    "en": "Recognition of significant market power for competition purposes"
+   }
+  },
+  {
+   "article": "27",
+   "why": {
+    "hy": "Սակագների կարգավորումը",
+    "ru": "Регулирование тарифов",
+    "en": "Tariff regulation"
+   }
+  },
+  {
+   "article": "33",
+   "why": {
+    "hy": "Փոխկապակցում տրամադրելու պարտավորությունը",
+    "ru": "Обязанность предоставления взаимного соединения",
+    "en": "Obligation to provide interconnection"
+   }
+  },
+  {
+   "article": "63",
+   "why": {
+    "hy": "Կարգավորողի կիրառող պատասխանատվությունը",
+    "ru": "Ответственность, применяемая Регулятором",
+    "en": "Sanctions applied by the Regulator"
+   }
+  }
+ ]
+}

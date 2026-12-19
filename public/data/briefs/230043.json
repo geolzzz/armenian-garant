@@ -1,0 +1,78 @@
+{
+ "act_id": 230043,
+ "model": "z-ai/glm-5.3-flash",
+ "generated_at": "2026-12-03T22:58:56Z",
+ "source_fetched_at": "2026-12-03T14:36:29Z",
+ "status": "auto_verified",
+ "summary": {
+  "hy": "Օրենքը կարգավորում է Հայաստանի Հանրապետության պետական կենսաթոշակային ապահովությունը, որը ֆինանսավորվում է պետական բյուջեի միջոցներից: Այն սահմանում է կենսաթոշակի տեսակները՝ աշխատանքային (տարիքային, արտոնյալ, երկարամյա ծառայության, հաշմանդամության, կերակրողին կորցնելու դեպքում), զինվորական և սոցիալական կենսաթոշակները, դրանց նշանակելու պայմաններն ու չափը հաշվարկելու կարգը: Կարգավորվում են նաև աշխատանքային և զինվորական ստաժի հաշվարկը, կենսաթոշակի նշանակումն ու վճարումը, վերահաշվարկը, դադարեցումն ու վերականգնումը: Օրենքը վերաբերում է Հայաստանի Հանրապետության քաղաքացիներին, երկքաղաքացիներին, օտարերկրյա քաղաքացիներին, քաղաքացիություն չունեցող անձանց և փախստականներին: Առանձին գլուխներով սահմանվում են պետական կենսաթոշակային համակարգի տվյալների շտեմարանը, լիազոր մարմնի և միասնական սոցիալական ծառայության լիազորությունները, ինչպես նաև վեճերի լուծման կարգը:",
+  "ru": "Закон регулирует государственное пенсионное обеспечение в РА, финансируемое за счет средств государственного бюджета. Он определяет виды пенсий — трудовые (по возрасту, на льготных условиях, за выслугу лет, по инвалидности, по случаю потери кормильца), военные и социальные — а также условия их назначения и порядок исчисления размера. Также урегулированы исчисление трудового и военного стажа, назначение, выплата, перерасчет, приостановление и возобновление пенсии. Закон распространяется на граждан РА, лиц с двойным гражданством, иностранных граждан, лиц без гражданства и беженцев. Отдельные главы посвящены базе данных государственной пенсионной системы, полномочиям уполномоченного органа и Единой социальной службы, а также порядку разрешения споров, связанных с пенсией.",
+  "en": "The law regulates state pension provision in the RA, financed from the state budget. It defines the types of pensions — employment pensions (old-age, preferential, long-service, disability, survivor's), military and social pensions — as well as the conditions for their award and the procedure for calculating their amount. It also covers the calculation of employment and military service records, and the award, payment, recalculation, termination and resumption of pensions. The law applies to RA citizens, dual citizens, foreign citizens, stateless persons and refugees. Separate chapters address the database of the state pension system, the powers of the authorized body and the Unified Social Service, and the procedure for resolving pension-related disputes."
+ },
+ "key_articles": [
+  {
+   "article": "8",
+   "why": {
+    "hy": "Կենսաթոշակի տեսակների դասակարգումը",
+    "ru": "Классификация видов пенсий",
+    "en": "Classification of pension types"
+   }
+  },
+  {
+   "article": "9",
+   "why": {
+    "hy": "Տարիքային կենսաթոշակի պայմաններն ու ժամկետը",
+    "ru": "Условия и сроки пенсии по возрасту",
+    "en": "Conditions and terms of old-age pension"
+   }
+  },
+  {
+   "article": "15",
+   "why": {
+    "hy": "Աշխատանքային կենսաթոշակի չափը հաշվարկելու կարգը",
+    "ru": "Порядок исчисления размера трудовой пенсии",
+    "en": "Procedure for calculating employment pension amount"
+   }
+  },
+  {
+   "article": "29",
+   "why": {
+    "hy": "Աշխատանքային ստաժում հաշվառվող ժամանակահատվածները",
+    "ru": "Периоды, засчитываемые в трудовой стаж",
+    "en": "Periods counted toward employment record"
+   }
+  },
+  {
+   "article": "33",
+   "why": {
+    "hy": "Կենսաթոշակ նշանակելու կարգը",
+    "ru": "Порядок назначения пенсии",
+    "en": "Procedure for awarding a pension"
+   }
+  },
+  {
+   "article": "38",
+   "why": {
+    "hy": "Կենսաթոշակի վերահաշվարկը",
+    "ru": "Перерасчет пенсии",
+    "en": "Recalculation of pension"
+   }
+  },
+  {
+   "article": "43",
+   "why": {
+    "hy": "Պահումները և ավել վճարված գումարի բռնագանձումը",
+    "ru": "Удержания и взыскание излишне выплаченных сумм",
+    "en": "Deductions and recovery of overpaid amounts"
+   }
+  },
+  {
+   "article": "51",
+   "why": {
+    "hy": "Կենսաթոշակին վերաբերող որոշումների բողոքարկումը",
+    "ru": "Обжалование решений по пенсии",
+    "en": "Appealing pension-related decisions"
+   }
+  }
+ ]
+}

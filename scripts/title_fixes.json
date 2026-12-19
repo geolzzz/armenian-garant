@@ -1,0 +1,8 @@
+{
+  "_note": "Display titles corrected by the editor where the translation's own title names another document. The text of the translation is not changed. scripts/build_titles.py applies these and marks them in \"edited\".",
+  "143723": {
+    "ru": "КОНСТИТУЦИЯ РЕСПУБЛИКИ АРМЕНИЯ",
+    "en": "CONSTITUTION OF THE REPUBLIC OF ARMENIA",
+    "why": "The official translations are of the 2015 amendments act (\"Amendments to the Constitution\"), which set out the Constitution in full."
+  }
+}

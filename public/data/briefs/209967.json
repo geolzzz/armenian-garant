@@ -1,0 +1,78 @@
+{
+ "act_id": 209967,
+ "model": "z-ai/glm-5.3-flash",
+ "generated_at": "2026-12-03T22:51:27Z",
+ "source_fetched_at": "2026-12-03T14:35:46Z",
+ "status": "auto_verified",
+ "summary": {
+  "hy": "Օրենքը սահմանում է ՀՀ-ում փաստաբանական գործունեության կազմակերպման և իրականացման հիմունքները, փաստաբանների կարգավիճակը, իրավունքներն ու պարտականությունները։ Կարգավորում է փաստաբանների պալատի կառուցվածքն ու մարմինները, փաստաբանական գործունեության արտոնագրումը, կարգապահական պատասխանատվությունը, փաստաբանական ակադեմիայում ուսուցումն ու վերապատրաստումը։ Առանձին գլուխներ նվիրված են հանրային պաշտպանությանը և կամավոր անհատույց իրավաբանական օգնությանը։ Օրենքը վերաբերում է փաստաբաններին, փաստաբանների պալատին, փաստաբանական ակադեմիային և հանրային պաշտպանի գրասենյակին։",
+  "ru": "Закон определяет основы организации и осуществления адвокатской деятельности в РА, статус адвокатов, их права и обязанности. Он регулирует структуру и органы Палаты адвокатов, лицензирование адвокатской деятельности, дисциплинарную ответственность, обучение и переподготовку в Академии адвокатуры. Отдельные главы посвящены публичной защите и добровольной безвозмездной юридической помощи. Закон касается адвокатов, Палаты адвокатов, Академии адвокатуры и офиса публичного защитника.",
+  "en": "The law establishes the fundamentals of organizing and carrying out advocacy activity in the RA, the status of advocates, and their rights and obligations. It regulates the structure and bodies of the Chamber of Advocates, licensing of advocacy, disciplinary liability, and training and retraining at the Academy of Advocacy. Separate chapters cover public defense and voluntary pro bono legal aid. The law concerns advocates, the Chamber of Advocates, the Academy of Advocacy, and the Office of the Public Defender."
+ },
+ "key_articles": [
+  {
+   "article": "5",
+   "why": {
+    "hy": "Փաստաբանական գործունեության սահմանումը և դատական ներկայացուցչության մենաշնորհը",
+    "ru": "Определение адвокатской деятельности и монополия на судебное представительство",
+    "en": "Definition of advocacy and monopoly on court representation"
+   }
+  },
+  {
+   "article": "6",
+   "why": {
+    "hy": "Վճարովիությունը, պայմանագիրը և գնացուցակը",
+    "ru": "Платность, договор и тариф",
+    "en": "Fees, contract and tariff schedule"
+   }
+  },
+  {
+   "article": "7",
+   "why": {
+    "hy": "Փաստաբանների պալատի կարգավիճակն ու խնդիրները",
+    "ru": "Статус и задачи Палаты адвокатов",
+    "en": "Status and tasks of the Chamber of Advocates"
+   }
+  },
+  {
+   "article": "18",
+   "why": {
+    "hy": "Փաստաբանի հիմնական իրավունքները",
+    "ru": "Основные права адвоката",
+    "en": "Basic rights of an advocate"
+   }
+  },
+  {
+   "article": "19",
+   "why": {
+    "hy": "Փաստաբանի հիմնական պարտականությունները",
+    "ru": "Основные обязанности адвоката",
+    "en": "Basic duties of an advocate"
+   }
+  },
+  {
+   "article": "25",
+   "why": {
+    "hy": "Փաստաբանական գաղտնիքը",
+    "ru": "Адвокатская тайна",
+    "en": "Attorney-client privilege"
+   }
+  },
+  {
+   "article": "29",
+   "why": {
+    "hy": "Արտոնագիր տրամադրելու կարգը",
+    "ru": "Порядок выдачи лицензии",
+    "en": "Procedure for issuing a license"
+   }
+  },
+  {
+   "article": "39.10",
+   "why": {
+    "hy": "Կարգապահական տույժերի տեսակները",
+    "ru": "Виды дисциплинарных взысканий",
+    "en": "Types of disciplinary sanctions"
+   }
+  }
+ ]
+}

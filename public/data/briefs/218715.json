@@ -1,0 +1,78 @@
+{
+ "act_id": 218715,
+ "model": "z-ai/glm-5.3-flash",
+ "generated_at": "2026-12-03T22:53:47Z",
+ "source_fetched_at": "2026-12-03T14:35:47Z",
+ "status": "auto_verified",
+ "summary": {
+  "hy": "Օրենքը սահմանում է ՀՀ-ում նոտարների գործունեության իրավական հիմքերը, նոտարական գործողությունների իրականացման կարգը և նոտարներին ներկայացվող հիմնական պահանջները։ Կարգավորվում են նոտարի նշանակման և ազատման կարգն ու հիմքերը, նոտարի անկախությունը, նոտարական գաղտնիքը, իրավունքները, պարտականությունները և պատասխանատվությունը։ Առանձին բաժիններ են նվիրված Նոտարական պալատին, գործարքների վավերացմանը, ժառանգության իրավունքի վկայագրերի տրամադրմանը, փաստաթղթերի վավերացմանը, կատարողական մակագրությանը և նոտարի կողմից վճարման կարգադրություն արձակելուն։ Օրենքը վերաբերում է նոտարներին, նոտարի օգնականներին և ստաժորներին, ինչպես նաև նոտարական գործողություններով ծառայություններ ստացող ֆիզիկական և իրավաբանական անձանց։",
+  "ru": "Закон определяет правовые основы деятельности нотариусов в РА, порядок совершения нотариальных действий и основные требования, предъявляемые к нотариусам. Регулируются порядок назначения и освобождения нотариусов, их независимость, нотариальная тайна, права, обязанности и ответственность. Отдельные разделы посвящены Нотариальной палате, удостоверению сделок, выдаче свидетельств о праве на наследство, удостоверению документов, исполнительной надписи и вынесению нотариусом распоряжения о взыскании. Закон касается нотариусов, помощников и стажеров нотариусов, а также физических и юридических лиц, получающих услуги в рамках нотариальных действий.",
+  "en": "The law establishes the legal basis for the activities of notaries in the RA, the procedure for performing notarial acts and the basic requirements for notaries. It regulates the appointment and dismissal of notaries, their independence, notarial secrecy, as well as their rights, duties and liability. Separate sections cover the Chamber of Notaries, certification of transactions, issuance of certificates of inheritance rights, certification of documents, enforcement notations and notaries' issuance of payment orders. The law concerns notaries, their assistants and trainees, as well as individuals and legal entities receiving services through notarial acts."
+ },
+ "key_articles": [
+  {
+   "article": "1",
+   "why": {
+    "hy": "Օրենքի կարգավորման առարկան և ոլորտը",
+    "ru": "Предмет и сфера регулирования закона",
+    "en": "Subject and scope of the law"
+   }
+  },
+  {
+   "article": "3",
+   "why": {
+    "hy": "Նոտարի կարգավիճակի և նոտարական ակտի ապացուցողական ուժի սահմանում",
+    "ru": "Определение статуса нотариуса и доказательной силы нотариального акта",
+    "en": "Defines the notary's status and evidentiary force of a notarial act"
+   }
+  },
+  {
+   "article": "5",
+   "why": {
+    "hy": "Նոտարական գաղտնիքը և դրա բացառությունները",
+    "ru": "Нотариальная тайна и исключения из неё",
+    "en": "Notarial secrecy and its exceptions"
+   }
+  },
+  {
+   "article": "10",
+   "why": {
+    "hy": "Նոտարի պաշտոնում նշանակելու կարգը",
+    "ru": "Порядок назначения на должность нотариуса",
+    "en": "Procedure for appointing a notary"
+   }
+  },
+  {
+   "article": "15",
+   "why": {
+    "hy": "Նոտարական գործողությունների վճարովիությունը",
+    "ru": "Платность нотариальных действий",
+    "en": "Fees for notarial acts"
+   }
+  },
+  {
+   "article": "36",
+   "why": {
+    "hy": "Նոտարի կողմից իրականացվող նոտարական գործողությունների ցանկը",
+    "ru": "Перечень нотариальных действий, совершаемых нотариусом",
+    "en": "List of notarial acts performed by a notary"
+   }
+  },
+  {
+   "article": "55",
+   "why": {
+    "hy": "Նոտարական կարգով վավերացվող գործարքները",
+    "ru": "Сделки, удостоверяемые в нотариальном порядке",
+    "en": "Transactions requiring notarial certification"
+   }
+  },
+  {
+   "article": "82.2",
+   "why": {
+    "hy": "Կատարողական մակագրության թերթ տալու պայմանները",
+    "ru": "Условия выдачи исполнительной надписи",
+    "en": "Conditions for issuing an enforcement notation"
+   }
+  }
+ ]
+}

@@ -1,0 +1,78 @@
+{
+ "act_id": 230016,
+ "model": "z-ai/glm-5.3-flash",
+ "generated_at": "2026-12-03T22:58:51Z",
+ "source_fetched_at": "2026-12-03T14:35:37Z",
+ "status": "auto_verified",
+ "summary": {
+  "hy": "Օրենքը սահմանում է ՀՀ ոստիկանության հասկացությունը, խնդիրները և գործունեության սկզբունքները։ Կարգավորում է ոստիկանության պարտականություններն ու իրավունքները հանցագործությունների դեմ պայքարի, հասարակական կարգի, ճանապարհային անվտանգության, զենքի շրջանառության և այլ ոլորտներում։ Ամրագրում է ուժային միջոցների, այդ թվում՝ ֆիզիկական ուժի, հատուկ միջոցների և հրազենի կիրառման կարգը և դրանց իրավաչափության պայմանները։ Սահմանում է ոստիկանության ծառայողների ծառայության անցնելու կարգը, նրանց իրավական և սոցիալական երաշխիքները, ինչպես նաև ոստիկանության ֆինանսավորումն ու գործունեության նկատմամբ վերահսկողությունը։ Վերաբերում է ոստիկանության ծառայողներին, քաղաքացիներին և կազմակերպություններին։",
+  "ru": "Закон определяет понятие, задачи и принципы деятельности полиции РА. Регулирует обязанности и права полиции в борьбе с преступностью, охране общественного порядка, обеспечении безопасности дорожного движения, контроле за оборотом оружия и других сферах. Закрепляет порядок применения мер принуждения, включая физическую силу, специальные средства и огнестрельное оружие, а также условия их правомерности. Устанавливает порядок прохождения службы в полиции, государственные гарантии правовой и социальной защищенности служащих, а также финансирование полиции и контроль за ее деятельностью. Касается служащих полиции, граждан и организаций.",
+  "en": "The law defines the concept, tasks and principles of activity of the police of the RA. It regulates the duties and powers of the police in combating crime, maintaining public order, ensuring road traffic safety, controlling arms circulation and other areas. It establishes the procedure for applying coercive measures, including physical force, special means and firearms, and the conditions of their lawfulness. It sets out the procedure for entering police service, state guarantees of legal and social protection for police officers, as well as police financing and oversight of its activities. It concerns police officers, citizens and organizations."
+ },
+ "key_articles": [
+  {
+   "article": "2",
+   "why": {
+    "hy": "Ոստիկանության խնդիրների ցանկը",
+    "ru": "Перечень задач полиции",
+    "en": "List of police tasks"
+   }
+  },
+  {
+   "article": "5",
+   "why": {
+    "hy": "Անձեռնմխելիության երաշխիքներ և ձերբակալվածի իրավունքներ",
+    "ru": "Гарантии неприкосновенности и права задержанного",
+    "en": "Inviolability guarantees and rights of detained persons"
+   }
+  },
+  {
+   "article": "11",
+   "why": {
+    "hy": "Պարտականություններ հանցագործությունների դեմ պայքարելիս",
+    "ru": "Обязанности по борьбе с преступностью",
+    "en": "Duties in combating crime"
+   }
+  },
+  {
+   "article": "19",
+   "why": {
+    "hy": "Իրավունքներ իրավախախտումները կանխելիս",
+    "ru": "Права по предупреждению правонарушений",
+    "en": "Powers to prevent offenses"
+   }
+  },
+  {
+   "article": "29",
+   "why": {
+    "hy": "Ուժային միջոցների ցանկը",
+    "ru": "Перечень мер принуждения",
+    "en": "List of coercive measures"
+   }
+  },
+  {
+   "article": "33",
+   "why": {
+    "hy": "Հրազեն գործադրելու կարգը",
+    "ru": "Порядок применения огнестрельного оружия",
+    "en": "Rules for use of firearms"
+   }
+  },
+  {
+   "article": "36",
+   "why": {
+    "hy": "Ծառայողի պարտականություններն ու իրավունքները",
+    "ru": "Обязанности и права служащего",
+    "en": "Duties and rights of police officers"
+   }
+  },
+  {
+   "article": "43",
+   "why": {
+    "hy": "Ծառայողի պատասխանատվությունը",
+    "ru": "Ответственность служащего",
+    "en": "Liability of police officers"
+   }
+  }
+ ]
+}

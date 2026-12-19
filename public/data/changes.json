@@ -1,0 +1,2086 @@
+{
+ "data_date": "2026-12-03",
+ "window_days": 120,
+ "items": [
+  {
+   "kind": "in_force",
+   "date": "2027-01-01",
+   "act_id": 208618,
+   "base_id": 137754,
+   "title": "ՀՀ ՕՐԵՆՔԸ ՀԱՇՎԱՊԱՀԱԿԱՆ ՀԱՇՎԱՌՄԱՆ ՄԱՍԻՆ",
+   "number": "ՀՕ-282-Ն",
+   "article": "27",
+   "changing_act": "ՀՕ-384-Ն"
+  },
+  {
+   "kind": "in_force",
+   "date": "2027-01-01",
+   "act_id": 209997,
+   "base_id": 1151,
+   "title": "ՀՀ ՕՐԵՆՔԸ ՎԱՐԿԱՅԻՆ ԿԱԶՄԱԿԵՐՊՈՒԹՅՈՒՆՆԵՐԻ ՄԱՍԻՆ",
+   "number": "ՀՕ-359-Ն",
+   "article": "2",
+   "changing_act": "ՀՕ-367-Ն"
+  },
+  {
+   "kind": "in_force",
+   "date": "2027-01-01",
+   "act_id": 218832,
+   "base_id": 991,
+   "title": "ՀՀ ՕՐԵՆՔԸ ՍԱՀՄԱՆԱՓԱԿ ՊԱՏԱՍԽԱՆԱՏՎՈՒԹՅԱՄԲ ԸՆԿԵՐՈՒԹՅՈՒՆՆԵՐԻ ՄԱՍԻՆ",
+   "number": "ՀՕ-252",
+   "article": "1",
+   "changing_act": "ՀՕ-373-Ն"
+  },
+  {
+   "kind": "in_force",
+   "date": "2027-01-01",
+   "act_id": 218832,
+   "base_id": 991,
+   "title": "ՀՀ ՕՐԵՆՔԸ ՍԱՀՄԱՆԱՓԱԿ ՊԱՏԱՍԽԱՆԱՏՎՈՒԹՅԱՄԲ ԸՆԿԵՐՈՒԹՅՈՒՆՆԵՐԻ ՄԱՍԻՆ",
+   "number": "ՀՕ-252",
+   "article": "14",
+   "changing_act": "ՀՕ-373-Ն"
+  },
+  {
+   "kind": "in_force",
+   "date": "2027-01-01",
+   "act_id": 218832,
+   "base_id": 991,
+   "title": "ՀՀ ՕՐԵՆՔԸ ՍԱՀՄԱՆԱՓԱԿ ՊԱՏԱՍԽԱՆԱՏՎՈՒԹՅԱՄԲ ԸՆԿԵՐՈՒԹՅՈՒՆՆԵՐԻ ՄԱՍԻՆ",
+   "number": "ՀՕ-252",
+   "article": "30",
+   "changing_act": "ՀՕ-373-Ն"
+  },
+  {
+   "kind": "in_force",
+   "date": "2027-01-01",
+   "act_id": 218999,
+   "base_id": 1340,
+   "title": "ՀՀ ՕՐԵՆՔԸ ՀԻՄՆԱԴՐԱՄՆԵՐԻ ՄԱՍԻՆ",
+   "number": "ՀՕ-516-Ն",
+   "article": "1",
+   "changing_act": "ՀՕ-374-Ն"
+  },
+  {
+   "kind": "in_force",
+   "date": "2027-01-01",
+   "act_id": 224817,
+   "base_id": 309,
+   "title": "ՀՀ ՕՐԵՆՔԸ ԲԱՆԿԵՐԻ ԵՎ ԲԱՆԿԱՅԻՆ ԳՈՐԾՈՒՆԵՈՒԹՅԱՆ ՄԱՍԻՆ",
+   "number": "ՀՕ-68",
+   "article": "2",
+   "changing_act": "ՀՕ-366-Ն"
+  },
+  {
+   "kind": "in_force",
+   "date": "2027-01-01",
+   "act_id": 224817,
+   "base_id": 309,
+   "title": "ՀՀ ՕՐԵՆՔԸ ԲԱՆԿԵՐԻ ԵՎ ԲԱՆԿԱՅԻՆ ԳՈՐԾՈՒՆԵՈՒԹՅԱՆ ՄԱՍԻՆ",
+   "number": "ՀՕ-68",
+   "article": "33",
+   "changing_act": "ՀՕ-366-Ն"
+  },
+  {
+   "kind": "in_force",
+   "date": "2027-01-01",
+   "act_id": 224817,
+   "base_id": 309,
+   "title": "ՀՀ ՕՐԵՆՔԸ ԲԱՆԿԵՐԻ ԵՎ ԲԱՆԿԱՅԻՆ ԳՈՐԾՈՒՆԵՈՒԹՅԱՆ ՄԱՍԻՆ",
+   "number": "ՀՕ-68",
+   "article": "36",
+   "changing_act": "ՀՕ-366-Ն"
+  },
+  {
+   "kind": "in_force",
+   "date": "2027-01-01",
+   "act_id": 224817,
+   "base_id": 309,
+   "title": "ՀՀ ՕՐԵՆՔԸ ԲԱՆԿԵՐԻ ԵՎ ԲԱՆԿԱՅԻՆ ԳՈՐԾՈՒՆԵՈՒԹՅԱՆ ՄԱՍԻՆ",
+   "number": "ՀՕ-68",
+   "article": "37.1",
+   "changing_act": "ՀՕ-366-Ն"
+  },
+  {
+   "kind": "in_force",
+   "date": "2027-01-01",
+   "act_id": 224817,
+   "base_id": 309,
+   "title": "ՀՀ ՕՐԵՆՔԸ ԲԱՆԿԵՐԻ ԵՎ ԲԱՆԿԱՅԻՆ ԳՈՐԾՈՒՆԵՈՒԹՅԱՆ ՄԱՍԻՆ",
+   "number": "ՀՕ-68",
+   "article": "44",
+   "changing_act": "ՀՕ-366-Ն"
+  },
+  {
+   "kind": "in_force",
+   "date": "2027-01-01",
+   "act_id": 224817,
+   "base_id": 309,
+   "title": "ՀՀ ՕՐԵՆՔԸ ԲԱՆԿԵՐԻ ԵՎ ԲԱՆԿԱՅԻՆ ԳՈՐԾՈՒՆԵՈՒԹՅԱՆ ՄԱՍԻՆ",
+   "number": "ՀՕ-68",
+   "article": "72",
+   "changing_act": "ՀՕ-366-Ն"
+  },
+  {
+   "kind": "in_force",
+   "date": "2027-01-01",
+   "act_id": 224817,
+   "base_id": 309,
+   "title": "ՀՀ ՕՐԵՆՔԸ ԲԱՆԿԵՐԻ ԵՎ ԲԱՆԿԱՅԻՆ ԳՈՐԾՈՒՆԵՈՒԹՅԱՆ ՄԱՍԻՆ",
+   "number": "ՀՕ-68",
+   "article": "75.1",
+   "changing_act": "ՀՕ-366-Ն"
+  },
+  {
+   "kind": "in_force",
+   "date": "2027-01-01",
+   "act_id": 224838,
+   "base_id": 35747,
+   "title": "ՀՀ ՕՐԵՆՔԸ ԱՊԱՀՈՎԱԳՐՈՒԹՅԱՆ ԵՎ ԱՊԱՀՈՎԱԳՐԱԿԱՆ ԳՈՐԾՈՒՆԵՈՒԹՅԱՆ ՄԱՍԻՆ",
+   "number": "ՀՕ-177-Ն",
+   "article": "15",
+   "changing_act": "ՀՕ-376-Ն"
+  },
+  {
+   "kind": "in_force",
+   "date": "2027-01-01",
+   "act_id": 225396,
+   "base_id": 265,
+   "title": "ՀՀ ՕՐԵՆՔԸ ԲՆԱԿՉՈՒԹՅԱՆ ԲԺՇԿԱԿԱՆ ՕԳՆՈՒԹՅԱՆ ԵՎ ՍՊԱՍԱՐԿՄԱՆ ՄԱՍԻՆ",
+   "number": "ՀՕ-42",
+   "article": "2",
+   "changing_act": "ՀՕ-164-Ն"
+  },
+  {
+   "kind": "in_force",
+   "date": "2027-01-01",
+   "act_id": 227661,
+   "base_id": 51,
+   "title": "ՀՀ ԱՇԽԱՏԱՆՔԱՅԻՆ ՕՐԵՆՍԳԻՐՔ",
+   "number": "ՀՕ-124-Ն",
+   "article": "113",
+   "changing_act": "ՀՕ-370-Ն"
+  },
+  {
+   "kind": "in_force",
+   "date": "2027-01-01",
+   "act_id": 228532,
+   "base_id": 114355,
+   "title": "ՀՀ ՕՐԵՆՔԸ ԿՈՌՈՒՊՑԻԱՅԻ ԿԱՆԽԱՐԳԵԼՄԱՆ ՀԱՆՁՆԱԺՈՂՈՎԻ ՄԱՍԻՆ",
+   "number": "ՀՕ-96-Ն",
+   "article": "23",
+   "changing_act": "ՀՕ-219-Ն"
+  },
+  {
+   "kind": "in_force",
+   "date": "2027-01-01",
+   "act_id": 228532,
+   "base_id": 114355,
+   "title": "ՀՀ ՕՐԵՆՔԸ ԿՈՌՈՒՊՑԻԱՅԻ ԿԱՆԽԱՐԳԵԼՄԱՆ ՀԱՆՁՆԱԺՈՂՈՎԻ ՄԱՍԻՆ",
+   "number": "ՀՕ-96-Ն",
+   "article": "24",
+   "changing_act": "ՀՕ-219-Ն"
+  },
+  {
+   "kind": "in_force",
+   "date": "2027-01-01",
+   "act_id": 228532,
+   "base_id": 114355,
+   "title": "ՀՀ ՕՐԵՆՔԸ ԿՈՌՈՒՊՑԻԱՅԻ ԿԱՆԽԱՐԳԵԼՄԱՆ ՀԱՆՁՆԱԺՈՂՈՎԻ ՄԱՍԻՆ",
+   "number": "ՀՕ-96-Ն",
+   "article": "27",
+   "changing_act": "ՀՕ-219-Ն"
+  },
+  {
+   "kind": "in_force",
+   "date": "2027-01-01",
+   "act_id": 228532,
+   "base_id": 114355,
+   "title": "ՀՀ ՕՐԵՆՔԸ ԿՈՌՈՒՊՑԻԱՅԻ ԿԱՆԽԱՐԳԵԼՄԱՆ ՀԱՆՁՆԱԺՈՂՈՎԻ ՄԱՍԻՆ",
+   "number": "ՀՕ-96-Ն",
+   "article": "29",
+   "changing_act": "ՀՕ-219-Ն"
+  },
+  {
+   "kind": "in_force",
+   "date": "2027-01-01",
+   "act_id": 228532,
+   "base_id": 114355,
+   "title": "ՀՀ ՕՐԵՆՔԸ ԿՈՌՈՒՊՑԻԱՅԻ ԿԱՆԽԱՐԳԵԼՄԱՆ ՀԱՆՁՆԱԺՈՂՈՎԻ ՄԱՍԻՆ",
+   "number": "ՀՕ-96-Ն",
+   "article": "31",
+   "changing_act": "ՀՕ-219-Ն"
+  },
+  {
+   "kind": "in_force",
+   "date": "2027-01-01",
+   "act_id": 228532,
+   "base_id": 114355,
+   "title": "ՀՀ ՕՐԵՆՔԸ ԿՈՌՈՒՊՑԻԱՅԻ ԿԱՆԽԱՐԳԵԼՄԱՆ ՀԱՆՁՆԱԺՈՂՈՎԻ ՄԱՍԻՆ",
+   "number": "ՀՕ-96-Ն",
+   "article": "33",
+   "changing_act": "ՀՕ-219-Ն"
+  },
+  {
+   "kind": "in_force",
+   "date": "2027-01-01",
+   "act_id": 229991,
+   "base_id": 87705,
+   "title": "ՀՀ ՎԱՐՉԱԿԱՆ ԴԱՏԱՎԱՐՈՒԹՅԱՆ ՕՐԵՆՍԳԻՐՔ",
+   "number": "ՀՕ-139-Ն",
+   "article": "222.2",
+   "changing_act": "ՀՕ-220-Ն"
+  },
+  {
+   "kind": "in_force",
+   "date": "2027-01-01",
+   "act_id": 229991,
+   "base_id": 87705,
+   "title": "ՀՀ ՎԱՐՉԱԿԱՆ ԴԱՏԱՎԱՐՈՒԹՅԱՆ ՕՐԵՆՍԳԻՐՔ",
+   "number": "ՀՕ-139-Ն",
+   "article": "222.3",
+   "changing_act": "ՀՕ-220-Ն"
+  },
+  {
+   "kind": "in_force",
+   "date": "2027-01-01",
+   "act_id": 229991,
+   "base_id": 87705,
+   "title": "ՀՀ ՎԱՐՉԱԿԱՆ ԴԱՏԱՎԱՐՈՒԹՅԱՆ ՕՐԵՆՍԳԻՐՔ",
+   "number": "ՀՕ-139-Ն",
+   "article": "222.4",
+   "changing_act": "ՀՕ-220-Ն"
+  },
+  {
+   "kind": "in_force",
+   "date": "2027-01-01",
+   "act_id": 230005,
+   "base_id": 120057,
+   "title": "ՀՀ ՔԱՂԱՔԱՑԻԱԿԱՆ ԴԱՏԱՎԱՐՈՒԹՅԱՆ ՕՐԵՆՍԳԻՐՔ",
+   "number": "ՀՕ-110-Ն",
+   "article": "234",
+   "changing_act": "ՀՕ-379-Ն"
+  },
+  {
+   "kind": "in_force",
+   "date": "2027-01-01",
+   "act_id": 230005,
+   "base_id": 120057,
+   "title": "ՀՀ ՔԱՂԱՔԱՑԻԱԿԱՆ ԴԱՏԱՎԱՐՈՒԹՅԱՆ ՕՐԵՆՍԳԻՐՔ",
+   "number": "ՀՕ-110-Ն",
+   "article": "234.6",
+   "changing_act": "ՀՕ-330-Ն"
+  },
+  {
+   "kind": "in_force",
+   "date": "2027-01-01",
+   "act_id": 230005,
+   "base_id": 120057,
+   "title": "ՀՀ ՔԱՂԱՔԱՑԻԱԿԱՆ ԴԱՏԱՎԱՐՈՒԹՅԱՆ ՕՐԵՆՍԳԻՐՔ",
+   "number": "ՀՕ-110-Ն",
+   "article": "234.11",
+   "changing_act": "ՀՕ-330-Ն"
+  },
+  {
+   "kind": "in_force",
+   "date": "2027-01-01",
+   "act_id": 230005,
+   "base_id": 120057,
+   "title": "ՀՀ ՔԱՂԱՔԱՑԻԱԿԱՆ ԴԱՏԱՎԱՐՈՒԹՅԱՆ ՕՐԵՆՍԳԻՐՔ",
+   "number": "ՀՕ-110-Ն",
+   "article": "234.12",
+   "changing_act": "ՀՕ-330-Ն"
+  },
+  {
+   "kind": "in_force",
+   "date": "2027-01-01",
+   "act_id": 230005,
+   "base_id": 120057,
+   "title": "ՀՀ ՔԱՂԱՔԱՑԻԱԿԱՆ ԴԱՏԱՎԱՐՈՒԹՅԱՆ ՕՐԵՆՍԳԻՐՔ",
+   "number": "ՀՕ-110-Ն",
+   "article": "236",
+   "changing_act": "ՀՕ-379-Ն"
+  },
+  {
+   "kind": "in_force",
+   "date": "2027-01-01",
+   "act_id": 230006,
+   "base_id": 1695,
+   "title": "ՀՀ ՕՐԵՆՔԸ ԱՌԵՎՏՐԻ ԵՎ ԾԱՌԱՅՈՒԹՅՈՒՆՆԵՐԻ ՄԱՍԻՆ",
+   "number": "ՀՕ-134-Ն",
+   "article": "2",
+   "changing_act": "ՀՕ-110-Ն"
+  },
+  {
+   "kind": "in_force",
+   "date": "2027-01-01",
+   "act_id": 230006,
+   "base_id": 1695,
+   "title": "ՀՀ ՕՐԵՆՔԸ ԱՌԵՎՏՐԻ ԵՎ ԾԱՌԱՅՈՒԹՅՈՒՆՆԵՐԻ ՄԱՍԻՆ",
+   "number": "ՀՕ-134-Ն",
+   "article": "9",
+   "changing_act": "ՀՕ-110-Ն"
+  },
+  {
+   "kind": "in_force",
+   "date": "2027-01-01",
+   "act_id": 230455,
+   "base_id": 109017,
+   "title": "ՀՀ ՀԱՐԿԱՅԻՆ ՕՐԵՆՍԳԻՐՔ",
+   "number": "ՀՕ-165-Ն",
+   "article": "4",
+   "changing_act": "ՀՕ-83-Ն"
+  },
+  {
+   "kind": "in_force",
+   "date": "2027-01-01",
+   "act_id": 230455,
+   "base_id": 109017,
+   "title": "ՀՀ ՀԱՐԿԱՅԻՆ ՕՐԵՆՍԳԻՐՔ",
+   "number": "ՀՕ-165-Ն",
+   "article": "16",
+   "changing_act": "ՀՕ-83-Ն"
+  },
+  {
+   "kind": "in_force",
+   "date": "2027-01-01",
+   "act_id": 230455,
+   "base_id": 109017,
+   "title": "ՀՀ ՀԱՐԿԱՅԻՆ ՕՐԵՆՍԳԻՐՔ",
+   "number": "ՀՕ-165-Ն",
+   "article": "35",
+   "changing_act": "ՀՕ-344-Ն"
+  },
+  {
+   "kind": "in_force",
+   "date": "2027-01-01",
+   "act_id": 230455,
+   "base_id": 109017,
+   "title": "ՀՀ ՀԱՐԿԱՅԻՆ ՕՐԵՆՍԳԻՐՔ",
+   "number": "ՀՕ-165-Ն",
+   "article": "37",
+   "changing_act": "ՀՕ-83-Ն"
+  },
+  {
+   "kind": "in_force",
+   "date": "2027-01-01",
+   "act_id": 230455,
+   "base_id": 109017,
+   "title": "ՀՀ ՀԱՐԿԱՅԻՆ ՕՐԵՆՍԳԻՐՔ",
+   "number": "ՀՕ-165-Ն",
+   "article": "38",
+   "changing_act": "ՀՕ-83-Ն"
+  },
+  {
+   "kind": "in_force",
+   "date": "2027-01-01",
+   "act_id": 230455,
+   "base_id": 109017,
+   "title": "ՀՀ ՀԱՐԿԱՅԻՆ ՕՐԵՆՍԳԻՐՔ",
+   "number": "ՀՕ-165-Ն",
+   "article": "42",
+   "changing_act": "ՀՕ-83-Ն"
+  },
+  {
+   "kind": "in_force",
+   "date": "2027-01-01",
+   "act_id": 230455,
+   "base_id": 109017,
+   "title": "ՀՀ ՀԱՐԿԱՅԻՆ ՕՐԵՆՍԳԻՐՔ",
+   "number": "ՀՕ-165-Ն",
+   "article": "56",
+   "changing_act": "ՀՕ-234-Ն"
+  },
+  {
+   "kind": "in_force",
+   "date": "2027-01-01",
+   "act_id": 230455,
+   "base_id": 109017,
+   "title": "ՀՀ ՀԱՐԿԱՅԻՆ ՕՐԵՆՍԳԻՐՔ",
+   "number": "ՀՕ-165-Ն",
+   "article": "57",
+   "changing_act": "ՀՕ-309-Ն"
+  },
+  {
+   "kind": "in_force",
+   "date": "2027-01-01",
+   "act_id": 230455,
+   "base_id": 109017,
+   "title": "ՀՀ ՀԱՐԿԱՅԻՆ ՕՐԵՆՍԳԻՐՔ",
+   "number": "ՀՕ-165-Ն",
+   "article": "59",
+   "changing_act": "ՀՕ-83-Ն"
+  },
+  {
+   "kind": "in_force",
+   "date": "2027-01-01",
+   "act_id": 230455,
+   "base_id": 109017,
+   "title": "ՀՀ ՀԱՐԿԱՅԻՆ ՕՐԵՆՍԳԻՐՔ",
+   "number": "ՀՕ-165-Ն",
+   "article": "61",
+   "changing_act": "ՀՕ-83-Ն"
+  },
+  {
+   "kind": "in_force",
+   "date": "2027-01-01",
+   "act_id": 230455,
+   "base_id": 109017,
+   "title": "ՀՀ ՀԱՐԿԱՅԻՆ ՕՐԵՆՍԳԻՐՔ",
+   "number": "ՀՕ-165-Ն",
+   "article": "64",
+   "changing_act": "ՀՕ-323-Ն"
+  },
+  {
+   "kind": "in_force",
+   "date": "2027-01-01",
+   "act_id": 230455,
+   "base_id": 109017,
+   "title": "ՀՀ ՀԱՐԿԱՅԻՆ ՕՐԵՆՍԳԻՐՔ",
+   "number": "ՀՕ-165-Ն",
+   "article": "65",
+   "changing_act": "ՀՕ-83-Ն"
+  },
+  {
+   "kind": "in_force",
+   "date": "2027-01-01",
+   "act_id": 230455,
+   "base_id": 109017,
+   "title": "ՀՀ ՀԱՐԿԱՅԻՆ ՕՐԵՆՍԳԻՐՔ",
+   "number": "ՀՕ-165-Ն",
+   "article": "69",
+   "changing_act": "ՀՕ-83-Ն"
+  },
+  {
+   "kind": "in_force",
+   "date": "2027-01-01",
+   "act_id": 230455,
+   "base_id": 109017,
+   "title": "ՀՀ ՀԱՐԿԱՅԻՆ ՕՐԵՆՍԳԻՐՔ",
+   "number": "ՀՕ-165-Ն",
+   "article": "70",
+   "changing_act": "ՀՕ-83-Ն"
+  },
+  {
+   "kind": "in_force",
+   "date": "2027-01-01",
+   "act_id": 230455,
+   "base_id": 109017,
+   "title": "ՀՀ ՀԱՐԿԱՅԻՆ ՕՐԵՆՍԳԻՐՔ",
+   "number": "ՀՕ-165-Ն",
+   "article": "71",
+   "changing_act": "ՀՕ-234-Ն"
+  },
+  {
+   "kind": "in_force",
+   "date": "2027-01-01",
+   "act_id": 230455,
+   "base_id": 109017,
+   "title": "ՀՀ ՀԱՐԿԱՅԻՆ ՕՐԵՆՍԳԻՐՔ",
+   "number": "ՀՕ-165-Ն",
+   "article": "75",
+   "changing_act": "ՀՕ-83-Ն"
+  },
+  {
+   "kind": "in_force",
+   "date": "2027-01-01",
+   "act_id": 230455,
+   "base_id": 109017,
+   "title": "ՀՀ ՀԱՐԿԱՅԻՆ ՕՐԵՆՍԳԻՐՔ",
+   "number": "ՀՕ-165-Ն",
+   "article": "76",
+   "changing_act": "ՀՕ-83-Ն"
+  },
+  {
+   "kind": "in_force",
+   "date": "2027-01-01",
+   "act_id": 230455,
+   "base_id": 109017,
+   "title": "ՀՀ ՀԱՐԿԱՅԻՆ ՕՐԵՆՍԳԻՐՔ",
+   "number": "ՀՕ-165-Ն",
+   "article": "76.1",
+   "changing_act": "ՀՕ-83-Ն"
+  },
+  {
+   "kind": "in_force",
+   "date": "2027-01-01",
+   "act_id": 230455,
+   "base_id": 109017,
+   "title": "ՀՀ ՀԱՐԿԱՅԻՆ ՕՐԵՆՍԳԻՐՔ",
+   "number": "ՀՕ-165-Ն",
+   "article": "77",
+   "changing_act": "ՀՕ-83-Ն"
+  },
+  {
+   "kind": "in_force",
+   "date": "2027-01-01",
+   "act_id": 230455,
+   "base_id": 109017,
+   "title": "ՀՀ ՀԱՐԿԱՅԻՆ ՕՐԵՆՍԳԻՐՔ",
+   "number": "ՀՕ-165-Ն",
+   "article": "78",
+   "changing_act": "ՀՕ-83-Ն"
+  },
+  {
+   "kind": "in_force",
+   "date": "2027-01-01",
+   "act_id": 230455,
+   "base_id": 109017,
+   "title": "ՀՀ ՀԱՐԿԱՅԻՆ ՕՐԵՆՍԳԻՐՔ",
+   "number": "ՀՕ-165-Ն",
+   "article": "99",
+   "changing_act": "ՀՕ-234-Ն"
+  },
+  {
+   "kind": "in_force",
+   "date": "2027-01-01",
+   "act_id": 230455,
+   "base_id": 109017,
+   "title": "ՀՀ ՀԱՐԿԱՅԻՆ ՕՐԵՆՍԳԻՐՔ",
+   "number": "ՀՕ-165-Ն",
+   "article": "101",
+   "changing_act": "ՀՕ-295-Ն"
+  },
+  {
+   "kind": "in_force",
+   "date": "2027-01-01",
+   "act_id": 230455,
+   "base_id": 109017,
+   "title": "ՀՀ ՀԱՐԿԱՅԻՆ ՕՐԵՆՍԳԻՐՔ",
+   "number": "ՀՕ-165-Ն",
+   "article": "108",
+   "changing_act": "ՀՕ-383-Ն"
+  },
+  {
+   "kind": "in_force",
+   "date": "2027-01-01",
+   "act_id": 230455,
+   "base_id": 109017,
+   "title": "ՀՀ ՀԱՐԿԱՅԻՆ ՕՐԵՆՍԳԻՐՔ",
+   "number": "ՀՕ-165-Ն",
+   "article": "126",
+   "changing_act": "ՀՕ-383-Ն"
+  },
+  {
+   "kind": "in_force",
+   "date": "2027-01-01",
+   "act_id": 230455,
+   "base_id": 109017,
+   "title": "ՀՀ ՀԱՐԿԱՅԻՆ ՕՐԵՆՍԳԻՐՔ",
+   "number": "ՀՕ-165-Ն",
+   "article": "147",
+   "changing_act": "ՀՕ-323-Ն"
+  },
+  {
+   "kind": "in_force",
+   "date": "2027-01-01",
+   "act_id": 230455,
+   "base_id": 109017,
+   "title": "ՀՀ ՀԱՐԿԱՅԻՆ ՕՐԵՆՍԳԻՐՔ",
+   "number": "ՀՕ-165-Ն",
+   "article": "225",
+   "changing_act": "ՀՕ-407-Ն"
+  },
+  {
+   "kind": "in_force",
+   "date": "2027-01-01",
+   "act_id": 230455,
+   "base_id": 109017,
+   "title": "ՀՀ ՀԱՐԿԱՅԻՆ ՕՐԵՆՍԳԻՐՔ",
+   "number": "ՀՕ-165-Ն",
+   "article": "254",
+   "changing_act": "ՀՕ-83-Ն"
+  },
+  {
+   "kind": "in_force",
+   "date": "2027-01-01",
+   "act_id": 230455,
+   "base_id": 109017,
+   "title": "ՀՀ ՀԱՐԿԱՅԻՆ ՕՐԵՆՍԳԻՐՔ",
+   "number": "ՀՕ-165-Ն",
+   "article": "267",
+   "changing_act": "ՀՕ-83-Ն"
+  },
+  {
+   "kind": "in_force",
+   "date": "2027-01-01",
+   "act_id": 230455,
+   "base_id": 109017,
+   "title": "ՀՀ ՀԱՐԿԱՅԻՆ ՕՐԵՆՍԳԻՐՔ",
+   "number": "ՀՕ-165-Ն",
+   "article": "288",
+   "changing_act": "ՀՕ-83-Ն"
+  },
+  {
+   "kind": "in_force",
+   "date": "2027-01-01",
+   "act_id": 230455,
+   "base_id": 109017,
+   "title": "ՀՀ ՀԱՐԿԱՅԻՆ ՕՐԵՆՍԳԻՐՔ",
+   "number": "ՀՕ-165-Ն",
+   "article": "293",
+   "changing_act": "ՀՕ-344-Ն"
+  },
+  {
+   "kind": "in_force",
+   "date": "2027-01-01",
+   "act_id": 230455,
+   "base_id": 109017,
+   "title": "ՀՀ ՀԱՐԿԱՅԻՆ ՕՐԵՆՍԳԻՐՔ",
+   "number": "ՀՕ-165-Ն",
+   "article": "304",
+   "changing_act": "ՀՕ-344-Ն"
+  },
+  {
+   "kind": "in_force",
+   "date": "2027-01-01",
+   "act_id": 230455,
+   "base_id": 109017,
+   "title": "ՀՀ ՀԱՐԿԱՅԻՆ ՕՐԵՆՍԳԻՐՔ",
+   "number": "ՀՕ-165-Ն",
+   "article": "327",
+   "changing_act": "ՀՕ-344-Ն"
+  },
+  {
+   "kind": "in_force",
+   "date": "2027-01-01",
+   "act_id": 230455,
+   "base_id": 109017,
+   "title": "ՀՀ ՀԱՐԿԱՅԻՆ ՕՐԵՆՍԳԻՐՔ",
+   "number": "ՀՕ-165-Ն",
+   "article": "335",
+   "changing_act": "ՀՕ-309-Ն"
+  },
+  {
+   "kind": "in_force",
+   "date": "2027-01-01",
+   "act_id": 230455,
+   "base_id": 109017,
+   "title": "ՀՀ ՀԱՐԿԱՅԻՆ ՕՐԵՆՍԳԻՐՔ",
+   "number": "ՀՕ-165-Ն",
+   "article": "336",
+   "changing_act": "ՀՕ-344-Ն"
+  },
+  {
+   "kind": "in_force",
+   "date": "2027-01-01",
+   "act_id": 230455,
+   "base_id": 109017,
+   "title": "ՀՀ ՀԱՐԿԱՅԻՆ ՕՐԵՆՍԳԻՐՔ",
+   "number": "ՀՕ-165-Ն",
+   "article": "341",
+   "changing_act": "ՀՕ-310-Ն"
+  },
+  {
+   "kind": "in_force",
+   "date": "2027-01-01",
+   "act_id": 230455,
+   "base_id": 109017,
+   "title": "ՀՀ ՀԱՐԿԱՅԻՆ ՕՐԵՆՍԳԻՐՔ",
+   "number": "ՀՕ-165-Ն",
+   "article": "346",
+   "changing_act": "ՀՕ-309-Ն"
+  },
+  {
+   "kind": "in_force",
+   "date": "2027-01-01",
+   "act_id": 230455,
+   "base_id": 109017,
+   "title": "ՀՀ ՀԱՐԿԱՅԻՆ ՕՐԵՆՍԳԻՐՔ",
+   "number": "ՀՕ-165-Ն",
+   "article": "349.1",
+   "changing_act": "ՀՕ-309-Ն"
+  },
+  {
+   "kind": "in_force",
+   "date": "2027-01-01",
+   "act_id": 230455,
+   "base_id": 109017,
+   "title": "ՀՀ ՀԱՐԿԱՅԻՆ ՕՐԵՆՍԳԻՐՔ",
+   "number": "ՀՕ-165-Ն",
+   "article": "380",
+   "changing_act": "ՀՕ-309-Ն"
+  },
+  {
+   "kind": "in_force",
+   "date": "2027-01-01",
+   "act_id": 230455,
+   "base_id": 109017,
+   "title": "ՀՀ ՀԱՐԿԱՅԻՆ ՕՐԵՆՍԳԻՐՔ",
+   "number": "ՀՕ-165-Ն",
+   "article": "380.1",
+   "changing_act": "ՀՕ-309-Ն"
+  },
+  {
+   "kind": "in_force",
+   "date": "2027-01-01",
+   "act_id": 230455,
+   "base_id": 109017,
+   "title": "ՀՀ ՀԱՐԿԱՅԻՆ ՕՐԵՆՍԳԻՐՔ",
+   "number": "ՀՕ-165-Ն",
+   "article": "406",
+   "changing_act": "ՀՕ-309-Ն"
+  },
+  {
+   "kind": "in_force",
+   "date": "2027-01-01",
+   "act_id": 230455,
+   "base_id": 109017,
+   "title": "ՀՀ ՀԱՐԿԱՅԻՆ ՕՐԵՆՍԳԻՐՔ",
+   "number": "ՀՕ-165-Ն",
+   "article": "408",
+   "changing_act": "ՀՕ-309-Ն"
+  },
+  {
+   "kind": "in_force",
+   "date": "2027-01-01",
+   "act_id": 230455,
+   "base_id": 109017,
+   "title": "ՀՀ ՀԱՐԿԱՅԻՆ ՕՐԵՆՍԳԻՐՔ",
+   "number": "ՀՕ-165-Ն",
+   "article": "416",
+   "changing_act": "ՀՕ-309-Ն"
+  },
+  {
+   "kind": "in_force",
+   "date": "2027-01-01",
+   "act_id": 231070,
+   "base_id": 1109,
+   "title": "ՀՀ ՕՐԵՆՔԸ ՏԵՂԱԿԱՆ ԻՆՔՆԱԿԱՌԱՎԱՐՄԱՆ ՄԱՍԻՆ",
+   "number": "ՀՕ-337",
+   "article": "18",
+   "changing_act": "ՀՕ-91-Ն"
+  },
+  {
+   "kind": "in_force",
+   "date": "2027-01-01",
+   "act_id": 231075,
+   "base_id": 120915,
+   "title": "ՀՀ ՕՐԵՆՔԸ ԿԱՌԱՎԱՐՈՒԹՅԱՆ ԿԱՌՈՒՑՎԱԾՔԻ ԵՎ ԳՈՐԾՈՒՆԵՈՒԹՅԱՆ ՄԱՍԻՆ",
+   "number": "ՀՕ-253-Ն",
+   "article": "20",
+   "changing_act": "ՀՕ-121-Ն"
+  },
+  {
+   "kind": "in_force",
+   "date": "2027-01-01",
+   "act_id": 232726,
+   "base_id": 20,
+   "title": "ՎԱՐՉԱԿԱՆ ԻՐԱՎԱԽԱԽՏՈՒՄՆԵՐԻ ՎԵՐԱԲԵՐՅԱԼ ՀՀ ՕՐԵՆՍԳԻՐՔ",
+   "number": "",
+   "article": "47.33",
+   "changing_act": "ՀՕ-167-Ն"
+  },
+  {
+   "kind": "in_force",
+   "date": "2027-01-01",
+   "act_id": 232726,
+   "base_id": 20,
+   "title": "ՎԱՐՉԱԿԱՆ ԻՐԱՎԱԽԱԽՏՈՒՄՆԵՐԻ ՎԵՐԱԲԵՐՅԱԼ ՀՀ ՕՐԵՆՍԳԻՐՔ",
+   "number": "",
+   "article": "47.34",
+   "changing_act": "ՀՕ-167-Ն"
+  },
+  {
+   "kind": "in_force",
+   "date": "2027-01-01",
+   "act_id": 232726,
+   "base_id": 20,
+   "title": "ՎԱՐՉԱԿԱՆ ԻՐԱՎԱԽԱԽՏՈՒՄՆԵՐԻ ՎԵՐԱԲԵՐՅԱԼ ՀՀ ՕՐԵՆՍԳԻՐՔ",
+   "number": "",
+   "article": "158",
+   "changing_act": "ՀՕ-111-Ն"
+  },
+  {
+   "kind": "in_force",
+   "date": "2027-01-01",
+   "act_id": 232726,
+   "base_id": 20,
+   "title": "ՎԱՐՉԱԿԱՆ ԻՐԱՎԱԽԱԽՏՈՒՄՆԵՐԻ ՎԵՐԱԲԵՐՅԱԼ ՀՀ ՕՐԵՆՍԳԻՐՔ",
+   "number": "",
+   "article": "213.3",
+   "changing_act": "ՀՕ-90-Ն"
+  },
+  {
+   "kind": "in_force",
+   "date": "2027-01-01",
+   "act_id": 232726,
+   "base_id": 20,
+   "title": "ՎԱՐՉԱԿԱՆ ԻՐԱՎԱԽԱԽՏՈՒՄՆԵՐԻ ՎԵՐԱԲԵՐՅԱԼ ՀՀ ՕՐԵՆՍԳԻՐՔ",
+   "number": "",
+   "article": "224.3",
+   "changing_act": "ՀՕ-90-Ն"
+  },
+  {
+   "kind": "in_force",
+   "date": "2027-01-01",
+   "act_id": 232726,
+   "base_id": 20,
+   "title": "ՎԱՐՉԱԿԱՆ ԻՐԱՎԱԽԱԽՏՈՒՄՆԵՐԻ ՎԵՐԱԲԵՐՅԱԼ ՀՀ ՕՐԵՆՍԳԻՐՔ",
+   "number": "",
+   "article": "244.7",
+   "changing_act": "ՀՕ-111-Ն"
+  },
+  {
+   "kind": "in_force",
+   "date": "2027-01-01",
+   "act_id": 232726,
+   "base_id": 20,
+   "title": "ՎԱՐՉԱԿԱՆ ԻՐԱՎԱԽԱԽՏՈՒՄՆԵՐԻ ՎԵՐԱԲԵՐՅԱԼ ՀՀ ՕՐԵՆՍԳԻՐՔ",
+   "number": "",
+   "article": "244.25",
+   "changing_act": "ՀՕ-90-Ն"
+  },
+  {
+   "kind": "in_force",
+   "date": "2027-01-01",
+   "act_id": 232731,
+   "base_id": 669,
+   "title": "ՀՀ ՕՐԵՆՔԸ ԳՈՒՅՔԻ ՆԿԱՏՄԱՄԲ ԻՐԱՎՈՒՆՔՆԵՐԻ ՊԵՏԱԿԱՆ ԳՐԱՆՑՄԱՆ ՄԱՍԻՆ",
+   "number": "ՀՕ-295",
+   "article": "5",
+   "changing_act": "ՀՕ-322-Ն"
+  },
+  {
+   "kind": "in_force",
+   "date": "2027-01-01",
+   "act_id": 232731,
+   "base_id": 669,
+   "title": "ՀՀ ՕՐԵՆՔԸ ԳՈՒՅՔԻ ՆԿԱՏՄԱՄԲ ԻՐԱՎՈՒՆՔՆԵՐԻ ՊԵՏԱԿԱՆ ԳՐԱՆՑՄԱՆ ՄԱՍԻՆ",
+   "number": "ՀՕ-295",
+   "article": "39",
+   "changing_act": "ՀՕ-322-Ն"
+  },
+  {
+   "kind": "in_force",
+   "date": "2027-01-01",
+   "act_id": 232731,
+   "base_id": 669,
+   "title": "ՀՀ ՕՐԵՆՔԸ ԳՈՒՅՔԻ ՆԿԱՏՄԱՄԲ ԻՐԱՎՈՒՆՔՆԵՐԻ ՊԵՏԱԿԱՆ ԳՐԱՆՑՄԱՆ ՄԱՍԻՆ",
+   "number": "ՀՕ-295",
+   "article": "41",
+   "changing_act": "ՀՕ-322-Ն"
+  },
+  {
+   "kind": "in_force",
+   "date": "2027-01-01",
+   "act_id": 232731,
+   "base_id": 669,
+   "title": "ՀՀ ՕՐԵՆՔԸ ԳՈՒՅՔԻ ՆԿԱՏՄԱՄԲ ԻՐԱՎՈՒՆՔՆԵՐԻ ՊԵՏԱԿԱՆ ԳՐԱՆՑՄԱՆ ՄԱՍԻՆ",
+   "number": "ՀՕ-295",
+   "article": "43",
+   "changing_act": "ՀՕ-322-Ն"
+  },
+  {
+   "kind": "in_force",
+   "date": "2027-01-01",
+   "act_id": 233591,
+   "base_id": 30576,
+   "title": "ՀՀ ՕՐԵՆՔԸ ՍՆԱՆԿՈՒԹՅԱՆ ՄԱՍԻՆ",
+   "number": "ՀՕ-51-Ն",
+   "article": "2",
+   "changing_act": "ՀՕ-381-Ն"
+  },
+  {
+   "kind": "in_force",
+   "date": "2027-01-01",
+   "act_id": 233594,
+   "base_id": 29,
+   "title": "ՀՀ ՔԱՂԱՔԱՑԻԱԿԱՆ ՕՐԵՆՍԳԻՐՔ",
+   "number": "ՀՕ-239",
+   "article": "98",
+   "changing_act": "ՀՕ-371-Ն"
+  },
+  {
+   "kind": "in_force",
+   "date": "2027-01-01",
+   "act_id": 233594,
+   "base_id": 29,
+   "title": "ՀՀ ՔԱՂԱՔԱՑԻԱԿԱՆ ՕՐԵՆՍԳԻՐՔ",
+   "number": "ՀՕ-239",
+   "article": "101",
+   "changing_act": "ՀՕ-371-Ն"
+  },
+  {
+   "kind": "in_force",
+   "date": "2027-01-01",
+   "act_id": 233594,
+   "base_id": 29,
+   "title": "ՀՀ ՔԱՂԱՔԱՑԻԱԿԱՆ ՕՐԵՆՍԳԻՐՔ",
+   "number": "ՀՕ-239",
+   "article": "135",
+   "changing_act": "ՀՕ-321-Ն"
+  },
+  {
+   "kind": "in_force",
+   "date": "2027-01-01",
+   "act_id": 233594,
+   "base_id": 29,
+   "title": "ՀՀ ՔԱՂԱՔԱՑԻԱԿԱՆ ՕՐԵՆՍԳԻՐՔ",
+   "number": "ՀՕ-239",
+   "article": "201",
+   "changing_act": "ՀՕ-321-Ն"
+  },
+  {
+   "kind": "in_force",
+   "date": "2027-01-01",
+   "act_id": 233594,
+   "base_id": 29,
+   "title": "ՀՀ ՔԱՂԱՔԱՑԻԱԿԱՆ ՕՐԵՆՍԳԻՐՔ",
+   "number": "ՀՕ-239",
+   "article": "226",
+   "changing_act": "ՀՕ-321-Ն"
+  },
+  {
+   "kind": "in_force",
+   "date": "2027-01-01",
+   "act_id": 233594,
+   "base_id": 29,
+   "title": "ՀՀ ՔԱՂԱՔԱՑԻԱԿԱՆ ՕՐԵՆՍԳԻՐՔ",
+   "number": "ՀՕ-239",
+   "article": "253",
+   "changing_act": "ՀՕ-321-Ն"
+  },
+  {
+   "kind": "in_force",
+   "date": "2027-01-01",
+   "act_id": 233594,
+   "base_id": 29,
+   "title": "ՀՀ ՔԱՂԱՔԱՑԻԱԿԱՆ ՕՐԵՆՍԳԻՐՔ",
+   "number": "ՀՕ-239",
+   "article": "272",
+   "changing_act": "ՀՕ-321-Ն"
+  },
+  {
+   "kind": "in_force",
+   "date": "2027-01-01",
+   "act_id": 233594,
+   "base_id": 29,
+   "title": "ՀՀ ՔԱՂԱՔԱՑԻԱԿԱՆ ՕՐԵՆՍԳԻՐՔ",
+   "number": "ՀՕ-239",
+   "article": "279",
+   "changing_act": "ՀՕ-371-Ն"
+  },
+  {
+   "kind": "in_force",
+   "date": "2027-01-01",
+   "act_id": 233594,
+   "base_id": 29,
+   "title": "ՀՀ ՔԱՂԱՔԱՑԻԱԿԱՆ ՕՐԵՆՍԳԻՐՔ",
+   "number": "ՀՕ-239",
+   "article": "1186",
+   "changing_act": "ՀՕ-321-Ն"
+  },
+  {
+   "kind": "in_force",
+   "date": "2027-01-01",
+   "act_id": 233594,
+   "base_id": 29,
+   "title": "ՀՀ ՔԱՂԱՔԱՑԻԱԿԱՆ ՕՐԵՆՍԳԻՐՔ",
+   "number": "ՀՕ-239",
+   "article": "1247",
+   "changing_act": "ՀՕ-321-Ն"
+  },
+  {
+   "kind": "in_force",
+   "date": "2027-01-01",
+   "act_id": 233595,
+   "base_id": 961,
+   "title": "ՀՀ ՕՐԵՆՔԸ ԲԱԺՆԵՏԻՐԱԿԱՆ ԸՆԿԵՐՈՒԹՅՈՒՆՆԵՐԻ ՄԱՍԻՆ",
+   "number": "ՀՕ-232",
+   "article": "1",
+   "changing_act": "ՀՕ-372-Ն"
+  },
+  {
+   "kind": "in_force",
+   "date": "2027-01-01",
+   "act_id": 233595,
+   "base_id": 961,
+   "title": "ՀՀ ՕՐԵՆՔԸ ԲԱԺՆԵՏԻՐԱԿԱՆ ԸՆԿԵՐՈՒԹՅՈՒՆՆԵՐԻ ՄԱՍԻՆ",
+   "number": "ՀՕ-232",
+   "article": "42",
+   "changing_act": "ՀՕ-372-Ն"
+  },
+  {
+   "kind": "in_force",
+   "date": "2027-01-01",
+   "act_id": 233595,
+   "base_id": 961,
+   "title": "ՀՀ ՕՐԵՆՔԸ ԲԱԺՆԵՏԻՐԱԿԱՆ ԸՆԿԵՐՈՒԹՅՈՒՆՆԵՐԻ ՄԱՍԻՆ",
+   "number": "ՀՕ-232",
+   "article": "47",
+   "changing_act": "ՀՕ-372-Ն"
+  },
+  {
+   "kind": "in_force",
+   "date": "2027-01-01",
+   "act_id": 233596,
+   "base_id": 110820,
+   "title": "ՀՀ ՕՐԵՆՔԸ ԳՆՈՒՄՆԵՐԻ ՄԱՍԻՆ",
+   "number": "ՀՕ-21-Ն",
+   "article": "2",
+   "changing_act": "ՀՕ-218-Ն"
+  },
+  {
+   "kind": "in_force",
+   "date": "2027-01-01",
+   "act_id": 233596,
+   "base_id": 110820,
+   "title": "ՀՀ ՕՐԵՆՔԸ ԳՆՈՒՄՆԵՐԻ ՄԱՍԻՆ",
+   "number": "ՀՕ-21-Ն",
+   "article": "3",
+   "changing_act": "ՀՕ-328-Ն"
+  },
+  {
+   "kind": "in_force",
+   "date": "2027-01-01",
+   "act_id": 233596,
+   "base_id": 110820,
+   "title": "ՀՀ ՕՐԵՆՔԸ ԳՆՈՒՄՆԵՐԻ ՄԱՍԻՆ",
+   "number": "ՀՕ-21-Ն",
+   "article": "4",
+   "changing_act": "ՀՕ-328-Ն"
+  },
+  {
+   "kind": "in_force",
+   "date": "2027-01-01",
+   "act_id": 233596,
+   "base_id": 110820,
+   "title": "ՀՀ ՕՐԵՆՔԸ ԳՆՈՒՄՆԵՐԻ ՄԱՍԻՆ",
+   "number": "ՀՕ-21-Ն",
+   "article": "5",
+   "changing_act": "ՀՕ-218-Ն"
+  },
+  {
+   "kind": "in_force",
+   "date": "2027-01-01",
+   "act_id": 233596,
+   "base_id": 110820,
+   "title": "ՀՀ ՕՐԵՆՔԸ ԳՆՈՒՄՆԵՐԻ ՄԱՍԻՆ",
+   "number": "ՀՕ-21-Ն",
+   "article": "5.1",
+   "changing_act": "ՀՕ-328-Ն"
+  },
+  {
+   "kind": "in_force",
+   "date": "2027-01-01",
+   "act_id": 233596,
+   "base_id": 110820,
+   "title": "ՀՀ ՕՐԵՆՔԸ ԳՆՈՒՄՆԵՐԻ ՄԱՍԻՆ",
+   "number": "ՀՕ-21-Ն",
+   "article": "6",
+   "changing_act": "ՀՕ-218-Ն"
+  },
+  {
+   "kind": "in_force",
+   "date": "2027-01-01",
+   "act_id": 233596,
+   "base_id": 110820,
+   "title": "ՀՀ ՕՐԵՆՔԸ ԳՆՈՒՄՆԵՐԻ ՄԱՍԻՆ",
+   "number": "ՀՕ-21-Ն",
+   "article": "7",
+   "changing_act": "ՀՕ-218-Ն"
+  },
+  {
+   "kind": "in_force",
+   "date": "2027-01-01",
+   "act_id": 233596,
+   "base_id": 110820,
+   "title": "ՀՀ ՕՐԵՆՔԸ ԳՆՈՒՄՆԵՐԻ ՄԱՍԻՆ",
+   "number": "ՀՕ-21-Ն",
+   "article": "8",
+   "changing_act": "ՀՕ-328-Ն"
+  },
+  {
+   "kind": "in_force",
+   "date": "2027-01-01",
+   "act_id": 233596,
+   "base_id": 110820,
+   "title": "ՀՀ ՕՐԵՆՔԸ ԳՆՈՒՄՆԵՐԻ ՄԱՍԻՆ",
+   "number": "ՀՕ-21-Ն",
+   "article": "9",
+   "changing_act": "ՀՕ-328-Ն"
+  },
+  {
+   "kind": "in_force",
+   "date": "2027-01-01",
+   "act_id": 233596,
+   "base_id": 110820,
+   "title": "ՀՀ ՕՐԵՆՔԸ ԳՆՈՒՄՆԵՐԻ ՄԱՍԻՆ",
+   "number": "ՀՕ-21-Ն",
+   "article": "9.1",
+   "changing_act": "ՀՕ-328-Ն"
+  },
+  {
+   "kind": "in_force",
+   "date": "2027-01-01",
+   "act_id": 233596,
+   "base_id": 110820,
+   "title": "ՀՀ ՕՐԵՆՔԸ ԳՆՈՒՄՆԵՐԻ ՄԱՍԻՆ",
+   "number": "ՀՕ-21-Ն",
+   "article": "10",
+   "changing_act": "ՀՕ-328-Ն"
+  },
+  {
+   "kind": "in_force",
+   "date": "2027-01-01",
+   "act_id": 233596,
+   "base_id": 110820,
+   "title": "ՀՀ ՕՐԵՆՔԸ ԳՆՈՒՄՆԵՐԻ ՄԱՍԻՆ",
+   "number": "ՀՕ-21-Ն",
+   "article": "13",
+   "changing_act": "ՀՕ-328-Ն"
+  },
+  {
+   "kind": "in_force",
+   "date": "2027-01-01",
+   "act_id": 233596,
+   "base_id": 110820,
+   "title": "ՀՀ ՕՐԵՆՔԸ ԳՆՈՒՄՆԵՐԻ ՄԱՍԻՆ",
+   "number": "ՀՕ-21-Ն",
+   "article": "14",
+   "changing_act": "ՀՕ-328-Ն"
+  },
+  {
+   "kind": "in_force",
+   "date": "2027-01-01",
+   "act_id": 233596,
+   "base_id": 110820,
+   "title": "ՀՀ ՕՐԵՆՔԸ ԳՆՈՒՄՆԵՐԻ ՄԱՍԻՆ",
+   "number": "ՀՕ-21-Ն",
+   "article": "15",
+   "changing_act": "ՀՕ-328-Ն"
+  },
+  {
+   "kind": "in_force",
+   "date": "2027-01-01",
+   "act_id": 233596,
+   "base_id": 110820,
+   "title": "ՀՀ ՕՐԵՆՔԸ ԳՆՈՒՄՆԵՐԻ ՄԱՍԻՆ",
+   "number": "ՀՕ-21-Ն",
+   "article": "16",
+   "changing_act": "ՀՕ-328-Ն"
+  },
+  {
+   "kind": "in_force",
+   "date": "2027-01-01",
+   "act_id": 233596,
+   "base_id": 110820,
+   "title": "ՀՀ ՕՐԵՆՔԸ ԳՆՈՒՄՆԵՐԻ ՄԱՍԻՆ",
+   "number": "ՀՕ-21-Ն",
+   "article": "18",
+   "changing_act": "ՀՕ-328-Ն"
+  },
+  {
+   "kind": "in_force",
+   "date": "2027-01-01",
+   "act_id": 233596,
+   "base_id": 110820,
+   "title": "ՀՀ ՕՐԵՆՔԸ ԳՆՈՒՄՆԵՐԻ ՄԱՍԻՆ",
+   "number": "ՀՕ-21-Ն",
+   "article": "19",
+   "changing_act": "ՀՕ-328-Ն"
+  },
+  {
+   "kind": "in_force",
+   "date": "2027-01-01",
+   "act_id": 233596,
+   "base_id": 110820,
+   "title": "ՀՀ ՕՐԵՆՔԸ ԳՆՈՒՄՆԵՐԻ ՄԱՍԻՆ",
+   "number": "ՀՕ-21-Ն",
+   "article": "20",
+   "changing_act": "ՀՕ-328-Ն"
+  },
+  {
+   "kind": "in_force",
+   "date": "2027-01-01",
+   "act_id": 233596,
+   "base_id": 110820,
+   "title": "ՀՀ ՕՐԵՆՔԸ ԳՆՈՒՄՆԵՐԻ ՄԱՍԻՆ",
+   "number": "ՀՕ-21-Ն",
+   "article": "21",
+   "changing_act": "ՀՕ-328-Ն"
+  },
+  {
+   "kind": "in_force",
+   "date": "2027-01-01",
+   "act_id": 233596,
+   "base_id": 110820,
+   "title": "ՀՀ ՕՐԵՆՔԸ ԳՆՈՒՄՆԵՐԻ ՄԱՍԻՆ",
+   "number": "ՀՕ-21-Ն",
+   "article": "22",
+   "changing_act": "ՀՕ-328-Ն"
+  },
+  {
+   "kind": "in_force",
+   "date": "2027-01-01",
+   "act_id": 233596,
+   "base_id": 110820,
+   "title": "ՀՀ ՕՐԵՆՔԸ ԳՆՈՒՄՆԵՐԻ ՄԱՍԻՆ",
+   "number": "ՀՕ-21-Ն",
+   "article": "23",
+   "changing_act": "ՀՕ-328-Ն"
+  },
+  {
+   "kind": "in_force",
+   "date": "2027-01-01",
+   "act_id": 233596,
+   "base_id": 110820,
+   "title": "ՀՀ ՕՐԵՆՔԸ ԳՆՈՒՄՆԵՐԻ ՄԱՍԻՆ",
+   "number": "ՀՕ-21-Ն",
+   "article": "24",
+   "changing_act": "ՀՕ-328-Ն"
+  },
+  {
+   "kind": "in_force",
+   "date": "2027-01-01",
+   "act_id": 233596,
+   "base_id": 110820,
+   "title": "ՀՀ ՕՐԵՆՔԸ ԳՆՈՒՄՆԵՐԻ ՄԱՍԻՆ",
+   "number": "ՀՕ-21-Ն",
+   "article": "24.1",
+   "changing_act": "ՀՕ-328-Ն"
+  },
+  {
+   "kind": "in_force",
+   "date": "2027-01-01",
+   "act_id": 233596,
+   "base_id": 110820,
+   "title": "ՀՀ ՕՐԵՆՔԸ ԳՆՈՒՄՆԵՐԻ ՄԱՍԻՆ",
+   "number": "ՀՕ-21-Ն",
+   "article": "25",
+   "changing_act": "ՀՕ-328-Ն"
+  },
+  {
+   "kind": "in_force",
+   "date": "2027-01-01",
+   "act_id": 233596,
+   "base_id": 110820,
+   "title": "ՀՀ ՕՐԵՆՔԸ ԳՆՈՒՄՆԵՐԻ ՄԱՍԻՆ",
+   "number": "ՀՕ-21-Ն",
+   "article": "27",
+   "changing_act": "ՀՕ-328-Ն"
+  },
+  {
+   "kind": "in_force",
+   "date": "2027-01-01",
+   "act_id": 233596,
+   "base_id": 110820,
+   "title": "ՀՀ ՕՐԵՆՔԸ ԳՆՈՒՄՆԵՐԻ ՄԱՍԻՆ",
+   "number": "ՀՕ-21-Ն",
+   "article": "28",
+   "changing_act": "ՀՕ-218-Ն"
+  },
+  {
+   "kind": "in_force",
+   "date": "2027-01-01",
+   "act_id": 233596,
+   "base_id": 110820,
+   "title": "ՀՀ ՕՐԵՆՔԸ ԳՆՈՒՄՆԵՐԻ ՄԱՍԻՆ",
+   "number": "ՀՕ-21-Ն",
+   "article": "29",
+   "changing_act": "ՀՕ-328-Ն"
+  },
+  {
+   "kind": "in_force",
+   "date": "2027-01-01",
+   "act_id": 233596,
+   "base_id": 110820,
+   "title": "ՀՀ ՕՐԵՆՔԸ ԳՆՈՒՄՆԵՐԻ ՄԱՍԻՆ",
+   "number": "ՀՕ-21-Ն",
+   "article": "30",
+   "changing_act": "ՀՕ-328-Ն"
+  },
+  {
+   "kind": "in_force",
+   "date": "2027-01-01",
+   "act_id": 233596,
+   "base_id": 110820,
+   "title": "ՀՀ ՕՐԵՆՔԸ ԳՆՈՒՄՆԵՐԻ ՄԱՍԻՆ",
+   "number": "ՀՕ-21-Ն",
+   "article": "32",
+   "changing_act": "ՀՕ-328-Ն"
+  },
+  {
+   "kind": "in_force",
+   "date": "2027-01-01",
+   "act_id": 233596,
+   "base_id": 110820,
+   "title": "ՀՀ ՕՐԵՆՔԸ ԳՆՈՒՄՆԵՐԻ ՄԱՍԻՆ",
+   "number": "ՀՕ-21-Ն",
+   "article": "33",
+   "changing_act": "ՀՕ-328-Ն"
+  },
+  {
+   "kind": "in_force",
+   "date": "2027-01-01",
+   "act_id": 233596,
+   "base_id": 110820,
+   "title": "ՀՀ ՕՐԵՆՔԸ ԳՆՈՒՄՆԵՐԻ ՄԱՍԻՆ",
+   "number": "ՀՕ-21-Ն",
+   "article": "34",
+   "changing_act": "ՀՕ-328-Ն"
+  },
+  {
+   "kind": "in_force",
+   "date": "2027-01-01",
+   "act_id": 233596,
+   "base_id": 110820,
+   "title": "ՀՀ ՕՐԵՆՔԸ ԳՆՈՒՄՆԵՐԻ ՄԱՍԻՆ",
+   "number": "ՀՕ-21-Ն",
+   "article": "35",
+   "changing_act": "ՀՕ-328-Ն"
+  },
+  {
+   "kind": "in_force",
+   "date": "2027-01-01",
+   "act_id": 233596,
+   "base_id": 110820,
+   "title": "ՀՀ ՕՐԵՆՔԸ ԳՆՈՒՄՆԵՐԻ ՄԱՍԻՆ",
+   "number": "ՀՕ-21-Ն",
+   "article": "36",
+   "changing_act": "ՀՕ-218-Ն"
+  },
+  {
+   "kind": "in_force",
+   "date": "2027-01-01",
+   "act_id": 233596,
+   "base_id": 110820,
+   "title": "ՀՀ ՕՐԵՆՔԸ ԳՆՈՒՄՆԵՐԻ ՄԱՍԻՆ",
+   "number": "ՀՕ-21-Ն",
+   "article": "37",
+   "changing_act": "ՀՕ-328-Ն"
+  },
+  {
+   "kind": "in_force",
+   "date": "2027-01-01",
+   "act_id": 233596,
+   "base_id": 110820,
+   "title": "ՀՀ ՕՐԵՆՔԸ ԳՆՈՒՄՆԵՐԻ ՄԱՍԻՆ",
+   "number": "ՀՕ-21-Ն",
+   "article": "38",
+   "changing_act": "ՀՕ-328-Ն"
+  },
+  {
+   "kind": "in_force",
+   "date": "2027-01-01",
+   "act_id": 233596,
+   "base_id": 110820,
+   "title": "ՀՀ ՕՐԵՆՔԸ ԳՆՈՒՄՆԵՐԻ ՄԱՍԻՆ",
+   "number": "ՀՕ-21-Ն",
+   "article": "43",
+   "changing_act": "ՀՕ-328-Ն"
+  },
+  {
+   "kind": "in_force",
+   "date": "2027-01-01",
+   "act_id": 233596,
+   "base_id": 110820,
+   "title": "ՀՀ ՕՐԵՆՔԸ ԳՆՈՒՄՆԵՐԻ ՄԱՍԻՆ",
+   "number": "ՀՕ-21-Ն",
+   "article": "46",
+   "changing_act": "ՀՕ-328-Ն"
+  },
+  {
+   "kind": "in_force",
+   "date": "2027-01-01",
+   "act_id": 233596,
+   "base_id": 110820,
+   "title": "ՀՀ ՕՐԵՆՔԸ ԳՆՈՒՄՆԵՐԻ ՄԱՍԻՆ",
+   "number": "ՀՕ-21-Ն",
+   "article": "54",
+   "changing_act": "ՀՕ-328-Ն"
+  },
+  {
+   "kind": "in_force",
+   "date": "2027-01-01",
+   "act_id": 233598,
+   "base_id": 796,
+   "title": "ՀՀ ՕՐԵՆՔԸ ՏՆՏԵՍԱԿԱՆ ՄՐՑԱԿՑՈՒԹՅԱՆ ԵՎ ՍՊԱՌՈՂՆԵՐԻ ՇԱՀԵՐԻ ՊԱՇՏՊԱՆՈՒԹՅԱՆ ՄԱՍԻՆ",
+   "number": "ՀՕ-112",
+   "article": "1",
+   "changing_act": "ՀՕ-369-Ն"
+  },
+  {
+   "kind": "in_force",
+   "date": "2027-01-01",
+   "act_id": 234129,
+   "base_id": 22555,
+   "title": "ՀՀ ՕՐԵՆՔԸ ԼԻՑԵՆԶԱՎՈՐՄԱՆ ՄԱՍԻՆ",
+   "number": "ՀՕ-193",
+   "article": "43",
+   "changing_act": "ՀՕ-75-Ն"
+  },
+  {
+   "kind": "in_force",
+   "date": "2027-01-01",
+   "act_id": 234134,
+   "base_id": 487,
+   "title": "ՀՀ ՕՐԵՆՔԸ ՊԵՏԱԿԱՆ ՏՈՒՐՔԻ ՄԱՍԻՆ",
+   "number": "ՀՕ-186",
+   "article": "7",
+   "changing_act": "ՀՕ-144-Ն"
+  },
+  {
+   "kind": "in_force",
+   "date": "2027-01-01",
+   "act_id": 234134,
+   "base_id": 487,
+   "title": "ՀՀ ՕՐԵՆՔԸ ՊԵՏԱԿԱՆ ՏՈՒՐՔԻ ՄԱՍԻՆ",
+   "number": "ՀՕ-186",
+   "article": "17",
+   "changing_act": "ՀՕ-144-Ն"
+  },
+  {
+   "kind": "in_force",
+   "date": "2027-01-01",
+   "act_id": 234134,
+   "base_id": 487,
+   "title": "ՀՀ ՕՐԵՆՔԸ ՊԵՏԱԿԱՆ ՏՈՒՐՔԻ ՄԱՍԻՆ",
+   "number": "ՀՕ-186",
+   "article": "19",
+   "changing_act": "ՀՕ-77-Ն"
+  },
+  {
+   "kind": "in_force",
+   "date": "2027-01-01",
+   "act_id": 234134,
+   "base_id": 487,
+   "title": "ՀՀ ՕՐԵՆՔԸ ՊԵՏԱԿԱՆ ՏՈՒՐՔԻ ՄԱՍԻՆ",
+   "number": "ՀՕ-186",
+   "article": "20",
+   "changing_act": "ՀՕ-119-Ն"
+  },
+  {
+   "kind": "in_force",
+   "date": "2027-01-01",
+   "act_id": 234134,
+   "base_id": 487,
+   "title": "ՀՀ ՕՐԵՆՔԸ ՊԵՏԱԿԱՆ ՏՈՒՐՔԻ ՄԱՍԻՆ",
+   "number": "ՀՕ-186",
+   "article": "20.1",
+   "changing_act": "ՀՕ-77-Ն"
+  },
+  {
+   "kind": "in_force",
+   "date": "2027-01-01",
+   "act_id": 234134,
+   "base_id": 487,
+   "title": "ՀՀ ՕՐԵՆՔԸ ՊԵՏԱԿԱՆ ՏՈՒՐՔԻ ՄԱՍԻՆ",
+   "number": "ՀՕ-186",
+   "article": "22",
+   "changing_act": "ՀՕ-380-Ն"
+  },
+  {
+   "kind": "in_force",
+   "date": "2027-01-01",
+   "act_id": 234134,
+   "base_id": 487,
+   "title": "ՀՀ ՕՐԵՆՔԸ ՊԵՏԱԿԱՆ ՏՈՒՐՔԻ ՄԱՍԻՆ",
+   "number": "ՀՕ-186",
+   "article": "27",
+   "changing_act": "ՀՕ-144-Ն"
+  },
+  {
+   "kind": "in_force",
+   "date": "2027-02-01",
+   "act_id": 230455,
+   "base_id": 109017,
+   "title": "ՀՀ ՀԱՐԿԱՅԻՆ ՕՐԵՆՍԳԻՐՔ",
+   "number": "ՀՕ-165-Ն",
+   "article": "87",
+   "changing_act": "ՀՕ-295-Ն"
+  },
+  {
+   "kind": "in_force",
+   "date": "2027-02-01",
+   "act_id": 230455,
+   "base_id": 109017,
+   "title": "ՀՀ ՀԱՐԿԱՅԻՆ ՕՐԵՆՍԳԻՐՔ",
+   "number": "ՀՕ-165-Ն",
+   "article": "88",
+   "changing_act": "ՀՕ-295-Ն"
+  },
+  {
+   "kind": "in_force",
+   "date": "2027-02-01",
+   "act_id": 230455,
+   "base_id": 109017,
+   "title": "ՀՀ ՀԱՐԿԱՅԻՆ ՕՐԵՆՍԳԻՐՔ",
+   "number": "ՀՕ-165-Ն",
+   "article": "105",
+   "changing_act": "ՀՕ-385-Ն"
+  },
+  {
+   "kind": "in_force",
+   "date": "2027-02-01",
+   "act_id": 230455,
+   "base_id": 109017,
+   "title": "ՀՀ ՀԱՐԿԱՅԻՆ ՕՐԵՆՍԳԻՐՔ",
+   "number": "ՀՕ-165-Ն",
+   "article": "109",
+   "changing_act": "ՀՕ-385-Ն"
+  },
+  {
+   "kind": "in_force",
+   "date": "2027-02-01",
+   "act_id": 230455,
+   "base_id": 109017,
+   "title": "ՀՀ ՀԱՐԿԱՅԻՆ ՕՐԵՆՍԳԻՐՔ",
+   "number": "ՀՕ-165-Ն",
+   "article": "125",
+   "changing_act": "ՀՕ-385-Ն"
+  },
+  {
+   "kind": "in_force",
+   "date": "2027-02-01",
+   "act_id": 230455,
+   "base_id": 109017,
+   "title": "ՀՀ ՀԱՐԿԱՅԻՆ ՕՐԵՆՍԳԻՐՔ",
+   "number": "ՀՕ-165-Ն",
+   "article": "132",
+   "changing_act": "ՀՕ-385-Ն"
+  },
+  {
+   "kind": "in_force",
+   "date": "2027-02-01",
+   "act_id": 230455,
+   "base_id": 109017,
+   "title": "ՀՀ ՀԱՐԿԱՅԻՆ ՕՐԵՆՍԳԻՐՔ",
+   "number": "ՀՕ-165-Ն",
+   "article": "134",
+   "changing_act": "ՀՕ-385-Ն"
+  },
+  {
+   "kind": "in_force",
+   "date": "2027-02-01",
+   "act_id": 230455,
+   "base_id": 109017,
+   "title": "ՀՀ ՀԱՐԿԱՅԻՆ ՕՐԵՆՍԳԻՐՔ",
+   "number": "ՀՕ-165-Ն",
+   "article": "136",
+   "changing_act": "ՀՕ-385-Ն"
+  },
+  {
+   "kind": "in_force",
+   "date": "2027-02-01",
+   "act_id": 230455,
+   "base_id": 109017,
+   "title": "ՀՀ ՀԱՐԿԱՅԻՆ ՕՐԵՆՍԳԻՐՔ",
+   "number": "ՀՕ-165-Ն",
+   "article": "150",
+   "changing_act": "ՀՕ-385-Ն"
+  },
+  {
+   "kind": "in_force",
+   "date": "2027-02-01",
+   "act_id": 230455,
+   "base_id": 109017,
+   "title": "ՀՀ ՀԱՐԿԱՅԻՆ ՕՐԵՆՍԳԻՐՔ",
+   "number": "ՀՕ-165-Ն",
+   "article": "159",
+   "changing_act": "ՀՕ-385-Ն"
+  },
+  {
+   "kind": "in_force",
+   "date": "2027-02-01",
+   "act_id": 230455,
+   "base_id": 109017,
+   "title": "ՀՀ ՀԱՐԿԱՅԻՆ ՕՐԵՆՍԳԻՐՔ",
+   "number": "ՀՕ-165-Ն",
+   "article": "254",
+   "changing_act": "ՀՕ-385-Ն"
+  },
+  {
+   "kind": "in_force",
+   "date": "2027-02-01",
+   "act_id": 230455,
+   "base_id": 109017,
+   "title": "ՀՀ ՀԱՐԿԱՅԻՆ ՕՐԵՆՍԳԻՐՔ",
+   "number": "ՀՕ-165-Ն",
+   "article": "255",
+   "changing_act": "ՀՕ-385-Ն"
+  },
+  {
+   "kind": "in_force",
+   "date": "2027-02-01",
+   "act_id": 230455,
+   "base_id": 109017,
+   "title": "ՀՀ ՀԱՐԿԱՅԻՆ ՕՐԵՆՍԳԻՐՔ",
+   "number": "ՀՕ-165-Ն",
+   "article": "267",
+   "changing_act": "ՀՕ-385-Ն"
+  },
+  {
+   "kind": "in_force",
+   "date": "2027-02-01",
+   "act_id": 230455,
+   "base_id": 109017,
+   "title": "ՀՀ ՀԱՐԿԱՅԻՆ ՕՐԵՆՍԳԻՐՔ",
+   "number": "ՀՕ-165-Ն",
+   "article": "268",
+   "changing_act": "ՀՕ-385-Ն"
+  },
+  {
+   "kind": "in_force",
+   "date": "2027-06-01",
+   "act_id": 210014,
+   "base_id": 44673,
+   "title": "ՀՀ ՕՐԵՆՔԸ ՓՈՂԵՐԻ ԼՎԱՑՄԱՆ ԵՎ ԱՀԱԲԵԿՉՈՒԹՅԱՆ ՖԻՆԱՆՍԱՎՈՐՄԱՆ ԴԵՄ ՊԱՅՔԱՐԻ ՄԱՍԻՆ",
+   "number": "ՀՕ-80-Ն",
+   "article": "3",
+   "changing_act": "ՀՕ-389-Ն"
+  },
+  {
+   "kind": "in_force",
+   "date": "2027-06-01",
+   "act_id": 210014,
+   "base_id": 44673,
+   "title": "ՀՀ ՕՐԵՆՔԸ ՓՈՂԵՐԻ ԼՎԱՑՄԱՆ ԵՎ ԱՀԱԲԵԿՉՈՒԹՅԱՆ ՖԻՆԱՆՍԱՎՈՐՄԱՆ ԴԵՄ ՊԱՅՔԱՐԻ ՄԱՍԻՆ",
+   "number": "ՀՕ-80-Ն",
+   "article": "6",
+   "changing_act": "ՀՕ-389-Ն"
+  },
+  {
+   "kind": "in_force",
+   "date": "2027-06-01",
+   "act_id": 230455,
+   "base_id": 109017,
+   "title": "ՀՀ ՀԱՐԿԱՅԻՆ ՕՐԵՆՍԳԻՐՔ",
+   "number": "ՀՕ-165-Ն",
+   "article": "150",
+   "changing_act": "ՀՕ-391-Ն"
+  },
+  {
+   "kind": "in_force",
+   "date": "2027-06-01",
+   "act_id": 230455,
+   "base_id": 109017,
+   "title": "ՀՀ ՀԱՐԿԱՅԻՆ ՕՐԵՆՍԳԻՐՔ",
+   "number": "ՀՕ-165-Ն",
+   "article": "267",
+   "changing_act": "ՀՕ-391-Ն"
+  },
+  {
+   "kind": "in_force",
+   "date": "2027-06-01",
+   "act_id": 230455,
+   "base_id": 109017,
+   "title": "ՀՀ ՀԱՐԿԱՅԻՆ ՕՐԵՆՍԳԻՐՔ",
+   "number": "ՀՕ-165-Ն",
+   "article": "407",
+   "changing_act": "ՀՕ-391-Ն"
+  },
+  {
+   "kind": "in_force",
+   "date": "2027-06-01",
+   "act_id": 232726,
+   "base_id": 20,
+   "title": "ՎԱՐՉԱԿԱՆ ԻՐԱՎԱԽԱԽՏՈՒՄՆԵՐԻ ՎԵՐԱԲԵՐՅԱԼ ՀՀ ՕՐԵՆՍԳԻՐՔ",
+   "number": "",
+   "article": "169.37",
+   "changing_act": "ՀՕ-394-Ն"
+  },
+  {
+   "kind": "in_force",
+   "date": "2027-06-01",
+   "act_id": 232726,
+   "base_id": 20,
+   "title": "ՎԱՐՉԱԿԱՆ ԻՐԱՎԱԽԱԽՏՈՒՄՆԵՐԻ ՎԵՐԱԲԵՐՅԱԼ ՀՀ ՕՐԵՆՍԳԻՐՔ",
+   "number": "",
+   "article": "169.38",
+   "changing_act": "ՀՕ-394-Ն"
+  },
+  {
+   "kind": "in_force",
+   "date": "2027-06-01",
+   "act_id": 232726,
+   "base_id": 20,
+   "title": "ՎԱՐՉԱԿԱՆ ԻՐԱՎԱԽԱԽՏՈՒՄՆԵՐԻ ՎԵՐԱԲԵՐՅԱԼ ՀՀ ՕՐԵՆՍԳԻՐՔ",
+   "number": "",
+   "article": "169.39",
+   "changing_act": "ՀՕ-394-Ն"
+  },
+  {
+   "kind": "in_force",
+   "date": "2027-06-01",
+   "act_id": 232726,
+   "base_id": 20,
+   "title": "ՎԱՐՉԱԿԱՆ ԻՐԱՎԱԽԱԽՏՈՒՄՆԵՐԻ ՎԵՐԱԲԵՐՅԱԼ ՀՀ ՕՐԵՆՍԳԻՐՔ",
+   "number": "",
+   "article": "244.27",
+   "changing_act": "ՀՕ-394-Ն"
+  },
+  {
+   "kind": "in_force",
+   "date": "2027-06-01",
+   "act_id": 232731,
+   "base_id": 669,
+   "title": "ՀՀ ՕՐԵՆՔԸ ԳՈՒՅՔԻ ՆԿԱՏՄԱՄԲ ԻՐԱՎՈՒՆՔՆԵՐԻ ՊԵՏԱԿԱՆ ԳՐԱՆՑՄԱՆ ՄԱՍԻՆ",
+   "number": "ՀՕ-295",
+   "article": "24",
+   "changing_act": "ՀՕ-388-Ն"
+  },
+  {
+   "kind": "in_force",
+   "date": "2027-06-01",
+   "act_id": 232731,
+   "base_id": 669,
+   "title": "ՀՀ ՕՐԵՆՔԸ ԳՈՒՅՔԻ ՆԿԱՏՄԱՄԲ ԻՐԱՎՈՒՆՔՆԵՐԻ ՊԵՏԱԿԱՆ ԳՐԱՆՑՄԱՆ ՄԱՍԻՆ",
+   "number": "ՀՕ-295",
+   "article": "43.1",
+   "changing_act": "ՀՕ-388-Ն"
+  },
+  {
+   "kind": "in_force",
+   "date": "2027-06-01",
+   "act_id": 233594,
+   "base_id": 29,
+   "title": "ՀՀ ՔԱՂԱՔԱՑԻԱԿԱՆ ՕՐԵՆՍԳԻՐՔ",
+   "number": "ՀՕ-239",
+   "article": "135",
+   "changing_act": "ՀՕ-392-Ն"
+  },
+  {
+   "kind": "in_force",
+   "date": "2027-06-01",
+   "act_id": 234134,
+   "base_id": 487,
+   "title": "ՀՀ ՕՐԵՆՔԸ ՊԵՏԱԿԱՆ ՏՈՒՐՔԻ ՄԱՍԻՆ",
+   "number": "ՀՕ-186",
+   "article": "20",
+   "changing_act": "ՀՕ-393-Ն"
+  },
+  {
+   "kind": "in_force",
+   "date": "2027-07-01",
+   "act_id": 227661,
+   "base_id": 51,
+   "title": "ՀՀ ԱՇԽԱՏԱՆՔԱՅԻՆ ՕՐԵՆՍԳԻՐՔ",
+   "number": "ՀՕ-124-Ն",
+   "article": "95",
+   "changing_act": "ՀՕ-39-Ն"
+  },
+  {
+   "kind": "in_force",
+   "date": "2027-07-01",
+   "act_id": 227661,
+   "base_id": 51,
+   "title": "ՀՀ ԱՇԽԱՏԱՆՔԱՅԻՆ ՕՐԵՆՍԳԻՐՔ",
+   "number": "ՀՕ-124-Ն",
+   "article": "106.1",
+   "changing_act": "ՀՕ-39-Ն"
+  },
+  {
+   "kind": "lost_force",
+   "date": "2027-12-31",
+   "act_id": 223635,
+   "base_id": 1105,
+   "title": "ՀՀ ՕՐԵՆՔԸ ԲԱԶՄԱԲՆԱԿԱՐԱՆ ՇԵՆՔԻ ԿԱՌԱՎԱՐՄԱՆ ՄԱՍԻՆ",
+   "number": "ՀՕ-334",
+   "article": "5",
+   "changing_act": "ՀՕ-98-Ն"
+  },
+  {
+   "kind": "lost_force",
+   "date": "2027-12-31",
+   "act_id": 223635,
+   "base_id": 1105,
+   "title": "ՀՀ ՕՐԵՆՔԸ ԲԱԶՄԱԲՆԱԿԱՐԱՆ ՇԵՆՔԻ ԿԱՌԱՎԱՐՄԱՆ ՄԱՍԻՆ",
+   "number": "ՀՕ-334",
+   "article": "28.1",
+   "changing_act": "ՀՕ-98-Ն"
+  },
+  {
+   "kind": "lost_force",
+   "date": "2027-12-31",
+   "act_id": 232731,
+   "base_id": 669,
+   "title": "ՀՀ ՕՐԵՆՔԸ ԳՈՒՅՔԻ ՆԿԱՏՄԱՄԲ ԻՐԱՎՈՒՆՔՆԵՐԻ ՊԵՏԱԿԱՆ ԳՐԱՆՑՄԱՆ ՄԱՍԻՆ",
+   "number": "ՀՕ-295",
+   "article": "9",
+   "changing_act": "ՀՕ-97-Ն"
+  },
+  {
+   "kind": "lost_force",
+   "date": "2027-12-31",
+   "act_id": 232731,
+   "base_id": 669,
+   "title": "ՀՀ ՕՐԵՆՔԸ ԳՈՒՅՔԻ ՆԿԱՏՄԱՄԲ ԻՐԱՎՈՒՆՔՆԵՐԻ ՊԵՏԱԿԱՆ ԳՐԱՆՑՄԱՆ ՄԱՍԻՆ",
+   "number": "ՀՕ-295",
+   "article": "24",
+   "changing_act": "ՀՕ-97-Ն"
+  },
+  {
+   "kind": "lost_force",
+   "date": "2027-12-31",
+   "act_id": 232731,
+   "base_id": 669,
+   "title": "ՀՀ ՕՐԵՆՔԸ ԳՈՒՅՔԻ ՆԿԱՏՄԱՄԲ ԻՐԱՎՈՒՆՔՆԵՐԻ ՊԵՏԱԿԱՆ ԳՐԱՆՑՄԱՆ ՄԱՍԻՆ",
+   "number": "ՀՕ-295",
+   "article": "36",
+   "changing_act": "ՀՕ-97-Ն"
+  },
+  {
+   "kind": "lost_force",
+   "date": "2027-12-31",
+   "act_id": 233594,
+   "base_id": 29,
+   "title": "ՀՀ ՔԱՂԱՔԱՑԻԱԿԱՆ ՕՐԵՆՍԳԻՐՔ",
+   "number": "ՀՕ-239",
+   "article": "209",
+   "changing_act": "ՀՕ-96-Ն"
+  },
+  {
+   "kind": "lost_force",
+   "date": "2027-12-31",
+   "act_id": 233594,
+   "base_id": 29,
+   "title": "ՀՀ ՔԱՂԱՔԱՑԻԱԿԱՆ ՕՐԵՆՍԳԻՐՔ",
+   "number": "ՀՕ-239",
+   "article": "224",
+   "changing_act": "ՀՕ-96-Ն"
+  },
+  {
+   "kind": "lost_force",
+   "date": "2027-12-31",
+   "act_id": 233594,
+   "base_id": 29,
+   "title": "ՀՀ ՔԱՂԱՔԱՑԻԱԿԱՆ ՕՐԵՆՍԳԻՐՔ",
+   "number": "ՀՕ-239",
+   "article": "224.1",
+   "changing_act": "ՀՕ-96-Ն"
+  },
+  {
+   "kind": "lost_force",
+   "date": "2031-12-31",
+   "act_id": 230455,
+   "base_id": 109017,
+   "title": "ՀՀ ՀԱՐԿԱՅԻՆ ՕՐԵՆՍԳԻՐՔ",
+   "number": "ՀՕ-165-Ն",
+   "article": "258",
+   "changing_act": "ՀՕ-285-Ն"
+  },
+  {
+   "kind": "amended",
+   "date": "2026-11-18",
+   "act_id": 231075,
+   "base_id": 120915,
+   "title": "ՀՀ ՕՐԵՆՔԸ ԿԱՌԱՎԱՐՈՒԹՅԱՆ ԿԱՌՈՒՑՎԱԾՔԻ ԵՎ ԳՈՐԾՈՒՆԵՈՒԹՅԱՆ ՄԱՍԻՆ",
+   "number": "ՀՕ-253-Ն",
+   "changing_act": "18.11.2026, ՀՕ-476-Ն",
+   "changing_act_id": 234194
+  },
+  {
+   "kind": "amended",
+   "date": "2026-11-18",
+   "act_id": 234253,
+   "base_id": 41,
+   "title": "ՀՀ ՋՐԱՅԻՆ ՕՐԵՆՍԳԻՐՔ",
+   "number": "ՀՕ-373-Ն",
+   "changing_act": "18.11.2026, ՀՕ-481-Ն",
+   "changing_act_id": 234197
+  },
+  {
+   "kind": "amended",
+   "date": "2026-11-12",
+   "act_id": 233591,
+   "base_id": 30576,
+   "title": "ՀՀ ՕՐԵՆՔԸ ՍՆԱՆԿՈՒԹՅԱՆ ՄԱՍԻՆ",
+   "number": "ՀՕ-51-Ն",
+   "changing_act": "12.11.2026, ՀՕ-472-Ն",
+   "changing_act_id": 233586
+  },
+  {
+   "kind": "amended",
+   "date": "2026-11-12",
+   "act_id": 233594,
+   "base_id": 29,
+   "title": "ՀՀ ՔԱՂԱՔԱՑԻԱԿԱՆ ՕՐԵՆՍԳԻՐՔ",
+   "number": "ՀՕ-239",
+   "changing_act": "12.11.2026, ՀՕ-468-Ն",
+   "changing_act_id": 233588
+  },
+  {
+   "kind": "amended",
+   "date": "2026-11-12",
+   "act_id": 233595,
+   "base_id": 961,
+   "title": "ՀՀ ՕՐԵՆՔԸ ԲԱԺՆԵՏԻՐԱԿԱՆ ԸՆԿԵՐՈՒԹՅՈՒՆՆԵՐԻ ՄԱՍԻՆ",
+   "number": "ՀՕ-232",
+   "changing_act": "12.11.2026, ՀՕ-467-Ն",
+   "changing_act_id": 233584
+  },
+  {
+   "kind": "amended",
+   "date": "2026-11-12",
+   "act_id": 233596,
+   "base_id": 110820,
+   "title": "ՀՀ ՕՐԵՆՔԸ ԳՆՈՒՄՆԵՐԻ ՄԱՍԻՆ",
+   "number": "ՀՕ-21-Ն",
+   "changing_act": "12.11.2026, ՀՕ-469-Ն",
+   "changing_act_id": 233589
+  },
+  {
+   "kind": "amended",
+   "date": "2026-11-12",
+   "act_id": 233598,
+   "base_id": 796,
+   "title": "ՀՀ ՕՐԵՆՔԸ ՏՆՏԵՍԱԿԱՆ ՄՐՑԱԿՑՈՒԹՅԱՆ ԵՎ ՍՊԱՌՈՂՆԵՐԻ ՇԱՀԵՐԻ ՊԱՇՏՊԱՆՈՒԹՅԱՆ ՄԱՍԻՆ",
+   "number": "ՀՕ-112",
+   "changing_act": "12.11.2026, ՀՕ-470-Ն",
+   "changing_act_id": 233593
+  },
+  {
+   "kind": "amended",
+   "date": "2026-09-15",
+   "act_id": 231070,
+   "base_id": 1109,
+   "title": "ՀՀ ՕՐԵՆՔԸ ՏԵՂԱԿԱՆ ԻՆՔՆԱԿԱՌԱՎԱՐՄԱՆ ՄԱՍԻՆ",
+   "number": "ՀՕ-337",
+   "changing_act": "15.09.2026, ՀՕ-455-Ն",
+   "changing_act_id": 231066
+  },
+  {
+   "kind": "amended",
+   "date": "2026-09-15",
+   "act_id": 231075,
+   "base_id": 120915,
+   "title": "ՀՀ ՕՐԵՆՔԸ ԿԱՌԱՎԱՐՈՒԹՅԱՆ ԿԱՌՈՒՑՎԱԾՔԻ ԵՎ ԳՈՐԾՈՒՆԵՈՒԹՅԱՆ ՄԱՍԻՆ",
+   "number": "ՀՕ-253-Ն",
+   "changing_act": "15.09.2026, ՀՕ-456-Ն",
+   "changing_act_id": 231068
+  },
+  {
+   "kind": "amended",
+   "date": "2026-08-27",
+   "act_id": 230437,
+   "base_id": 1379,
+   "title": "ՀՀ ՕՐԵՆՔԸ ԶԱՆԳՎԱԾԱՅԻՆ ԼՐԱՏՎՈՒԹՅԱՆ ՄԱՍԻՆ",
+   "number": "ՀՕ-14-Ն",
+   "changing_act": "27.08.2026, ՀՕ-452-Ն",
+   "changing_act_id": 230410
+  },
+  {
+   "kind": "amended",
+   "date": "2026-08-27",
+   "act_id": 230443,
+   "base_id": 725,
+   "title": "ՀՀ ՕՐԵՆՔԸ ՀՀ-ՈՒՄ ՍՏՈՒԳՈՒՄՆԵՐԻ ԿԱԶՄԱԿԵՐՊՄԱՆ ԵՎ ԱՆՑԿԱՑՄԱՆ ՄԱՍԻՆ",
+   "number": "ՀՕ-60",
+   "changing_act": "27.08.2026, ՀՕ-432-Ն",
+   "changing_act_id": 230416
+  },
+  {
+   "kind": "amended",
+   "date": "2026-08-27",
+   "act_id": 230454,
+   "base_id": 120832,
+   "title": "ՀՀ ՕՐԵՆՔԸ ՀԱՆՐԱՅԻՆ ԾԱՌԱՅՈՒԹՅԱՆ ՄԱՍԻՆ",
+   "number": "ՀՕ-206-Ն",
+   "changing_act": "27.08.2026, ՀՕ-439-Ն",
+   "changing_act_id": 230391
+  },
+  {
+   "kind": "amended",
+   "date": "2026-08-27",
+   "act_id": 230455,
+   "base_id": 109017,
+   "title": "ՀՀ ՀԱՐԿԱՅԻՆ ՕՐԵՆՍԳԻՐՔ",
+   "number": "ՀՕ-165-Ն",
+   "changing_act": "27.08.2026, ՀՕ-440-Ն",
+   "changing_act_id": 230386
+  },
+  {
+   "kind": "amended",
+   "date": "2026-08-27",
+   "act_id": 230461,
+   "base_id": 49,
+   "title": "ՀՀ ԸՆՏԱՆԵԿԱՆ ՕՐԵՆՍԳԻՐՔ",
+   "number": "ՀՕ-123-Ն",
+   "changing_act": "27.08.2026, ՀՕ-451-Ն",
+   "changing_act_id": 230402
+  },
+  {
+   "kind": "amended",
+   "date": "2026-08-27",
+   "act_id": 230464,
+   "base_id": 105967,
+   "title": "ՀՀ ԸՆՏՐԱԿԱՆ ՕՐԵՆՍԳԻՐՔ ՀՀ ՍԱՀՄԱՆԱԴՐԱԿԱՆ ՕՐԵՆՔԸ",
+   "number": "ՀՕ-54-Ն",
+   "changing_act": "27.08.2026, ՀՕ-453-Ն",
+   "changing_act_id": 230414
+  },
+  {
+   "kind": "amended",
+   "date": "2026-08-27",
+   "act_id": 231075,
+   "base_id": 120915,
+   "title": "ՀՀ ՕՐԵՆՔԸ ԿԱՌԱՎԱՐՈՒԹՅԱՆ ԿԱՌՈՒՑՎԱԾՔԻ ԵՎ ԳՈՐԾՈՒՆԵՈՒԹՅԱՆ ՄԱՍԻՆ",
+   "number": "ՀՕ-253-Ն",
+   "changing_act": "27.08.2026, ՀՕ-413-Ն",
+   "changing_act_id": 230376
+  },
+  {
+   "kind": "amended",
+   "date": "2026-08-27",
+   "act_id": 232726,
+   "base_id": 20,
+   "title": "ՎԱՐՉԱԿԱՆ ԻՐԱՎԱԽԱԽՏՈՒՄՆԵՐԻ ՎԵՐԱԲԵՐՅԱԼ ՀՀ ՕՐԵՆՍԳԻՐՔ",
+   "number": "",
+   "changing_act": "27.08.2026, ՀՕ-420-Ն",
+   "changing_act_id": 230392
+  },
+  {
+   "kind": "amended",
+   "date": "2026-08-27",
+   "act_id": 232943,
+   "base_id": 164938,
+   "title": "ՀՀ ՔՐԵԱԿԱՏԱՐՈՂԱԿԱՆ ՕՐԵՆՍԳԻՐՔ",
+   "number": "ՀՕ-246-Ն",
+   "changing_act": "27.08.2026, ՀՕ-449-Ն",
+   "changing_act_id": 230399
+  },
+  {
+   "kind": "amended",
+   "date": "2026-08-27",
+   "act_id": 232965,
+   "base_id": 30348,
+   "title": "ՀՀ ՕՐԵՆՔԸ ՕՏԱՐԵՐԿՐԱՑԻՆԵՐԻ ՄԱՍԻՆ",
+   "number": "ՀՕ-47-Ն",
+   "changing_act": "27.08.2026, ՀՕ-428-Ն",
+   "changing_act_id": 230406
+  },
+  {
+   "kind": "amended",
+   "date": "2026-08-27",
+   "act_id": 232980,
+   "base_id": 154763,
+   "title": "ՀՀ ՔՐԵԱԿԱՆ ԴԱՏԱՎԱՐՈՒԹՅԱՆ ՕՐԵՆՍԳԻՐՔ",
+   "number": "ՀՕ-306-Ն",
+   "changing_act": "27.08.2026, ՀՕ-447-Ն",
+   "changing_act_id": 230390
+  },
+  {
+   "kind": "amended",
+   "date": "2026-08-27",
+   "act_id": 233591,
+   "base_id": 30576,
+   "title": "ՀՀ ՕՐԵՆՔԸ ՍՆԱՆԿՈՒԹՅԱՆ ՄԱՍԻՆ",
+   "number": "ՀՕ-51-Ն",
+   "changing_act": "27.08.2026, ՀՕ-430-Ն",
+   "changing_act_id": 230413
+  },
+  {
+   "kind": "amended",
+   "date": "2026-08-27",
+   "act_id": 234134,
+   "base_id": 487,
+   "title": "ՀՀ ՕՐԵՆՔԸ ՊԵՏԱԿԱՆ ՏՈՒՐՔԻ ՄԱՍԻՆ",
+   "number": "ՀՕ-186",
+   "changing_act": "27.08.2026, ՀՕ-443-Ն",
+   "changing_act_id": 230378
+  }
+ ]
+}

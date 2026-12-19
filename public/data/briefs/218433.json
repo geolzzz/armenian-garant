@@ -1,0 +1,70 @@
+{
+ "act_id": 218433,
+ "model": "z-ai/glm-5.3-flash",
+ "generated_at": "2026-12-03T22:52:15Z",
+ "source_fetched_at": "2026-12-03T14:35:39Z",
+ "status": "auto_verified",
+ "summary": {
+  "hy": "Օրենքը սահմանում է Հայաստանի Հանրապետության քաղաքացիության ձեռքբերման և դադարեցման կարգը։ Այն վերաբերում է ՀՀ քաղաքացիներին, օտարերկրյա քաղաքացիներին և քաղաքացիություն չունեցող անձանց։ Կարգավորվում են քաղաքացիության ճանաչումը, ծնունդով, ընդունմամբ և վերականգնմամբ ձեռքբերումը, երկքաղաքացիությունը, երեխաների քաղաքացիությունը ծնողների կարգավիճակի փոփոխության կամ որդեգրման դեպքերում։ Սահմանվում է քաղաքացիության հարցերի լուծման կարգը՝ Նախագահի և կառավարության լիազորություններով, ինչպես նաև դիմումների քննարկման վարույթը։ Ազգությամբ հայերը քաղաքացիություն են ձեռք բերում պարզեցված կարգով։",
+  "ru": "Закон устанавливает порядок приобретения и прекращения гражданства Республики Армения. Он касается граждан РА, иностранных граждан и лиц без гражданства. Регулируются признание гражданства, приобретение по рождению, путем приема и восстановления, двойное гражданство, гражданство детей при изменении статуса родителей или усыновлении. Определяется порядок решения вопросов гражданства Президентом и Правительством, а также процедура рассмотрения заявлений. Лица армянской национальности приобретают гражданство в упрощенном порядке.",
+  "en": "The law establishes the procedure for acquiring and terminating citizenship of the Republic of Armenia. It concerns RA citizens, foreign citizens and stateless persons. It regulates recognition of citizenship, acquisition by birth, naturalization and restoration, dual citizenship, and children's citizenship when parents' status changes or upon adoption. It defines how citizenship matters are decided by the President and the Government, as well as the procedure for examining applications. Persons of Armenian ethnicity acquire citizenship through a simplified procedure."
+ },
+ "key_articles": [
+  {
+   "article": "9",
+   "why": {
+    "hy": "Քաղաքացիության ձեռքբերման հիմքերը",
+    "ru": "Основания приобретения гражданства",
+    "en": "Grounds for acquiring citizenship"
+   }
+  },
+  {
+   "article": "13",
+   "why": {
+    "hy": "Քաղաքացիություն ստանալու կարգը",
+    "ru": "Порядок приема в гражданство",
+    "en": "Procedure for acquiring citizenship"
+   }
+  },
+  {
+   "article": "13.1",
+   "why": {
+    "hy": "Երկքաղաքացիության կարգավորումը",
+    "ru": "Регулирование двойного гражданства",
+    "en": "Regulation of dual citizenship"
+   }
+  },
+  {
+   "article": "11",
+   "why": {
+    "hy": "Երեխայի քաղաքացիությունը ծնունդով",
+    "ru": "Гражданство ребенка по рождению",
+    "en": "Citizenship of a child by birth"
+   }
+  },
+  {
+   "article": "23",
+   "why": {
+    "hy": "Քաղաքացիության դադարեցման հիմքերը",
+    "ru": "Основания прекращения гражданства",
+    "en": "Grounds for termination of citizenship"
+   }
+  },
+  {
+   "article": "26",
+   "why": {
+    "hy": "Նախագահի լիազորությունները քաղաքացիության հարցերով",
+    "ru": "Полномочия Президента по вопросам гражданства",
+    "en": "President's powers over citizenship matters"
+   }
+  },
+  {
+   "article": "29",
+   "why": {
+    "hy": "Դիմումների ներկայացման և քննարկման կարգը",
+    "ru": "Порядок подачи и рассмотрения заявлений",
+    "en": "Procedure for filing and examining applications"
+   }
+  }
+ ]
+}

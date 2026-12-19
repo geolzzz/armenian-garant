@@ -1,0 +1,78 @@
+{
+ "act_id": 218572,
+ "model": "z-ai/glm-5.3-flash",
+ "generated_at": "2026-12-03T22:52:40Z",
+ "source_fetched_at": "2026-12-03T14:36:42Z",
+ "status": "auto_verified",
+ "summary": {
+  "hy": "Օրենքը կարգավորում է ապրանքային և սպասարկման նշանների գրանցման, իրավական պահպանության և օգտագործման հարաբերությունները Հայաստանի Հանրապետությունում։ Այն սահմանում է գրանցման հիմքերն ու ընթացակարգերը, բացառիկ իրավունքի ծավալն ու սահմանափակումները, գրանցման գործողության ժամկետները և դրանց երկարաձգումը, ինչպես նաև իրավունքների դադարման ու փոխանցման կարգը։ Օրենքը վերաբերում է հայտատուներին, ապրանքային նշանների իրավատերերին, լիցենզառուներին և օտարերկրյա անձանց։ Առանձին գլուխներով կարգավորվում են հանրահայտ, կոլեկտիվ և հավաստագրային նշանները, ազգային և միջազգային (Մադրիդյան համակարգ) գրանցումները, ինչպես նաև ԵՏՄ Միության ապրանքային նշանները։ Վիճելի հարցերը լուծում է պետական լիազոր մարմնին կից բողոքարկման խորհուրդը։",
+  "ru": "Закон регулирует отношения, связанные с регистрацией, правовой охраной и использованием товарных знаков и знаков обслуживания в Республике Армения. Он устанавливает основания и процедуры регистрации, объем и ограничения исключительного права, сроки действия регистрации и их продление, а также порядок прекращения и передачи прав. Закон касается заявителей, правообладателей товарных знаков, лицензиатов и иностранных лиц. Отдельные главы посвящены общеизвестным, коллективным и сертификационным знакам, национальной и международной (Мадридская система) регистрации, а также знакам Союза ЕАЭС. Спорные вопросы рассматривает совет по апелляциям при уполномоченном государственном органе.",
+  "en": "The law regulates relations concerning the registration, legal protection and use of trademarks and service marks in the Republic of Armenia. It establishes the grounds and procedures for registration, the scope and limitations of the exclusive right, the term of registration and its renewal, as well as the rules for termination and transfer of rights. The law applies to applicants, trademark right holders, licensees and foreign persons. Separate chapters cover well-known, collective and certification marks, national and international (Madrid system) registrations, and EAEU Union trademarks. Disputes are handled by an appeals board within the state authorized body."
+ },
+ "key_articles": [
+  {
+   "article": "9",
+   "why": {
+    "hy": "Գրանցումը մերժելու բացարձակ հիմքերը",
+    "ru": "Абсолютные основания для отказа в регистрации",
+    "en": "Absolute grounds for refusal of registration"
+   }
+  },
+  {
+   "article": "10",
+   "why": {
+    "hy": "Գրանցումը մերժելու հարաբերական հիմքերը",
+    "ru": "Относительные основания для отказа в регистрации",
+    "en": "Relative grounds for refusal of registration"
+   }
+  },
+  {
+   "article": "12",
+   "why": {
+    "hy": "Բացառիկ իրավունքի ծավալը",
+    "ru": "Объем исключительного права",
+    "en": "Scope of the exclusive right"
+   }
+  },
+  {
+   "article": "17",
+   "why": {
+    "hy": "Չօգտագործելու հետևանքները",
+    "ru": "Последствия неиспользования знака",
+    "en": "Consequences of non-use of the mark"
+   }
+  },
+  {
+   "article": "18",
+   "why": {
+    "hy": "Գրանցման գործողության ժամկետը",
+    "ru": "Срок действия регистрации",
+    "en": "Term of registration"
+   }
+  },
+  {
+   "article": "21",
+   "why": {
+    "hy": "Գրանցման չեղյալ ճանաչումը",
+    "ru": "Признание регистрации недействительной/прекращенной",
+    "en": "Cancellation of registration"
+   }
+  },
+  {
+   "article": "27",
+   "why": {
+    "hy": "Լիցենզիայի տրամադրումը",
+    "ru": "Предоставление лицензии",
+    "en": "Grant of license"
+   }
+  },
+  {
+   "article": "43",
+   "why": {
+    "hy": "Հայտի փորձաքննության ընթացակարգը",
+    "ru": "Процедура экспертизы заявки",
+    "en": "Examination procedure of the application"
+   }
+  }
+ ]
+}

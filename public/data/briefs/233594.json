@@ -1,0 +1,78 @@
+{
+ "act_id": 233594,
+ "model": "z-ai/glm-5.3-flash",
+ "generated_at": "2026-12-03T22:49:58Z",
+ "source_fetched_at": "2026-12-03T14:29:47Z",
+ "status": "auto_verified",
+ "summary": {
+  "hy": "ՀՀ քաղաքացիական օրենսգիրքը 1998 թ. մայիսի 5-ին ընդունված հիմնական օրենսդրական ակտ է, որը կարգավորում է քաղաքացիական շրջանառության մասնակիցների իրավական վիճակը, սեփականության և այլ գույքային իրավունքները, մտավոր սեփականությունը, պայմանագրային և այլ պարտավորությունները։ Այն տարածվում է ֆիզիկական անձանց, իրավաբանական անձանց, ինչպես նաև ՀՀ-ի և համայնքների վրա։ Առաջին բաժինը սահմանում է քաղաքացիական օրենսդրության սկզբունքները, նորմերի գործողությունը ժամանակի մեջ, միջազգային պայմանագրերի կիրառումը և իրավունքների պաշտպանության եղանակները։ Երկրորդ բաժինը կարգավորում է քաղաքացիների իրավունակությունն ու գործունակությունը, խնամակալությունը, ինչպես նաև իրավաբանական անձանց՝ ընկերությունների, կոոպերատիվների, հիմնադրամների ստեղծումը, կառավարումը, վերակազմակերպումն ու լուծարումը։",
+  "ru": "Гражданский кодекс РА, принятый 5 мая 1998 года, является основным законодательным актом, регулирующим правовое положение участников гражданского оборота, право собственности и иные вещные права, интеллектуальную собственность, договорные и иные обязательства. Он распространяется на физических лиц, юридических лиц, а также РА и общины. Первый раздел устанавливает принципы гражданского законодательства, действие норм во времени, применение международных договоров и способы защиты прав. Второй раздел регулирует правоспособность и дееспособность граждан, опеку и попечительство, а также создание, управление, реорганизацию и ликвидацию юридических лиц — обществ, кооперативов, фондов.",
+  "en": "The Civil Code of the RA, adopted on 5 May 1998, is the principal legislative act regulating the legal status of participants in civil circulation, ownership and other property rights, intellectual property, and contractual and other obligations. It applies to natural persons, legal entities, as well as the RA and communities. The first section establishes the principles of civil legislation, the temporal operation of norms, application of international treaties, and methods of protecting rights. The second section regulates the legal capacity of citizens, guardianship and curatorship, and the establishment, management, reorganization and liquidation of legal entities — companies, cooperatives and foundations."
+ },
+ "key_articles": [
+  {
+   "article": "1",
+   "why": {
+    "hy": "Քաղաքացիական օրենսդրությամբ կարգավորվող հարաբերությունների շրջանակը",
+    "ru": "Круг отношений, регулируемых гражданским законодательством",
+    "en": "Scope of relations regulated by civil legislation"
+   }
+  },
+  {
+   "article": "3",
+   "why": {
+    "hy": "Քաղաքացիական օրենսդրության հիմնարար սկզբունքները",
+    "ru": "Основные принципы гражданского законодательства",
+    "en": "Fundamental principles of civil legislation"
+   }
+  },
+  {
+   "article": "5",
+   "why": {
+    "hy": "Ակտերի հետադարձ ուժի կանոնները",
+    "ru": "Правила обратной силы актов",
+    "en": "Rules on retroactive force of acts"
+   }
+  },
+  {
+   "article": "6",
+   "why": {
+    "hy": "Միջազգային պայմանագրերի առաջնությունը",
+    "ru": "Приоритет международных договоров",
+    "en": "Priority of international treaties"
+   }
+  },
+  {
+   "article": "14",
+   "why": {
+    "hy": "Իրավունքների պաշտպանության եղանակների ցանկը",
+    "ru": "Перечень способов защиты прав",
+    "en": "List of methods of rights protection"
+   }
+  },
+  {
+   "article": "24",
+   "why": {
+    "hy": "Քաղաքացու գործունակության սահմանումը",
+    "ru": "Определение дееспособности гражданина",
+    "en": "Definition of a citizen's capacity"
+   }
+  },
+  {
+   "article": "50",
+   "why": {
+    "hy": "Իրավաբանական անձի հասկացությունը",
+    "ru": "Понятие юридического лица",
+    "en": "Concept of a legal entity"
+   }
+  },
+  {
+   "article": "95",
+   "why": {
+    "hy": "ՍՊԸ-ի կարգավորման հիմքերը",
+    "ru": "Основы регулирования ООО",
+    "en": "Basis for regulation of LLCs"
+   }
+  }
+ ]
+}

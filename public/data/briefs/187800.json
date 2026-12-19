@@ -1,0 +1,78 @@
+{
+ "act_id": 187800,
+ "model": "z-ai/glm-5.3-flash",
+ "generated_at": "2026-12-03T22:51:10Z",
+ "source_fetched_at": "2026-12-03T14:35:19Z",
+ "status": "auto_verified",
+ "summary": {
+  "hy": "Հայաստանի Հանրապետության անտառային օրենսգիրքը կարգավորում է անտառների և անտառային հողերի կայուն կառավարման՝ պահպանության, պաշտպանության, վերականգնման, անտառապատման և օգտագործման հարաբերությունները։ Օրենսգիրքը սահմանում է անտառների նկատմամբ սեփականության ձևերը (պետական, համայնքային, մասնավոր), կառավարման մարմինների իրավասությունները և անտառների դասակարգումը։ Կարգավորվում են նաև անտառաշինությունը, անտառային կադաստրը և մոնիթորինգը, անտառային տնտեսության վարումը, անտառօգտագործման տեսակները և վարձակալությունը։ Առանձին գլուխներ նվիրված են վճարներին, վերահսկողությանը և օրենսդրության խախտումների համար պատասխանատվությանը։ Օրենսգիրքը վերաբերում է պետական մարմիններին, համայնքներին, անտառային տնտեսություն վարող անձանց և անտառօգտագործողներին։",
+  "ru": "Лесной кодекс РА регулирует отношения в сфере устойчивого управления лесами и лесными землями — их охрану, защиту, восстановление, лесоразведение и эффективное использование. Кодекс устанавливает формы собственности на леса (государственная, общинная, частная), полномочия органов управления и классификацию лесов. Также регулируются лесоустройство, государственный лесной кадастр и мониторинг, ведение лесного хозяйства, виды лесопользования и аренда. Отдельные главы посвящены платежам за лесопользование, контролю и ответственности за нарушения лесного законодательства. Кодекс касается государственных органов, общин, лиц, ведущих лесное хозяйство, и лесопользователей.",
+  "en": "The Forest Code of the RA regulates relations concerning sustainable management of forests and forest lands — their protection, defense, restoration, afforestation and efficient use. The Code establishes forms of ownership over forests (state, community, private), the powers of management bodies and the classification of forests. It also regulates forest planning, the state forest cadastre and monitoring, forest management, types of forest use and lease. Separate chapters cover payments for forest use, oversight and liability for violations of forest legislation. The Code concerns state bodies, communities, persons managing forests and forest users."
+ },
+ "key_articles": [
+  {
+   "article": "1",
+   "why": {
+    "hy": "Օրենսգրքի կարգավորման առարկան",
+    "ru": "Предмет регулирования кодекса",
+    "en": "Subject matter of the Code"
+   }
+  },
+  {
+   "article": "3",
+   "why": {
+    "hy": "Հիմնական հասկացությունների սահմանումները",
+    "ru": "Определения основных понятий",
+    "en": "Definitions of key terms"
+   }
+  },
+  {
+   "article": "4",
+   "why": {
+    "hy": "Անտառների նկատմամբ սեփականության ձևերը",
+    "ru": "Формы собственности на леса",
+    "en": "Forms of ownership over forests"
+   }
+  },
+  {
+   "article": "7",
+   "why": {
+    "hy": "Լիազորված պետական մարմինների իրավասությունները",
+    "ru": "Полномочия уполномоченных госорганов",
+    "en": "Powers of authorized state bodies"
+   }
+  },
+  {
+   "article": "10",
+   "why": {
+    "hy": "Անտառների դասակարգումն ըստ նշանակության",
+    "ru": "Классификация лесов по назначению",
+    "en": "Classification of forests by purpose"
+   }
+  },
+  {
+   "article": "35",
+   "why": {
+    "hy": "Անտառօգտագործման տեսակները",
+    "ru": "Виды лесопользования",
+    "en": "Types of forest use"
+   }
+  },
+  {
+   "article": "49",
+   "why": {
+    "hy": "Վարձակալության պայմանագիրը",
+    "ru": "Договор аренды",
+    "en": "Lease agreement"
+   }
+  },
+  {
+   "article": "61",
+   "why": {
+    "hy": "Վնասի հատուցումը խախտումների դեպքում",
+    "ru": "Возмещение вреда при нарушениях",
+    "en": "Compensation for damage from violations"
+   }
+  }
+ ]
+}

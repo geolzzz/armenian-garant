@@ -1,0 +1,315 @@
+@import "tailwindcss";
+
+/* Class names come from the code only: public/data holds tens of megabytes of law texts. */
+@source not "../public/data";
+@source not "../faq";
+@source not "../glossary";
+@source not "../prompts";
+@source not "../reports";
+@source not "../scripts";
+
+/* Dark mode follows data-theme on <html>, set before paint by ThemeScript. */
+@custom-variant dark (&:where([data-theme="dark"], [data-theme="dark"] *));
+
+/*
+ * Design tokens. Idea: an official statute book / legal gazette. White paper, black ink,
+ * deep blue of the national palette as the binding colour, red for amendments and
+ * repeals, apricot only for focus and highlights. Rules instead of cards, no soft shadows.
+ */
+:root {
+  --bg: #ffffff;
+  --surface: #ffffff;
+  --surface-2: #f2f4f8;
+  --border: #dde1e8;
+  --border-strong: #b9c0cc;
+  --fg: #0d1424;
+  --muted: #4d576b;
+  --primary: #0b3a8f;
+  --primary-hover: #082c6e;
+  --primary-fg: #ffffff;
+  --primary-soft: #e8eefa;
+  --band: #0b3a8f;
+  --band-fg: #ffffff;
+  --band-muted: #c4d3f2;
+  --accent: #c41230;
+  --accent-soft: #fde8eb;
+  --ok: #17663a;
+  --ok-soft: #e3f3e8;
+  --warn: #8a5300;
+  --warn-soft: #fcf0d9;
+  /* document check (step 13): amended after the date of the document */
+  --changed: #a6410a;
+  --changed-soft: #fbe7d9;
+  --danger: #c41230;
+  --danger-soft: #fde8eb;
+  --info: #0b3a8f;
+  --info-soft: #e8eefa;
+  --focus: #f2a900;
+  --shadow: 0 0 0 transparent;
+  color-scheme: light;
+}
+
+[data-theme="dark"] {
+  --bg: #0c1018;
+  --surface: #0c1018;
+  --surface-2: #161c28;
+  --border: #252d3c;
+  --border-strong: #3a4558;
+  --fg: #e8ebf1;
+  --muted: #9ba6b9;
+  --primary: #93b3ff;
+  --primary-hover: #b4caff;
+  --primary-fg: #0c1018;
+  --primary-soft: #16223d;
+  --band: #10182a;
+  --band-fg: #e8ebf1;
+  --band-muted: #9ba6b9;
+  --accent: #ff7286;
+  --accent-soft: #3a1820;
+  --ok: #6fd296;
+  --ok-soft: #13291c;
+  --warn: #f0c063;
+  --warn-soft: #2f2410;
+  --changed: #ffa36b;
+  --changed-soft: #35200f;
+  --danger: #ff7286;
+  --danger-soft: #3a1820;
+  --info: #93b3ff;
+  --info-soft: #16223d;
+  --focus: #f2a900;
+  --shadow: 0 0 0 transparent;
+  color-scheme: dark;
+}
+
+@theme inline {
+  --color-bg: var(--bg);
+  --color-surface: var(--surface);
+  --color-surface-2: var(--surface-2);
+  --color-border: var(--border);
+  --color-border-strong: var(--border-strong);
+  --color-fg: var(--fg);
+  --color-muted: var(--muted);
+  --color-primary: var(--primary);
+  --color-primary-hover: var(--primary-hover);
+  --color-primary-fg: var(--primary-fg);
+  --color-primary-soft: var(--primary-soft);
+  --color-accent: var(--accent);
+  --color-accent-soft: var(--accent-soft);
+  --color-ok: var(--ok);
+  --color-ok-soft: var(--ok-soft);
+  --color-warn: var(--warn);
+  --color-warn-soft: var(--warn-soft);
+  --color-changed: var(--changed);
+  --color-changed-soft: var(--changed-soft);
+  --color-danger: var(--danger);
+  --color-danger-soft: var(--danger-soft);
+  --color-info: var(--info);
+  --color-info-soft: var(--info-soft);
+  --color-focus: var(--focus);
+  --color-band: var(--band);
+  --color-band-fg: var(--band-fg);
+  --color-band-muted: var(--band-muted);
+  --shadow-card: var(--shadow);
+  /* Armenian glyphs come from the Armenian families, Latin and Cyrillic from Noto Sans/Serif. */
+  --font-sans:
+    var(--font-sans-hy), var(--font-sans-base), system-ui, "Segoe UI", Arial,
+    sans-serif;
+  --font-display:
+    var(--font-sans-hy), var(--font-sans-base), system-ui, "Segoe UI", Arial,
+    sans-serif;
+  --font-serif:
+    var(--font-serif-hy), var(--font-serif-base), Georgia, "Times New Roman",
+    serif;
+}
+
+html {
+  background: var(--bg);
+  color: var(--fg);
+  font-family: var(--font-sans);
+  -webkit-text-size-adjust: 100%;
+  scroll-padding-top: 5rem;
+}
+
+:focus-visible {
+  outline: 2px solid var(--focus);
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+
+::selection {
+  background: color-mix(in srgb, var(--focus) 35%, transparent);
+}
+
+/* Condensed bold headings, like the cover lettering of a code book. */
+.display {
+  font-family: var(--font-display);
+  font-stretch: 82%;
+  font-weight: 700;
+  letter-spacing: -0.015em;
+  line-height: 1.08;
+}
+
+.num {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Long legal text: comfortable measure and leading. */
+.prose-law {
+  font-family: var(--font-serif);
+  font-size: 1.0625rem;
+  line-height: 1.7;
+  hyphens: auto;
+  overflow-wrap: anywhere;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* In-document search (CSS Custom Highlight API) and the mark left by a jump. */
+::highlight(doc-search) {
+  background-color: color-mix(in srgb, var(--focus) 38%, transparent);
+  color: inherit;
+}
+::highlight(doc-search-current) {
+  background-color: var(--focus);
+  color: #0d1424;
+}
+@keyframes flash-norm {
+  from {
+    background-color: color-mix(in srgb, var(--focus) 30%, transparent);
+  }
+  to {
+    background-color: transparent;
+  }
+}
+[data-flash] {
+  animation: flash-norm 1.6s ease-out;
+}
+@media (prefers-reduced-motion: reduce) {
+  [data-flash] {
+    animation: none;
+    outline: 2px solid var(--focus);
+    outline-offset: 4px;
+  }
+}
+
+/* Table of contents on the act page (markup from lib/act-html.ts). */
+.toc-link:hover {
+  background: var(--surface-2);
+  color: var(--fg);
+}
+.toc-link[data-current] {
+  background: color-mix(in srgb, var(--primary) 10%, transparent);
+  color: var(--fg);
+  box-shadow: inset 2px 0 0 var(--primary);
+}
+details[open] > summary .toc-caret {
+  transform: rotate(90deg);
+}
+
+/* Printing and "save as PDF": the act's text and requisites only, everything rendered. */
+@media print {
+  body > header,
+  body > footer,
+  header.sticky,
+  footer,
+  [data-print-hide],
+  [role="toolbar"],
+  [role="search"],
+  nav[aria-label="breadcrumb"] {
+    display: none !important;
+  }
+  html,
+  body {
+    background: #fff !important;
+    color: #000 !important;
+  }
+  #act-text article {
+    content-visibility: visible !important;
+  }
+  #act-text h2,
+  #act-text h3 {
+    break-after: avoid;
+  }
+  #act-text a {
+    color: inherit !important;
+    text-decoration: none !important;
+  }
+  main {
+    max-width: none !important;
+    padding: 0 !important;
+  }
+}
+
+/* Status plaques under article titles (lib/act-html.ts): a ruled note in the margin colour. */
+.plaque[data-plaque="info"] {
+  border-color: var(--info);
+  background: var(--info-soft);
+}
+.plaque[data-plaque="warn"] {
+  border-color: var(--warn);
+  background: var(--warn-soft);
+}
+.plaque[data-plaque="danger"] {
+  border-color: var(--danger);
+  background: var(--danger-soft);
+}
+
+/* "My marks" (components/act/MyMarks.tsx). */
+::highlight(mark-yellow) {
+  background-color: #ffe06699;
+  color: inherit;
+}
+::highlight(mark-green) {
+  background-color: #9be3b099;
+  color: inherit;
+}
+::highlight(mark-blue) {
+  background-color: #a9c8ff99;
+  color: inherit;
+}
+::highlight(mark-pink) {
+  background-color: #ffb3cd99;
+  color: inherit;
+}
+::highlight(mark-orange) {
+  background-color: #ffc48a99;
+  color: inherit;
+}
+::highlight(mark-violet) {
+  background-color: #d3b8ff99;
+  color: inherit;
+}
+
+/* Reader's font size for legal text (ActActions; set before paint by ThemeScript). */
+.prose-law {
+  font-size: calc(1.0625rem * var(--law-scale, 1));
+}
+html[data-law-scale="1"] {
+  --law-scale: 0.92;
+}
+html[data-law-scale="3"] {
+  --law-scale: 1.12;
+}
+html[data-law-scale="4"] {
+  --law-scale: 1.25;
+}
+
+/* Comparison of editions (step 08): deletions red and struck through, insertions green. */
+.diff-del {
+  background: var(--danger-soft);
+  color: var(--danger);
+  text-decoration: line-through;
+}
+.diff-ins {
+  background: var(--ok-soft);
+  color: var(--ok);
+  text-decoration: none;
+}

@@ -1,0 +1,78 @@
+{
+ "act_id": 232965,
+ "model": "z-ai/glm-5.3-flash",
+ "generated_at": "2026-12-04T01:30:44Z",
+ "source_fetched_at": "2026-12-03T14:35:41Z",
+ "status": "auto_verified",
+ "summary": {
+  "hy": "Օրենքը կարգավորում է օտարերկրացիների՝ Հայաստանի Հանրապետություն մուտք գործելու, ելքի, տարանցիկ երթևեկելու, տարածքում գտնվելու և բնակվելու, այդ թվում՝ աշխատանքային գործունեության հարաբերությունները։ «Օտարերկրացի» հասկացության մեջ ներառվում են օտարերկրյա քաղաքացիները և քաղաքացիություն չունեցող անձինք։ Օրենքը սահմանում է մուտքի վիզաների տեսակները, հրավերի կարգը, ժամանակավոր և մշտական կացության կարգավիճակների տրման հիմքերն ու ընթացակարգերը, ինչպես նաև աշխատանքային գործունեության թույլտվությունը և էլեկտրոնային միասնական հարթակը։ Կարգավորվում են նաև օտարերկրացու կամավոր հեռանալը և արտաքսումը, պահումը կամ ձերբակալումը, հանձնումը, անձնական տվյալների պաշտպանությունը և պատասխանատվությունը օրենքը խախտելու դեպքում։ Ապաստան հայցող օտարերկրացիների վերաբերյալ հարաբերությունները օրենքով չեն կարգավորվում։",
+  "ru": "Закон регулирует отношения, связанные со въездом иностранцев в Республику Армения, выездом, транзитным проездом, пребыванием и проживанием на её территории, в том числе с целью трудовой деятельности. Понятие «иностранцы» охватывает иностранных граждан и лиц без гражданства. Закон определяет виды въездных виз, порядок приглашения, основания и процедуры предоставления временного и постоянного статуса проживания, а также разрешение на трудовую деятельность и единую электронную платформу. Регулируются также добровольный выезд и выдворение иностранца, его содержание или задержание, передача, защита персональных данных и ответственность за нарушение закона. Отношения, связанные с предоставлением убежища ищущим его иностранцам, данным законом не регулируются.",
+  "en": "The law regulates relations concerning the entry of foreigners into the Republic of Armenia, exit, transit passage, stay and residence on its territory, including for the purpose of work. The notion of 'foreigners' covers foreign citizens and stateless persons. The law defines types of entry visas, the invitation procedure, grounds and procedures for granting temporary and permanent residence statuses, as well as the work permit and the unified electronic platform. It also regulates voluntary departure and expulsion of a foreigner, his or her detention or custody, extradition, protection of personal data and liability for violations of the law. Relations concerning the granting of asylum to asylum seekers are not regulated by this law."
+ },
+ "key_articles": [
+  {
+   "article": "1",
+   "why": {
+    "hy": "Օրենքի կարգավորման առարկան և գործողության շրջանակը",
+    "ru": "Предмет регулирования и сфера действия закона",
+    "en": "Subject of regulation and scope of the law"
+   }
+  },
+  {
+   "article": "3",
+   "why": {
+    "hy": "Օրենքի հիմնական հասկացությունների սահմանումները",
+    "ru": "Определения основных понятий закона",
+    "en": "Definitions of key concepts of the law"
+   }
+  },
+  {
+   "article": "9",
+   "why": {
+    "hy": "Մուտքի վիզայի կարգավիճակը",
+    "ru": "Статус въездной визы",
+    "en": "Status of the entry visa"
+   }
+  },
+  {
+   "article": "15",
+   "why": {
+    "hy": "Ժամանակավոր կացության կարգավիճակ տալու հիմքերը և ժամկետները",
+    "ru": "Основания и сроки предоставления временного статуса проживания",
+    "en": "Grounds and terms for granting temporary residence status"
+   }
+  },
+  {
+   "article": "16",
+   "why": {
+    "hy": "Մշտական կացության կարգավիճակ տալու հիմքերը և ժամկետները",
+    "ru": "Основания и сроки предоставления постоянного статуса проживания",
+    "en": "Grounds and terms for granting permanent residence status"
+   }
+  },
+  {
+   "article": "17",
+   "why": {
+    "hy": "Դիմումի ներկայացման և քննարկման ընթացակարգը, հաշվառումը",
+    "ru": "Порядок подачи и рассмотрения заявления, учёт",
+    "en": "Procedure for filing and reviewing applications, registration"
+   }
+  },
+  {
+   "article": "22",
+   "why": {
+    "hy": "Օտարերկրացիների աշխատանքը Հայաստանում",
+    "ru": "Работа иностранцев в Армении",
+    "en": "Work of foreigners in Armenia"
+   }
+  },
+  {
+   "article": "34",
+   "why": {
+    "hy": "Արտաքսման մասին որոշումը",
+    "ru": "Решение о выдворении",
+    "en": "Decision on expulsion"
+   }
+  }
+ ]
+}

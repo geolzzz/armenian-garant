@@ -1,0 +1,78 @@
+{
+ "act_id": 230005,
+ "model": "z-ai/glm-5.3-flash",
+ "generated_at": "2026-12-03T22:58:10Z",
+ "source_fetched_at": "2026-12-03T14:35:04Z",
+ "status": "auto_verified",
+ "summary": {
+  "hy": "Սույն օրենսգիրքը սահմանում է քաղաքացիական գործերով դատավարության կարգը Հայաստանի Հանրապետության առաջին ատյանի, վերաքննիչ և Վճռաբեկ դատարաններում, ինչպես նաև սնանկության և հակակոռուպցիոն դատարաններում։ Այն կարգավորում է դատավարության սկզբունքները, գործերի ենթակայությունն ու ընդդատությունը, դատավարության մասնակիցների կարգավիճակը, ներկայացությունը, ապացուցումը, դատական ծանուցումները, դատական ծախսերը և դատավարական ժամկետները։ Օրենսգիրքը վերաբերում է ֆիզիկական և իրավաբանական անձանց, որոնք մասնակցում են քաղաքացիական գործերին։ Առանձին գլուխ սահմանում է էլեկտրոնային եղանակով վարվող գործերի առանձնահատկությունները։ Բաժին 2-ը կարգավորում է հայցի հարուցման և ապահովման կարգը առաջին ատյանի դատարանում։",
+  "ru": "Настоящий кодекс устанавливает порядок судопроизводства по гражданским делам в судах первой инстанции, апелляционном и Кассационном судах РА, а также в суде по банкротству и антикоррупционном суде. Он регулирует принципы судопроизводства, подсудность и подведомственность дел, статус участников процесса, представительство, доказывание, судебные извещения, судебные расходы и процессуальные сроки. Кодекс касается физических и юридических лиц, участвующих в гражданских делах. Отдельная глава определяет особенности дел, рассматриваемых в электронном порядке. Раздел 2 регулирует порядок возбуждения и обеспечения иска в суде первой инстанции.",
+  "en": "This Code establishes the procedure for civil proceedings before the first instance courts, the Court of Appeal and the Court of Cassation of the RA, as well as the bankruptcy court and the anti-corruption court. It regulates the principles of proceedings, jurisdiction and venue, the status of participants, representation, evidence, court notifications, court costs and procedural time limits. The Code applies to natural and legal persons participating in civil cases. A separate chapter sets out the specifics of cases conducted electronically. Part 2 regulates the initiation and securing of a claim before the first instance court."
+ },
+ "key_articles": [
+  {
+   "article": "1",
+   "why": {
+    "hy": "Օրենսգրքի գործողության ոլորտը՝ որ դատարաններում է կիրառվում",
+    "ru": "Сфера применения кодекса — в каких судах применяется",
+    "en": "Scope of the Code — which courts it applies to"
+   }
+  },
+  {
+   "article": "18",
+   "why": {
+    "hy": "Քաղաքացիական գործերի ենթակայությունը",
+    "ru": "Подведомственность гражданских дел",
+    "en": "Subject-matter jurisdiction of civil cases"
+   }
+  },
+  {
+   "article": "21",
+   "why": {
+    "hy": "Ընդհանուր տարածքային ընդդատությունը",
+    "ru": "Общая территориальная подсудность",
+    "en": "General territorial jurisdiction"
+   }
+  },
+  {
+   "article": "62",
+   "why": {
+    "hy": "Ապացուցման պարտականությունը",
+    "ru": "Бремя доказывания",
+    "en": "Burden of proof"
+   }
+  },
+  {
+   "article": "102",
+   "why": {
+    "hy": "Պետական տուրքը",
+    "ru": "Государственная пошлина",
+    "en": "State duty"
+   }
+  },
+  {
+   "article": "121",
+   "why": {
+    "hy": "Հայցադիմումին ներկայացվող պահանջները",
+    "ru": "Требования к исковому заявлению",
+    "en": "Requirements for a statement of claim"
+   }
+  },
+  {
+   "article": "128",
+   "why": {
+    "hy": "Հայցի ապահովման միջոցները",
+    "ru": "Меры обеспечения иска",
+    "en": "Measures for securing a claim"
+   }
+  },
+  {
+   "article": "119.3",
+   "why": {
+    "hy": "Էլեկտրոնային եղանակով վարվող գործը",
+    "ru": "Дело, рассматриваемое в электронном порядке",
+    "en": "Case conducted electronically"
+   }
+  }
+ ]
+}

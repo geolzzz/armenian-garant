@@ -1,0 +1,65 @@
+{
+ "arlis_id": 117015,
+ "lang": "en",
+ "original_id": 233591,
+ "translations": {
+  "hy": 30576
+ },
+ "translation_official": null,
+ "number": "HO-51-N",
+ "type": "law",
+ "type_raw": "Law",
+ "title": "LAW OF THE REPUBLIC OF ARMENIA ON BANCKRUPTCY",
+ "status": "active",
+ "status_raw": "Active",
+ "dates": {
+  "adopted": "2006-12-25",
+  "signed": "2007-01-22",
+  "ratified": null,
+  "in_force": "2007-02-10",
+  "lost_force": null
+ },
+ "doc_kind": "original",
+ "official_publication": false,
+ "base_id": 30576,
+ "latest_in_source": true,
+ "organs": {
+  "enacted_by": "National Assembly",
+  "signed_by": "President of the Republic of Armenia",
+  "ratified_by": null,
+  "place": "Yerevan"
+ },
+ "publication": null,
+ "special_note": null,
+ "source_url": "https://www.arlis.am/en/acts/117015",
+ "pdf_url": "https://pdf.arlis.am/117015",
+ "files": [
+  {
+   "url": "https://www.arlis.am/Annexes/4/Law_Bankruptcy_en.pdf",
+   "title": "ON BANCKRUPTCY"
+  }
+ ],
+ "data_source": "opendata.am arlis-db dump (2023-04-14)",
+ "fetched_at": "2023-04-14T09:49:11Z",
+ "preamble": [],
+ "structure": [],
+ "parts": [],
+ "annexes": [],
+ "editions": [],
+ "relations": {
+  "amended_by": [],
+  "amends": [],
+  "related": [],
+  "precedents": [],
+  "clarifications": [],
+  "unconstitutional": []
+ },
+ "translation_of": 30576,
+ "translation_outdated": true,
+ "source_header": [
+  "REPUBLIC OF ARMENIA",
+  "LAW",
+  "Adopted on 25 December 2006",
+  "ON BANCKRUPTCY"
+ ]
+}

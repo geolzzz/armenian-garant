@@ -1,0 +1,78 @@
+{
+ "act_id": 230026,
+ "model": "z-ai/glm-5.3-flash",
+ "generated_at": "2026-12-03T22:58:53Z",
+ "source_fetched_at": "2026-12-03T14:35:31Z",
+ "status": "auto_verified",
+ "summary": {
+  "hy": "Օրենքը սահմանում է ՀՀ վարչարարության հիմունքները և կարգավորում վարչական վարույթը՝ վարչական ակտերի ընդունումը, դրանց ուժի մեջ մտնելը, անվավեր ճանաչելը, բողոքարկումը, հարկադիր կատարումը, վարչական ծախսերը և վարչարարությամբ պատճառված վնասի հատուցումը։ Այն վերաբերում է վարչական մարմինների և ֆիզիկական ու իրավաբանական անձանց միջև հարաբերություններին։ Օրենքը սահմանում է վարչարարության հիմնարար սկզբունքները՝ օրինականություն, համաչափություն, կամայականության արգելք, հավաստիության կանխավարկած, ինչպես նաև գործերի ենթակայության և փոխօգնության կանոնները։ Առանձին տեսակի վարչական վարույթների առանձնահատկությունները կարող են սահմանվել այլ օրենքներով։",
+  "ru": "Закон определяет основы публичного управления (администрации) РА и регулирует административное производство: принятие административных актов, их вступление в силу, признание недействительными, обжалование, принудительное исполнение, административные расходы и возмещение вреда, причиненного управлением. Он касается отношений между административными органами и физическими или юридическими лицами. Закон закрепляет основополагающие принципы управления — законность, соразмерность, запрет произвола, презумпцию достоверности, а также правила подведомственности дел и взаимопомощи органов. Особенности отдельных видов административного производства могут устанавливаться иными законами.",
+  "en": "The law establishes the fundamentals of public administration in the RA and regulates administrative procedure: adoption of administrative acts, their entry into force, invalidation, appeals, compulsory enforcement, administrative costs and compensation for damage caused by administration. It concerns relations between administrative bodies and individuals or legal entities. The law sets out fundamental principles of administration — legality, proportionality, prohibition of arbitrariness, presumption of reliability — as well as rules on jurisdiction of cases and mutual assistance between bodies. Specifics of certain types of administrative proceedings may be set by other laws."
+ },
+ "key_articles": [
+  {
+   "article": "1",
+   "why": {
+    "hy": "Օրենքի կարգավորման առարկան",
+    "ru": "Предмет регулирования закона",
+    "en": "Subject matter of the law"
+   }
+  },
+  {
+   "article": "2",
+   "why": {
+    "hy": "Օրենքի գործողության ոլորտը և բացառությունները",
+    "ru": "Сфера действия закона и исключения",
+    "en": "Scope of application and exceptions"
+   }
+  },
+  {
+   "article": "3",
+   "why": {
+    "hy": "Հիմնական հասկացությունների սահմանումները",
+    "ru": "Определения основных понятий",
+    "en": "Definitions of key concepts"
+   }
+  },
+  {
+   "article": "19",
+   "why": {
+    "hy": "Վարչական վարույթի հասկացությունը",
+    "ru": "Понятие административного производства",
+    "en": "Concept of administrative proceedings"
+   }
+  },
+  {
+   "article": "46",
+   "why": {
+    "hy": "Վարչական վարույթի ժամկետները",
+    "ru": "Сроки административного производства",
+    "en": "Time limits of administrative proceedings"
+   }
+  },
+  {
+   "article": "53",
+   "why": {
+    "hy": "Վարչական ակտի հասկացությունը և տեսակները",
+    "ru": "Понятие и виды административного акта",
+    "en": "Concept and types of administrative act"
+   }
+  },
+  {
+   "article": "60",
+   "why": {
+    "hy": "Վարչական ակտի ուժի մեջ մտնելը",
+    "ru": "Вступление административного акта в силу",
+    "en": "Entry into force of an administrative act"
+   }
+  },
+  {
+   "article": "69",
+   "why": {
+    "hy": "Բողոքարկման իրավունքը",
+    "ru": "Право на обжалование",
+    "en": "Right to appeal"
+   }
+  }
+ ]
+}

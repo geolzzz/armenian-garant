@@ -1,0 +1,78 @@
+{
+ "act_id": 233595,
+ "model": "z-ai/glm-5.3-flash",
+ "generated_at": "2026-12-04T01:32:30Z",
+ "source_fetched_at": "2026-12-03T14:35:51Z",
+ "status": "auto_verified",
+ "summary": {
+  "hy": "Օրենքը ՀՀ քաղաքացիական օրենսգրքին համապատասխան սահմանում է բաժնետիրական ընկերությունների իրավական վիճակը, դրանց ստեղծման, գործունեության և դադարեցման կարգը, բաժնետերերի իրավունքներն ու պարտականությունները։ Այն տարածվում է ՀՀ-ում ստեղծվող բաժնետիրական ընկերությունների վրա, իսկ բանկերի, վարկային, ներդրումային, ապահովագրական և այլ ոլորտների ընկերությունների առանձնահատկությունները սահմանվում են այլ օրենքներով։ Օրենքը կարգավորում է կանոնադրական կապիտալը և բաժնետոմսերը, վերակազմակերպումն ու լուծարումը, խոշոր և շահագրգռվածությամբ գործարքները, ընդհանուր ժողովի, խորհրդի, գործադիր մարմինների, վերստուգող հանձնաժողովի և աուդիտի կարգը, ինչպես նաև շահութաբաժինների վճարումը և բաժնետերերի ռեեստրը։ Առանձին գլուխ նվիրված է անվանատերերի լիազորություններին։",
+  "ru": "Закон в соответствии с Гражданским кодексом РА определяет правовое положение акционерных обществ, порядок их создания, деятельности и прекращения, права и обязанности акционеров. Он распространяется на акционерные общества, создаваемые в РА; особенности для обществ в сферах банков, кредитных, инвестиционных, страховых организаций и др. устанавливаются иными законами. Закон регулирует уставный капитал и акции, реорганизацию и ликвидацию, крупные и сделки с заинтересованностью, порядок работы общего собрания, совета, исполнительных органов, ревизионной комиссии и аудита, а также выплату дивидендов и реестр акционеров. Отдельная глава посвящена полномочиям номинальных держателей.",
+  "en": "The law, in line with the Civil Code of the RA, defines the legal status of joint-stock companies, the procedure for their establishment, operation and termination, and the rights and obligations of shareholders. It applies to joint-stock companies established in the RA, while specifics for companies in banking, credit, investment, insurance and other sectors are set by other laws. The law regulates the charter capital and shares, reorganization and liquidation, major and interested-party transactions, the operation of the general meeting, the council, executive bodies, the audit committee and audits, as well as dividend payments and the shareholders' register. A separate chapter covers the powers of nominees."
+ },
+ "key_articles": [
+  {
+   "article": "1",
+   "why": {
+    "hy": "Օրենքի խնդիրները և գործողության ոլորտը",
+    "ru": "Цели и сфера действия закона",
+    "en": "Purpose and scope of the law"
+   }
+  },
+  {
+   "article": "2",
+   "why": {
+    "hy": "Ընկերության իրավական վիճակի սահմանումը",
+    "ru": "Определение правового положения общества",
+    "en": "Definition of the company's legal status"
+   }
+  },
+  {
+   "article": "3",
+   "why": {
+    "hy": "Ընկերության և բաժնետերերի պատասխանատվությունը, ներառյալ սուբսիդիար պատասխանատվությունը",
+    "ru": "Ответственность общества и акционеров, включая субсидиарную",
+    "en": "Liability of company and shareholders, including subsidiary liability"
+   }
+  },
+  {
+   "article": "30",
+   "why": {
+    "hy": "Կանոնադրական կապիտալի կարգավորումը",
+    "ru": "Регулирование уставного капитала",
+    "en": "Regulation of the charter capital"
+   }
+  },
+  {
+   "article": "37",
+   "why": {
+    "hy": "Հասարակ բաժնետոմսերի սեփականատերերի իրավունքներն ու պարտականությունները",
+    "ru": "Права и обязанности владельцев обыкновенных акций",
+    "en": "Rights and duties of holders of common shares"
+   }
+  },
+  {
+   "article": "60",
+   "why": {
+    "hy": "Խոշոր գործարքների սահմանումը",
+    "ru": "Определение крупных сделок",
+    "en": "Definition of major transactions"
+   }
+  },
+  {
+   "article": "62",
+   "why": {
+    "hy": "Շահագրգռվածությամբ գործարքների կարգավորումը",
+    "ru": "Регулирование сделок с заинтересованностью",
+    "en": "Regulation of interested-party transactions"
+   }
+  },
+  {
+   "article": "67",
+   "why": {
+    "hy": "Ընդհանուր ժողովի իրավասությունները",
+    "ru": "Компетенция общего собрания",
+    "en": "Competence of the general meeting"
+   }
+  }
+ ]
+}

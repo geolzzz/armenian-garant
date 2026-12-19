@@ -1,0 +1,78 @@
+{
+ "act_id": 230006,
+ "model": "z-ai/glm-5.3-flash",
+ "generated_at": "2026-12-03T22:58:29Z",
+ "source_fetched_at": "2026-12-03T14:36:19Z",
+ "status": "auto_verified",
+ "summary": {
+  "hy": "Օրենքը կարգավորում է ՀՀ տարածքում առևտրի, հանրային սննդի, կենցաղային և սահմանափակման ենթակա ծառայությունների ոլորտի պետական կառավարման հիմքերը՝ սահմանելով պետական կառավարման և տեղական ինքնակառավարման մարմինների լիազորությունները։ Այն անդրադառնում է առևտրի օբյեկտներին և առևտրի իրականացման վայրերին, դրանց կազմակերպիչներին, վաճառողներին և աշխատողներին ներկայացվող պահանջներին, այդ թվում՝ բացօթյա և շրջիկ առևտրին։ Առանձին գլուխներով կարգավորվում են հանրային սննդի ծառայությունը, կենցաղային ծառայությունները, էլեկտրոնային եղանակով կնքվող պայմանագրով առևտուրը, ակցիաներն ու զեղչերը, ինչպես նաև առևտրային ցանցերի և մատակարարների հարաբերությունները։ Օրենքը նաև սահմանում է արտաքին առևտրի ոլորտում սահմանափակումներ, հսկողության կարգը և պատասխանատվությունը պահանջների խախտման համար՝ ուղղված լինելով նաև սպառողների իրավունքների պաշտպանության ապահովմանը։",
+  "ru": "Закон регулирует основы государственного управления сферой торговли, общественного питания, бытовых и подлежащих ограничению услуг на территории РА, устанавливая полномочия органов государственного управления и местного самоуправления. Он определяет требования к объектам торговли и местам осуществления торговли, их организаторам, продавцам и работникам, включая открытую и выездную торговлю. Отдельные главы посвящены услугам общественного питания, бытовым услугам, торговле по договорам, заключаемым в электронной форме, акциям и скидкам, а также отношениям торговых сетей и поставщиков. Закон также устанавливает ограничения в сфере внешней торговли, порядок осуществления надзора и ответственность за нарушение требований, будучи направленным в том числе на защиту прав потребителей.",
+  "en": "The law regulates the foundations of state administration of trade, public catering, household and restricted services in the territory of the RA, establishing the powers of state administration and local self-government bodies. It sets requirements for trade objects and places where trade is carried out, their organizers, sellers and employees, including outdoor and mobile trade. Separate chapters cover public catering services, household services, trade under contracts concluded electronically, promotions and discounts, as well as relations between retail chains and suppliers. The law also establishes restrictions in the field of foreign trade, the procedure for supervision and liability for violations, being aimed also at ensuring consumer protection."
+ },
+ "key_articles": [
+  {
+   "article": "1",
+   "why": {
+    "hy": "Օրենքի նպատակը և կարգավորման առարկան",
+    "ru": "Цель закона и предмет регулирования",
+    "en": "Purpose and subject of the law"
+   }
+  },
+  {
+   "article": "2",
+   "why": {
+    "hy": "Առևտրի հիմնական հասկացությունները",
+    "ru": "Основные понятия торговли",
+    "en": "Key trade definitions"
+   }
+  },
+  {
+   "article": "3",
+   "why": {
+    "hy": "Առևտրի օբյեկտների և վայրերի տեսակները",
+    "ru": "Виды объектов и мест торговли",
+    "en": "Types of trade objects and places"
+   }
+  },
+  {
+   "article": "6",
+   "why": {
+    "hy": "Վաճառողին ներկայացվող պահանջները",
+    "ru": "Требования к продавцу",
+    "en": "Requirements for sellers"
+   }
+  },
+  {
+   "article": "7",
+   "why": {
+    "hy": "Առևտրի իրականացման վայրի կազմակերպչին ներկայացվող պահանջները",
+    "ru": "Требования к организатору места торговли",
+    "en": "Requirements for trade venue organizers"
+   }
+  },
+  {
+   "article": "15.11",
+   "why": {
+    "hy": "Առևտրային ցանցի հետ կնքվող պայմանագրի էական պայմանները",
+    "ru": "Существенные условия договора с торговой сетью",
+    "en": "Essential terms of contracts with retail chains"
+   }
+  },
+  {
+   "article": "15.12",
+   "why": {
+    "hy": "Մատակարարված ապրանքների համար վճարման պայմանները և կարգը",
+    "ru": "Условия и порядок оплаты поставленных товаров",
+    "en": "Payment terms for supplied goods"
+   }
+  },
+  {
+   "article": "18",
+   "why": {
+    "hy": "Պատասխանատվությունը օրենքի պահանջները խախտելու համար",
+    "ru": "Ответственность за нарушение требований закона",
+    "en": "Liability for violations of the law"
+   }
+  }
+ ]
+}

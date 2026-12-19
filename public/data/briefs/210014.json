@@ -1,0 +1,78 @@
+{
+ "act_id": 210014,
+ "model": "z-ai/glm-5.3-flash",
+ "generated_at": "2026-12-03T22:52:18Z",
+ "source_fetched_at": "2026-12-03T14:36:14Z",
+ "status": "auto_verified",
+ "summary": {
+  "hy": "Օրենքը սահմանում է ՀՀ-ում փողերի լվացման և ահաբեկչության ֆինանսավորման, ինչպես նաև զանգվածային ոչնչացման զենքի տարածման ֆինանսավորման դեմ պայքարի իրավական կարգավորումը։ Այն որոշում է լիազոր մարմնի կարգավիճակը և լիազորությունները, հաշվետվություն տրամադրող անձանց պարտականությունները՝ ներառյալ կասկածելի և պարտադիր տեղեկացման ենթակա գործարքների վերաբերյալ հաշվետվությունների ներկայացումը, ռիսկերի վրա հիմնված մոտեցումը և հաճախորդի պատշաճ ուսումնասիրությունը։ Կարգավորվում են նաև գործարքի կասեցումը, մերժումը կամ դադարեցումը, ահաբեկչության հետ կապված անձանց գույքի սառեցումը, ներքին դիտարկումների մարմինները, վերահսկողությունը և պատասխանատվության միջոցները։ Օրենքը վերաբերում է ֆինանսական և ոչ ֆինանսական հաստատություններին ու անձանց, այդ թվում՝ նոտարներին, փաստաբաններին, հաշվապահներին և աուդիտորական կազմակերպություններին։",
+  "ru": "Закон устанавливает правовое регулирование противодействия отмыванию денег и финансированию терроризма, а также финансированию распространения оружия массового уничтожения в РА. Он определяет статус и полномочия уполномоченного органа, обязанности лиц, предоставляющих отчетность, включая представление отчетов по подозрительным и подлежащим обязательному информированию сделкам, риск-ориентированный подход и надлежащую проверку клиентов. Также регулируются приостановление, отказ или прекращение сделки, замораживание имущества лиц, связанных с терроризмом, органы внутреннего надзора, контроль и меры ответственности. Закон распространяется на финансовые и нефинансовые учреждения и лиц, включая нотариусов, адвокатов, бухгалтеров и аудиторские организации.",
+  "en": "The law establishes the legal framework for combating money laundering and terrorist financing, as well as financing of proliferation of weapons of mass destruction, in the RA. It defines the status and powers of the authorized body and the obligations of reporting persons, including submission of reports on suspicious and mandatorily notifiable transactions, the risk-based approach and customer due diligence. It also regulates suspension, refusal or termination of transactions, freezing of property of persons linked to terrorism, internal oversight bodies, supervision and liability measures. The law applies to financial and non-financial institutions and persons, including notaries, lawyers, accountants and audit organizations."
+ },
+ "key_articles": [
+  {
+   "article": "3",
+   "why": {
+    "hy": "Հիմնական հասկացությունների սահմանումները",
+    "ru": "Определения основных понятий",
+    "en": "Definitions of key terms"
+   }
+  },
+  {
+   "article": "4",
+   "why": {
+    "hy": "Ռիսկերի վրա հիմնված մոտեցման կիրառումը",
+    "ru": "Применение риск-ориентированного подхода",
+    "en": "Application of the risk-based approach"
+   }
+  },
+  {
+   "article": "6",
+   "why": {
+    "hy": "Տեղեկացման ենթակա գործարքները և հաշվետվության պարտականությունը",
+    "ru": "Сделки, подлежащие информированию, и обязанность отчетности",
+    "en": "Notifiable transactions and reporting duty"
+   }
+  },
+  {
+   "article": "7",
+   "why": {
+    "hy": "Գործարքի կասկածելի որակելու չափանիշները",
+    "ru": "Критерии признания сделки подозрительной",
+    "en": "Criteria for qualifying a transaction as suspicious"
+   }
+  },
+  {
+   "article": "10",
+   "why": {
+    "hy": "Լիազոր մարմնի կարգավիճակը և լիազորությունները",
+    "ru": "Статус и полномочия уполномоченного органа",
+    "en": "Status and powers of the authorized body"
+   }
+  },
+  {
+   "article": "16",
+   "why": {
+    "hy": "Հաճախորդի պատշաճ ուսումնասիրության պահանջները",
+    "ru": "Требования к надлежащей проверке клиента",
+    "en": "Customer due diligence requirements"
+   }
+  },
+  {
+   "article": "26",
+   "why": {
+    "hy": "Կասկածելի գործարքի կասեցման կարգը",
+    "ru": "Порядок приостановления подозрительной сделки",
+    "en": "Procedure for suspending a suspicious transaction"
+   }
+  },
+  {
+   "article": "30",
+   "why": {
+    "hy": "Պահանջների չկատարման համար պատասխանատվությունը",
+    "ru": "Ответственность за неисполнение требований",
+    "en": "Liability for non-compliance with requirements"
+   }
+  }
+ ]
+}

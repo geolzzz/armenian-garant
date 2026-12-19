@@ -1,0 +1,78 @@
+{
+ "act_id": 227817,
+ "model": "z-ai/glm-5.3-flash",
+ "generated_at": "2026-12-03T22:57:28Z",
+ "source_fetched_at": "2026-12-03T14:36:34Z",
+ "status": "auto_verified",
+ "summary": {
+  "hy": "Օրենքը սահմանում է ՀՀ կրթության բնագավառում պետական քաղաքականության սկզբունքները և կրթության համակարգի կազմակերպական-իրավական ու ֆինանսատնտեսական հիմքերը: Կարգավորում է կրթության համակարգի մակարդակները (նախադպրոցական, հանրակրթություն, մասնագիտական, բարձրագույն, լրացուցիչ կրթություն), ուսումնական հաստատությունների ստեղծումը, վերակազմակերպումը և լուծարումը: Սահմանում է կրթության համակարգի կառավարման լիազորությունները, լիցենզավորումը, պետական հավատարմագրումը և վերահսկողությունը: Ամրագրում է սովորողների և մանկավարժների սոցիալական երաշխիքները, ինչպես նաև կրթության բնագավառում միջազգային համագործակցությունը: Վերաբերում է ուսումնական հաստատություններին, սովորողներին, կրթության կառավարման մարմիններին և հիմնադիրներին:",
+  "ru": "Закон определяет принципы государственной политики в области образования РА и организационно-правовые и финансово-экономические основы системы образования. Регулирует уровни системы образования (дошкольное, общее, профессиональное, высшее, дополнительное образование), создание, реорганизацию и ликвидацию учебных заведений. Устанавливает полномочия по управлению системой образования, лицензирование образовательной деятельности, государственную аккредитацию и надзор. Закрепляет социальные гарантии учащихся и педагогических работников, а также международное сотрудничество в сфере образования. Действует в отношении учебных заведений, учащихся, органов управления образованием и учредителей.",
+  "en": "The law defines the principles of state policy in the field of education in the RA and the organizational-legal and financial-economic foundations of the education system. It regulates the levels of the education system (preschool, general, vocational, higher, and supplementary education) and the establishment, reorganization, and liquidation of educational institutions. It establishes powers for managing the education system, licensing of educational activities, state accreditation, and oversight. It enshrines social guarantees for students and educators, as well as international cooperation in education. It applies to educational institutions, students, education governance bodies, and founders."
+ },
+ "key_articles": [
+  {
+   "article": "6",
+   "why": {
+    "hy": "Կրթական իրավունքի պետական երաշխիքները, անվճար կրթությունը և ուսման վարձավճարի փոխհատուցումը",
+    "ru": "Государственные гарантии права на образование, бесплатное обучение и компенсация платы за обучение",
+    "en": "State guarantees of the right to education, free education and tuition compensation"
+   }
+  },
+  {
+   "article": "8",
+   "why": {
+    "hy": "Կրթության համակարգի կառուցվածքը և մակարդակները",
+    "ru": "Структура и уровни системы образования",
+    "en": "Structure and levels of the education system"
+   }
+  },
+  {
+   "article": "13",
+   "why": {
+    "hy": "Ուսումնական հաստատությունների տիպերը",
+    "ru": "Типы учебных заведений",
+    "en": "Types of educational institutions"
+   }
+  },
+  {
+   "article": "27",
+   "why": {
+    "hy": "Ուսումնական հաստատության իրավական կարգավիճակը",
+    "ru": "Правовой статус учебного заведения",
+    "en": "Legal status of an educational institution"
+   }
+  },
+  {
+   "article": "41",
+   "why": {
+    "hy": "Կրթական գործունեության լիցենզավորումը",
+    "ru": "Лицензирование образовательной деятельности",
+    "en": "Licensing of educational activities"
+   }
+  },
+  {
+   "article": "42",
+   "why": {
+    "hy": "Պետական հավատարմագրման կարգը",
+    "ru": "Порядок государственной аккредитации",
+    "en": "State accreditation procedure"
+   }
+  },
+  {
+   "article": "46",
+   "why": {
+    "hy": "Պետական և համայնքային ուսումնական հաստատությունների ֆինանսավորումը",
+    "ru": "Финансирование государственных и общинных учебных заведений",
+    "en": "Financing of state and community educational institutions"
+   }
+  },
+  {
+   "article": "49",
+   "why": {
+    "hy": "Սովորողների իրավունքները և սոցիալական պաշտպանվածությունը",
+    "ru": "Права и социальная защищенность учащихся",
+    "en": "Rights and social protection of students"
+   }
+  }
+ ]
+}

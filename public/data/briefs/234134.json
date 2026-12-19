@@ -1,0 +1,78 @@
+{
+ "act_id": 234134,
+ "model": "z-ai/glm-5.3-flash",
+ "generated_at": "2026-12-04T01:37:15Z",
+ "source_fetched_at": "2026-12-03T14:35:45Z",
+ "status": "auto_verified",
+ "summary": {
+  "hy": "Օրենքը սահմանում է ՀՀ պետական տուրքի հասկացությունը, տեսակները, դրույքաչափերը և վճարողներին, ինչպես նաև տուրքի գանձման, վերադարձման և արտոնությունների կարգը։ Այն վճարողների իրավունքներն ու պարտականությունները և տուրքի գծով պարտավորության դադարման հիմքերը։ Օրենքը սահմանում է դրույքաչափեր դատական, նոտարական, քաղաքացիական կացության ակտերի գրանցման, պետական գրանցման, լիցենզիաների, մաքսային և այլ ծառայությունների համար, ինչպես նաև արտոնություններ տարբեր մարմիններում։ Վերաբերում է ֆիզիկական և իրավաբանական անձանց, որոնք դիմում են պետական մարմիններ կամ իրականացնում են տուրքով ծառայություններ։",
+  "ru": "Закон определяет понятие государственной пошлины в РА, её виды, ставки и плательщиков, а также порядок взимания, возврата и предоставления льгот. Он закрепляет права и обязанности плательщиков и основания прекращения обязательства по уплате пошлины. Закон устанавливает ставки за судебные, нотариальные действия, регистрацию актов гражданского состояния, государственную регистрацию, лицензии, таможенные и иные услуги, а также льготы в различных органах. Он касается физических и юридических лиц, обращающихся в государственные органы или получающих соответствующие услуги.",
+  "en": "The law defines the concept of state duty in the RA, its types, rates and payers, as well as the procedure for its collection, refund and provision of benefits. It establishes the rights and obligations of payers and the grounds for termination of the duty payment obligation. The law sets rates for court and notarial actions, civil status registration, state registration, licenses, customs and other services, as well as benefits in various bodies. It applies to individuals and legal entities applying to state bodies or receiving such services."
+ },
+ "key_articles": [
+  {
+   "article": "1",
+   "why": {
+    "hy": "Օրենքի կարգավորման առարկան",
+    "ru": "Предмет регулирования закона",
+    "en": "Subject of the law's regulation"
+   }
+  },
+  {
+   "article": "4",
+   "why": {
+    "hy": "Վճարողների իրավունքները",
+    "ru": "Права плательщиков",
+    "en": "Rights of payers"
+   }
+  },
+  {
+   "article": "5",
+   "why": {
+    "hy": "Վճարողների պարտականությունները",
+    "ru": "Обязанности плательщиков",
+    "en": "Obligations of payers"
+   }
+  },
+  {
+   "article": "6",
+   "why": {
+    "hy": "Պարտավորության դադարման հիմքերը",
+    "ru": "Основания прекращения обязательства",
+    "en": "Grounds for termination of the obligation"
+   }
+  },
+  {
+   "article": "7",
+   "why": {
+    "hy": "Տուրքի գանձման օբյեկտների ցանկը",
+    "ru": "Перечень объектов взимания пошлины",
+    "en": "List of objects of duty collection"
+   }
+  },
+  {
+   "article": "8",
+   "why": {
+    "hy": "Պետական տուրքի դրույքաչափերը",
+    "ru": "Ставки государственной пошлины",
+    "en": "State duty rates"
+   }
+  },
+  {
+   "article": "16",
+   "why": {
+    "hy": "Պետական գրանցման դրույքաչափերը",
+    "ru": "Ставки за государственную регистрацию",
+    "en": "Rates for state registration"
+   }
+  },
+  {
+   "article": "21",
+   "why": {
+    "hy": "Արտոնությունների տեսակները",
+    "ru": "Виды льгот",
+    "en": "Types of benefits"
+   }
+  }
+ ]
+}
